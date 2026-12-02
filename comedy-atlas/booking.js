@@ -85,7 +85,7 @@
   function link(path) { return location.origin + path; }
 
   /* ---------- loading ---------- */
-  function fetchShows() { return A.get(P + "/shows?include_past=false").then(function (r) { S.shows = r.shows || []; }); }
+  function fetchShows() { return A.get(P + "/shows?include_past=false").then(function (r) { S.shows = r.shows || []; S.sync = r.sync || {}; }); }
   function fetchPast() { return A.get(P + "/shows?include_past=true").then(function (r) { S.pastShows = (r.shows || []).filter(function (s) { return s.date < today(); }); }); }
   function fetchSummary() { return A.get(P + "/summary").then(function (r) { S.sum = r; renderSide(); }).catch(function () { S.sum = S.sum || {}; renderSide(); }); }
   function boot() {
@@ -187,7 +187,8 @@
       '<p><b>Looking for general availability?</b> <a href="#surveys">Send a survey.</a> Acts will choose the days they can do, and their replies will land here.</p>' +
       '<p><b>Ready to book?</b> <a href="#offers">Send out your offers</a> and acts will be able to confirm their spots.</p></div>';
     var nsel = Object.keys(S.sel).filter(function (k) { return S.sel[k]; }).length;
-    main.innerHTML = '<div class="bk-bar"><div class="bk-views" role="group" aria-label="View">' + viewBtns() + "</div>" +
+    var syncNote = S.sync && S.sync.message ? '<div class="bk-muted" role="status" style="margin-bottom:8px">' + E(S.sync.message) + "</div>" : "";
+    main.innerHTML = syncNote + '<div class="bk-bar"><div class="bk-views" role="group" aria-label="View">' + viewBtns() + "</div>" +
       '<div class="bk-filterwrap"><input id="bk-filter" type="search" autocomplete="off" placeholder="Filter shows by show, act, venue, time, country, town, and so on" aria-label="Filter shows" value="' + E(S.q) + '">' +
       '<button type="button" class="ghost bk-fset" title="Filter settings" aria-label="Filter settings" data-do="fset">⚙</button></div>' +
       '<button type="button" class="bk-plus" data-do="new" title="New show" aria-label="New show">+</button></div>' +
@@ -383,9 +384,17 @@
   }
   function venueDrawer(x) {
     x = x || {};
-    openDrawer(x.id ? "Edit venue" : "New venue", field("vd-name", "Name", x.name) + field("vd-city", "City", x.city) + field("vd-addr", "Address", x.address), function () {
+    openDrawer(x.id ? "Edit venue" : "New venue", field("vd-name", "Name", x.name) + field("vd-city", "City", x.city) + field("vd-addr", "Address", x.address) +
+      (x.id ? "" : field("vd-lat", "Latitude (optional if Atlas knows the venue)", "", "text", "48.8607") + field("vd-lng", "Longitude", "", "text", "2.3454") + field("vd-tz", "Time zone (optional)", "", "text", "Europe/Paris")), function () {
       var m = $("bk-dmsg"), b = { name: v("vd-name"), city: v("vd-city"), address: v("vd-addr") };
       if (!b.name) { msg(m, "Name is required."); return; }
+      if (!x.id) {
+        var la = v("vd-lat"), lo = v("vd-lng"), tz = v("vd-tz");
+        if (la) b.latitude = parseFloat(la.replace(",", "."));
+        if (lo) b.longitude = parseFloat(lo.replace(",", "."));
+        if (tz) b.tz = tz;
+        if ((la && isNaN(b.latitude)) || (lo && isNaN(b.longitude))) { msg(m, "Latitude and longitude must be numbers."); return; }
+      }
       (x.id ? A.put(P + "/venues/" + encodeURIComponent(x.id), b) : A.post(P + "/venues", b)).then(function () {
         closeDrawer(); return A.get(P + "/options").then(function (o) { S.opts = o; pageVenues(); });
       }).catch(function (e) { msg(m, err(e)); });

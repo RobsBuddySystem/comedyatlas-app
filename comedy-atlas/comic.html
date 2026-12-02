@@ -135,6 +135,18 @@ footer{margin-left:240px}
  .container{margin:0;padding:18px 14px 60px;max-width:none}footer{margin-left:0}#app{grid-template-columns:1fr}.card{padding:18px}
 }
 @media(max-width:520px){.logo{font-size:20px}.comic-top-label{display:none}.row{display:block}.row>*{margin-bottom:8px}.card{border-radius:10px;padding:15px}.invite-actions{flex-wrap:wrap}.dispo-grid{gap:3px}}
+/* 2026-11-29 claim/availability UX */
+#availability{scroll-margin-top:72px}
+#availability.flash{box-shadow:0 0 0 2px var(--gold)}
+.dispo-day.has-show::after{content:"";position:absolute;bottom:4px;left:50%;margin-left:-3px;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.dispo-day.on.has-show::after{background:#fff}
+.show-chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.show-chips .date-chip{margin:0;min-height:36px;font-size:12.5px;text-align:left}
+.show-chips-label{font-size:12px;color:var(--muted);margin:10px 0 0}
+#dispo-city-box{border:1px solid var(--gold);border-radius:10px;padding:10px 12px;margin:10px 0;font-size:13px}
+#dispo-city-box input{margin:6px 0 0}
+.avail-item .shows{display:block;color:var(--gold);font-size:12.5px;margin-top:2px}
+.more-btn{width:100%;margin:12px 0 0;min-height:42px}
 </style>
 </head>
 <body class="comic-shell">
@@ -307,7 +319,7 @@ footer{margin-left:240px}
       entirely (and manage booking-offer alerts, quiet hours, muting,
       etc.) from <a href="notification-settings.html">Notification
       settings</a>.</p>
-      <h3 style="margin:14px 0 4px;font-size:16px">Tap the days you are free <span style="color:var(--muted);font-weight:400">· Touchez vos jours dispo</span></h3>
+      <h3 id="dispo-heading" style="margin:14px 0 4px;font-size:16px;scroll-margin-top:72px">Tap the days you are free <span style="color:var(--muted);font-weight:400">· Touchez vos jours dispo</span></h3>
       <div class="dispo-tools">
         <div class="grow">
           <label for="dispo-note">Note for new days (optional) <span style="font-weight:400">· Note</span></label>
@@ -315,6 +327,13 @@ footer{margin-left:240px}
         </div>
         <label class="dispo-travel" for="dispo-travel"><input type="checkbox" id="dispo-travel"> ✈ I can travel · Je peux voyager</label>
       </div>
+      <div id="dispo-city-box" hidden>
+        <label for="dispo-city" style="margin:0">Which city are you based in? · Dans quelle ville habitez-vous ?</label>
+        <input id="dispo-city" type="text" list="cities-list" value="Paris" autocomplete="off">
+        <span style="color:var(--muted);font-size:12px">Saved with your first day, so bookers in your city can see you. · Enregistré avec votre premier jour.</span>
+      </div>
+      <p class="show-chips-label" id="dispo-shows-label" hidden>Next shows asking for dates (tap to say you're free) · Prochains shows</p>
+      <div class="show-chips" id="dispo-shows"></div>
       <div class="dispo-nav">
         <button type="button" id="dispo-prev" aria-label="Previous month · Mois précédent">‹</button>
         <span class="month" id="dispo-month"></span>
@@ -431,7 +450,7 @@ footer{margin-left:240px}
 </footer>
 <script src="/comedy-atlas/atlas-feedback.js"></script>
 
-<script src="atlas-track.js"></script>
+<script src="atlas-track.js?v=20261129"></script>
 <script src="atlas-pwa.js"></script>
 <script src="atlas-auth.js"></script>
 <script src="atlas-nav.js"></script>
@@ -460,9 +479,22 @@ footer{margin-left:240px}
   var availRows = [];
   var dispoMonth = new Date(); dispoMonth.setDate(1);
   function ymd(d) { return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
+  var homeCityId = null;       // comic's home city (null = fresh sign-up, ask once)
+  var bookable = [];           // next shows of open availability pages (FFCN...)
+  var DOW = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+  var MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  function niceDay(iso, withYear) {        // "2026-12-01" -> "Tue 1 Dec 2026"
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso || ""); if (!m) return iso || "";
+    var d = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3]));
+    return DOW[d.getUTCDay()] + " " + (+m[3]) + " " + MON[+m[2] - 1] + (withYear === false ? "" : " " + m[1]);
+  }
+  function showsByDate() {
+    var o = {}; bookable.forEach(function (b) { (o[b.date] = o[b.date] || []).push(b); }); return o;
+  }
   function renderDispoGrid() {
     var grid = document.getElementById("dispo-grid"); if (!grid) return;
     var byDate = {}; availRows.forEach(function (r) { byDate[r.available_date] = r; });
+    var showDays = showsByDate();
     var y = dispoMonth.getFullYear(), m = dispoMonth.getMonth();
     document.getElementById("dispo-month").textContent =
       dispoMonth.toLocaleDateString(undefined, { month: "long", year: "numeric" });
@@ -474,7 +506,9 @@ footer{margin-left:240px}
     for (var d = 1; d <= days; d++) {
       var key = y + "-" + ("0" + (m + 1)).slice(-2) + "-" + ("0" + d).slice(-2);
       var r = byDate[key];
-      h += '<button type="button" class="dispo-day' + (r ? " on" : "") + '" data-d="' + key + '"' +
+      var sh = showDays[key];
+      h += '<button type="button" class="dispo-day' + (r ? " on" : "") + (sh ? " has-show" : "") + '" data-d="' + key + '"' +
+        (sh ? ' title="' + A.escapeHtml(sh.map(function (x) { return x.label; }).join(", ")) + '"' : "") +
         (key < today ? " disabled" : "") + ' aria-pressed="' + (r ? "true" : "false") + '">' + d +
         (r && r.can_travel ? '<span class="plane">✈</span>' : "") + '</button>';
     }
@@ -482,23 +516,72 @@ footer{margin-left:240px}
   }
   function dispoMsg(t, ok) { var e = document.getElementById("dispo-msg"); e.textContent = t; e.className = "msg " + (ok ? "ok" : "error"); }
   function refreshAvail() { return A.get("/comic/" + meId + "/availability").then(renderAvailability); }
+  // The home city is asked ONCE, inside this card, for a comic who has none
+  // (fresh sign-up). Without it the dates were saved with city NULL and the
+  // booker's line-up palette could not place them. Prefilled "Paris"; saved to
+  // the profile together with the first ticked day.
+  function ensureCity() {
+    if (homeCityId) return Promise.resolve(homeCityId);
+    var box = document.getElementById("dispo-city");
+    var val = (box && box.value || "").trim();
+    if (!val) return Promise.resolve(null);
+    return loadCities(val).then(function () {
+      var id = resolveCity(val);
+      if (!id) return null;
+      return A.put("/comic/" + meId + "/profile", { edits: { home_city_id: id } })
+        .then(function () {
+          homeCityId = id; lastProfile.home_city_id = id;
+          document.getElementById("home_city").value = val;
+          document.getElementById("dispo-city-box").hidden = true;
+          return id;
+        }).catch(function () { return null; });
+    });
+  }
+  function toggleDay(d, on) {
+    if (on) return A.del("/comic/" + meId + "/availability", { dates: [d] });
+    return ensureCity().then(function (cityId) {
+      return A.put("/comic/" + meId + "/availability", { dates: [{
+        available_date: d, city_id: cityId || null,
+        note: document.getElementById("dispo-note").value.trim() || null,
+        can_travel: document.getElementById("dispo-travel").checked }] });
+    });
+  }
   document.getElementById("dispo-grid").addEventListener("click", function (ev) {
     var b = ev.target.closest(".dispo-day[data-d]"); if (!b || b.disabled) return;
     var d = b.getAttribute("data-d"), on = b.classList.contains("on");
     b.disabled = true;
-    var req = on
-      ? A.del("/comic/" + meId + "/availability", { dates: [d] })
-      : A.put("/comic/" + meId + "/availability", { dates: [{
-          available_date: d, note: document.getElementById("dispo-note").value.trim() || null,
-          can_travel: document.getElementById("dispo-travel").checked }] });
-    req.then(function () { dispoMsg(on ? "Removed · Retiré" : "Saved · Enregistré", true); return refreshAvail(); })
+    toggleDay(d, on)
+      .then(function () { dispoMsg(on ? "Removed · Retiré" : "Saved · Enregistré", true); return refreshAvail(); })
+      .catch(function () { dispoMsg("Failed · Échec", false); b.disabled = false; });
+  });
+  // One-tap chips for the next FFCN (etc.) dates, so nobody has to page the calendar.
+  function renderShowChips() {
+    var box = document.getElementById("dispo-shows"), lab = document.getElementById("dispo-shows-label");
+    if (!box) return;
+    var on = {}; availRows.forEach(function (r) { on[r.available_date] = true; });
+    var today = ymd(new Date());
+    var next = bookable.filter(function (b) { return b.date >= today; }).slice(0, 5);
+    lab.hidden = !next.length;
+    box.innerHTML = next.map(function (b) {
+      var sel = on[b.date];
+      return '<button type="button" class="date-chip' + (sel ? " on" : "") + '" data-chip="' + A.escapeHtml(b.date) +
+        '" aria-pressed="' + (sel ? "true" : "false") + '">' + A.escapeHtml(niceDay(b.date, false) + " · " + b.label) +
+        (sel ? " ✓" : " ＋") + '</button>';
+    }).join("");
+  }
+  document.getElementById("dispo-shows").addEventListener("click", function (ev) {
+    var b = ev.target.closest("[data-chip]"); if (!b) return;
+    var d = b.getAttribute("data-chip"), on = b.classList.contains("on");
+    b.disabled = true;
+    toggleDay(d, on)
+      .then(function () { dispoMsg(on ? "Removed · Retiré" : "Saved · Enregistré", true); return refreshAvail(); })
       .catch(function () { dispoMsg("Failed · Échec", false); b.disabled = false; });
   });
   document.getElementById("dispo-prev").addEventListener("click", function () { dispoMonth.setMonth(dispoMonth.getMonth() - 1); renderDispoGrid(); });
   document.getElementById("dispo-next").addEventListener("click", function () { dispoMonth.setMonth(dispoMonth.getMonth() + 1); renderDispoGrid(); });
 
   function renderAvailability(rows) {
-    availRows = rows; renderDispoGrid();
+    availRows = rows; renderDispoGrid(); renderShowChips();
     var list = document.getElementById("avail-list");
     if (!rows.length) { list.innerHTML = '<p style="color:var(--muted);font-size:13px">No dates published yet. · Aucune date.</p>'; return; }
     list.innerHTML = rows.map(function (r) {
@@ -508,8 +591,10 @@ footer{margin-left:240px}
       var notifyBit = r.notify_opportunities
         ? '<span title="You\'ll be emailed about matching open spots for this date">🔔 opportunity alerts on</span>'
         : '<span title="You will not be emailed about matching open spots for this date">🔕 opportunity alerts off</span>';
-      return '<div class="avail-item"><span><b>' + A.escapeHtml(r.available_date) + '</b>' +
-        (r.can_travel ? ' ✈' : '') + (r.note ? ' · ' + A.escapeHtml(r.note) : '') +
+      var showsHtml = (r.shows || []).map(function (x) {
+        return '<span class="shows">' + A.escapeHtml(x.label) + '</span>'; }).join("");
+      return '<div class="avail-item"><span><b>' + A.escapeHtml(niceDay(r.available_date)) + '</b>' +
+        (r.can_travel ? ' ✈' : '') + (r.note ? ' · ' + A.escapeHtml(r.note) : '') + showsHtml +
         '<br><span class="why">' + notifyBit + ' · ' + A.escapeHtml(r.visibility) + '</span></span>' +
         '<button type="button" class="secondary x" data-del="' + A.escapeHtml(r.available_date) + '">✕</button></div>';
     }).join("");
@@ -763,8 +848,12 @@ footer{margin-left:240px}
     return (r.title || "Show") + "|" + (r.venue_name || "");
   }
 
-  function renderCityShows(rows) {
+  var cityRowsAll = [], cityShown = 10;
+  function renderCityShows(allRows, keepLimit) {
     var list = document.getElementById("city-shows-list");
+    cityRowsAll = allRows;
+    if (!keepLimit) cityShown = 10;
+    var rows = allRows.slice(0, cityShown);
     if (!rows.length) {
       list.innerHTML = '<p style="color:var(--muted);font-size:13px">No upcoming shows found for this city yet.</p>';
       return;
@@ -796,6 +885,13 @@ footer{margin-left:240px}
       return '<h3 style="color:var(--gold);font-size:12px;text-transform:uppercase;' +
         'letter-spacing:.05em;margin:14px 0 6px">' + A.escapeHtml(m) + '</h3>' + cards;
     }).join("");
+    if (allRows.length > rows.length) {
+      list.innerHTML += '<button type="button" class="secondary more-btn" id="city-shows-more">Show more · ' +
+        (allRows.length - rows.length) + ' more shows</button>';
+      document.getElementById("city-shows-more").addEventListener("click", function () {
+        cityShown += 20; renderCityShows(cityRowsAll, true);
+      });
+    }
 
     list.querySelectorAll(".avail-toggle").forEach(function (btn) {
       btn.addEventListener("click", function () {
@@ -812,12 +908,13 @@ footer{margin-left:240px}
         btn.disabled = true;
         var req = marking
           ? A.put("/comic/" + meId + "/availability", {
-              dates: [{ available_date: eventDate, city_id: cityShowsCityId, note: null }],
+              dates: [{ available_date: eventDate, city_id: cityShowsCityId || homeCityId, note: null }],
             })
           : A.del("/comic/" + meId + "/availability", { dates: [eventDate] });
 
         req.then(function () {
           btn.dataset.available = marking ? "1" : "0";
+          cityRowsAll.forEach(function (r0) { if (String(r0.event_id) === btn.dataset.event) r0.available = marking; });
           btn.classList.toggle("on", marking);
           if (isChip) {
             btn.textContent = marking
@@ -993,7 +1090,8 @@ footer{margin-left:240px}
   });
 
   function loadAll() {
-    A.get("/comic/" + meId + "/profile").then(function (p) {
+    var jobs = [];
+    jobs.push(A.get("/comic/" + meId + "/profile").then(function (p) {
       lastProfile = p;
       // Whose account is this? Shown at the top, not only in the preview card.
       // Stays hidden rather than printing a placeholder if the profile has no
@@ -1021,15 +1119,45 @@ footer{margin-left:240px}
       renderPreview();
       // Preload the comic's home city's shows by default, so the "Shows in
       // my city" card is never blank on first load.
+      homeCityId = p.home_city_id || null;
+      document.getElementById("dispo-city-box").hidden = !!homeCityId;
       if (p.home_city_id) {
         document.getElementById("city-shows-city").value = p.home_city_name || "";
         loadCityShows(p.home_city_id);
       }
-    });
-    A.get("/comic/" + meId + "/availability").then(renderAvailability);
+    }));
+    jobs.push(A.get("/comic/" + meId + "/bookable-shows").then(function (b) {
+      bookable = b || []; renderDispoGrid(); renderShowChips();
+    }).catch(function () {}));
+    jobs.push(A.get("/comic/" + meId + "/availability").then(renderAvailability));
     // /opportunities fetch removed with the "Shows I could be available
     // for" card above -- see the comment on that card in the HTML.
     refreshInvites();
+    return Promise.all(jobs.map(function (j) { return j.catch(function () {}); }));
+  }
+
+  // Landing on a section from a link (claim link / login ?next=comic.html#availability
+  // / ?go=availability): the page renders late (sign-in check + data), so the
+  // browser's own #fragment jump has nothing to scroll to and some in-app
+  // browsers drop fragments entirely. Scroll once the cards are populated, and
+  // once more after images/layout settle -- unless the user already scrolled.
+  function focusFromUrl() {
+    var want = "";
+    try { want = new URLSearchParams(location.search).get("go") || ""; } catch (e) {}
+    if (!want) want = (location.hash || "").replace(/^#/, "");
+    var el = want && /^[a-z][a-z0-9-]*$/i.test(want) ? document.getElementById(want) : null;
+    if (!el) return;
+    var userMoved = false;
+    ["wheel", "touchmove", "keydown"].forEach(function (t) {
+      window.addEventListener(t, function () { userMoved = true; }, { once: true, passive: true });
+    });
+    // "availability" lands on the calendar heading (the card's intro text is
+    // long on a phone), the rest on the card itself.
+    var target = (want === "availability" && document.getElementById("dispo-heading")) || el;
+    function go() { if (!userMoved) target.scrollIntoView({ block: "start" }); }
+    go(); el.classList.add("flash");
+    setTimeout(go, 500); setTimeout(go, 1500);
+    setTimeout(function () { el.classList.remove("flash"); }, 2500);
   }
 
   // ---- Hide my page (CP-01 claim-to-unpublish) ------------------------
@@ -1100,7 +1228,7 @@ footer{margin-left:240px}
         if (r && r.admin) { document.getElementById("godmode-link").href = (window.AtlasAuth.apiBase || "") + "/admin/god"; document.getElementById("godmode-slot").style.display = "inline"; }
       }).catch(function () {});
     } catch (e) {}
-    loadCities().then(loadAll);
+    loadCities().then(loadAll).then(focusFromUrl);
     initHidePage();
     window.AtlasTwoFA.mount(document.getElementById("twofa-section"), r);
   }).catch(function () {
@@ -1119,6 +1247,8 @@ footer{margin-left:240px}
       },
     }).then(function () {
       msg.textContent = "Saved."; msg.className = "msg ok";
+      homeCityId = resolveCity(document.getElementById("home_city").value) || homeCityId;
+      document.getElementById("dispo-city-box").hidden = !!homeCityId;
     }).catch(function (e) {
       msg.textContent = e.body && e.body.detail ? e.body.detail : "Save failed.";
       msg.className = "msg error";

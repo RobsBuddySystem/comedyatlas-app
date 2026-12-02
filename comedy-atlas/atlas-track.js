@@ -224,9 +224,15 @@
       '#' + BANNER_ID + '{background:#ffffff;color:#171512;border-top-color:#e2ddd2}' +
       '#' + BANNER_ID + ' .atlas-consent-text a{color:#766024}' +
       '#' + BANNER_ID + ' button{border-color:#766024}}' +
-      '@media(max-width:420px){#' + BANNER_ID + '{padding:12px}' +
-      '#' + BANNER_ID + ' .atlas-consent-actions{width:100%;justify-content:stretch}' +
-      '#' + BANNER_ID + ' button{flex:1 1 0}}';
+      '#' + BANNER_ID + ' .atlas-consent-short{display:none}' +
+      // 2026-11-29: on a phone the banner was ~160px (a third of the screen).
+      // Compact bottom bar: ONE line of text + the two equal buttons beside it.
+      '@media(max-width:600px){#' + BANNER_ID + '{padding:6px 10px;gap:8px;flex-wrap:nowrap;font-size:13px;line-height:1.3}' +
+      '#' + BANNER_ID + ' .atlas-consent-long{display:none}' +
+      '#' + BANNER_ID + ' .atlas-consent-short{display:inline}' +
+      '#' + BANNER_ID + ' .atlas-consent-text{flex:1 1 auto;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}' +
+      '#' + BANNER_ID + ' .atlas-consent-actions{flex-wrap:nowrap;gap:6px}' +
+      '#' + BANNER_ID + ' button{padding:6px 12px;min-height:36px;font-size:13px}}';
     document.head.appendChild(style);
   }
 
@@ -238,10 +244,11 @@
     el.setAttribute('role', 'region');
     el.setAttribute('aria-label', 'Analytics consent');
     el.innerHTML =
-      '<div class="atlas-consent-text">We use Google Analytics to understand site ' +
+      '<div class="atlas-consent-text"><span class="atlas-consent-long">We use Google Analytics to understand site ' +
       'traffic. Accept or reject &mdash; either choice works exactly the same ' +
-      'everywhere else on the site, and you can change it any time. ' +
-      '<a href="/comedy-atlas/privacy.html">Privacy details</a></div>' +
+      'everywhere else on the site, and you can change it any time. </span>' +
+      '<span class="atlas-consent-short">Analytics cookies? Optional. </span>' +
+      '<a href="/comedy-atlas/privacy.html">Privacy<span class="atlas-consent-long"> details</span></a></div>' +
       '<div class="atlas-consent-actions">' +
       '<button type="button" class="atlas-consent-reject">Reject</button>' +
       '<button type="button" class="atlas-consent-accept">Accept</button>' +
