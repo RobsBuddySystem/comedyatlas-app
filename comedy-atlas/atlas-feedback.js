@@ -181,6 +181,21 @@
     ".atlas-fb-qp{border-color:#5a5348}" +
     ".atlas-fb-qp.active{color:#8b42f3}}";
 
+  // page_ref = which page the feedback came from. Pages reached through an
+  // emailed one-time link carry the secret in the path (/poll/<token>) or the
+  // query (?token=, ?edit=, ...): redact those so a feedback row never stores
+  // a live unsubscribe/confirm/edit token. Everything else is sent unchanged.
+  var SECRET_PARAMS = /^(token|t|code|edit|edit_token|key|sig|s|session|session_token|auth)$/i;
+  function safePageRef() {
+    var path = location.pathname.replace(/^(\/poll\/)[^/]+/, "$1:token");
+    var qs = (location.search || "").replace(/^\?/, "");
+    if (!qs) return path;
+    var kept = qs.split("&").filter(function (kv) {
+      return kv && !SECRET_PARAMS.test(kv.split("=")[0]);
+    });
+    return path + (kept.length ? "?" + kept.join("&") : "");
+  }
+
   function el(html) { var d = document.createElement("div"); d.innerHTML = html; return d.firstElementChild; }
 
   // Per-subject copy for the "Is something missing?" footer CTA (every page,
@@ -359,7 +374,7 @@
       }
       var payload = {
         body: body, email: email || null, subject: currentSubject,
-        page_ref: location.pathname + location.search
+        page_ref: safePageRef()
       };
       if (isBetaContext) payload.context = "beta";
       fetch(API_BASE + "/feedback", {
