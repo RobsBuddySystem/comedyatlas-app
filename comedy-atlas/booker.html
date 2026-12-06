@@ -2756,6 +2756,9 @@ footer{border-top:1px solid var(--border);padding:24px 20px;text-align:center;co
             }).join("");
             evSel.value = b.dataset.ev;
             document.getElementById("lu-load").click();
+            // 06/12 Robert: "I click Open and nothing happens" -- the builder sits below the board; take him there.
+            var lb = showSel.closest(".card") || showSel;
+            lb.scrollIntoView({ behavior: "smooth", block: "start" });
           });
         });
       });
