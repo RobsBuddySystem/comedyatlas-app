@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -207,57 +232,62 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-22299" data-atlas-row data-atlas-ends="2026-12-11T02:00:00Z" data-atlas-show="dan-lamorte-5191">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">DAN LAMORTE</div>
-        <div class="event-time"><time datetime="2026-12-10T19:00:00-07:00">Thu, Dec 10 · 19:00</time></div>
-      </div>
+      <div class="event-title">DAN LAMORTE</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/dan-lamorte-22299/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Dec 12</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22299" data-atlas-row data-atlas-ends="2026-12-11T02:00:00Z" data-atlas-show="dan-lamorte-5191"><time datetime="2026-12-10T19:00:00-07:00">Thu, Dec 10 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/dan-lamorte-22299/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/dan-lamorte-5191/">About this show →</a>
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Dec 11</span><span class="event-day-times"><div class="event-card" id="event-22300" data-atlas-row data-atlas-ends="2026-12-12T02:00:00Z" data-atlas-show="dan-lamorte-5191"><a class="time-chip" href="/comedy-atlas/event/dan-lamorte-22300/" aria-label="Fri, Dec 11 · 19:00 – view &amp; tickets"><time datetime="2026-12-11T19:00:00-07:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Dec 12</span><span class="event-day-times"><div class="event-card" id="event-22302" data-atlas-row data-atlas-ends="2026-12-13T02:00:00Z" data-atlas-show="dan-lamorte-5191"><a class="time-chip" href="/comedy-atlas/event/dan-lamorte-22302/" aria-label="Sat, Dec 12 · 19:00 – view &amp; tickets"><time datetime="2026-12-12T19:00:00-07:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-37427" data-atlas-row data-atlas-ends="2026-12-11T02:00:00Z" data-atlas-show="k72b46d0a92">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ONCE UPON A MIC</div>
-        <div class="event-time"><time datetime="2026-12-10T19:00:00-07:00">Thu, Dec 10 · 19:00</time></div>
-      </div>
+      <div class="event-title">ONCE UPON A MIC</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/once-upon-a-mic-37427/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Thu, Dec 17</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-37427" data-atlas-row data-atlas-ends="2026-12-11T02:00:00Z" data-atlas-show="k72b46d0a92"><time datetime="2026-12-10T19:00:00-07:00">Thu, Dec 10 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/once-upon-a-mic-37427/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Dec 17</span><span class="event-day-times"><div class="event-card" id="event-37428" data-atlas-row data-atlas-ends="2026-12-18T02:00:00Z" data-atlas-show="k72b46d0a92"><a class="time-chip" href="/comedy-atlas/event/once-upon-a-mic-37428/" aria-label="Thu, Dec 17 · 19:00 – view &amp; tickets"><time datetime="2026-12-17T19:00:00-07:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-22300" data-atlas-row data-atlas-ends="2026-12-12T02:00:00Z" data-atlas-show="dan-lamorte-5191">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">DAN LAMORTE</div>
-        <div class="event-time"><time datetime="2026-12-11T19:00:00-07:00">Fri, Dec 11 · 19:00</time></div>
-      </div>
+      <div class="event-title">CHANDLER GHOST WALK (HOLIDAY EDITION)</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/dan-lamorte-22300/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sat, Dec 26</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-71859" data-atlas-row data-atlas-ends="2026-12-12T03:00:00Z" data-atlas-show="kd512a2868e"><time datetime="2026-12-11T20:00:00-07:00">Fri, Dec 11 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/chandler-ghost-walk-holiday-edition-71859/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-71859" data-atlas-row data-atlas-ends="2026-12-12T03:00:00Z" data-atlas-show="kd512a2868e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHANDLER GHOST WALK (HOLIDAY EDITION)</div>
-        <div class="event-time"><time datetime="2026-12-11T20:00:00-07:00">Fri, Dec 11 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chandler-ghost-walk-holiday-edition-71859/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Dec 12</span><span class="event-day-times"><div class="event-card" id="event-71860" data-atlas-row data-atlas-ends="2026-12-13T03:00:00Z" data-atlas-show="kd512a2868e"><a class="time-chip" href="/comedy-atlas/event/chandler-ghost-walk-holiday-edition-71860/" aria-label="Sat, Dec 12 · 20:00 – view &amp; tickets"><time datetime="2026-12-12T20:00:00-07:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Dec 18</span><span class="event-day-times"><div class="event-card" id="event-71862" data-atlas-row data-atlas-ends="2026-12-19T03:00:00Z" data-atlas-show="kd512a2868e"><a class="time-chip" href="/comedy-atlas/event/chandler-ghost-walk-holiday-edition-71862/" aria-label="Fri, Dec 18 · 20:00 – view &amp; tickets"><time datetime="2026-12-18T20:00:00-07:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Dec 26</span><span class="event-day-times"><div class="event-card" id="event-71863" data-atlas-row data-atlas-ends="2026-12-27T01:00:00Z" data-atlas-show="kd512a2868e"><a class="time-chip" href="/comedy-atlas/event/chandler-ghost-walk-holiday-edition-71863/" aria-label="Sat, Dec 26 · 18:00 – view &amp; tickets"><time datetime="2026-12-26T18:00:00-07:00">18:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-83860" data-atlas-row data-atlas-ends="2026-12-12T19:00:00Z" data-atlas-show="k8c18498f25">
   <div class="event-card-inner">
@@ -285,57 +315,45 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-22302" data-atlas-row data-atlas-ends="2026-12-13T02:00:00Z" data-atlas-show="dan-lamorte-5191">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">DAN LAMORTE</div>
-        <div class="event-time"><time datetime="2026-12-12T19:00:00-07:00">Sat, Dec 12 · 19:00</time></div>
-      </div>
+      <div class="event-title">CHANDLER HISTORY WALK</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/dan-lamorte-22302/">View &amp; tickets →</a>
+      <div class="event-cadence">6 dates, through Sun, May 16</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-74659" data-atlas-row data-atlas-ends="2026-12-13T23:00:00Z" data-atlas-show="k8cb7ca41ee"><time datetime="2026-12-13T16:00:00-07:00">Sun, Dec 13 · 16:00</time><a class="ticket-link" href="/comedy-atlas/event/chandler-history-walk-74659/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>5 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Jan 10</span><span class="event-day-times"><div class="event-card" id="event-74660" data-atlas-row data-atlas-ends="2027-01-10T23:00:00Z" data-atlas-show="k8cb7ca41ee"><a class="time-chip" href="/comedy-atlas/event/chandler-history-walk-74660/" aria-label="Sun, Jan 10 · 16:00 – view &amp; tickets"><time datetime="2027-01-10T16:00:00-07:00">16:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Feb 7</span><span class="event-day-times"><div class="event-card" id="event-74661" data-atlas-row data-atlas-ends="2027-02-07T23:00:00Z" data-atlas-show="k8cb7ca41ee"><a class="time-chip" href="/comedy-atlas/event/chandler-history-walk-74661/" aria-label="Sun, Feb 7 · 16:00 – view &amp; tickets"><time datetime="2027-02-07T16:00:00-07:00">16:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Mar 14</span><span class="event-day-times"><div class="event-card" id="event-74664" data-atlas-row data-atlas-ends="2027-03-14T23:00:00Z" data-atlas-show="k8cb7ca41ee"><a class="time-chip" href="/comedy-atlas/event/chandler-history-walk-74664/" aria-label="Sun, Mar 14 · 16:00 – view &amp; tickets"><time datetime="2027-03-14T16:00:00-07:00">16:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Apr 4</span><span class="event-day-times"><div class="event-card" id="event-74665" data-atlas-row data-atlas-ends="2027-04-04T23:00:00Z" data-atlas-show="k8cb7ca41ee"><a class="time-chip" href="/comedy-atlas/event/chandler-history-walk-74665/" aria-label="Sun, Apr 4 · 16:00 – view &amp; tickets"><time datetime="2027-04-04T16:00:00-07:00">16:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, May 16</span><span class="event-day-times"><div class="event-card" id="event-74666" data-atlas-row data-atlas-ends="2027-05-16T23:00:00Z" data-atlas-show="k8cb7ca41ee"><a class="time-chip" href="/comedy-atlas/event/chandler-history-walk-74666/" aria-label="Sun, May 16 · 16:00 – view &amp; tickets"><time datetime="2027-05-16T16:00:00-07:00">16:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-71860" data-atlas-row data-atlas-ends="2026-12-13T03:00:00Z" data-atlas-show="kd512a2868e">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHANDLER GHOST WALK (HOLIDAY EDITION)</div>
-        <div class="event-time"><time datetime="2026-12-12T20:00:00-07:00">Sat, Dec 12 · 20:00</time></div>
-      </div>
+      <div class="event-title">STRANGE CHANDLER - UFOs, MYTHS &amp; MYSTERIES</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chandler-ghost-walk-holiday-edition-71860/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, Dec 20</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-71861" data-atlas-row data-atlas-ends="2026-12-14T02:00:00Z" data-atlas-show="kd006f48ed0"><time datetime="2026-12-13T19:00:00-07:00">Sun, Dec 13 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/strange-chandler-ufos-myths-mysteries-71861/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-74659" data-atlas-row data-atlas-ends="2026-12-13T23:00:00Z" data-atlas-show="k8cb7ca41ee">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHANDLER HISTORY WALK</div>
-        <div class="event-time"><time datetime="2026-12-13T16:00:00-07:00">Sun, Dec 13 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chandler-history-walk-74659/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Dec 20</span><span class="event-day-times"><div class="event-card" id="event-71864" data-atlas-row data-atlas-ends="2026-12-21T02:00:00Z" data-atlas-show="kd006f48ed0"><a class="time-chip" href="/comedy-atlas/event/strange-chandler-ufos-myths-mysteries-71864/" aria-label="Sun, Dec 20 · 19:00 – view &amp; tickets"><time datetime="2026-12-20T19:00:00-07:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-71861" data-atlas-row data-atlas-ends="2026-12-14T02:00:00Z" data-atlas-show="kd006f48ed0">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">STRANGE CHANDLER - UFOs, MYTHS &amp; MYSTERIES</div>
-        <div class="event-time"><time datetime="2026-12-13T19:00:00-07:00">Sun, Dec 13 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/strange-chandler-ufos-myths-mysteries-71861/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-104547" data-atlas-row data-atlas-ends="2026-12-14T02:00:00Z" data-atlas-show="k733fe73e6a">
   <div class="event-card-inner">
@@ -363,19 +381,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-37428" data-atlas-row data-atlas-ends="2026-12-18T02:00:00Z" data-atlas-show="k72b46d0a92">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ONCE UPON A MIC</div>
-        <div class="event-time"><time datetime="2026-12-17T19:00:00-07:00">Thu, Dec 17 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/once-upon-a-mic-37428/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-66127" data-atlas-row data-atlas-ends="2026-12-18T02:00:00Z" data-atlas-show="k0d6fda48a3">
   <div class="event-card-inner">
     
@@ -389,31 +394,41 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-86718" data-atlas-row data-atlas-ends="2026-12-18T02:00:00Z" data-atlas-show="k3a0d364b26">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JINGLE &amp; MINGLE OPEN MIC</div>
-        <div class="event-time"><time datetime="2026-12-17T19:00:00-07:00">Thu, Dec 17 · 19:00</time></div>
-      </div>
+      <div class="event-title">JINGLE &amp; MINGLE OPEN MIC</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jingle-mingle-open-mic/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Dec 26</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-86718" data-atlas-row data-atlas-ends="2026-12-18T02:00:00Z" data-atlas-show="k3a0d364b26"><time datetime="2026-12-17T19:00:00-07:00">Thu, Dec 17 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/jingle-mingle-open-mic/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Dec 26</span><span class="event-day-times"><div class="event-card" id="event-86719" data-atlas-row data-atlas-ends="2026-12-27T02:00:00Z" data-atlas-show="k3a0d364b26"><a class="time-chip" href="/comedy-atlas/event/jingle-mingle-open-mic-86719/" aria-label="Sat, Dec 26 · 19:00 – view &amp; tickets"><time datetime="2026-12-26T19:00:00-07:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-24207" data-atlas-row data-atlas-ends="2026-12-19T02:00:00Z" data-atlas-show="paul-elia-5707">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PAUL ELIA</div>
-        <div class="event-time"><time datetime="2026-12-18T19:00:00-07:00">Fri, Dec 18 · 19:00</time></div>
-      </div>
+      <div class="event-title">PAUL ELIA</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/paul-elia-24207/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Dec 19</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-24207" data-atlas-row data-atlas-ends="2026-12-19T02:00:00Z" data-atlas-show="paul-elia-5707"><time datetime="2026-12-18T19:00:00-07:00">Fri, Dec 18 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/paul-elia-24207/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/paul-elia-5707/">About this show →</a>
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Dec 19</span><span class="event-day-times"><div class="event-card" id="event-24209" data-atlas-row data-atlas-ends="2026-12-20T02:00:00Z" data-atlas-show="paul-elia-5707"><a class="time-chip" href="/comedy-atlas/event/paul-elia-24209/" aria-label="Sat, Dec 19 · 19:00 – view &amp; tickets"><time datetime="2026-12-19T19:00:00-07:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-70838" data-atlas-row data-atlas-ends="2026-12-19T02:00:00Z" data-atlas-show="kf32cd0bea1">
   <div class="event-card-inner">
@@ -425,32 +440,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/benny-nwokeabia-70838/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-71862" data-atlas-row data-atlas-ends="2026-12-19T03:00:00Z" data-atlas-show="kd512a2868e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHANDLER GHOST WALK (HOLIDAY EDITION)</div>
-        <div class="event-time"><time datetime="2026-12-18T20:00:00-07:00">Fri, Dec 18 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chandler-ghost-walk-holiday-edition-71862/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-24209" data-atlas-row data-atlas-ends="2026-12-20T02:00:00Z" data-atlas-show="paul-elia-5707">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PAUL ELIA</div>
-        <div class="event-time"><time datetime="2026-12-19T19:00:00-07:00">Sat, Dec 19 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/paul-elia-24209/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -558,83 +547,43 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-71864" data-atlas-row data-atlas-ends="2026-12-21T02:00:00Z" data-atlas-show="kd006f48ed0">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">STRANGE CHANDLER - UFOs, MYTHS &amp; MYSTERIES</div>
-        <div class="event-time"><time datetime="2026-12-20T19:00:00-07:00">Sun, Dec 20 · 19:00</time></div>
-      </div>
+      <div class="event-title">CORY BAUMGARTNER</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/strange-chandler-ufos-myths-mysteries-71864/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, Dec 27</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-114013" data-atlas-row data-atlas-ends="2026-12-27T02:00:00Z" data-atlas-show="k7b7460ee17"><time datetime="2026-12-26T19:00:00-07:00">Sat, Dec 26 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/cory-baumgartner/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Dec 27</span><span class="event-day-times"><div class="event-card" id="event-114014" data-atlas-row data-atlas-ends="2026-12-28T01:00:00Z" data-atlas-show="k7b7460ee17"><a class="time-chip" href="/comedy-atlas/event/cory-baumgartner-114014/" aria-label="Sun, Dec 27 · 18:00 – view &amp; tickets"><time datetime="2026-12-27T18:00:00-07:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-71863" data-atlas-row data-atlas-ends="2026-12-27T01:00:00Z" data-atlas-show="kd512a2868e">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHANDLER GHOST WALK (HOLIDAY EDITION)</div>
-        <div class="event-time"><time datetime="2026-12-26T18:00:00-07:00">Sat, Dec 26 · 18:00</time></div>
-      </div>
+      <div class="event-title">IMPROVMANIA ALL AGES COMEDY SHOW</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chandler-ghost-walk-holiday-edition-71863/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sat, Mar 27</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-117235" data-atlas-row data-atlas-ends="2027-01-01T02:00:00Z" data-atlas-show="k2364e7d051"><time datetime="2026-12-31T19:00:00-07:00">Thu, Dec 31 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/improvmania-all-ages-comedy-show-117235/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-86719" data-atlas-row data-atlas-ends="2026-12-27T02:00:00Z" data-atlas-show="k3a0d364b26">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JINGLE &amp; MINGLE OPEN MIC</div>
-        <div class="event-time"><time datetime="2026-12-26T19:00:00-07:00">Sat, Dec 26 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jingle-mingle-open-mic-86719/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jan 23</span><span class="event-day-times"><div class="event-card" id="event-37948" data-atlas-row data-atlas-ends="2027-01-23T22:00:00Z" data-atlas-show="k2364e7d051"><a class="time-chip" href="/comedy-atlas/event/improvmania-all-ages-comedy-show-37948/" aria-label="Sat, Jan 23 · 15:00 – view &amp; tickets"><time datetime="2027-01-23T15:00:00-07:00">15:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 20</span><span class="event-day-times"><div class="event-card" id="event-37949" data-atlas-row data-atlas-ends="2027-02-20T22:00:00Z" data-atlas-show="k2364e7d051"><a class="time-chip" href="/comedy-atlas/event/improvmania-all-ages-comedy-show-37949/" aria-label="Sat, Feb 20 · 15:00 – view &amp; tickets"><time datetime="2027-02-20T15:00:00-07:00">15:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 27</span><span class="event-day-times"><div class="event-card" id="event-37953" data-atlas-row data-atlas-ends="2027-03-27T22:00:00Z" data-atlas-show="k2364e7d051"><a class="time-chip" href="/comedy-atlas/event/improvmania-all-ages-comedy-show-37953/" aria-label="Sat, Mar 27 · 15:00 – view &amp; tickets"><time datetime="2027-03-27T15:00:00-07:00">15:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-114013" data-atlas-row data-atlas-ends="2026-12-27T02:00:00Z" data-atlas-show="k7b7460ee17">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CORY BAUMGARTNER</div>
-        <div class="event-time"><time datetime="2026-12-26T19:00:00-07:00">Sat, Dec 26 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/cory-baumgartner/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114014" data-atlas-row data-atlas-ends="2026-12-28T01:00:00Z" data-atlas-show="k7b7460ee17">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CORY BAUMGARTNER</div>
-        <div class="event-time"><time datetime="2026-12-27T18:00:00-07:00">Sun, Dec 27 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/cory-baumgartner-114014/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-117235" data-atlas-row data-atlas-ends="2027-01-01T02:00:00Z" data-atlas-show="k2364e7d051">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">IMPROVMANIA ALL AGES COMEDY SHOW</div>
-        <div class="event-time"><time datetime="2026-12-31T19:00:00-07:00">Thu, Dec 31 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/improvmania-all-ages-comedy-show-117235/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-31734" data-atlas-row data-atlas-ends="2027-01-01T06:59:00Z" data-atlas-show="k0e9440b1a7">
   <div class="event-card-inner">
@@ -649,31 +598,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-22308" data-atlas-row data-atlas-ends="2027-01-02T02:00:00Z" data-atlas-show="jon-kondelik-s-adult-bingo-naughty-games">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JON KONDELIK&#x27;S ADULT BINGO &amp; NAUGHTY GAMES</div>
-        <div class="event-time"><time datetime="2027-01-01T19:00:00-07:00">Fri, Jan 1 · 19:00</time></div>
-      </div>
+      <div class="event-title">JON KONDELIK&#x27;S ADULT BINGO &amp; NAUGHTY GAMES</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jon-kondelik-s-adult-bingo-naughty-games/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Jan 2</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22308" data-atlas-row data-atlas-ends="2027-01-02T02:00:00Z" data-atlas-show="jon-kondelik-s-adult-bingo-naughty-games"><time datetime="2027-01-01T19:00:00-07:00">Fri, Jan 1 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/jon-kondelik-s-adult-bingo-naughty-games/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/jon-kondelik-s-adult-bingo-naughty-games/">About this show →</a>
     </div>
   </div>
-</div>
-<div class="event-card" id="event-22310" data-atlas-row data-atlas-ends="2027-01-03T02:00:00Z" data-atlas-show="jon-kondelik-s-adult-bingo-naughty-games">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JON KONDELIK&#x27;S ADULT BINGO &amp; NAUGHTY GAMES</div>
-        <div class="event-time"><time datetime="2027-01-02T19:00:00-07:00">Sat, Jan 2 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jon-kondelik-s-adult-bingo-naughty-games-22310/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jan 2</span><span class="event-day-times"><div class="event-card" id="event-22310" data-atlas-row data-atlas-ends="2027-01-03T02:00:00Z" data-atlas-show="jon-kondelik-s-adult-bingo-naughty-games"><a class="time-chip" href="/comedy-atlas/event/jon-kondelik-s-adult-bingo-naughty-games-22310/" aria-label="Sat, Jan 2 · 19:00 – view &amp; tickets"><time datetime="2027-01-02T19:00:00-07:00">19:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-37898" data-atlas-row data-atlas-ends="2027-01-03T02:00:00Z" data-atlas-show="k0aa3df6482">
   <div class="event-card-inner">
@@ -740,19 +681,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-74660" data-atlas-row data-atlas-ends="2027-01-10T23:00:00Z" data-atlas-show="k8cb7ca41ee">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHANDLER HISTORY WALK</div>
-        <div class="event-time"><time datetime="2027-01-10T16:00:00-07:00">Sun, Jan 10 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chandler-history-walk-74660/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-120189" data-atlas-row data-atlas-ends="2027-01-11T01:00:00Z" data-atlas-show="k087ca3748e">
   <div class="event-card-inner">
     
@@ -766,31 +694,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-24979" data-atlas-row data-atlas-ends="2027-01-15T02:00:00Z" data-atlas-show="kfeddf66bca">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNCLE LAZER</div>
-        <div class="event-time"><time datetime="2027-01-14T19:00:00-07:00">Thu, Jan 14 · 19:00</time></div>
-      </div>
+      <div class="event-title">UNCLE LAZER</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/uncle-lazer-24979/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Jan 16</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-24979" data-atlas-row data-atlas-ends="2027-01-15T02:00:00Z" data-atlas-show="kfeddf66bca"><time datetime="2027-01-14T19:00:00-07:00">Thu, Jan 14 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/uncle-lazer-24979/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-24980" data-atlas-row data-atlas-ends="2027-01-16T02:00:00Z" data-atlas-show="kfeddf66bca">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNCLE LAZER</div>
-        <div class="event-time"><time datetime="2027-01-15T19:00:00-07:00">Fri, Jan 15 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/uncle-lazer-24980/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jan 15</span><span class="event-day-times"><div class="event-card" id="event-24980" data-atlas-row data-atlas-ends="2027-01-16T02:00:00Z" data-atlas-show="kfeddf66bca"><a class="time-chip" href="/comedy-atlas/event/uncle-lazer-24980/" aria-label="Fri, Jan 15 · 19:00 – view &amp; tickets"><time datetime="2027-01-15T19:00:00-07:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 16</span><span class="event-day-times"><div class="event-card" id="event-24982" data-atlas-row data-atlas-ends="2027-01-17T02:00:00Z" data-atlas-show="kfeddf66bca"><a class="time-chip" href="/comedy-atlas/event/uncle-lazer-24982/" aria-label="Sat, Jan 16 · 19:00 – view &amp; tickets"><time datetime="2027-01-16T19:00:00-07:00">19:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-53103" data-atlas-row data-atlas-ends="2027-01-16T03:00:00Z" data-atlas-show="keddc4bf3b1">
   <div class="event-card-inner">
@@ -818,19 +739,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-24982" data-atlas-row data-atlas-ends="2027-01-17T02:00:00Z" data-atlas-show="kfeddf66bca">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNCLE LAZER</div>
-        <div class="event-time"><time datetime="2027-01-16T19:00:00-07:00">Sat, Jan 16 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/uncle-lazer-24982/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-31735" data-atlas-row data-atlas-ends="2027-01-18T01:00:00Z" data-atlas-show="kefa5c93ddf">
   <div class="event-card-inner">
     
@@ -844,18 +752,26 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-33260" data-atlas-row data-atlas-ends="2027-01-21T02:00:00Z" data-atlas-show="k8df726d1ad">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">BILT NEIGHBORHOOD COMEDY NIGHT</div>
-        <div class="event-time"><time datetime="2027-01-20T19:00:00-07:00">Wed, Jan 20 · 19:00</time></div>
-      </div>
+      <div class="event-title">BILT NEIGHBORHOOD COMEDY NIGHT</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bilt-neighborhood-comedy-night-33260/">View &amp; tickets →</a>
+      <div class="event-cadence">5 dates, through Wed, May 19</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-33260" data-atlas-row data-atlas-ends="2027-01-21T02:00:00Z" data-atlas-show="k8df726d1ad"><time datetime="2027-01-20T19:00:00-07:00">Wed, Jan 20 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/bilt-neighborhood-comedy-night-33260/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>4 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Feb 17</span><span class="event-day-times"><div class="event-card" id="event-33261" data-atlas-row data-atlas-ends="2027-02-18T02:00:00Z" data-atlas-show="k8df726d1ad"><a class="time-chip" href="/comedy-atlas/event/bilt-neighborhood-comedy-night-33261/" aria-label="Wed, Feb 17 · 19:00 – view &amp; tickets"><time datetime="2027-02-17T19:00:00-07:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Mar 17</span><span class="event-day-times"><div class="event-card" id="event-33262" data-atlas-row data-atlas-ends="2027-03-18T02:00:00Z" data-atlas-show="k8df726d1ad"><a class="time-chip" href="/comedy-atlas/event/bilt-neighborhood-comedy-night-33262/" aria-label="Wed, Mar 17 · 19:00 – view &amp; tickets"><time datetime="2027-03-17T19:00:00-07:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Apr 21</span><span class="event-day-times"><div class="event-card" id="event-33263" data-atlas-row data-atlas-ends="2027-04-22T02:00:00Z" data-atlas-show="k8df726d1ad"><a class="time-chip" href="/comedy-atlas/event/bilt-neighborhood-comedy-night-33263/" aria-label="Wed, Apr 21 · 19:00 – view &amp; tickets"><time datetime="2027-04-21T19:00:00-07:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, May 19</span><span class="event-day-times"><div class="event-card" id="event-33264" data-atlas-row data-atlas-ends="2027-05-20T02:00:00Z" data-atlas-show="k8df726d1ad"><a class="time-chip" href="/comedy-atlas/event/bilt-neighborhood-comedy-night-33264/" aria-label="Wed, May 19 · 19:00 – view &amp; tickets"><time datetime="2027-05-19T19:00:00-07:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-31032" data-atlas-row data-atlas-ends="2027-01-22T02:00:00Z" data-atlas-show="k8ca048cb7d">
   <div class="event-card-inner">
@@ -870,44 +786,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-60573" data-atlas-row data-atlas-ends="2027-01-23T02:00:00Z" data-atlas-show="k4fe9d8abf4">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">IAN LARA</div>
-        <div class="event-time"><time datetime="2027-01-22T19:00:00-07:00">Fri, Jan 22 · 19:00</time></div>
-      </div>
+      <div class="event-title">IAN LARA</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ian-lara/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Jan 23</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-60573" data-atlas-row data-atlas-ends="2027-01-23T02:00:00Z" data-atlas-show="k4fe9d8abf4"><time datetime="2027-01-22T19:00:00-07:00">Fri, Jan 22 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/ian-lara/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-37948" data-atlas-row data-atlas-ends="2027-01-23T22:00:00Z" data-atlas-show="k2364e7d051">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">IMPROVMANIA ALL AGES COMEDY SHOW</div>
-        <div class="event-time"><time datetime="2027-01-23T15:00:00-07:00">Sat, Jan 23 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/improvmania-all-ages-comedy-show-37948/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jan 23</span><span class="event-day-times"><div class="event-card" id="event-60574" data-atlas-row data-atlas-ends="2027-01-24T02:00:00Z" data-atlas-show="k4fe9d8abf4"><a class="time-chip" href="/comedy-atlas/event/ian-lara-60574/" aria-label="Sat, Jan 23 · 19:00 – view &amp; tickets"><time datetime="2027-01-23T19:00:00-07:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-60574" data-atlas-row data-atlas-ends="2027-01-24T02:00:00Z" data-atlas-show="k4fe9d8abf4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">IAN LARA</div>
-        <div class="event-time"><time datetime="2027-01-23T19:00:00-07:00">Sat, Jan 23 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ian-lara-60574/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-68323" data-atlas-row data-atlas-ends="2027-01-29T02:30:00Z" data-atlas-show="k7bfc6bfc13">
   <div class="event-card-inner">
@@ -922,44 +817,41 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-22315" data-atlas-row data-atlas-ends="2027-01-30T02:00:00Z" data-atlas-show="king-bo-5196">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">KING BO</div>
-        <div class="event-time"><time datetime="2027-01-29T19:00:00-07:00">Fri, Jan 29 · 19:00</time></div>
-      </div>
+      <div class="event-title">KING BO</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/king-bo-22315/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Jan 30</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22315" data-atlas-row data-atlas-ends="2027-01-30T02:00:00Z" data-atlas-show="king-bo-5196"><time datetime="2027-01-29T19:00:00-07:00">Fri, Jan 29 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/king-bo-22315/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/king-bo-5196/">About this show →</a>
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jan 30</span><span class="event-day-times"><div class="event-card" id="event-22317" data-atlas-row data-atlas-ends="2027-01-31T02:00:00Z" data-atlas-show="king-bo-5196"><a class="time-chip" href="/comedy-atlas/event/king-bo-22317/" aria-label="Sat, Jan 30 · 19:00 – view &amp; tickets"><time datetime="2027-01-30T19:00:00-07:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-22317" data-atlas-row data-atlas-ends="2027-01-31T02:00:00Z" data-atlas-show="king-bo-5196">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">KING BO</div>
-        <div class="event-time"><time datetime="2027-01-30T19:00:00-07:00">Sat, Jan 30 · 19:00</time></div>
-      </div>
+      <div class="event-title">PINKY PATEL</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/king-bo-22317/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Feb 6</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-58316" data-atlas-row data-atlas-ends="2027-02-06T01:00:00Z" data-atlas-show="k808d0316a1"><time datetime="2027-02-05T18:00:00-07:00">Fri, Feb 5 · 18:00</time><a class="ticket-link" href="/comedy-atlas/event/pinky-patel/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-58316" data-atlas-row data-atlas-ends="2027-02-06T01:00:00Z" data-atlas-show="k808d0316a1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PINKY PATEL</div>
-        <div class="event-time"><time datetime="2027-02-05T18:00:00-07:00">Fri, Feb 5 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/pinky-patel/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 6</span><span class="event-day-times"><div class="event-card" id="event-58317" data-atlas-row data-atlas-ends="2027-02-07T00:00:00Z" data-atlas-show="k808d0316a1"><a class="time-chip" href="/comedy-atlas/event/pinky-patel-58317/" aria-label="Sat, Feb 6 · 17:00 – view &amp; tickets"><time datetime="2027-02-06T17:00:00-07:00">17:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-53410" data-atlas-row data-atlas-ends="2027-02-06T02:30:00Z" data-atlas-show="kadaf46f018">
   <div class="event-card-inner">
@@ -971,32 +863,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Chandler Center for the Arts</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/hyprov-improv-under-hypnosis-53410/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-58317" data-atlas-row data-atlas-ends="2027-02-07T00:00:00Z" data-atlas-show="k808d0316a1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PINKY PATEL</div>
-        <div class="event-time"><time datetime="2027-02-06T17:00:00-07:00">Sat, Feb 6 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/pinky-patel-58317/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-74661" data-atlas-row data-atlas-ends="2027-02-07T23:00:00Z" data-atlas-show="k8cb7ca41ee">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHANDLER HISTORY WALK</div>
-        <div class="event-time"><time datetime="2027-02-07T16:00:00-07:00">Sun, Feb 7 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chandler-history-walk-74661/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1026,44 +892,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-33156" data-atlas-row data-atlas-ends="2027-02-13T02:00:00Z" data-atlas-show="ke5609c5281">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHAUNTE WAYANS</div>
-        <div class="event-time"><time datetime="2027-02-12T19:00:00-07:00">Fri, Feb 12 · 19:00</time></div>
-      </div>
+      <div class="event-title">CHAUNTE WAYANS</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chaunte-wayans/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Feb 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-33156" data-atlas-row data-atlas-ends="2027-02-13T02:00:00Z" data-atlas-show="ke5609c5281"><time datetime="2027-02-12T19:00:00-07:00">Fri, Feb 12 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/chaunte-wayans/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-33158" data-atlas-row data-atlas-ends="2027-02-14T01:00:00Z" data-atlas-show="ke5609c5281">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHAUNTE WAYANS</div>
-        <div class="event-time"><time datetime="2027-02-13T18:00:00-07:00">Sat, Feb 13 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chaunte-wayans-33158/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 13</span><span class="event-day-times"><div class="event-card" id="event-33158" data-atlas-row data-atlas-ends="2027-02-14T01:00:00Z" data-atlas-show="ke5609c5281"><a class="time-chip" href="/comedy-atlas/event/chaunte-wayans-33158/" aria-label="Sat, Feb 13 · 18:00 – view &amp; tickets"><time datetime="2027-02-13T18:00:00-07:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-33261" data-atlas-row data-atlas-ends="2027-02-18T02:00:00Z" data-atlas-show="k8df726d1ad">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">BILT NEIGHBORHOOD COMEDY NIGHT</div>
-        <div class="event-time"><time datetime="2027-02-17T19:00:00-07:00">Wed, Feb 17 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bilt-neighborhood-comedy-night-33261/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-75105" data-atlas-row data-atlas-ends="2027-02-19T02:00:00Z" data-atlas-show="k069c7cd901">
   <div class="event-card-inner">
@@ -1078,44 +923,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-22319" data-atlas-row data-atlas-ends="2027-02-20T02:00:00Z" data-atlas-show="andrew-packer">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ANDREW PACKER</div>
-        <div class="event-time"><time datetime="2027-02-19T19:00:00-07:00">Fri, Feb 19 · 19:00</time></div>
-      </div>
+      <div class="event-title">ANDREW PACKER</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/andrew-packer/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Feb 20</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22319" data-atlas-row data-atlas-ends="2027-02-20T02:00:00Z" data-atlas-show="andrew-packer"><time datetime="2027-02-19T19:00:00-07:00">Fri, Feb 19 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/andrew-packer/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/andrew-packer/">About this show →</a>
     </div>
   </div>
-</div>
-<div class="event-card" id="event-37949" data-atlas-row data-atlas-ends="2027-02-20T22:00:00Z" data-atlas-show="k2364e7d051">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">IMPROVMANIA ALL AGES COMEDY SHOW</div>
-        <div class="event-time"><time datetime="2027-02-20T15:00:00-07:00">Sat, Feb 20 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/improvmania-all-ages-comedy-show-37949/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 20</span><span class="event-day-times"><div class="event-card" id="event-22321" data-atlas-row data-atlas-ends="2027-02-21T02:00:00Z" data-atlas-show="andrew-packer"><a class="time-chip" href="/comedy-atlas/event/andrew-packer-22321/" aria-label="Sat, Feb 20 · 19:00 – view &amp; tickets"><time datetime="2027-02-20T19:00:00-07:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-22321" data-atlas-row data-atlas-ends="2027-02-21T02:00:00Z" data-atlas-show="andrew-packer">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ANDREW PACKER</div>
-        <div class="event-time"><time datetime="2027-02-20T19:00:00-07:00">Sat, Feb 20 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/andrew-packer-22321/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-73521" data-atlas-row data-atlas-ends="2027-02-21T03:00:00Z" data-atlas-show="kd1b7c0adef">
   <div class="event-card-inner">
@@ -1130,18 +954,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-74662" data-atlas-row data-atlas-ends="2027-02-21T03:00:00Z" data-atlas-show="k1eea1204ec">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHANDLER GHOST WALK</div>
-        <div class="event-time"><time datetime="2027-02-20T20:00:00-07:00">Sat, Feb 20 · 20:00</time></div>
-      </div>
+      <div class="event-title">CHANDLER GHOST WALK</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chandler-ghost-walk-74662/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Mar 6</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-74662" data-atlas-row data-atlas-ends="2027-02-21T03:00:00Z" data-atlas-show="k1eea1204ec"><time datetime="2027-02-20T20:00:00-07:00">Sat, Feb 20 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/chandler-ghost-walk-74662/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Mar 6</span><span class="event-day-times"><div class="event-card" id="event-74663" data-atlas-row data-atlas-ends="2027-03-07T03:00:00Z" data-atlas-show="k1eea1204ec"><a class="time-chip" href="/comedy-atlas/event/chandler-ghost-walk-74663/" aria-label="Sat, Mar 6 · 20:00 – view &amp; tickets"><time datetime="2027-03-06T20:00:00-07:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-75230" data-atlas-row data-atlas-ends="2027-02-21T03:00:00Z" data-atlas-show="k2496f37ed3">
   <div class="event-card-inner">
@@ -1182,18 +1011,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-37950" data-atlas-row data-atlas-ends="2027-02-27T02:00:00Z" data-atlas-show="ke5336cd0f1">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JACK JR. &amp; J. VALENTINO</div>
-        <div class="event-time"><time datetime="2027-02-26T19:00:00-07:00">Fri, Feb 26 · 19:00</time></div>
-      </div>
+      <div class="event-title">JACK JR. &amp; J. VALENTINO</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jack-jr-j-valentino/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Feb 27</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-37950" data-atlas-row data-atlas-ends="2027-02-27T02:00:00Z" data-atlas-show="ke5336cd0f1"><time datetime="2027-02-26T19:00:00-07:00">Fri, Feb 26 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/jack-jr-j-valentino/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 27</span><span class="event-day-times"><div class="event-card" id="event-37951" data-atlas-row data-atlas-ends="2027-02-28T02:00:00Z" data-atlas-show="ke5336cd0f1"><a class="time-chip" href="/comedy-atlas/event/jack-jr-j-valentino-37951/" aria-label="Sat, Feb 27 · 19:00 – view &amp; tickets"><time datetime="2027-02-27T19:00:00-07:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-117797" data-atlas-row data-atlas-ends="2027-02-27T02:00:00Z" data-atlas-show="k228d1827df">
   <div class="event-card-inner">
@@ -1205,19 +1039,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/balkan-comedy-night-presents-ryan-radusinovic-live-crowd-work-special-taping/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37951" data-atlas-row data-atlas-ends="2027-02-28T02:00:00Z" data-atlas-show="ke5336cd0f1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JACK JR. &amp; J. VALENTINO</div>
-        <div class="event-time"><time datetime="2027-02-27T19:00:00-07:00">Sat, Feb 27 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jack-jr-j-valentino-37951/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1247,18 +1068,29 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-118783" data-atlas-row data-atlas-ends="2027-03-02T02:00:00Z" data-atlas-show="kfafd98758e">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNFINSIHED BITS</div>
-        <div class="event-time"><time datetime="2027-03-01T19:00:00-07:00">Mon, Mar 1 · 19:00</time></div>
-      </div>
+      <div class="event-title">UNFINSIHED BITS</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/unfinsihed-bits/">View &amp; tickets →</a>
+      <div class="event-cadence">8 dates, through Mon, Apr 26</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-118783" data-atlas-row data-atlas-ends="2027-03-02T02:00:00Z" data-atlas-show="kfafd98758e"><time datetime="2027-03-01T19:00:00-07:00">Mon, Mar 1 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/unfinsihed-bits/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>7 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Mon, Mar 8</span><span class="event-day-times"><div class="event-card" id="event-118784" data-atlas-row data-atlas-ends="2027-03-09T02:00:00Z" data-atlas-show="kfafd98758e"><a class="time-chip" href="/comedy-atlas/event/unfinsihed-bits-118784/" aria-label="Mon, Mar 8 · 19:00 – view &amp; tickets"><time datetime="2027-03-08T19:00:00-07:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Mar 15</span><span class="event-day-times"><div class="event-card" id="event-118785" data-atlas-row data-atlas-ends="2027-03-16T02:00:00Z" data-atlas-show="kfafd98758e"><a class="time-chip" href="/comedy-atlas/event/unfinsihed-bits-118785/" aria-label="Mon, Mar 15 · 19:00 – view &amp; tickets"><time datetime="2027-03-15T19:00:00-07:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Mar 22</span><span class="event-day-times"><div class="event-card" id="event-118786" data-atlas-row data-atlas-ends="2027-03-23T02:00:00Z" data-atlas-show="kfafd98758e"><a class="time-chip" href="/comedy-atlas/event/unfinsihed-bits-118786/" aria-label="Mon, Mar 22 · 19:00 – view &amp; tickets"><time datetime="2027-03-22T19:00:00-07:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Apr 5</span><span class="event-day-times"><div class="event-card" id="event-119675" data-atlas-row data-atlas-ends="2027-04-06T02:00:00Z" data-atlas-show="kfafd98758e"><a class="time-chip" href="/comedy-atlas/event/unfinsihed-bits-119675/" aria-label="Mon, Apr 5 · 19:00 – view &amp; tickets"><time datetime="2027-04-05T19:00:00-07:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Apr 12</span><span class="event-day-times"><div class="event-card" id="event-119676" data-atlas-row data-atlas-ends="2027-04-13T02:00:00Z" data-atlas-show="kfafd98758e"><a class="time-chip" href="/comedy-atlas/event/unfinsihed-bits-119676/" aria-label="Mon, Apr 12 · 19:00 – view &amp; tickets"><time datetime="2027-04-12T19:00:00-07:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Apr 19</span><span class="event-day-times"><div class="event-card" id="event-119677" data-atlas-row data-atlas-ends="2027-04-20T02:00:00Z" data-atlas-show="kfafd98758e"><a class="time-chip" href="/comedy-atlas/event/unfinsihed-bits-119677/" aria-label="Mon, Apr 19 · 19:00 – view &amp; tickets"><time datetime="2027-04-19T19:00:00-07:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Apr 26</span><span class="event-day-times"><div class="event-card" id="event-119678" data-atlas-row data-atlas-ends="2027-04-27T02:00:00Z" data-atlas-show="kfafd98758e"><a class="time-chip" href="/comedy-atlas/event/unfinsihed-bits-119678/" aria-label="Mon, Apr 26 · 19:00 – view &amp; tickets"><time datetime="2027-04-26T19:00:00-07:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-22304" data-atlas-row data-atlas-ends="2027-03-05T02:00:00Z" data-atlas-show="henry-sir-5192">
   <div class="event-card-inner">
@@ -1273,44 +1105,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-84011" data-atlas-row data-atlas-ends="2027-03-06T02:00:00Z" data-atlas-show="k3b659401ee">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">HEROES OFF DUTY PRESENTS: SCRUBS &amp; BADGES LIVE!</div>
-        <div class="event-time"><time datetime="2027-03-05T19:00:00-07:00">Fri, Mar 5 · 19:00</time></div>
-      </div>
+      <div class="event-title">HEROES OFF DUTY PRESENTS: SCRUBS &amp; BADGES LIVE!</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/heroes-off-duty-presents-scrubs-badges-live-84011/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Mar 6</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-84011" data-atlas-row data-atlas-ends="2027-03-06T02:00:00Z" data-atlas-show="k3b659401ee"><time datetime="2027-03-05T19:00:00-07:00">Fri, Mar 5 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/heroes-off-duty-presents-scrubs-badges-live-84011/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-84012" data-atlas-row data-atlas-ends="2027-03-07T01:00:00Z" data-atlas-show="k3b659401ee">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">HEROES OFF DUTY PRESENTS: SCRUBS &amp; BADGES LIVE!</div>
-        <div class="event-time"><time datetime="2027-03-06T18:00:00-07:00">Sat, Mar 6 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/heroes-off-duty-presents-scrubs-badges-live-84012/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Mar 6</span><span class="event-day-times"><div class="event-card" id="event-84012" data-atlas-row data-atlas-ends="2027-03-07T01:00:00Z" data-atlas-show="k3b659401ee"><a class="time-chip" href="/comedy-atlas/event/heroes-off-duty-presents-scrubs-badges-live-84012/" aria-label="Sat, Mar 6 · 18:00 – view &amp; tickets"><time datetime="2027-03-06T18:00:00-07:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-74663" data-atlas-row data-atlas-ends="2027-03-07T03:00:00Z" data-atlas-show="k1eea1204ec">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHANDLER GHOST WALK</div>
-        <div class="event-time"><time datetime="2027-03-06T20:00:00-07:00">Sat, Mar 6 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chandler-ghost-walk-74663/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-37990" data-atlas-row data-atlas-ends="2027-03-08T01:00:00Z" data-atlas-show="k35b5157d24">
   <div class="event-card-inner">
@@ -1325,44 +1136,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-118784" data-atlas-row data-atlas-ends="2027-03-09T02:00:00Z" data-atlas-show="kfafd98758e">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNFINSIHED BITS</div>
-        <div class="event-time"><time datetime="2027-03-08T19:00:00-07:00">Mon, Mar 8 · 19:00</time></div>
-      </div>
+      <div class="event-title">FIONA CAULEY</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/unfinsihed-bits-118784/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Mar 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-32237" data-atlas-row data-atlas-ends="2027-03-12T02:00:00Z" data-atlas-show="k3a92cccea1"><time datetime="2027-03-11T19:00:00-07:00">Thu, Mar 11 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/fiona-cauley/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-32237" data-atlas-row data-atlas-ends="2027-03-12T02:00:00Z" data-atlas-show="k3a92cccea1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">FIONA CAULEY</div>
-        <div class="event-time"><time datetime="2027-03-11T19:00:00-07:00">Thu, Mar 11 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/fiona-cauley/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Mar 12</span><span class="event-day-times"><div class="event-card" id="event-32238" data-atlas-row data-atlas-ends="2027-03-13T02:00:00Z" data-atlas-show="k3a92cccea1"><a class="time-chip" href="/comedy-atlas/event/fiona-cauley-32238/" aria-label="Fri, Mar 12 · 19:00 – view &amp; tickets"><time datetime="2027-03-12T19:00:00-07:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 13</span><span class="event-day-times"><div class="event-card" id="event-32240" data-atlas-row data-atlas-ends="2027-03-14T02:00:00Z" data-atlas-show="k3a92cccea1"><a class="time-chip" href="/comedy-atlas/event/fiona-cauley-32240/" aria-label="Sat, Mar 13 · 19:00 – view &amp; tickets"><time datetime="2027-03-13T19:00:00-07:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-32238" data-atlas-row data-atlas-ends="2027-03-13T02:00:00Z" data-atlas-show="k3a92cccea1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">FIONA CAULEY</div>
-        <div class="event-time"><time datetime="2027-03-12T19:00:00-07:00">Fri, Mar 12 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/fiona-cauley-32238/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-37952" data-atlas-row data-atlas-ends="2027-03-13T02:00:00Z" data-atlas-show="k244b794234">
   <div class="event-card-inner">
@@ -1377,83 +1168,41 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-32240" data-atlas-row data-atlas-ends="2027-03-14T02:00:00Z" data-atlas-show="k3a92cccea1">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">FIONA CAULEY</div>
-        <div class="event-time"><time datetime="2027-03-13T19:00:00-07:00">Sat, Mar 13 · 19:00</time></div>
-      </div>
+      <div class="event-title">THE GUYGULY EXPERIENCE (FT. GUY&#x27;Z NITE)</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/fiona-cauley-32240/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Fri, Apr 16</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-91691" data-atlas-row data-atlas-ends="2027-03-14T02:00:00Z" data-atlas-show="k2ee60e6d92"><time datetime="2027-03-13T19:00:00-07:00">Sat, Mar 13 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/the-guyguly-experience-ft-guy-z-nite/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Apr 16</span><span class="event-day-times"><div class="event-card" id="event-91692" data-atlas-row data-atlas-ends="2027-04-17T02:00:00Z" data-atlas-show="k2ee60e6d92"><a class="time-chip" href="/comedy-atlas/event/the-guyguly-experience-ft-guy-z-nite-91692/" aria-label="Fri, Apr 16 · 19:00 – view &amp; tickets"><time datetime="2027-04-16T19:00:00-07:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-91691" data-atlas-row data-atlas-ends="2027-03-14T02:00:00Z" data-atlas-show="k2ee60e6d92">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">THE GUYGULY EXPERIENCE (FT. GUY&#x27;Z NITE)</div>
-        <div class="event-time"><time datetime="2027-03-13T19:00:00-07:00">Sat, Mar 13 · 19:00</time></div>
-      </div>
+      <div class="event-title">HILARIOUSLY DISCHARGED</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-guyguly-experience-ft-guy-z-nite/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Thu, Apr 8</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-37982" data-atlas-row data-atlas-ends="2027-03-19T02:00:00Z" data-atlas-show="k62b3d7e37d"><time datetime="2027-03-18T19:00:00-07:00">Thu, Mar 18 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/hilariously-discharged-37982/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-74664" data-atlas-row data-atlas-ends="2027-03-14T23:00:00Z" data-atlas-show="k8cb7ca41ee">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHANDLER HISTORY WALK</div>
-        <div class="event-time"><time datetime="2027-03-14T16:00:00-07:00">Sun, Mar 14 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chandler-history-walk-74664/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Apr 8</span><span class="event-day-times"><div class="event-card" id="event-37983" data-atlas-row data-atlas-ends="2027-04-09T02:00:00Z" data-atlas-show="k62b3d7e37d"><a class="time-chip" href="/comedy-atlas/event/hilariously-discharged-37983/" aria-label="Thu, Apr 8 · 19:00 – view &amp; tickets"><time datetime="2027-04-08T19:00:00-07:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-118785" data-atlas-row data-atlas-ends="2027-03-16T02:00:00Z" data-atlas-show="kfafd98758e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNFINSIHED BITS</div>
-        <div class="event-time"><time datetime="2027-03-15T19:00:00-07:00">Mon, Mar 15 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/unfinsihed-bits-118785/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-33262" data-atlas-row data-atlas-ends="2027-03-18T02:00:00Z" data-atlas-show="k8df726d1ad">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">BILT NEIGHBORHOOD COMEDY NIGHT</div>
-        <div class="event-time"><time datetime="2027-03-17T19:00:00-07:00">Wed, Mar 17 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bilt-neighborhood-comedy-night-33262/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37982" data-atlas-row data-atlas-ends="2027-03-19T02:00:00Z" data-atlas-show="k62b3d7e37d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">HILARIOUSLY DISCHARGED</div>
-        <div class="event-time"><time datetime="2027-03-18T19:00:00-07:00">Thu, Mar 18 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/hilariously-discharged-37982/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-119674" data-atlas-row data-atlas-ends="2027-03-19T02:00:00Z" data-atlas-show="k7a367e356c">
   <div class="event-card-inner">
@@ -1468,44 +1217,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-22323" data-atlas-row data-atlas-ends="2027-03-20T02:00:00Z" data-atlas-show="charles-mcbee">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHARLES MCBEE</div>
-        <div class="event-time"><time datetime="2027-03-19T19:00:00-07:00">Fri, Mar 19 · 19:00</time></div>
-      </div>
+      <div class="event-title">CHARLES MCBEE</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/charles-mcbee/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Mar 20</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22323" data-atlas-row data-atlas-ends="2027-03-20T02:00:00Z" data-atlas-show="charles-mcbee"><time datetime="2027-03-19T19:00:00-07:00">Fri, Mar 19 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/charles-mcbee/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/charles-mcbee/">About this show →</a>
     </div>
   </div>
-</div>
-<div class="event-card" id="event-22325" data-atlas-row data-atlas-ends="2027-03-21T02:00:00Z" data-atlas-show="charles-mcbee">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHARLES MCBEE</div>
-        <div class="event-time"><time datetime="2027-03-20T19:00:00-07:00">Sat, Mar 20 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/charles-mcbee-22325/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Mar 20</span><span class="event-day-times"><div class="event-card" id="event-22325" data-atlas-row data-atlas-ends="2027-03-21T02:00:00Z" data-atlas-show="charles-mcbee"><a class="time-chip" href="/comedy-atlas/event/charles-mcbee-22325/" aria-label="Sat, Mar 20 · 19:00 – view &amp; tickets"><time datetime="2027-03-20T19:00:00-07:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-118786" data-atlas-row data-atlas-ends="2027-03-23T02:00:00Z" data-atlas-show="kfafd98758e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNFINSIHED BITS</div>
-        <div class="event-time"><time datetime="2027-03-22T19:00:00-07:00">Mon, Mar 22 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/unfinsihed-bits-118786/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-81630" data-atlas-row data-atlas-ends="2027-03-25T02:00:00Z" data-atlas-show="k2c725a8fe1">
   <div class="event-card-inner">
@@ -1520,57 +1248,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-76492" data-atlas-row data-atlas-ends="2027-03-26T02:00:00Z" data-atlas-show="k329352430d">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">TODD GLASS</div>
-        <div class="event-time"><time datetime="2027-03-25T19:00:00-07:00">Thu, Mar 25 · 19:00</time></div>
-      </div>
+      <div class="event-title">TODD GLASS</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/todd-glass/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Mar 27</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-76492" data-atlas-row data-atlas-ends="2027-03-26T02:00:00Z" data-atlas-show="k329352430d"><time datetime="2027-03-25T19:00:00-07:00">Thu, Mar 25 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/todd-glass/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-76493" data-atlas-row data-atlas-ends="2027-03-27T02:00:00Z" data-atlas-show="k329352430d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">TODD GLASS</div>
-        <div class="event-time"><time datetime="2027-03-26T19:00:00-07:00">Fri, Mar 26 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/todd-glass-76493/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Mar 26</span><span class="event-day-times"><div class="event-card" id="event-76493" data-atlas-row data-atlas-ends="2027-03-27T02:00:00Z" data-atlas-show="k329352430d"><a class="time-chip" href="/comedy-atlas/event/todd-glass-76493/" aria-label="Fri, Mar 26 · 19:00 – view &amp; tickets"><time datetime="2027-03-26T19:00:00-07:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 27</span><span class="event-day-times"><div class="event-card" id="event-76494" data-atlas-row data-atlas-ends="2027-03-28T01:00:00Z" data-atlas-show="k329352430d"><a class="time-chip" href="/comedy-atlas/event/todd-glass-76494/" aria-label="Sat, Mar 27 · 18:00 – view &amp; tickets"><time datetime="2027-03-27T18:00:00-07:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-37953" data-atlas-row data-atlas-ends="2027-03-27T22:00:00Z" data-atlas-show="k2364e7d051">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">IMPROVMANIA ALL AGES COMEDY SHOW</div>
-        <div class="event-time"><time datetime="2027-03-27T15:00:00-07:00">Sat, Mar 27 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/improvmania-all-ages-comedy-show-37953/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-76494" data-atlas-row data-atlas-ends="2027-03-28T01:00:00Z" data-atlas-show="k329352430d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">TODD GLASS</div>
-        <div class="event-time"><time datetime="2027-03-27T18:00:00-07:00">Sat, Mar 27 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/todd-glass-76494/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-120970" data-atlas-row data-atlas-ends="2027-04-03T02:00:00Z" data-atlas-show="k460474e9ff">
   <div class="event-card-inner">
@@ -1585,135 +1280,41 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-74665" data-atlas-row data-atlas-ends="2027-04-04T23:00:00Z" data-atlas-show="k8cb7ca41ee">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHANDLER HISTORY WALK</div>
-        <div class="event-time"><time datetime="2027-04-04T16:00:00-07:00">Sun, Apr 4 · 16:00</time></div>
-      </div>
+      <div class="event-title">ANTHONY ROBUSTIANO</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chandler-history-walk-74665/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Apr 17</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-62089" data-atlas-row data-atlas-ends="2027-04-17T02:00:00Z" data-atlas-show="kefed2fa131"><time datetime="2027-04-16T19:00:00-07:00">Fri, Apr 16 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/anthony-robustiano/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Apr 17</span><span class="event-day-times"><div class="event-card" id="event-62090" data-atlas-row data-atlas-ends="2027-04-18T02:00:00Z" data-atlas-show="kefed2fa131"><a class="time-chip" href="/comedy-atlas/event/anthony-robustiano-62090/" aria-label="Sat, Apr 17 · 19:00 – view &amp; tickets"><time datetime="2027-04-17T19:00:00-07:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-119675" data-atlas-row data-atlas-ends="2027-04-06T02:00:00Z" data-atlas-show="kfafd98758e">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNFINSIHED BITS</div>
-        <div class="event-time"><time datetime="2027-04-05T19:00:00-07:00">Mon, Apr 5 · 19:00</time></div>
-      </div>
+      <div class="event-title">DAVID LUCAS</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/unfinsihed-bits-119675/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Apr 24</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-108860" data-atlas-row data-atlas-ends="2027-04-24T02:00:00Z" data-atlas-show="k8ceffb55d1"><time datetime="2027-04-23T19:00:00-07:00">Fri, Apr 23 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/david-lucas/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-37983" data-atlas-row data-atlas-ends="2027-04-09T02:00:00Z" data-atlas-show="k62b3d7e37d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">HILARIOUSLY DISCHARGED</div>
-        <div class="event-time"><time datetime="2027-04-08T19:00:00-07:00">Thu, Apr 8 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/hilariously-discharged-37983/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Apr 24</span><span class="event-day-times"><div class="event-card" id="event-108862" data-atlas-row data-atlas-ends="2027-04-25T02:00:00Z" data-atlas-show="k8ceffb55d1"><a class="time-chip" href="/comedy-atlas/event/david-lucas-108862/" aria-label="Sat, Apr 24 · 19:00 – view &amp; tickets"><time datetime="2027-04-24T19:00:00-07:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-119676" data-atlas-row data-atlas-ends="2027-04-13T02:00:00Z" data-atlas-show="kfafd98758e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNFINSIHED BITS</div>
-        <div class="event-time"><time datetime="2027-04-12T19:00:00-07:00">Mon, Apr 12 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/unfinsihed-bits-119676/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-62089" data-atlas-row data-atlas-ends="2027-04-17T02:00:00Z" data-atlas-show="kefed2fa131">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ANTHONY ROBUSTIANO</div>
-        <div class="event-time"><time datetime="2027-04-16T19:00:00-07:00">Fri, Apr 16 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/anthony-robustiano/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-91692" data-atlas-row data-atlas-ends="2027-04-17T02:00:00Z" data-atlas-show="k2ee60e6d92">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">THE GUYGULY EXPERIENCE (FT. GUY&#x27;Z NITE)</div>
-        <div class="event-time"><time datetime="2027-04-16T19:00:00-07:00">Fri, Apr 16 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-guyguly-experience-ft-guy-z-nite-91692/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-62090" data-atlas-row data-atlas-ends="2027-04-18T02:00:00Z" data-atlas-show="kefed2fa131">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ANTHONY ROBUSTIANO</div>
-        <div class="event-time"><time datetime="2027-04-17T19:00:00-07:00">Sat, Apr 17 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/anthony-robustiano-62090/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-119677" data-atlas-row data-atlas-ends="2027-04-20T02:00:00Z" data-atlas-show="kfafd98758e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNFINSIHED BITS</div>
-        <div class="event-time"><time datetime="2027-04-19T19:00:00-07:00">Mon, Apr 19 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/unfinsihed-bits-119677/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-33263" data-atlas-row data-atlas-ends="2027-04-22T02:00:00Z" data-atlas-show="k8df726d1ad">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">BILT NEIGHBORHOOD COMEDY NIGHT</div>
-        <div class="event-time"><time datetime="2027-04-21T19:00:00-07:00">Wed, Apr 21 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bilt-neighborhood-comedy-night-33263/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108860" data-atlas-row data-atlas-ends="2027-04-24T02:00:00Z" data-atlas-show="k8ceffb55d1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">DAVID LUCAS</div>
-        <div class="event-time"><time datetime="2027-04-23T19:00:00-07:00">Fri, Apr 23 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/david-lucas/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-108861" data-atlas-row data-atlas-ends="2027-04-24T04:30:00Z" data-atlas-show="k2495e02903">
   <div class="event-card-inner">
@@ -1728,109 +1329,41 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108862" data-atlas-row data-atlas-ends="2027-04-25T02:00:00Z" data-atlas-show="k8ceffb55d1">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">DAVID LUCAS</div>
-        <div class="event-time"><time datetime="2027-04-24T19:00:00-07:00">Sat, Apr 24 · 19:00</time></div>
-      </div>
+      <div class="event-title">COUSIN TIERA</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/david-lucas-108862/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, May 8</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-92200" data-atlas-row data-atlas-ends="2027-05-08T02:00:00Z" data-atlas-show="k74edb176df"><time datetime="2027-05-07T19:00:00-07:00">Fri, May 7 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/cousin-tiera/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, May 8</span><span class="event-day-times"><div class="event-card" id="event-92201" data-atlas-row data-atlas-ends="2027-05-09T02:00:00Z" data-atlas-show="k74edb176df"><a class="time-chip" href="/comedy-atlas/event/cousin-tiera-92201/" aria-label="Sat, May 8 · 19:00 – view &amp; tickets"><time datetime="2027-05-08T19:00:00-07:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-119678" data-atlas-row data-atlas-ends="2027-04-27T02:00:00Z" data-atlas-show="kfafd98758e">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNFINSIHED BITS</div>
-        <div class="event-time"><time datetime="2027-04-26T19:00:00-07:00">Mon, Apr 26 · 19:00</time></div>
-      </div>
+      <div class="event-title">LUKE SEVEREID</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/unfinsihed-bits-119678/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Jun 19</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-92202" data-atlas-row data-atlas-ends="2027-06-19T02:00:00Z" data-atlas-show="k5e221fe0fb"><time datetime="2027-06-18T19:00:00-07:00">Fri, Jun 18 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/luke-severeid-92202/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-92200" data-atlas-row data-atlas-ends="2027-05-08T02:00:00Z" data-atlas-show="k74edb176df">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">COUSIN TIERA</div>
-        <div class="event-time"><time datetime="2027-05-07T19:00:00-07:00">Fri, May 7 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/cousin-tiera/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jun 19</span><span class="event-day-times"><div class="event-card" id="event-92203" data-atlas-row data-atlas-ends="2027-06-20T02:00:00Z" data-atlas-show="k5e221fe0fb"><a class="time-chip" href="/comedy-atlas/event/luke-severeid-92203/" aria-label="Sat, Jun 19 · 19:00 – view &amp; tickets"><time datetime="2027-06-19T19:00:00-07:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-92201" data-atlas-row data-atlas-ends="2027-05-09T02:00:00Z" data-atlas-show="k74edb176df">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">COUSIN TIERA</div>
-        <div class="event-time"><time datetime="2027-05-08T19:00:00-07:00">Sat, May 8 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/cousin-tiera-92201/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-74666" data-atlas-row data-atlas-ends="2027-05-16T23:00:00Z" data-atlas-show="k8cb7ca41ee">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHANDLER HISTORY WALK</div>
-        <div class="event-time"><time datetime="2027-05-16T16:00:00-07:00">Sun, May 16 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chandler-history-walk-74666/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-33264" data-atlas-row data-atlas-ends="2027-05-20T02:00:00Z" data-atlas-show="k8df726d1ad">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">BILT NEIGHBORHOOD COMEDY NIGHT</div>
-        <div class="event-time"><time datetime="2027-05-19T19:00:00-07:00">Wed, May 19 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bilt-neighborhood-comedy-night-33264/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-92202" data-atlas-row data-atlas-ends="2027-06-19T02:00:00Z" data-atlas-show="k5e221fe0fb">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LUKE SEVEREID</div>
-        <div class="event-time"><time datetime="2027-06-18T19:00:00-07:00">Fri, Jun 18 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/luke-severeid-92202/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-92203" data-atlas-row data-atlas-ends="2027-06-20T02:00:00Z" data-atlas-show="k5e221fe0fb">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LUKE SEVEREID</div>
-        <div class="event-time"><time datetime="2027-06-19T19:00:00-07:00">Sat, Jun 19 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/luke-severeid-92203/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-114919" data-atlas-row data-atlas-ends="2027-06-25T02:00:00Z" data-atlas-show="kbd5cabb787">
   <div class="event-card-inner">
@@ -1845,70 +1378,42 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-70840" data-atlas-row data-atlas-ends="2027-08-07T02:00:00Z" data-atlas-show="k15e5ace8b8">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LUIS J. GOMEZ</div>
-        <div class="event-time"><time datetime="2027-08-06T19:00:00-07:00">Fri, Aug 6 · 19:00</time></div>
-      </div>
+      <div class="event-title">LUIS J. GOMEZ</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/luis-j-gomez/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Aug 7</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-70840" data-atlas-row data-atlas-ends="2027-08-07T02:00:00Z" data-atlas-show="k15e5ace8b8"><time datetime="2027-08-06T19:00:00-07:00">Fri, Aug 6 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/luis-j-gomez/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Aug 7</span><span class="event-day-times"><div class="event-card" id="event-70841" data-atlas-row data-atlas-ends="2027-08-08T02:00:00Z" data-atlas-show="k15e5ace8b8"><a class="time-chip" href="/comedy-atlas/event/luis-j-gomez-70841/" aria-label="Sat, Aug 7 · 19:00 – view &amp; tickets"><time datetime="2027-08-07T19:00:00-07:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-70841" data-atlas-row data-atlas-ends="2027-08-08T02:00:00Z" data-atlas-show="k15e5ace8b8">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LUIS J. GOMEZ</div>
-        <div class="event-time"><time datetime="2027-08-07T19:00:00-07:00">Sat, Aug 7 · 19:00</time></div>
-      </div>
+      <div class="event-title">PHILIP LINDSAY</div>
       <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/luis-j-gomez-70841/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Aug 14</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-104548" data-atlas-row data-atlas-ends="2027-08-13T02:00:00Z" data-atlas-show="ke1ebeac5f9"><time datetime="2027-08-12T19:00:00-07:00">Thu, Aug 12 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/philip-lindsay/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-104548" data-atlas-row data-atlas-ends="2027-08-13T02:00:00Z" data-atlas-show="ke1ebeac5f9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PHILIP LINDSAY</div>
-        <div class="event-time"><time datetime="2027-08-12T19:00:00-07:00">Thu, Aug 12 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/philip-lindsay/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Aug 13</span><span class="event-day-times"><div class="event-card" id="event-104549" data-atlas-row data-atlas-ends="2027-08-14T01:00:00Z" data-atlas-show="ke1ebeac5f9"><a class="time-chip" href="/comedy-atlas/event/philip-lindsay-104549/" aria-label="Fri, Aug 13 · 18:00 – view &amp; tickets"><time datetime="2027-08-13T18:00:00-07:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Aug 14</span><span class="event-day-times"><div class="event-card" id="event-104550" data-atlas-row data-atlas-ends="2027-08-15T01:00:00Z" data-atlas-show="ke1ebeac5f9"><a class="time-chip" href="/comedy-atlas/event/philip-lindsay-104550/" aria-label="Sat, Aug 14 · 18:00 – view &amp; tickets"><time datetime="2027-08-14T18:00:00-07:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-104549" data-atlas-row data-atlas-ends="2027-08-14T01:00:00Z" data-atlas-show="ke1ebeac5f9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PHILIP LINDSAY</div>
-        <div class="event-time"><time datetime="2027-08-13T18:00:00-07:00">Fri, Aug 13 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/philip-lindsay-104549/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-104550" data-atlas-row data-atlas-ends="2027-08-15T01:00:00Z" data-atlas-show="ke1ebeac5f9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PHILIP LINDSAY</div>
-        <div class="event-time"><time datetime="2027-08-14T18:00:00-07:00">Sat, Aug 14 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Mic Drop Comedy Chandler</span><span class="sep">·</span><span>Mic Drop Comedy Chandler</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/philip-lindsay-104550/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-86620" data-atlas-row data-atlas-ends="2027-10-04T01:00:00Z" data-atlas-show="k4a202380fd">
   <div class="event-card-inner">
@@ -1958,6 +1463,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -246,7 +271,7 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<section id="atlas-city-nearby"><h2 class="section-heading">Nearby comedy cities</h2><ul><li><a href="/comedy-atlas/city/st-orens-de-gameville/">Comedy in St Orens De Gameville</a> <span class="place-meta">11 upcoming shows · about 2 km away</span></li><li><a href="/comedy-atlas/city/ramonville-st-agne/">Comedy in Ramonville St Agne</a> <span class="place-meta">1 upcoming show · about 3 km away</span></li><li><a href="/comedy-atlas/city/toulouse/">Comedy in Toulouse.</a> <span class="place-meta">52 upcoming shows · about 10 km away</span></li><li><a href="/comedy-atlas/city/plaisance-du-touch/">Comedy in Plaisance Du Touch</a> <span class="place-meta">1 upcoming show · about 18 km away</span></li><li><a href="/comedy-atlas/city/cornebarrieu/">Comedy in Cornebarrieu</a> <span class="place-meta">3 upcoming shows · about 20 km away</span></li></ul></section>
+<section id="atlas-city-nearby"><h2 class="section-heading">Nearby comedy cities</h2><ul><li><a href="/comedy-atlas/city/st-orens-de-gameville/">Comedy in St Orens De Gameville</a> <span class="place-meta">11 upcoming shows · about 2 km away</span></li><li><a href="/comedy-atlas/city/toulouse/">Comedy in Toulouse.</a> <span class="place-meta">52 upcoming shows · about 10 km away</span></li><li><a href="/comedy-atlas/city/plaisance-du-touch/">Comedy in Plaisance Du Touch</a> <span class="place-meta">1 upcoming show · about 18 km away</span></li><li><a href="/comedy-atlas/city/cornebarrieu/">Comedy in Cornebarrieu</a> <span class="place-meta">3 upcoming shows · about 20 km away</span></li><li><a href="/comedy-atlas/city/caraman/">Comedy in Caraman</a> <span class="place-meta">6 upcoming shows · about 20 km away</span></li></ul></section>
 <p style="margin-top:20px"><a href="/comedy-atlas/search/?q=Labege&amp;type=event" class="back-link">Search Labege shows →</a></p>
 <p style="margin-top:4px"><a href="/comedy-atlas/comics/#city-labege" class="back-link">See comedians in Labege →</a></p>
 
@@ -281,6 +306,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

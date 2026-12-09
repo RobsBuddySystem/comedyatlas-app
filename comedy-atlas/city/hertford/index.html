@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -207,18 +232,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-47278" data-atlas-row data-atlas-ends="2027-02-19T20:00:00Z" data-atlas-show="k088620b6db">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Comedy Store - Hertford</div>
-        <div class="event-time"><time datetime="2027-02-19T20:00:00+00:00">Fri, Feb 19 · 20:00</time></div>
-      </div>
+      <div class="event-title">The Comedy Store - Hertford</div>
       <div class="event-meta"><span>BEAM</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-comedy-store-hertford-47278/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Fri, Apr 16</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-47278" data-atlas-row data-atlas-ends="2027-02-19T20:00:00Z" data-atlas-show="k088620b6db"><time datetime="2027-02-19T20:00:00+00:00">Fri, Feb 19 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/the-comedy-store-hertford-47278/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Apr 16</span><span class="event-day-times"><div class="event-card" id="event-47773" data-atlas-row data-atlas-ends="2027-04-16T19:00:00Z" data-atlas-show="k088620b6db"><a class="time-chip" href="/comedy-atlas/event/the-comedy-store-hertford-47773/" aria-label="Fri, Apr 16 · 20:00 – view &amp; tickets"><time datetime="2027-04-16T20:00:00+01:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-47486" data-atlas-row data-atlas-ends="2027-03-10T20:00:00Z" data-atlas-show="k132204c14e">
   <div class="event-card-inner">
@@ -256,19 +286,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>BEAM</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/mike-bubbins-ideas-man-47587/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-47773" data-atlas-row data-atlas-ends="2027-04-16T19:00:00Z" data-atlas-show="k088620b6db">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Comedy Store - Hertford</div>
-        <div class="event-time"><time datetime="2027-04-16T20:00:00+01:00">Fri, Apr 16 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>BEAM</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-comedy-store-hertford-47773/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -311,7 +328,7 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<section id="atlas-city-comics"><h2 class="section-heading">Comedians recently on a Hertford bill</h2><div class="chip-row"><a class="chip" href="/comedy-atlas/comic/mike-bubbins/">Mike Bubbins</a></div></section><section id="atlas-city-nearby"><h2 class="section-heading">Nearby comedy cities</h2><ul><li><a href="/comedy-atlas/city/stevenage/">Comedy in Stevenage</a> <span class="place-meta">6 upcoming shows · about 15 km away</span></li><li><a href="/comedy-atlas/city/st-albans/">Comedy in St Albans</a> <span class="place-meta">15 upcoming shows · about 18 km away</span></li><li><a href="/comedy-atlas/city/watford/">Comedy in Watford</a> <span class="place-meta">11 upcoming shows · about 27 km away</span></li><li><a href="/comedy-atlas/city/dunstable/">Comedy in Dunstable</a> <span class="place-meta">10 upcoming shows · about 32 km away</span></li><li><a href="/comedy-atlas/city/london/">Comedy in London</a> <span class="place-meta">573 upcoming shows · about 32 km away</span></li></ul></section>
+<section id="atlas-city-comics"><h2 class="section-heading">Comedians recently on a Hertford bill</h2><div class="chip-row"><a class="chip" href="/comedy-atlas/comic/mike-bubbins/">Mike Bubbins</a></div></section><section id="atlas-city-nearby"><h2 class="section-heading">Nearby comedy cities</h2><ul><li><a href="/comedy-atlas/city/stevenage/">Comedy in Stevenage</a> <span class="place-meta">6 upcoming shows · about 15 km away</span></li><li><a href="/comedy-atlas/city/st-albans/">Comedy in St Albans</a> <span class="place-meta">15 upcoming shows · about 18 km away</span></li><li><a href="/comedy-atlas/city/watford/">Comedy in Watford</a> <span class="place-meta">11 upcoming shows · about 27 km away</span></li><li><a href="/comedy-atlas/city/dunstable/">Comedy in Dunstable</a> <span class="place-meta">10 upcoming shows · about 32 km away</span></li><li><a href="/comedy-atlas/city/london/">Comedy in London</a> <span class="place-meta">572 upcoming shows · about 32 km away</span></li></ul></section>
 <p style="margin-top:20px"><a href="/comedy-atlas/search/?q=Hertford&amp;type=event" class="back-link">Search Hertford shows →</a></p>
 <p style="margin-top:4px"><a href="/comedy-atlas/comics/#city-hertford" class="back-link">See comedians in Hertford →</a></p>
 <p style="margin-top:8px"><a href="/comedy-atlas/city-guide/hertford/" class="back-link">Read the Hertford comedy guide →</a></p>
@@ -346,6 +363,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

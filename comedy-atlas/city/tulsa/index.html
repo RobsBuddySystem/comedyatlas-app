@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -194,18 +219,30 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 
 <section id="atlas-city-venues"><h2 class="section-heading">Comedy venues in Tulsa</h2><ul><li><a href="/comedy-atlas/venue/bricktown-comedy-club-tulsa/">Bricktown Comedy Club Tulsa</a> <span class="place-meta">49 upcoming shows</span></li><li>Tulsa Theater <span class="place-meta">2 upcoming shows</span></li></ul></section><section id="atlas-city-nights"><h2 class="section-heading">Regular nights in Tulsa</h2><ul><li>Open Mic Night at Bricktown Comedy Club Tulsa <span class="place-meta">9 upcoming dates, every Wednesday; next Wed 9 Dec</span></li></ul></section>
 <h2 class="section-heading">Upcoming shows</h2>
-<div class="event-card" id="event-34432" data-atlas-row data-atlas-ends="2026-12-10T01:00:00Z" data-atlas-show="kf3a9a0ed7f">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2026-12-09T19:00:00-06:00">Wed, Dec 9 · 19:00</time></div>
-      </div>
+      <div class="event-title">Open Mic Night</div>
       <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-34432/">View &amp; tickets →</a>
+      <div class="event-cadence">9 dates, through Wed, Mar 24</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-34432" data-atlas-row data-atlas-ends="2026-12-10T01:00:00Z" data-atlas-show="kf3a9a0ed7f"><time datetime="2026-12-09T19:00:00-06:00">Wed, Dec 9 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/open-mic-night-34432/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>8 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Dec 23</span><span class="event-day-times"><div class="event-card" id="event-34433" data-atlas-row data-atlas-ends="2026-12-24T01:00:00Z" data-atlas-show="kf3a9a0ed7f"><a class="time-chip" href="/comedy-atlas/event/open-mic-night-34433/" aria-label="Wed, Dec 23 · 19:00 – view &amp; tickets"><time datetime="2026-12-23T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jan 6</span><span class="event-day-times"><div class="event-card" id="event-91681" data-atlas-row data-atlas-ends="2027-01-07T01:00:00Z" data-atlas-show="kf3a9a0ed7f"><a class="time-chip" href="/comedy-atlas/event/open-mic-night-91681/" aria-label="Wed, Jan 6 · 19:00 – view &amp; tickets"><time datetime="2027-01-06T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jan 13</span><span class="event-day-times"><div class="event-card" id="event-91682" data-atlas-row data-atlas-ends="2027-01-14T01:00:00Z" data-atlas-show="kf3a9a0ed7f"><a class="time-chip" href="/comedy-atlas/event/open-mic-night-91682/" aria-label="Wed, Jan 13 · 19:00 – view &amp; tickets"><time datetime="2027-01-13T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Feb 17</span><span class="event-day-times"><div class="event-card" id="event-91684" data-atlas-row data-atlas-ends="2027-02-18T01:00:00Z" data-atlas-show="kf3a9a0ed7f"><a class="time-chip" href="/comedy-atlas/event/open-mic-night-91684/" aria-label="Wed, Feb 17 · 19:00 – view &amp; tickets"><time datetime="2027-02-17T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Mar 3</span><span class="event-day-times"><div class="event-card" id="event-91686" data-atlas-row data-atlas-ends="2027-03-04T01:00:00Z" data-atlas-show="kf3a9a0ed7f"><a class="time-chip" href="/comedy-atlas/event/open-mic-night-91686/" aria-label="Wed, Mar 3 · 19:00 – view &amp; tickets"><time datetime="2027-03-03T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Mar 10</span><span class="event-day-times"><div class="event-card" id="event-91687" data-atlas-row data-atlas-ends="2027-03-11T01:00:00Z" data-atlas-show="kf3a9a0ed7f"><a class="time-chip" href="/comedy-atlas/event/open-mic-night-91687/" aria-label="Wed, Mar 10 · 19:00 – view &amp; tickets"><time datetime="2027-03-10T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Mar 17</span><span class="event-day-times"><div class="event-card" id="event-91688" data-atlas-row data-atlas-ends="2027-03-18T00:00:00Z" data-atlas-show="kf3a9a0ed7f"><a class="time-chip" href="/comedy-atlas/event/open-mic-night-91688/" aria-label="Wed, Mar 17 · 19:00 – view &amp; tickets"><time datetime="2027-03-17T19:00:00-05:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Mar 24</span><span class="event-day-times"><div class="event-card" id="event-91689" data-atlas-row data-atlas-ends="2027-03-25T00:00:00Z" data-atlas-show="kf3a9a0ed7f"><a class="time-chip" href="/comedy-atlas/event/open-mic-night-91689/" aria-label="Wed, Mar 24 · 19:00 – view &amp; tickets"><time datetime="2027-03-24T19:00:00-05:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-114283" data-atlas-row data-atlas-ends="2026-12-12T01:00:00Z" data-atlas-show="k037bdd060a">
   <div class="event-card-inner">
@@ -233,18 +270,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-91062" data-atlas-row data-atlas-ends="2026-12-13T01:00:00Z" data-atlas-show="k23a651fa62">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">DC Young Fly</div>
-        <div class="event-time"><time datetime="2026-12-12T19:00:00-06:00">Sat, Dec 12 · 19:00</time></div>
-      </div>
+      <div class="event-title">DC Young Fly</div>
       <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/dc-young-fly-91062/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, Dec 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-91062" data-atlas-row data-atlas-ends="2026-12-13T01:00:00Z" data-atlas-show="k23a651fa62"><time datetime="2026-12-12T19:00:00-06:00">Sat, Dec 12 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/dc-young-fly-91062/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Dec 13</span><span class="event-day-times"><div class="event-card" id="event-91063" data-atlas-row data-atlas-ends="2026-12-14T01:00:00Z" data-atlas-show="k23a651fa62"><a class="time-chip" href="/comedy-atlas/event/dc-young-fly-91063/" aria-label="Sun, Dec 13 · 19:00 – view &amp; tickets"><time datetime="2026-12-13T19:00:00-06:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-19863" data-atlas-row data-atlas-ends="2026-12-13T22:00:00Z" data-atlas-show="michael-loftus-4465">
   <div class="event-card-inner">
@@ -256,19 +298,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/michael-loftus-19863/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-91063" data-atlas-row data-atlas-ends="2026-12-14T01:00:00Z" data-atlas-show="k23a651fa62">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">DC Young Fly</div>
-        <div class="event-time"><time datetime="2026-12-13T19:00:00-06:00">Sun, Dec 13 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/dc-young-fly-91063/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -298,31 +327,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-19865" data-atlas-row data-atlas-ends="2026-12-19T01:00:00Z" data-atlas-show="jeff-dye">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jeff Dye</div>
-        <div class="event-time"><time datetime="2026-12-18T19:00:00-06:00">Fri, Dec 18 · 19:00</time></div>
-      </div>
+      <div class="event-title">Jeff Dye</div>
       <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jeff-dye/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Dec 19</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-19865" data-atlas-row data-atlas-ends="2026-12-19T01:00:00Z" data-atlas-show="jeff-dye"><time datetime="2026-12-18T19:00:00-06:00">Fri, Dec 18 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/jeff-dye/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/jeff-dye/">About this show →</a>
     </div>
   </div>
-</div>
-<div class="event-card" id="event-19867" data-atlas-row data-atlas-ends="2026-12-20T00:00:00Z" data-atlas-show="jeff-dye">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jeff Dye</div>
-        <div class="event-time"><time datetime="2026-12-19T18:00:00-06:00">Sat, Dec 19 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jeff-dye-19867/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Dec 19</span><span class="event-day-times"><div class="event-card" id="event-19867" data-atlas-row data-atlas-ends="2026-12-20T00:00:00Z" data-atlas-show="jeff-dye"><a class="time-chip" href="/comedy-atlas/event/jeff-dye-19867/" aria-label="Sat, Dec 19 · 18:00 – view &amp; tickets"><time datetime="2026-12-19T18:00:00-06:00">18:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-32253" data-atlas-row data-atlas-ends="2026-12-20T21:00:00Z" data-atlas-show="k8e847706e8">
   <div class="event-card-inner">
@@ -337,44 +358,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-34433" data-atlas-row data-atlas-ends="2026-12-24T01:00:00Z" data-atlas-show="kf3a9a0ed7f">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2026-12-23T19:00:00-06:00">Wed, Dec 23 · 19:00</time></div>
-      </div>
+      <div class="event-title">Closed for Christmas</div>
       <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-34433/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Fri, Dec 25</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-66360" data-atlas-row data-atlas-ends="2026-12-25T00:00:00Z" data-atlas-show="k0363240a20"><time datetime="2026-12-24T18:00:00-06:00">Thu, Dec 24 · 18:00</time><a class="ticket-link" href="/comedy-atlas/event/closed-for-christmas-66360/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-66360" data-atlas-row data-atlas-ends="2026-12-25T00:00:00Z" data-atlas-show="k0363240a20">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Closed for Christmas</div>
-        <div class="event-time"><time datetime="2026-12-24T18:00:00-06:00">Thu, Dec 24 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/closed-for-christmas-66360/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Dec 25</span><span class="event-day-times"><div class="event-card" id="event-66361" data-atlas-row data-atlas-ends="2026-12-26T00:00:00Z" data-atlas-show="k0363240a20"><a class="time-chip" href="/comedy-atlas/event/closed-for-christmas-66361/" aria-label="Fri, Dec 25 · 18:00 – view &amp; tickets"><time datetime="2026-12-25T18:00:00-06:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-66361" data-atlas-row data-atlas-ends="2026-12-26T00:00:00Z" data-atlas-show="k0363240a20">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Closed for Christmas</div>
-        <div class="event-time"><time datetime="2026-12-25T18:00:00-06:00">Fri, Dec 25 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/closed-for-christmas-66361/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-59362" data-atlas-row data-atlas-ends="2026-12-27T01:00:00Z" data-atlas-show="k7f30d5bbce">
   <div class="event-card-inner">
@@ -428,31 +428,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-120968" data-atlas-row data-atlas-ends="2027-01-02T01:30:00Z" data-atlas-show="kaf08213a56">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Tom Cotter</div>
-        <div class="event-time"><time datetime="2027-01-01T19:30:00-06:00">Fri, Jan 1 · 19:30</time></div>
-      </div>
+      <div class="event-title">Tom Cotter</div>
       <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tom-cotter-120968/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Jan 2</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-120968" data-atlas-row data-atlas-ends="2027-01-02T01:30:00Z" data-atlas-show="kaf08213a56"><time datetime="2027-01-01T19:30:00-06:00">Fri, Jan 1 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/tom-cotter-120968/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-120969" data-atlas-row data-atlas-ends="2027-01-03T00:00:00Z" data-atlas-show="kaf08213a56">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Tom Cotter</div>
-        <div class="event-time"><time datetime="2027-01-02T18:00:00-06:00">Sat, Jan 2 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tom-cotter-120969/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jan 2</span><span class="event-day-times"><div class="event-card" id="event-120969" data-atlas-row data-atlas-ends="2027-01-03T00:00:00Z" data-atlas-show="kaf08213a56"><a class="time-chip" href="/comedy-atlas/event/tom-cotter-120969/" aria-label="Sat, Jan 2 · 18:00 – view &amp; tickets"><time datetime="2027-01-02T18:00:00-06:00">18:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-117238" data-atlas-row data-atlas-ends="2027-01-03T20:00:00Z" data-atlas-show="k060b7999b1">
   <div class="event-card-inner">
@@ -464,19 +456,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/shrek-drag-brunch/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-91681" data-atlas-row data-atlas-ends="2027-01-07T01:00:00Z" data-atlas-show="kf3a9a0ed7f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2027-01-06T19:00:00-06:00">Wed, Jan 6 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-91681/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -506,18 +485,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-66425" data-atlas-row data-atlas-ends="2027-01-10T00:00:00Z" data-atlas-show="kb24e3e15d2">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Erik Griffin</div>
-        <div class="event-time"><time datetime="2027-01-09T18:00:00-06:00">Sat, Jan 9 · 18:00</time></div>
-      </div>
+      <div class="event-title">Erik Griffin</div>
       <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/erik-griffin-66425/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, Jan 10</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-66425" data-atlas-row data-atlas-ends="2027-01-10T00:00:00Z" data-atlas-show="kb24e3e15d2"><time datetime="2027-01-09T18:00:00-06:00">Sat, Jan 9 · 18:00</time><a class="ticket-link" href="/comedy-atlas/event/erik-griffin-66425/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Jan 10</span><span class="event-day-times"><div class="event-card" id="event-66426" data-atlas-row data-atlas-ends="2027-01-11T00:00:00Z" data-atlas-show="kb24e3e15d2"><a class="time-chip" href="/comedy-atlas/event/erik-griffin-66426/" aria-label="Sun, Jan 10 · 18:00 – view &amp; tickets"><time datetime="2027-01-10T18:00:00-06:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-60898" data-atlas-row data-atlas-ends="2027-01-10T21:00:00Z" data-atlas-show="k44a12aed50">
   <div class="event-card-inner">
@@ -529,32 +513,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/teachers-gone-bad-bingo-edition-60898/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-66426" data-atlas-row data-atlas-ends="2027-01-11T00:00:00Z" data-atlas-show="kb24e3e15d2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Erik Griffin</div>
-        <div class="event-time"><time datetime="2027-01-10T18:00:00-06:00">Sun, Jan 10 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/erik-griffin-66426/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-91682" data-atlas-row data-atlas-ends="2027-01-14T01:00:00Z" data-atlas-show="kf3a9a0ed7f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2027-01-13T19:00:00-06:00">Wed, Jan 13 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-91682/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -571,18 +529,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-82484" data-atlas-row data-atlas-ends="2027-01-17T21:00:00Z" data-atlas-show="kdc773e5889">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Drag Bingo</div>
-        <div class="event-time"><time datetime="2027-01-17T15:00:00-06:00">Sun, Jan 17 · 15:00</time></div>
-      </div>
+      <div class="event-title">Drag Bingo</div>
       <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/drag-bingo-82484/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, Feb 21</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-82484" data-atlas-row data-atlas-ends="2027-01-17T21:00:00Z" data-atlas-show="kdc773e5889"><time datetime="2027-01-17T15:00:00-06:00">Sun, Jan 17 · 15:00</time><a class="ticket-link" href="/comedy-atlas/event/drag-bingo-82484/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Feb 21</span><span class="event-day-times"><div class="event-card" id="event-82485" data-atlas-row data-atlas-ends="2027-02-21T21:00:00Z" data-atlas-show="kdc773e5889"><a class="time-chip" href="/comedy-atlas/event/drag-bingo-82485/" aria-label="Sun, Feb 21 · 15:00 – view &amp; tickets"><time datetime="2027-02-21T15:00:00-06:00">15:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-30956" data-atlas-row data-atlas-ends="2027-01-21T01:00:00Z" data-atlas-show="ka2472d1a52">
   <div class="event-card-inner">
@@ -597,44 +560,41 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-91683" data-atlas-row data-atlas-ends="2027-01-28T01:00:00Z" data-atlas-show="k3878fc6617">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">THE NEVER ENDING Open Mic</div>
-        <div class="event-time"><time datetime="2027-01-27T19:00:00-06:00">Wed, Jan 27 · 19:00</time></div>
-      </div>
+      <div class="event-title">THE NEVER ENDING Open Mic</div>
       <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-never-ending-open-mic-91683/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Wed, Feb 24</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-91683" data-atlas-row data-atlas-ends="2027-01-28T01:00:00Z" data-atlas-show="k3878fc6617"><time datetime="2027-01-27T19:00:00-06:00">Wed, Jan 27 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/the-never-ending-open-mic-91683/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Feb 24</span><span class="event-day-times"><div class="event-card" id="event-91685" data-atlas-row data-atlas-ends="2027-02-25T01:00:00Z" data-atlas-show="k3878fc6617"><a class="time-chip" href="/comedy-atlas/event/the-never-ending-open-mic-91685/" aria-label="Wed, Feb 24 · 19:00 – view &amp; tickets"><time datetime="2027-02-24T19:00:00-06:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-88026" data-atlas-row data-atlas-ends="2027-01-30T01:00:00Z" data-atlas-show="k39ffefc4d2">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Noel Miller</div>
-        <div class="event-time"><time datetime="2027-01-29T19:00:00-06:00">Fri, Jan 29 · 19:00</time></div>
-      </div>
+      <div class="event-title">Noel Miller</div>
       <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/noel-miller-88026/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Jan 30</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-88026" data-atlas-row data-atlas-ends="2027-01-30T01:00:00Z" data-atlas-show="k39ffefc4d2"><time datetime="2027-01-29T19:00:00-06:00">Fri, Jan 29 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/noel-miller-88026/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-88027" data-atlas-row data-atlas-ends="2027-01-31T01:00:00Z" data-atlas-show="k39ffefc4d2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Noel Miller</div>
-        <div class="event-time"><time datetime="2027-01-30T19:00:00-06:00">Sat, Jan 30 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/noel-miller-88027/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jan 30</span><span class="event-day-times"><div class="event-card" id="event-88027" data-atlas-row data-atlas-ends="2027-01-31T01:00:00Z" data-atlas-show="k39ffefc4d2"><a class="time-chip" href="/comedy-atlas/event/noel-miller-88027/" aria-label="Sat, Jan 30 · 19:00 – view &amp; tickets"><time datetime="2027-01-30T19:00:00-06:00">19:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-85521" data-atlas-row data-atlas-ends="2027-02-04T01:00:00Z" data-atlas-show="k352247a80c">
   <div class="event-card-inner">
@@ -649,44 +609,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-19873" data-atlas-row data-atlas-ends="2027-02-05T01:00:00Z" data-atlas-show="tim-meadows-4470">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Tim Meadows</div>
-        <div class="event-time"><time datetime="2027-02-04T19:00:00-06:00">Thu, Feb 4 · 19:00</time></div>
-      </div>
+      <div class="event-title">Tim Meadows</div>
       <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tim-meadows-19873/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Feb 6</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-19873" data-atlas-row data-atlas-ends="2027-02-05T01:00:00Z" data-atlas-show="tim-meadows-4470"><time datetime="2027-02-04T19:00:00-06:00">Thu, Feb 4 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/tim-meadows-19873/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/tim-meadows-4470/">About this show →</a>
     </div>
   </div>
-</div>
-<div class="event-card" id="event-19874" data-atlas-row data-atlas-ends="2027-02-06T01:00:00Z" data-atlas-show="tim-meadows-4470">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Tim Meadows</div>
-        <div class="event-time"><time datetime="2027-02-05T19:00:00-06:00">Fri, Feb 5 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tim-meadows-19874/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Feb 5</span><span class="event-day-times"><div class="event-card" id="event-19874" data-atlas-row data-atlas-ends="2027-02-06T01:00:00Z" data-atlas-show="tim-meadows-4470"><a class="time-chip" href="/comedy-atlas/event/tim-meadows-19874/" aria-label="Fri, Feb 5 · 19:00 – view &amp; tickets"><time datetime="2027-02-05T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 6</span><span class="event-day-times"><div class="event-card" id="event-19876" data-atlas-row data-atlas-ends="2027-02-07T00:00:00Z" data-atlas-show="tim-meadows-4470"><a class="time-chip" href="/comedy-atlas/event/tim-meadows-19876/" aria-label="Sat, Feb 6 · 18:00 – view &amp; tickets"><time datetime="2027-02-06T18:00:00-06:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-19876" data-atlas-row data-atlas-ends="2027-02-07T00:00:00Z" data-atlas-show="tim-meadows-4470">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Tim Meadows</div>
-        <div class="event-time"><time datetime="2027-02-06T18:00:00-06:00">Sat, Feb 6 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tim-meadows-19876/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-67849" data-atlas-row data-atlas-ends="2027-02-08T00:00:00Z" data-atlas-show="k4015c96a96">
   <div class="event-card-inner">
@@ -753,19 +693,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-91684" data-atlas-row data-atlas-ends="2027-02-18T01:00:00Z" data-atlas-show="kf3a9a0ed7f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2027-02-17T19:00:00-06:00">Wed, Feb 17 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-91684/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-90914" data-atlas-row data-atlas-ends="2027-02-20T01:00:00Z" data-atlas-show="kbfb1b7d36a">
   <div class="event-card-inner">
     
@@ -776,32 +703,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/nick-di-paolo/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-82485" data-atlas-row data-atlas-ends="2027-02-21T21:00:00Z" data-atlas-show="kdc773e5889">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Drag Bingo</div>
-        <div class="event-time"><time datetime="2027-02-21T15:00:00-06:00">Sun, Feb 21 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/drag-bingo-82485/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-91685" data-atlas-row data-atlas-ends="2027-02-25T01:00:00Z" data-atlas-show="k3878fc6617">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">THE NEVER ENDING Open Mic</div>
-        <div class="event-time"><time datetime="2027-02-24T19:00:00-06:00">Wed, Feb 24 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-never-ending-open-mic-91685/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -818,19 +719,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-91686" data-atlas-row data-atlas-ends="2027-03-04T01:00:00Z" data-atlas-show="kf3a9a0ed7f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2027-03-03T19:00:00-06:00">Wed, Mar 3 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-91686/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-53755" data-atlas-row data-atlas-ends="2027-03-06T01:00:00Z" data-atlas-show="k5048ad975b">
   <div class="event-card-inner">
     
@@ -841,19 +729,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Tulsa Theater</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/amber-autry-53755/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-91687" data-atlas-row data-atlas-ends="2027-03-11T01:00:00Z" data-atlas-show="kf3a9a0ed7f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2027-03-10T19:00:00-06:00">Wed, Mar 10 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-91687/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -896,18 +771,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-31018" data-atlas-row data-atlas-ends="2027-03-14T02:45:00Z" data-atlas-show="k29bec9210e">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ahren Belisle</div>
-        <div class="event-time"><time datetime="2027-03-13T20:45:00-06:00">Sat, Mar 13 · 20:45</time></div>
-      </div>
+      <div class="event-title">Ahren Belisle</div>
       <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ahren-belisle/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Jun 26</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-31018" data-atlas-row data-atlas-ends="2027-03-14T02:45:00Z" data-atlas-show="k29bec9210e"><time datetime="2027-03-13T20:45:00-06:00">Sat, Mar 13 · 20:45</time><a class="ticket-link" href="/comedy-atlas/event/ahren-belisle/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jun 26</span><span class="event-day-times"><div class="event-card" id="event-91484" data-atlas-row data-atlas-ends="2027-06-26T23:00:00Z" data-atlas-show="k29bec9210e"><a class="time-chip" href="/comedy-atlas/event/ahren-belisle-91484/" aria-label="Sat, Jun 26 · 18:00 – view &amp; tickets"><time datetime="2027-06-26T18:00:00-05:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-31557" data-atlas-row data-atlas-ends="2027-03-14T23:00:00Z" data-atlas-show="k7096b6f6bc">
   <div class="event-card-inner">
@@ -922,70 +802,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-91688" data-atlas-row data-atlas-ends="2027-03-18T00:00:00Z" data-atlas-show="kf3a9a0ed7f">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2027-03-17T19:00:00-05:00">Wed, Mar 17 · 19:00</time></div>
-      </div>
+      <div class="event-title">Aries Spears</div>
       <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-91688/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, Mar 21</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-19881" data-atlas-row data-atlas-ends="2027-03-20T00:00:00Z" data-atlas-show="aries-spears-4473"><time datetime="2027-03-19T19:00:00-05:00">Fri, Mar 19 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/aries-spears-19881/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/aries-spears-4473/">About this show →</a>
     </div>
   </div>
-</div>
-<div class="event-card" id="event-19881" data-atlas-row data-atlas-ends="2027-03-20T00:00:00Z" data-atlas-show="aries-spears-4473">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Aries Spears</div>
-        <div class="event-time"><time datetime="2027-03-19T19:00:00-05:00">Fri, Mar 19 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/aries-spears-19881/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Mar 20</span><span class="event-day-times"><div class="event-card" id="event-19883" data-atlas-row data-atlas-ends="2027-03-21T00:00:00Z" data-atlas-show="aries-spears-4473"><a class="time-chip" href="/comedy-atlas/event/aries-spears-19883/" aria-label="Sat, Mar 20 · 19:00 – view &amp; tickets"><time datetime="2027-03-20T19:00:00-05:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Mar 21</span><span class="event-day-times"><div class="event-card" id="event-19885" data-atlas-row data-atlas-ends="2027-03-22T00:00:00Z" data-atlas-show="aries-spears-4473"><a class="time-chip" href="/comedy-atlas/event/aries-spears-19885/" aria-label="Sun, Mar 21 · 19:00 – view &amp; tickets"><time datetime="2027-03-21T19:00:00-05:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-19883" data-atlas-row data-atlas-ends="2027-03-21T00:00:00Z" data-atlas-show="aries-spears-4473">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Aries Spears</div>
-        <div class="event-time"><time datetime="2027-03-20T19:00:00-05:00">Sat, Mar 20 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/aries-spears-19883/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-19885" data-atlas-row data-atlas-ends="2027-03-22T00:00:00Z" data-atlas-show="aries-spears-4473">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Aries Spears</div>
-        <div class="event-time"><time datetime="2027-03-21T19:00:00-05:00">Sun, Mar 21 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/aries-spears-19885/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-91689" data-atlas-row data-atlas-ends="2027-03-25T00:00:00Z" data-atlas-show="kf3a9a0ed7f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2027-03-24T19:00:00-05:00">Wed, Mar 24 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-91689/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-88028" data-atlas-row data-atlas-ends="2027-04-01T00:00:00Z" data-atlas-show="k84664a9c60">
   <div class="event-card-inner">
@@ -1013,31 +847,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-63902" data-atlas-row data-atlas-ends="2027-04-24T00:00:00Z" data-atlas-show="kcb2bead66c">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Alfred Robles</div>
-        <div class="event-time"><time datetime="2027-04-23T19:00:00-05:00">Fri, Apr 23 · 19:00</time></div>
-      </div>
+      <div class="event-title">Alfred Robles</div>
       <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/alfred-robles-63902/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Apr 24</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-63902" data-atlas-row data-atlas-ends="2027-04-24T00:00:00Z" data-atlas-show="kcb2bead66c"><time datetime="2027-04-23T19:00:00-05:00">Fri, Apr 23 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/alfred-robles-63902/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-63903" data-atlas-row data-atlas-ends="2027-04-25T01:45:00Z" data-atlas-show="kcb2bead66c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Alfred Robles</div>
-        <div class="event-time"><time datetime="2027-04-24T20:45:00-05:00">Sat, Apr 24 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/alfred-robles-63903/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Apr 24</span><span class="event-day-times"><div class="event-card" id="event-63903" data-atlas-row data-atlas-ends="2027-04-25T01:45:00Z" data-atlas-show="kcb2bead66c"><a class="time-chip" href="/comedy-atlas/event/alfred-robles-63903/" aria-label="Sat, Apr 24 · 20:45 – view &amp; tickets"><time datetime="2027-04-24T20:45:00-05:00">20:45</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-71850" data-atlas-row data-atlas-ends="2027-05-06T00:00:00Z" data-atlas-show="kec37da4855">
   <div class="event-card-inner">
@@ -1104,19 +930,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-91484" data-atlas-row data-atlas-ends="2027-06-26T23:00:00Z" data-atlas-show="k29bec9210e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ahren Belisle</div>
-        <div class="event-time"><time datetime="2027-06-26T18:00:00-05:00">Sat, Jun 26 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bricktown Comedy Club Tulsa</span><span class="sep">·</span><span>Bricktown Comedy Club Tulsa</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ahren-belisle-91484/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-31556" data-atlas-row data-atlas-ends="2027-06-27T23:00:00Z" data-atlas-show="k5de4619dcb">
   <div class="event-card-inner">
     
@@ -1178,6 +991,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

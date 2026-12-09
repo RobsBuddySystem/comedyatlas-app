@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -220,31 +245,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-43942" data-atlas-row data-atlas-ends="2027-01-11T09:00:00Z" data-atlas-show="k3102b30d1f">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Matt Mathews: Not What I Ordered World Tour</div>
-        <div class="event-time"><time datetime="2027-01-11T19:00:00+10:00">Mon, Jan 11 · 19:00</time></div>
-      </div>
+      <div class="event-title">Matt Mathews: Not What I Ordered World Tour</div>
       <div class="event-meta"><span>The Fortitude Music Hall</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/matt-mathews-not-what-i-ordered-world-tour-43942/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Tue, Jan 12</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-43942" data-atlas-row data-atlas-ends="2027-01-11T09:00:00Z" data-atlas-show="k3102b30d1f"><time datetime="2027-01-11T19:00:00+10:00">Mon, Jan 11 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/matt-mathews-not-what-i-ordered-world-tour-43942/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-43943" data-atlas-row data-atlas-ends="2027-01-12T09:00:00Z" data-atlas-show="k3102b30d1f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Matt Mathews: Not What I Ordered World Tour</div>
-        <div class="event-time"><time datetime="2027-01-12T19:00:00+10:00">Tue, Jan 12 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>The Fortitude Music Hall</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/matt-mathews-not-what-i-ordered-world-tour-43943/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Jan 12</span><span class="event-day-times"><div class="event-card" id="event-43943" data-atlas-row data-atlas-ends="2027-01-12T09:00:00Z" data-atlas-show="k3102b30d1f"><a class="time-chip" href="/comedy-atlas/event/matt-mathews-not-what-i-ordered-world-tour-43943/" aria-label="Tue, Jan 12 · 19:00 – view &amp; tickets"><time datetime="2027-01-12T19:00:00+10:00">19:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-62076" data-atlas-row data-atlas-ends="2027-01-27T09:30:00Z" data-atlas-show="k2c2f84181f">
   <div class="event-card-inner">
@@ -272,31 +289,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-85530" data-atlas-row data-atlas-ends="2027-02-07T09:30:00Z" data-atlas-show="k9078546295">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Fin Taylor</div>
-        <div class="event-time"><time datetime="2027-02-07T19:30:00+10:00">Sun, Feb 7 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Princess Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/fin-taylor-85530/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-87679" data-atlas-row data-atlas-ends="2027-02-08T09:30:00Z" data-atlas-show="k9078546295">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Fin Taylor</div>
-        <div class="event-time"><time datetime="2027-02-08T19:30:00+10:00">Mon, Feb 8 · 19:30</time></div>
-      </div>
+      <div class="event-title">Fin Taylor</div>
       <div class="event-meta"><span>The Princess Theatre</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/fin-taylor-87679/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Mon, Feb 8</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-85530" data-atlas-row data-atlas-ends="2027-02-07T09:30:00Z" data-atlas-show="k9078546295"><time datetime="2027-02-07T19:30:00+10:00">Sun, Feb 7 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/fin-taylor-85530/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Mon, Feb 8</span><span class="event-day-times"><div class="event-card" id="event-87679" data-atlas-row data-atlas-ends="2027-02-08T09:30:00Z" data-atlas-show="k9078546295"><a class="time-chip" href="/comedy-atlas/event/fin-taylor-87679/" aria-label="Mon, Feb 8 · 19:30 – view &amp; tickets"><time datetime="2027-02-08T19:30:00+10:00">19:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-43957" data-atlas-row data-atlas-ends="2027-02-09T08:30:00Z" data-atlas-show="kc9e6fd2703">
   <div class="event-card-inner">
@@ -363,109 +372,61 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-115871" data-atlas-row data-atlas-ends="2027-05-01T10:15:00Z" data-atlas-show="k17621aa9c1">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Anne Edmonds</div>
-        <div class="event-time"><time datetime="2027-05-01T20:15:00+10:00">Sat, May 1 · 20:15</time></div>
-      </div>
+      <div class="event-title">Anne Edmonds</div>
       <div class="event-meta"><span>The Princess Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/anne-edmonds/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, May 2</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-115871" data-atlas-row data-atlas-ends="2027-05-01T10:15:00Z" data-atlas-show="k17621aa9c1"><time datetime="2027-05-01T20:15:00+10:00">Sat, May 1 · 20:15</time><a class="ticket-link" href="/comedy-atlas/event/anne-edmonds/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, May 2</span><span class="event-day-times"><div class="event-card" id="event-115872" data-atlas-row data-atlas-ends="2027-05-02T09:15:00Z" data-atlas-show="k17621aa9c1"><a class="time-chip" href="/comedy-atlas/event/anne-edmonds-115872/" aria-label="Sun, May 2 · 19:15 – view &amp; tickets"><time datetime="2027-05-02T19:15:00+10:00">19:15</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-115872" data-atlas-row data-atlas-ends="2027-05-02T09:15:00Z" data-atlas-show="k17621aa9c1">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Anne Edmonds</div>
-        <div class="event-time"><time datetime="2027-05-02T19:15:00+10:00">Sun, May 2 · 19:15</time></div>
-      </div>
+      <div class="event-title">Ivan Aristeguieta</div>
       <div class="event-meta"><span>The Princess Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/anne-edmonds-115872/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, May 8</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-115873" data-atlas-row data-atlas-ends="2027-05-06T08:15:00Z" data-atlas-show="kf243f2fb29"><time datetime="2027-05-06T18:15:00+10:00">Thu, May 6 · 18:15</time><a class="ticket-link" href="/comedy-atlas/event/ivan-aristeguieta/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, May 7</span><span class="event-day-times"><div class="event-card" id="event-115874" data-atlas-row data-atlas-ends="2027-05-07T08:15:00Z" data-atlas-show="kf243f2fb29"><a class="time-chip" href="/comedy-atlas/event/ivan-aristeguieta-115874/" aria-label="Fri, May 7 · 18:15 – view &amp; tickets"><time datetime="2027-05-07T18:15:00+10:00">18:15</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 8</span><span class="event-day-times"><div class="event-card" id="event-115878" data-atlas-row data-atlas-ends="2027-05-08T08:30:00Z" data-atlas-show="kf243f2fb29"><a class="time-chip" href="/comedy-atlas/event/ivan-aristeguieta-115878/" aria-label="Sat, May 8 · 18:30 – view &amp; tickets"><time datetime="2027-05-08T18:30:00+10:00">18:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-115873" data-atlas-row data-atlas-ends="2027-05-06T08:15:00Z" data-atlas-show="kf243f2fb29">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ivan Aristeguieta</div>
-        <div class="event-time"><time datetime="2027-05-06T18:15:00+10:00">Thu, May 6 · 18:15</time></div>
-      </div>
+      <div class="event-title">Tommy Little</div>
       <div class="event-meta"><span>The Princess Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ivan-aristeguieta/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, May 9</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-115876" data-atlas-row data-atlas-ends="2027-05-07T10:15:00Z" data-atlas-show="ka51d4ec0d3"><time datetime="2027-05-07T20:15:00+10:00">Fri, May 7 · 20:15</time><a class="ticket-link" href="/comedy-atlas/event/tommy-little/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-115874" data-atlas-row data-atlas-ends="2027-05-07T08:15:00Z" data-atlas-show="kf243f2fb29">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ivan Aristeguieta</div>
-        <div class="event-time"><time datetime="2027-05-07T18:15:00+10:00">Fri, May 7 · 18:15</time></div>
-      </div>
-      <div class="event-meta"><span>The Princess Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ivan-aristeguieta-115874/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, May 8</span><span class="event-day-times"><div class="event-card" id="event-115877" data-atlas-row data-atlas-ends="2027-05-08T06:30:00Z" data-atlas-show="ka51d4ec0d3"><a class="time-chip" href="/comedy-atlas/event/tommy-little-115877/" aria-label="Sat, May 8 · 16:30 – view &amp; tickets"><time datetime="2027-05-08T16:30:00+10:00">16:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, May 9</span><span class="event-day-times"><div class="event-card" id="event-115879" data-atlas-row data-atlas-ends="2027-05-09T05:30:00Z" data-atlas-show="ka51d4ec0d3"><a class="time-chip" href="/comedy-atlas/event/tommy-little-115879/" aria-label="Sun, May 9 · 15:30 – view &amp; tickets"><time datetime="2027-05-09T15:30:00+10:00">15:30</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-115876" data-atlas-row data-atlas-ends="2027-05-07T10:15:00Z" data-atlas-show="ka51d4ec0d3">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Tommy Little</div>
-        <div class="event-time"><time datetime="2027-05-07T20:15:00+10:00">Fri, May 7 · 20:15</time></div>
-      </div>
-      <div class="event-meta"><span>The Princess Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tommy-little/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-115877" data-atlas-row data-atlas-ends="2027-05-08T06:30:00Z" data-atlas-show="ka51d4ec0d3">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Tommy Little</div>
-        <div class="event-time"><time datetime="2027-05-08T16:30:00+10:00">Sat, May 8 · 16:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Princess Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tommy-little-115877/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-115878" data-atlas-row data-atlas-ends="2027-05-08T08:30:00Z" data-atlas-show="kf243f2fb29">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ivan Aristeguieta</div>
-        <div class="event-time"><time datetime="2027-05-08T18:30:00+10:00">Sat, May 8 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Princess Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ivan-aristeguieta-115878/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-115879" data-atlas-row data-atlas-ends="2027-05-09T05:30:00Z" data-atlas-show="ka51d4ec0d3">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Tommy Little</div>
-        <div class="event-time"><time datetime="2027-05-09T15:30:00+10:00">Sun, May 9 · 15:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Princess Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tommy-little-115879/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-115880" data-atlas-row data-atlas-ends="2027-05-09T07:30:00Z" data-atlas-show="k291e355954">
   <div class="event-card-inner">
@@ -480,213 +441,101 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-67740" data-atlas-row data-atlas-ends="2027-05-14T08:15:00Z" data-atlas-show="k33af5ddcbb">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Arj Barker: The Eleventh Hour</div>
-        <div class="event-time"><time datetime="2027-05-14T18:15:00+10:00">Fri, May 14 · 18:15</time></div>
-      </div>
+      <div class="event-title">Arj Barker: The Eleventh Hour</div>
       <div class="event-meta"><span>The Tivoli</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/arj-barker-the-eleventh-hour-67740/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, May 16</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-67740" data-atlas-row data-atlas-ends="2027-05-14T08:15:00Z" data-atlas-show="k33af5ddcbb"><time datetime="2027-05-14T18:15:00+10:00">Fri, May 14 · 18:15</time><a class="ticket-link" href="/comedy-atlas/event/arj-barker-the-eleventh-hour-67740/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, May 15</span><span class="event-day-times"><div class="event-card" id="event-67741" data-atlas-row data-atlas-ends="2027-05-15T08:15:00Z" data-atlas-show="k33af5ddcbb"><a class="time-chip" href="/comedy-atlas/event/arj-barker-the-eleventh-hour-67741/" aria-label="Sat, May 15 · 18:15 – view &amp; tickets"><time datetime="2027-05-15T18:15:00+10:00">18:15</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, May 16</span><span class="event-day-times"><div class="event-card" id="event-67742" data-atlas-row data-atlas-ends="2027-05-16T07:15:00Z" data-atlas-show="k33af5ddcbb"><a class="time-chip" href="/comedy-atlas/event/arj-barker-the-eleventh-hour-67742/" aria-label="Sun, May 16 · 17:15 – view &amp; tickets"><time datetime="2027-05-16T17:15:00+10:00">17:15</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-67741" data-atlas-row data-atlas-ends="2027-05-15T08:15:00Z" data-atlas-show="k33af5ddcbb">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Arj Barker: The Eleventh Hour</div>
-        <div class="event-time"><time datetime="2027-05-15T18:15:00+10:00">Sat, May 15 · 18:15</time></div>
-      </div>
-      <div class="event-meta"><span>The Tivoli</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/arj-barker-the-eleventh-hour-67741/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-67742" data-atlas-row data-atlas-ends="2027-05-16T07:15:00Z" data-atlas-show="k33af5ddcbb">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Arj Barker: The Eleventh Hour</div>
-        <div class="event-time"><time datetime="2027-05-16T17:15:00+10:00">Sun, May 16 · 17:15</time></div>
-      </div>
-      <div class="event-meta"><span>The Tivoli</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/arj-barker-the-eleventh-hour-67742/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-74745" data-atlas-row data-atlas-ends="2027-05-20T08:15:00Z" data-atlas-show="k3016c3faff">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Luke McGregor</div>
-        <div class="event-time"><time datetime="2027-05-20T18:15:00+10:00">Thu, May 20 · 18:15</time></div>
-      </div>
+      <div class="event-title">Luke McGregor</div>
       <div class="event-meta"><span>The Princess Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/luke-mcgregor/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sun, May 23</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-74745" data-atlas-row data-atlas-ends="2027-05-20T08:15:00Z" data-atlas-show="k3016c3faff"><time datetime="2027-05-20T18:15:00+10:00">Thu, May 20 · 18:15</time><a class="ticket-link" href="/comedy-atlas/event/luke-mcgregor/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, May 21</span><span class="event-day-times"><div class="event-card" id="event-74746" data-atlas-row data-atlas-ends="2027-05-21T08:15:00Z" data-atlas-show="k3016c3faff"><a class="time-chip" href="/comedy-atlas/event/luke-mcgregor-74746/" aria-label="Fri, May 21 · 18:15 – view &amp; tickets"><time datetime="2027-05-21T18:15:00+10:00">18:15</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 22</span><span class="event-day-times"><div class="event-card" id="event-74747" data-atlas-row data-atlas-ends="2027-05-22T08:15:00Z" data-atlas-show="k3016c3faff"><a class="time-chip" href="/comedy-atlas/event/luke-mcgregor-74747/" aria-label="Sat, May 22 · 18:15 – view &amp; tickets"><time datetime="2027-05-22T18:15:00+10:00">18:15</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, May 23</span><span class="event-day-times"><div class="event-card" id="event-74748" data-atlas-row data-atlas-ends="2027-05-23T07:15:00Z" data-atlas-show="k3016c3faff"><a class="time-chip" href="/comedy-atlas/event/luke-mcgregor-74748/" aria-label="Sun, May 23 · 17:15 – view &amp; tickets"><time datetime="2027-05-23T17:15:00+10:00">17:15</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-115881" data-atlas-row data-atlas-ends="2027-05-20T10:15:00Z" data-atlas-show="k311cc423b7">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Sammy J</div>
-        <div class="event-time"><time datetime="2027-05-20T20:15:00+10:00">Thu, May 20 · 20:15</time></div>
-      </div>
+      <div class="event-title">Sammy J</div>
       <div class="event-meta"><span>The Princess Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sammy-j/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Fri, May 21</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-115881" data-atlas-row data-atlas-ends="2027-05-20T10:15:00Z" data-atlas-show="k311cc423b7"><time datetime="2027-05-20T20:15:00+10:00">Thu, May 20 · 20:15</time><a class="ticket-link" href="/comedy-atlas/event/sammy-j/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, May 21</span><span class="event-day-times"><div class="event-card" id="event-115882" data-atlas-row data-atlas-ends="2027-05-21T10:15:00Z" data-atlas-show="k311cc423b7"><a class="time-chip" href="/comedy-atlas/event/sammy-j-115882/" aria-label="Fri, May 21 · 20:15 – view &amp; tickets"><time datetime="2027-05-21T20:15:00+10:00">20:15</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-74746" data-atlas-row data-atlas-ends="2027-05-21T08:15:00Z" data-atlas-show="k3016c3faff">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Luke McGregor</div>
-        <div class="event-time"><time datetime="2027-05-21T18:15:00+10:00">Fri, May 21 · 18:15</time></div>
-      </div>
+      <div class="event-title">Rhys Nicholson</div>
       <div class="event-meta"><span>The Princess Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/luke-mcgregor-74746/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, May 23</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-115883" data-atlas-row data-atlas-ends="2027-05-22T06:30:00Z" data-atlas-show="kc9c99e237d"><time datetime="2027-05-22T16:30:00+10:00">Sat, May 22 · 16:30</time><a class="ticket-link" href="/comedy-atlas/event/rhys-nicholson/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, May 23</span><span class="event-day-times"><div class="event-card" id="event-115884" data-atlas-row data-atlas-ends="2027-05-23T09:15:00Z" data-atlas-show="kc9c99e237d"><a class="time-chip" href="/comedy-atlas/event/rhys-nicholson-115884/" aria-label="Sun, May 23 · 19:15 – view &amp; tickets"><time datetime="2027-05-23T19:15:00+10:00">19:15</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-115882" data-atlas-row data-atlas-ends="2027-05-21T10:15:00Z" data-atlas-show="k311cc423b7">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Sammy J</div>
-        <div class="event-time"><time datetime="2027-05-21T20:15:00+10:00">Fri, May 21 · 20:15</time></div>
-      </div>
-      <div class="event-meta"><span>The Princess Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sammy-j-115882/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-115883" data-atlas-row data-atlas-ends="2027-05-22T06:30:00Z" data-atlas-show="kc9c99e237d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Rhys Nicholson</div>
-        <div class="event-time"><time datetime="2027-05-22T16:30:00+10:00">Sat, May 22 · 16:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Princess Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/rhys-nicholson/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-74747" data-atlas-row data-atlas-ends="2027-05-22T08:15:00Z" data-atlas-show="k3016c3faff">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Luke McGregor</div>
-        <div class="event-time"><time datetime="2027-05-22T18:15:00+10:00">Sat, May 22 · 18:15</time></div>
-      </div>
-      <div class="event-meta"><span>The Princess Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/luke-mcgregor-74747/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-74748" data-atlas-row data-atlas-ends="2027-05-23T07:15:00Z" data-atlas-show="k3016c3faff">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Luke McGregor</div>
-        <div class="event-time"><time datetime="2027-05-23T17:15:00+10:00">Sun, May 23 · 17:15</time></div>
-      </div>
-      <div class="event-meta"><span>The Princess Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/luke-mcgregor-74748/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-115884" data-atlas-row data-atlas-ends="2027-05-23T09:15:00Z" data-atlas-show="kc9c99e237d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Rhys Nicholson</div>
-        <div class="event-time"><time datetime="2027-05-23T19:15:00+10:00">Sun, May 23 · 19:15</time></div>
-      </div>
-      <div class="event-meta"><span>The Princess Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/rhys-nicholson-115884/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-76488" data-atlas-row data-atlas-ends="2027-07-28T09:00:00Z" data-atlas-show="kd53e38bed4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">BRON LEWIS</div>
-        <div class="event-time"><time datetime="2027-07-28T19:00:00+10:00">Wed, Jul 28 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>The Princess Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bron-lewis-76488/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-76489" data-atlas-row data-atlas-ends="2027-07-29T09:00:00Z" data-atlas-show="kd53e38bed4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">BRON LEWIS</div>
-        <div class="event-time"><time datetime="2027-07-29T19:00:00+10:00">Thu, Jul 29 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>The Princess Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bron-lewis-76489/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-76490" data-atlas-row data-atlas-ends="2027-07-30T10:30:00Z" data-atlas-show="kd53e38bed4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">BRON LEWIS</div>
-        <div class="event-time"><time datetime="2027-07-30T20:30:00+10:00">Fri, Jul 30 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Princess Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bron-lewis-76490/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-76491" data-atlas-row data-atlas-ends="2027-07-31T07:00:00Z" data-atlas-show="kd53e38bed4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">BRON LEWIS</div>
-        <div class="event-time"><time datetime="2027-07-31T17:00:00+10:00">Sat, Jul 31 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>The Princess Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bron-lewis-76491/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-78676" data-atlas-row data-atlas-ends="2027-08-01T06:00:00Z" data-atlas-show="kd53e38bed4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">BRON LEWIS</div>
-        <div class="event-time"><time datetime="2027-08-01T16:00:00+10:00">Sun, Aug 1 · 16:00</time></div>
-      </div>
+      <div class="event-title">BRON LEWIS</div>
       <div class="event-meta"><span>The Princess Theatre</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bron-lewis-78676/">View &amp; tickets →</a>
+      <div class="event-cadence">5 dates, through Sun, Aug 1</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-76488" data-atlas-row data-atlas-ends="2027-07-28T09:00:00Z" data-atlas-show="kd53e38bed4"><time datetime="2027-07-28T19:00:00+10:00">Wed, Jul 28 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/bron-lewis-76488/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>4 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Jul 29</span><span class="event-day-times"><div class="event-card" id="event-76489" data-atlas-row data-atlas-ends="2027-07-29T09:00:00Z" data-atlas-show="kd53e38bed4"><a class="time-chip" href="/comedy-atlas/event/bron-lewis-76489/" aria-label="Thu, Jul 29 · 19:00 – view &amp; tickets"><time datetime="2027-07-29T19:00:00+10:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jul 30</span><span class="event-day-times"><div class="event-card" id="event-76490" data-atlas-row data-atlas-ends="2027-07-30T10:30:00Z" data-atlas-show="kd53e38bed4"><a class="time-chip" href="/comedy-atlas/event/bron-lewis-76490/" aria-label="Fri, Jul 30 · 20:30 – view &amp; tickets"><time datetime="2027-07-30T20:30:00+10:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jul 31</span><span class="event-day-times"><div class="event-card" id="event-76491" data-atlas-row data-atlas-ends="2027-07-31T07:00:00Z" data-atlas-show="kd53e38bed4"><a class="time-chip" href="/comedy-atlas/event/bron-lewis-76491/" aria-label="Sat, Jul 31 · 17:00 – view &amp; tickets"><time datetime="2027-07-31T17:00:00+10:00">17:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Aug 1</span><span class="event-day-times"><div class="event-card" id="event-78676" data-atlas-row data-atlas-ends="2027-08-01T06:00:00Z" data-atlas-show="kd53e38bed4"><a class="time-chip" href="/comedy-atlas/event/bron-lewis-78676/" aria-label="Sun, Aug 1 · 16:00 – view &amp; tickets"><time datetime="2027-08-01T16:00:00+10:00">16:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-67746" data-atlas-row data-atlas-ends="2027-08-18T09:00:00Z" data-atlas-show="k4d5f2c3722">
   <div class="event-card-inner">
@@ -736,6 +585,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

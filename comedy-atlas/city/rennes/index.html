@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -194,44 +219,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 
 <section id="atlas-city-venues"><h2 class="section-heading">Comedy venues in Rennes</h2><ul><li>Comédie de Rennes <span class="place-meta">29 upcoming shows</span></li><li>LE LIBERTE - RENNES <span class="place-meta">15 upcoming shows</span></li><li>Le Liberté <span class="place-meta">5 upcoming shows</span></li><li>MAISON DE QUARTIER VILLEJEAN <span class="place-meta">5 upcoming shows</span></li></ul></section>
 <h2 class="section-heading">Upcoming shows</h2>
-<div class="event-card" id="event-93893" data-atlas-row data-atlas-ends="2026-12-11T20:00:00Z" data-atlas-show="kb30c626bd2">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">EN COUPLE POUR NOEL</div>
-        <div class="event-time"><time datetime="2026-12-11T21:00:00+01:00">Fri, Dec 11 · 21:00</time></div>
-      </div>
+      <div class="event-title">EN COUPLE POUR NOEL</div>
       <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/en-couple-pour-noel-93893/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, Dec 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-93893" data-atlas-row data-atlas-ends="2026-12-11T20:00:00Z" data-atlas-show="kb30c626bd2"><time datetime="2026-12-11T21:00:00+01:00">Fri, Dec 11 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/en-couple-pour-noel-93893/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-93991" data-atlas-row data-atlas-ends="2026-12-12T19:45:00Z" data-atlas-show="kb30c626bd2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">EN COUPLE POUR NOEL</div>
-        <div class="event-time"><time datetime="2026-12-12T20:45:00+01:00">Sat, Dec 12 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/en-couple-pour-noel-93991/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Dec 12</span><span class="event-day-times"><div class="event-card" id="event-93991" data-atlas-row data-atlas-ends="2026-12-12T19:45:00Z" data-atlas-show="kb30c626bd2"><a class="time-chip" href="/comedy-atlas/event/en-couple-pour-noel-93991/" aria-label="Sat, Dec 12 · 20:45 – view &amp; tickets"><time datetime="2026-12-12T20:45:00+01:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Dec 13</span><span class="event-day-times"><div class="event-card" id="event-94040" data-atlas-row data-atlas-ends="2026-12-13T16:30:00Z" data-atlas-show="kb30c626bd2"><a class="time-chip" href="/comedy-atlas/event/en-couple-pour-noel-94040/" aria-label="Sun, Dec 13 · 17:30 – view &amp; tickets"><time datetime="2026-12-13T17:30:00+01:00">17:30</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-94040" data-atlas-row data-atlas-ends="2026-12-13T16:30:00Z" data-atlas-show="kb30c626bd2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">EN COUPLE POUR NOEL</div>
-        <div class="event-time"><time datetime="2026-12-13T17:30:00+01:00">Sun, Dec 13 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/en-couple-pour-noel-94040/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-94187" data-atlas-row data-atlas-ends="2026-12-17T19:00:00Z" data-atlas-show="k2f9d5acfc4">
   <div class="event-card-inner">
@@ -246,18 +251,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-94192" data-atlas-row data-atlas-ends="2026-12-17T19:00:00Z" data-atlas-show="kf5c75d4241">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES LANGAGES DE L&#x27;AMOUR</div>
-        <div class="event-time"><time datetime="2026-12-17T20:00:00+01:00">Thu, Dec 17 · 20:00</time></div>
-      </div>
+      <div class="event-title">LES LANGAGES DE L&#x27;AMOUR</div>
       <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-langages-de-l-amour-94192/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Thu, Jan 7</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-94192" data-atlas-row data-atlas-ends="2026-12-17T19:00:00Z" data-atlas-show="kf5c75d4241"><time datetime="2026-12-17T20:00:00+01:00">Thu, Dec 17 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/les-langages-de-l-amour-94192/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Jan 7</span><span class="event-day-times"><div class="event-card" id="event-95087" data-atlas-row data-atlas-ends="2027-01-07T19:00:00Z" data-atlas-show="kf5c75d4241"><a class="time-chip" href="/comedy-atlas/event/les-langages-de-l-amour-95087/" aria-label="Thu, Jan 7 · 20:00 – view &amp; tickets"><time datetime="2027-01-07T20:00:00+01:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-94194" data-atlas-row data-atlas-ends="2026-12-17T19:00:00Z" data-atlas-show="k99d8100b9d">
   <div class="event-card-inner">
@@ -272,70 +282,42 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-94278" data-atlas-row data-atlas-ends="2026-12-18T20:00:00Z" data-atlas-show="k67062308dc">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES APOLLONS - LES APOLLONS DANS ET SI C ETAIT VRAI</div>
-        <div class="event-time"><time datetime="2026-12-18T21:00:00+01:00">Fri, Dec 18 · 21:00</time></div>
-      </div>
+      <div class="event-title">LES APOLLONS - LES APOLLONS DANS ET SI C ETAIT VRAI</div>
       <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-apollons-les-apollons-dans-et-si-c-etait-vrai/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Dec 19</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-94278" data-atlas-row data-atlas-ends="2026-12-18T20:00:00Z" data-atlas-show="k67062308dc"><time datetime="2026-12-18T21:00:00+01:00">Fri, Dec 18 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/les-apollons-les-apollons-dans-et-si-c-etait-vrai/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Dec 19</span><span class="event-day-times"><div class="event-card" id="event-94332" data-atlas-row data-atlas-ends="2026-12-19T18:00:00Z" data-atlas-show="k67062308dc"><a class="time-chip" href="/comedy-atlas/event/les-apollons-les-apollons-dans-et-si-c-etait-vrai-94332/" aria-label="Sat, Dec 19 · 19:00 – view &amp; tickets"><time datetime="2026-12-19T19:00:00+01:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-94332" data-atlas-row data-atlas-ends="2026-12-19T18:00:00Z" data-atlas-show="k67062308dc">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES APOLLONS - LES APOLLONS DANS ET SI C ETAIT VRAI</div>
-        <div class="event-time"><time datetime="2026-12-19T19:00:00+01:00">Sat, Dec 19 · 19:00</time></div>
-      </div>
+      <div class="event-title">LES HOMMES SONT DES FEMMES - LES HOMME SONT DES FEMME COMME LES AUTRE</div>
       <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-apollons-les-apollons-dans-et-si-c-etait-vrai-94332/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Tue, Dec 22</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-94397" data-atlas-row data-atlas-ends="2026-12-20T16:00:00Z" data-atlas-show="k0f22623061"><time datetime="2026-12-20T17:00:00+01:00">Sun, Dec 20 · 17:00</time><a class="ticket-link" href="/comedy-atlas/event/les-hommes-sont-des-femmes-les-homme-sont-des-femme-comme-les-autre/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-94397" data-atlas-row data-atlas-ends="2026-12-20T16:00:00Z" data-atlas-show="k0f22623061">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES HOMMES SONT DES FEMMES - LES HOMME SONT DES FEMME COMME LES AUTRE</div>
-        <div class="event-time"><time datetime="2026-12-20T17:00:00+01:00">Sun, Dec 20 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-hommes-sont-des-femmes-les-homme-sont-des-femme-comme-les-autre/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Mon, Dec 21</span><span class="event-day-times"><div class="event-card" id="event-94447" data-atlas-row data-atlas-ends="2026-12-21T19:00:00Z" data-atlas-show="k0f22623061"><a class="time-chip" href="/comedy-atlas/event/les-hommes-sont-des-femmes-les-homme-sont-des-femme-comme-les-autre-94447/" aria-label="Mon, Dec 21 · 20:00 – view &amp; tickets"><time datetime="2026-12-21T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Dec 22</span><span class="event-day-times"><div class="event-card" id="event-94472" data-atlas-row data-atlas-ends="2026-12-22T19:00:00Z" data-atlas-show="k0f22623061"><a class="time-chip" href="/comedy-atlas/event/les-hommes-sont-des-femmes-les-homme-sont-des-femme-comme-les-autre-94472/" aria-label="Tue, Dec 22 · 20:00 – view &amp; tickets"><time datetime="2026-12-22T20:00:00+01:00">20:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-94447" data-atlas-row data-atlas-ends="2026-12-21T19:00:00Z" data-atlas-show="k0f22623061">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES HOMMES SONT DES FEMMES - LES HOMME SONT DES FEMME COMME LES AUTRE</div>
-        <div class="event-time"><time datetime="2026-12-21T20:00:00+01:00">Mon, Dec 21 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-hommes-sont-des-femmes-les-homme-sont-des-femme-comme-les-autre-94447/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94472" data-atlas-row data-atlas-ends="2026-12-22T19:00:00Z" data-atlas-show="k0f22623061">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES HOMMES SONT DES FEMMES - LES HOMME SONT DES FEMME COMME LES AUTRE</div>
-        <div class="event-time"><time datetime="2026-12-22T20:00:00+01:00">Tue, Dec 22 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-hommes-sont-des-femmes-les-homme-sont-des-femme-comme-les-autre-94472/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-94518" data-atlas-row data-atlas-ends="2026-12-23T19:00:00Z" data-atlas-show="k21ff81a2cf">
   <div class="event-card-inner">
@@ -350,18 +332,27 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-94592" data-atlas-row data-atlas-ends="2026-12-26T16:00:00Z" data-atlas-show="k98b0b577b8">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ON A ECHANGE NOS ADOS</div>
-        <div class="event-time"><time datetime="2026-12-26T17:00:00+01:00">Sat, Dec 26 · 17:00</time></div>
-      </div>
+      <div class="event-title">ON A ECHANGE NOS ADOS</div>
       <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/on-a-echange-nos-ados-94592/">View &amp; tickets →</a>
+      <div class="event-cadence">6 dates, through Sun, Mar 14</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-94592" data-atlas-row data-atlas-ends="2026-12-26T16:00:00Z" data-atlas-show="k98b0b577b8"><time datetime="2026-12-26T17:00:00+01:00">Sat, Dec 26 · 17:00</time><a class="ticket-link" href="/comedy-atlas/event/on-a-echange-nos-ados-94592/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>5 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Dec 31</span><span class="event-day-times"><div class="event-card" id="event-94844" data-atlas-row data-atlas-ends="2026-12-31T17:00:00Z" data-atlas-show="k98b0b577b8"><a class="time-chip" href="/comedy-atlas/event/on-a-echange-nos-ados-94844/" aria-label="Thu, Dec 31 · 18:00 – view &amp; tickets"><time datetime="2026-12-31T18:00:00+01:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jan 17</span><span class="event-day-times"><div class="event-card" id="event-95501" data-atlas-row data-atlas-ends="2027-01-17T16:30:00Z" data-atlas-show="k98b0b577b8"><a class="time-chip" href="/comedy-atlas/event/on-a-echange-nos-ados-95501/" aria-label="Sun, Jan 17 · 17:30 – view &amp; tickets"><time datetime="2027-01-17T17:30:00+01:00">17:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 30</span><span class="event-day-times"><div class="event-card" id="event-95903" data-atlas-row data-atlas-ends="2027-01-30T16:00:00Z" data-atlas-show="k98b0b577b8"><a class="time-chip" href="/comedy-atlas/event/on-a-echange-nos-ados-95903/" aria-label="Sat, Jan 30 · 17:00 – view &amp; tickets"><time datetime="2027-01-30T17:00:00+01:00">17:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 13</span><span class="event-day-times"><div class="event-card" id="event-105752" data-atlas-row data-atlas-ends="2027-03-13T16:00:00Z" data-atlas-show="k98b0b577b8"><a class="time-chip" href="/comedy-atlas/event/on-a-echange-nos-ados-105752/" aria-label="Sat, Mar 13 · 17:00 – view &amp; tickets"><time datetime="2027-03-13T17:00:00+01:00">17:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Mar 14</span><span class="event-day-times"><div class="event-card" id="event-105811" data-atlas-row data-atlas-ends="2027-03-14T16:30:00Z" data-atlas-show="k98b0b577b8"><a class="time-chip" href="/comedy-atlas/event/on-a-echange-nos-ados-105811/" aria-label="Sun, Mar 14 · 17:30 – view &amp; tickets"><time datetime="2027-03-14T17:30:00+01:00">17:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-94620" data-atlas-row data-atlas-ends="2026-12-26T18:00:00Z" data-atlas-show="k7f9567a40c">
   <div class="event-card-inner">
@@ -376,44 +367,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-94750" data-atlas-row data-atlas-ends="2026-12-29T19:00:00Z" data-atlas-show="k15732f9eeb">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">L&#x27;AMOUR EST DANS LE PRESQUE</div>
-        <div class="event-time"><time datetime="2026-12-29T20:00:00+01:00">Tue, Dec 29 · 20:00</time></div>
-      </div>
+      <div class="event-title">L&#x27;AMOUR EST DANS LE PRESQUE</div>
       <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/l-amour-est-dans-le-presque/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Wed, Dec 30</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-94750" data-atlas-row data-atlas-ends="2026-12-29T19:00:00Z" data-atlas-show="k15732f9eeb"><time datetime="2026-12-29T20:00:00+01:00">Tue, Dec 29 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/l-amour-est-dans-le-presque/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-94800" data-atlas-row data-atlas-ends="2026-12-30T19:00:00Z" data-atlas-show="k15732f9eeb">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">L&#x27;AMOUR EST DANS LE PRESQUE</div>
-        <div class="event-time"><time datetime="2026-12-30T20:00:00+01:00">Wed, Dec 30 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/l-amour-est-dans-le-presque-94800/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Dec 30</span><span class="event-day-times"><div class="event-card" id="event-94800" data-atlas-row data-atlas-ends="2026-12-30T19:00:00Z" data-atlas-show="k15732f9eeb"><a class="time-chip" href="/comedy-atlas/event/l-amour-est-dans-le-presque-94800/" aria-label="Wed, Dec 30 · 20:00 – view &amp; tickets"><time datetime="2026-12-30T20:00:00+01:00">20:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-94844" data-atlas-row data-atlas-ends="2026-12-31T17:00:00Z" data-atlas-show="k98b0b577b8">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ON A ECHANGE NOS ADOS</div>
-        <div class="event-time"><time datetime="2026-12-31T18:00:00+01:00">Thu, Dec 31 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/on-a-echange-nos-ados-94844/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-94933" data-atlas-row data-atlas-ends="2027-01-02T16:00:00Z" data-atlas-show="kcd72f57a70">
   <div class="event-card-inner">
@@ -428,57 +398,43 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-94967" data-atlas-row data-atlas-ends="2027-01-02T19:45:00Z" data-atlas-show="k316f21ead0">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">GIRL POWER</div>
-        <div class="event-time"><time datetime="2027-01-02T20:45:00+01:00">Sat, Jan 2 · 20:45</time></div>
-      </div>
+      <div class="event-title">GIRL POWER</div>
       <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/girl-power-94967/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sun, Mar 21</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-94967" data-atlas-row data-atlas-ends="2027-01-02T19:45:00Z" data-atlas-show="k316f21ead0"><time datetime="2027-01-02T20:45:00+01:00">Sat, Jan 2 · 20:45</time><a class="ticket-link" href="/comedy-atlas/event/girl-power-94967/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Mar 19</span><span class="event-day-times"><div class="event-card" id="event-105944" data-atlas-row data-atlas-ends="2027-03-19T20:00:00Z" data-atlas-show="k316f21ead0"><a class="time-chip" href="/comedy-atlas/event/girl-power-105944/" aria-label="Fri, Mar 19 · 21:00 – view &amp; tickets"><time datetime="2027-03-19T21:00:00+01:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 20</span><span class="event-day-times"><div class="event-card" id="event-106002" data-atlas-row data-atlas-ends="2027-03-20T19:45:00Z" data-atlas-show="k316f21ead0"><a class="time-chip" href="/comedy-atlas/event/girl-power-106002/" aria-label="Sat, Mar 20 · 20:45 – view &amp; tickets"><time datetime="2027-03-20T20:45:00+01:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Mar 21</span><span class="event-day-times"><div class="event-card" id="event-106029" data-atlas-row data-atlas-ends="2027-03-21T16:30:00Z" data-atlas-show="k316f21ead0"><a class="time-chip" href="/comedy-atlas/event/girl-power-106029/" aria-label="Sun, Mar 21 · 17:30 – view &amp; tickets"><time datetime="2027-03-21T17:30:00+01:00">17:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-95087" data-atlas-row data-atlas-ends="2027-01-07T19:00:00Z" data-atlas-show="kf5c75d4241">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES LANGAGES DE L&#x27;AMOUR</div>
-        <div class="event-time"><time datetime="2027-01-07T20:00:00+01:00">Thu, Jan 7 · 20:00</time></div>
-      </div>
+      <div class="event-title">QUELQUES MAUX D&#x27;AMOUR</div>
       <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-langages-de-l-amour-95087/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, Jan 10</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-95146" data-atlas-row data-atlas-ends="2027-01-08T20:00:00Z" data-atlas-show="k6854d82b6a"><time datetime="2027-01-08T21:00:00+01:00">Fri, Jan 8 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/quelques-maux-d-amour/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-95146" data-atlas-row data-atlas-ends="2027-01-08T20:00:00Z" data-atlas-show="k6854d82b6a">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">QUELQUES MAUX D&#x27;AMOUR</div>
-        <div class="event-time"><time datetime="2027-01-08T21:00:00+01:00">Fri, Jan 8 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/quelques-maux-d-amour/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Jan 10</span><span class="event-day-times"><div class="event-card" id="event-95236" data-atlas-row data-atlas-ends="2027-01-10T16:30:00Z" data-atlas-show="k6854d82b6a"><a class="time-chip" href="/comedy-atlas/event/quelques-maux-d-amour-95236/" aria-label="Sun, Jan 10 · 17:30 – view &amp; tickets"><time datetime="2027-01-10T17:30:00+01:00">17:30</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-95236" data-atlas-row data-atlas-ends="2027-01-10T16:30:00Z" data-atlas-show="k6854d82b6a">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">QUELQUES MAUX D&#x27;AMOUR</div>
-        <div class="event-time"><time datetime="2027-01-10T17:30:00+01:00">Sun, Jan 10 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/quelques-maux-d-amour-95236/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-117922" data-atlas-row data-atlas-ends="2027-01-14T19:00:00Z" data-atlas-show="k8cef15e25e">
   <div class="event-card-inner">
@@ -506,31 +462,27 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-95408" data-atlas-row data-atlas-ends="2027-01-15T20:00:00Z" data-atlas-show="k91dfc360bb">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">TOUT EST BON DANS LE BRETON</div>
-        <div class="event-time"><time datetime="2027-01-15T21:00:00+01:00">Fri, Jan 15 · 21:00</time></div>
-      </div>
+      <div class="event-title">TOUT EST BON DANS LE BRETON</div>
       <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tout-est-bon-dans-le-breton/">View &amp; tickets →</a>
+      <div class="event-cadence">6 dates, through Sat, Mar 20</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-95408" data-atlas-row data-atlas-ends="2027-01-15T20:00:00Z" data-atlas-show="k91dfc360bb"><time datetime="2027-01-15T21:00:00+01:00">Fri, Jan 15 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/tout-est-bon-dans-le-breton/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-95501" data-atlas-row data-atlas-ends="2027-01-17T16:30:00Z" data-atlas-show="k98b0b577b8">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ON A ECHANGE NOS ADOS</div>
-        <div class="event-time"><time datetime="2027-01-17T17:30:00+01:00">Sun, Jan 17 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/on-a-echange-nos-ados-95501/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>5 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Feb 5</span><span class="event-day-times"><div class="event-card" id="event-96108" data-atlas-row data-atlas-ends="2027-02-05T20:00:00Z" data-atlas-show="k91dfc360bb"><a class="time-chip" href="/comedy-atlas/event/tout-est-bon-dans-le-breton-96108/" aria-label="Fri, Feb 5 · 21:00 – view &amp; tickets"><time datetime="2027-02-05T21:00:00+01:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 6</span><span class="event-day-times"><div class="event-card" id="event-96157" data-atlas-row data-atlas-ends="2027-02-06T19:45:00Z" data-atlas-show="k91dfc360bb"><a class="time-chip" href="/comedy-atlas/event/tout-est-bon-dans-le-breton-96157/" aria-label="Sat, Feb 6 · 20:45 – view &amp; tickets"><time datetime="2027-02-06T20:45:00+01:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Feb 7</span><span class="event-day-times"><div class="event-card" id="event-96182" data-atlas-row data-atlas-ends="2027-02-07T16:30:00Z" data-atlas-show="k91dfc360bb"><a class="time-chip" href="/comedy-atlas/event/tout-est-bon-dans-le-breton-96182/" aria-label="Sun, Feb 7 · 17:30 – view &amp; tickets"><time datetime="2027-02-07T17:30:00+01:00">17:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 13</span><span class="event-day-times"><div class="event-card" id="event-105772" data-atlas-row data-atlas-ends="2027-03-13T18:00:00Z" data-atlas-show="k91dfc360bb"><a class="time-chip" href="/comedy-atlas/event/tout-est-bon-dans-le-breton-105772/" aria-label="Sat, Mar 13 · 19:00 – view &amp; tickets"><time datetime="2027-03-13T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 20</span><span class="event-day-times"><div class="event-card" id="event-105992" data-atlas-row data-atlas-ends="2027-03-20T18:00:00Z" data-atlas-show="k91dfc360bb"><a class="time-chip" href="/comedy-atlas/event/tout-est-bon-dans-le-breton-105992/" aria-label="Sat, Mar 20 · 19:00 – view &amp; tickets"><time datetime="2027-03-20T19:00:00+01:00">19:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-95590" data-atlas-row data-atlas-ends="2027-01-21T19:00:00Z" data-atlas-show="k96a333c5a1">
   <div class="event-card-inner">
@@ -545,83 +497,64 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-95594" data-atlas-row data-atlas-ends="2027-01-21T19:00:00Z" data-atlas-show="k48c126d67c">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE CONNARD PARFAIT N&#x27;EXISTE PAS</div>
-        <div class="event-time"><time datetime="2027-01-21T20:00:00+01:00">Thu, Jan 21 · 20:00</time></div>
-      </div>
+      <div class="event-title">LE CONNARD PARFAIT N&#x27;EXISTE PAS</div>
       <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-connard-parfait-n-existe-pas/">View &amp; tickets →</a>
+      <div class="event-cadence">5 dates, through Sat, Apr 3</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-95594" data-atlas-row data-atlas-ends="2027-01-21T19:00:00Z" data-atlas-show="k48c126d67c"><time datetime="2027-01-21T20:00:00+01:00">Thu, Jan 21 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/le-connard-parfait-n-existe-pas/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>4 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Feb 12</span><span class="event-day-times"><div class="event-card" id="event-104719" data-atlas-row data-atlas-ends="2027-02-12T20:00:00Z" data-atlas-show="k48c126d67c"><a class="time-chip" href="/comedy-atlas/event/le-connard-parfait-n-existe-pas-104719/" aria-label="Fri, Feb 12 · 21:00 – view &amp; tickets"><time datetime="2027-02-12T21:00:00+01:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 13</span><span class="event-day-times"><div class="event-card" id="event-104799" data-atlas-row data-atlas-ends="2027-02-13T19:45:00Z" data-atlas-show="k48c126d67c"><a class="time-chip" href="/comedy-atlas/event/le-connard-parfait-n-existe-pas-104799/" aria-label="Sat, Feb 13 · 20:45 – view &amp; tickets"><time datetime="2027-02-13T20:45:00+01:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Feb 14</span><span class="event-day-times"><div class="event-card" id="event-104835" data-atlas-row data-atlas-ends="2027-02-14T16:30:00Z" data-atlas-show="k48c126d67c"><a class="time-chip" href="/comedy-atlas/event/le-connard-parfait-n-existe-pas-104835/" aria-label="Sun, Feb 14 · 17:30 – view &amp; tickets"><time datetime="2027-02-14T17:30:00+01:00">17:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 3</span><span class="event-day-times"><div class="event-card" id="event-120541" data-atlas-row data-atlas-ends="2027-04-03T18:45:00Z" data-atlas-show="k48c126d67c"><a class="time-chip" href="/comedy-atlas/event/le-connard-parfait-n-existe-pas-120541/" aria-label="Sat, Apr 3 · 20:45 – view &amp; tickets"><time datetime="2027-04-03T20:45:00+02:00">20:45</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-95658" data-atlas-row data-atlas-ends="2027-01-22T20:00:00Z" data-atlas-show="k6c03116593">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">AMANTS A MI-TEMPS</div>
-        <div class="event-time"><time datetime="2027-01-22T21:00:00+01:00">Fri, Jan 22 · 21:00</time></div>
-      </div>
+      <div class="event-title">AMANTS A MI-TEMPS</div>
       <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/amants-a-mi-temps-95658/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, Jan 24</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-95658" data-atlas-row data-atlas-ends="2027-01-22T20:00:00Z" data-atlas-show="k6c03116593"><time datetime="2027-01-22T21:00:00+01:00">Fri, Jan 22 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/amants-a-mi-temps-95658/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jan 23</span><span class="event-day-times"><div class="event-card" id="event-95726" data-atlas-row data-atlas-ends="2027-01-23T19:45:00Z" data-atlas-show="k6c03116593"><a class="time-chip" href="/comedy-atlas/event/amants-a-mi-temps-95726/" aria-label="Sat, Jan 23 · 20:45 – view &amp; tickets"><time datetime="2027-01-23T20:45:00+01:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jan 24</span><span class="event-day-times"><div class="event-card" id="event-95748" data-atlas-row data-atlas-ends="2027-01-24T16:30:00Z" data-atlas-show="k6c03116593"><a class="time-chip" href="/comedy-atlas/event/amants-a-mi-temps-95748/" aria-label="Sun, Jan 24 · 17:30 – view &amp; tickets"><time datetime="2027-01-24T17:30:00+01:00">17:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-95726" data-atlas-row data-atlas-ends="2027-01-23T19:45:00Z" data-atlas-show="k6c03116593">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">AMANTS A MI-TEMPS</div>
-        <div class="event-time"><time datetime="2027-01-23T20:45:00+01:00">Sat, Jan 23 · 20:45</time></div>
-      </div>
+      <div class="event-title">LA MECANIQUE DU COUPLE</div>
       <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/amants-a-mi-temps-95726/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, Jan 31</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-95885" data-atlas-row data-atlas-ends="2027-01-29T20:00:00Z" data-atlas-show="kae9e816a62"><time datetime="2027-01-29T21:00:00+01:00">Fri, Jan 29 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/la-mecanique-du-couple-95885/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-95748" data-atlas-row data-atlas-ends="2027-01-24T16:30:00Z" data-atlas-show="k6c03116593">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">AMANTS A MI-TEMPS</div>
-        <div class="event-time"><time datetime="2027-01-24T17:30:00+01:00">Sun, Jan 24 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/amants-a-mi-temps-95748/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jan 30</span><span class="event-day-times"><div class="event-card" id="event-95947" data-atlas-row data-atlas-ends="2027-01-30T19:45:00Z" data-atlas-show="kae9e816a62"><a class="time-chip" href="/comedy-atlas/event/la-mecanique-du-couple-95947/" aria-label="Sat, Jan 30 · 20:45 – view &amp; tickets"><time datetime="2027-01-30T20:45:00+01:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jan 31</span><span class="event-day-times"><div class="event-card" id="event-95976" data-atlas-row data-atlas-ends="2027-01-31T16:30:00Z" data-atlas-show="kae9e816a62"><a class="time-chip" href="/comedy-atlas/event/la-mecanique-du-couple-95976/" aria-label="Sun, Jan 31 · 17:30 – view &amp; tickets"><time datetime="2027-01-31T17:30:00+01:00">17:30</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-95885" data-atlas-row data-atlas-ends="2027-01-29T20:00:00Z" data-atlas-show="kae9e816a62">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA MECANIQUE DU COUPLE</div>
-        <div class="event-time"><time datetime="2027-01-29T21:00:00+01:00">Fri, Jan 29 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-mecanique-du-couple-95885/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95903" data-atlas-row data-atlas-ends="2027-01-30T16:00:00Z" data-atlas-show="k98b0b577b8">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ON A ECHANGE NOS ADOS</div>
-        <div class="event-time"><time datetime="2027-01-30T17:00:00+01:00">Sat, Jan 30 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/on-a-echange-nos-ados-95903/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-95940" data-atlas-row data-atlas-ends="2027-01-30T19:00:00Z" data-atlas-show="kd2af807d8b">
   <div class="event-card-inner">
@@ -633,19 +566,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Le Liberté</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/marine-leonardi-95940/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95947" data-atlas-row data-atlas-ends="2027-01-30T19:45:00Z" data-atlas-show="kae9e816a62">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA MECANIQUE DU COUPLE</div>
-        <div class="event-time"><time datetime="2027-01-30T20:45:00+01:00">Sat, Jan 30 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-mecanique-du-couple-95947/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -675,44 +595,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-95976" data-atlas-row data-atlas-ends="2027-01-31T16:30:00Z" data-atlas-show="kae9e816a62">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA MECANIQUE DU COUPLE</div>
-        <div class="event-time"><time datetime="2027-01-31T17:30:00+01:00">Sun, Jan 31 · 17:30</time></div>
-      </div>
+      <div class="event-title">LA GRIMM ACADEMIE</div>
       <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-mecanique-du-couple-95976/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, Feb 7</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-96114" data-atlas-row data-atlas-ends="2027-02-06T14:00:00Z" data-atlas-show="ke4a306f3fd"><time datetime="2027-02-06T15:00:00+01:00">Sat, Feb 6 · 15:00</time><a class="ticket-link" href="/comedy-atlas/event/la-grimm-academie/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-96108" data-atlas-row data-atlas-ends="2027-02-05T20:00:00Z" data-atlas-show="k91dfc360bb">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">TOUT EST BON DANS LE BRETON</div>
-        <div class="event-time"><time datetime="2027-02-05T21:00:00+01:00">Fri, Feb 5 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tout-est-bon-dans-le-breton-96108/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Feb 7</span><span class="event-day-times"><div class="event-card" id="event-96170" data-atlas-row data-atlas-ends="2027-02-07T14:00:00Z" data-atlas-show="ke4a306f3fd"><a class="time-chip" href="/comedy-atlas/event/la-grimm-academie-96170/" aria-label="Sun, Feb 7 · 15:00 – view &amp; tickets"><time datetime="2027-02-07T15:00:00+01:00">15:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-96114" data-atlas-row data-atlas-ends="2027-02-06T14:00:00Z" data-atlas-show="ke4a306f3fd">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA GRIMM ACADEMIE</div>
-        <div class="event-time"><time datetime="2027-02-06T15:00:00+01:00">Sat, Feb 6 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-grimm-academie/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-96122" data-atlas-row data-atlas-ends="2027-02-06T16:00:00Z" data-atlas-show="kfc891a96de">
   <div class="event-card-inner">
@@ -737,45 +636,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>MAISON DE QUARTIER VILLEJEAN</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/l-enfer-c-est-belle-mere-98846/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-96157" data-atlas-row data-atlas-ends="2027-02-06T19:45:00Z" data-atlas-show="k91dfc360bb">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">TOUT EST BON DANS LE BRETON</div>
-        <div class="event-time"><time datetime="2027-02-06T20:45:00+01:00">Sat, Feb 6 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tout-est-bon-dans-le-breton-96157/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-96170" data-atlas-row data-atlas-ends="2027-02-07T14:00:00Z" data-atlas-show="ke4a306f3fd">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA GRIMM ACADEMIE</div>
-        <div class="event-time"><time datetime="2027-02-07T15:00:00+01:00">Sun, Feb 7 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-grimm-academie-96170/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-96182" data-atlas-row data-atlas-ends="2027-02-07T16:30:00Z" data-atlas-show="k91dfc360bb">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">TOUT EST BON DANS LE BRETON</div>
-        <div class="event-time"><time datetime="2027-02-07T17:30:00+01:00">Sun, Feb 7 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tout-est-bon-dans-le-breton-96182/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -818,45 +678,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-104719" data-atlas-row data-atlas-ends="2027-02-12T20:00:00Z" data-atlas-show="k48c126d67c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE CONNARD PARFAIT N&#x27;EXISTE PAS</div>
-        <div class="event-time"><time datetime="2027-02-12T21:00:00+01:00">Fri, Feb 12 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-connard-parfait-n-existe-pas-104719/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-104799" data-atlas-row data-atlas-ends="2027-02-13T19:45:00Z" data-atlas-show="k48c126d67c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE CONNARD PARFAIT N&#x27;EXISTE PAS</div>
-        <div class="event-time"><time datetime="2027-02-13T20:45:00+01:00">Sat, Feb 13 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-connard-parfait-n-existe-pas-104799/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-104835" data-atlas-row data-atlas-ends="2027-02-14T16:30:00Z" data-atlas-show="k48c126d67c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE CONNARD PARFAIT N&#x27;EXISTE PAS</div>
-        <div class="event-time"><time datetime="2027-02-14T17:30:00+01:00">Sun, Feb 14 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-connard-parfait-n-existe-pas-104835/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-107427" data-atlas-row data-atlas-ends="2027-02-21T14:00:00Z" data-atlas-show="k1d1ba12434">
   <div class="event-card-inner">
     
@@ -883,31 +704,25 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-107443" data-atlas-row data-atlas-ends="2027-02-23T19:00:00Z" data-atlas-show="k9af2451631">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE DINER DE CONS</div>
-        <div class="event-time"><time datetime="2027-02-23T20:00:00+01:00">Tue, Feb 23 · 20:00</time></div>
-      </div>
+      <div class="event-title">LE DINER DE CONS</div>
       <div class="event-meta"><span>Comédie de Rennes</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-diner-de-cons-107443/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sun, Apr 4</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-107443" data-atlas-row data-atlas-ends="2027-02-23T19:00:00Z" data-atlas-show="k9af2451631"><time datetime="2027-02-23T20:00:00+01:00">Tue, Feb 23 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/le-diner-de-cons-107443/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-107454" data-atlas-row data-atlas-ends="2027-02-24T19:00:00Z" data-atlas-show="k9af2451631">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE DINER DE CONS</div>
-        <div class="event-time"><time datetime="2027-02-24T20:00:00+01:00">Wed, Feb 24 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-diner-de-cons-107454/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Feb 24</span><span class="event-day-times"><div class="event-card" id="event-107454" data-atlas-row data-atlas-ends="2027-02-24T19:00:00Z" data-atlas-show="k9af2451631"><a class="time-chip" href="/comedy-atlas/event/le-diner-de-cons-107454/" aria-label="Wed, Feb 24 · 20:00 – view &amp; tickets"><time datetime="2027-02-24T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 2</span><span class="event-day-times"><div class="event-card" id="event-108251" data-atlas-row data-atlas-ends="2027-04-02T19:00:00Z" data-atlas-show="k9af2451631"><a class="time-chip" href="/comedy-atlas/event/le-diner-de-cons-108251/" aria-label="Fri, Apr 2 · 21:00 – view &amp; tickets"><time datetime="2027-04-02T21:00:00+02:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Apr 4</span><span class="event-day-times"><div class="event-card" id="event-108314" data-atlas-row data-atlas-ends="2027-04-04T15:30:00Z" data-atlas-show="k9af2451631"><a class="time-chip" href="/comedy-atlas/event/le-diner-de-cons-108314/" aria-label="Sun, Apr 4 · 17:30 – view &amp; tickets"><time datetime="2027-04-04T17:30:00+02:00">17:30</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-107470" data-atlas-row data-atlas-ends="2027-02-25T19:00:00Z" data-atlas-show="k96d92d06fe">
   <div class="event-card-inner">
@@ -922,31 +737,26 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-107511" data-atlas-row data-atlas-ends="2027-02-26T20:00:00Z" data-atlas-show="k3e946bf506">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MARIES AU PREMIER RINGARD</div>
-        <div class="event-time"><time datetime="2027-02-26T21:00:00+01:00">Fri, Feb 26 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-107511/">View &amp; tickets →</a>
+      <div class="event-title">MARIES AU PREMIER RINGARD</div>
+      <div class="event-meta"><span>Comédie de Rennes</span></div>
+      <div class="event-cadence">5 dates, through Sun, Apr 18</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-107511" data-atlas-row data-atlas-ends="2027-02-26T20:00:00Z" data-atlas-show="k3e946bf506"><time datetime="2027-02-26T21:00:00+01:00">Fri, Feb 26 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-107511/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-107537" data-atlas-row data-atlas-ends="2027-02-27T19:45:00Z" data-atlas-show="k3e946bf506">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MARIES AU PREMIER RINGARD</div>
-        <div class="event-time"><time datetime="2027-02-27T20:45:00+01:00">Sat, Feb 27 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-107537/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>4 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 27</span><span class="event-day-times"><div class="event-card" id="event-107537" data-atlas-row data-atlas-ends="2027-02-27T19:45:00Z" data-atlas-show="k3e946bf506"><a class="time-chip" href="/comedy-atlas/event/maries-au-premier-ringard-107537/" aria-label="Sat, Feb 27 · 20:45 – view &amp; tickets"><time datetime="2027-02-27T20:45:00+01:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 16</span><span class="event-day-times"><div class="event-card" id="event-120580" data-atlas-row data-atlas-ends="2027-04-16T19:00:00Z" data-atlas-show="k3e946bf506"><a class="time-chip" href="/comedy-atlas/event/maries-au-premier-ringard-120580/" aria-label="Fri, Apr 16 · 21:00 – view &amp; tickets"><time datetime="2027-04-16T21:00:00+02:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 17</span><span class="event-day-times"><div class="event-card" id="event-120584" data-atlas-row data-atlas-ends="2027-04-17T18:45:00Z" data-atlas-show="k3e946bf506"><a class="time-chip" href="/comedy-atlas/event/maries-au-premier-ringard-120584/" aria-label="Sat, Apr 17 · 20:45 – view &amp; tickets"><time datetime="2027-04-17T20:45:00+02:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Apr 18</span><span class="event-day-times"><div class="event-card" id="event-120591" data-atlas-row data-atlas-ends="2027-04-18T17:30:00Z" data-atlas-show="k3e946bf506"><a class="time-chip" href="/comedy-atlas/event/maries-au-premier-ringard-120591/" aria-label="Sun, Apr 18 · 19:30 – view &amp; tickets"><time datetime="2027-04-18T19:30:00+02:00">19:30</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-107557" data-atlas-row data-atlas-ends="2027-03-02T19:00:00Z" data-atlas-show="k173cb5466e">
   <div class="event-card-inner">
@@ -961,57 +771,42 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-107632" data-atlas-row data-atlas-ends="2027-03-05T20:00:00Z" data-atlas-show="k88f3a325e3">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHARGE MENTALE SAUVE QUI PEUT</div>
-        <div class="event-time"><time datetime="2027-03-05T21:00:00+01:00">Fri, Mar 5 · 21:00</time></div>
-      </div>
+      <div class="event-title">CHARGE MENTALE SAUVE QUI PEUT</div>
       <div class="event-meta"><span>Comédie de Rennes</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/charge-mentale-sauve-qui-peut-107632/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, Mar 7</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-107632" data-atlas-row data-atlas-ends="2027-03-05T20:00:00Z" data-atlas-show="k88f3a325e3"><time datetime="2027-03-05T21:00:00+01:00">Fri, Mar 5 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/charge-mentale-sauve-qui-peut-107632/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Mar 6</span><span class="event-day-times"><div class="event-card" id="event-107671" data-atlas-row data-atlas-ends="2027-03-06T19:45:00Z" data-atlas-show="k88f3a325e3"><a class="time-chip" href="/comedy-atlas/event/charge-mentale-sauve-qui-peut-107671/" aria-label="Sat, Mar 6 · 20:45 – view &amp; tickets"><time datetime="2027-03-06T20:45:00+01:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Mar 7</span><span class="event-day-times"><div class="event-card" id="event-107688" data-atlas-row data-atlas-ends="2027-03-07T16:30:00Z" data-atlas-show="k88f3a325e3"><a class="time-chip" href="/comedy-atlas/event/charge-mentale-sauve-qui-peut-107688/" aria-label="Sun, Mar 7 · 17:30 – view &amp; tickets"><time datetime="2027-03-07T17:30:00+01:00">17:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-107649" data-atlas-row data-atlas-ends="2027-03-06T19:00:00Z" data-atlas-show="k95f3b6009d">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">BOODER</div>
-        <div class="event-time"><time datetime="2027-03-06T20:00:00+01:00">Sat, Mar 6 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>LE LIBERTE - RENNES</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/booder-107649/">View &amp; tickets →</a>
+      <div class="event-title">BOODER</div>
+      <div class="event-meta"><span>LE LIBERTE - RENNES</span></div>
+      <div class="event-cadence">2 dates, through Sun, Mar 12</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-107649" data-atlas-row data-atlas-ends="2027-03-06T19:00:00Z" data-atlas-show="k95f3b6009d"><time datetime="2027-03-06T20:00:00+01:00">Sat, Mar 6 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/booder-107649/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-107671" data-atlas-row data-atlas-ends="2027-03-06T19:45:00Z" data-atlas-show="k88f3a325e3">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHARGE MENTALE SAUVE QUI PEUT</div>
-        <div class="event-time"><time datetime="2027-03-06T20:45:00+01:00">Sat, Mar 6 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/charge-mentale-sauve-qui-peut-107671/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Mar 12</span><span class="event-day-times"><div class="event-card" id="event-109892" data-atlas-row data-atlas-ends="2028-03-12T16:00:00Z" data-atlas-show="k95f3b6009d"><a class="time-chip" href="/comedy-atlas/event/booder-109892/" aria-label="Sun, Mar 12 · 17:00 – view &amp; tickets"><time datetime="2028-03-12T17:00:00+01:00">17:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-107688" data-atlas-row data-atlas-ends="2027-03-07T16:30:00Z" data-atlas-show="k88f3a325e3">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHARGE MENTALE SAUVE QUI PEUT</div>
-        <div class="event-time"><time datetime="2027-03-07T17:30:00+01:00">Sun, Mar 7 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/charge-mentale-sauve-qui-peut-107688/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-107733" data-atlas-row data-atlas-ends="2027-03-11T19:00:00Z" data-atlas-show="k7f4928ada0">
   <div class="event-card-inner">
@@ -1023,45 +818,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Comédie de Rennes</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/un-mojito-avant-le-prince-charmant/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-105752" data-atlas-row data-atlas-ends="2027-03-13T16:00:00Z" data-atlas-show="k98b0b577b8">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ON A ECHANGE NOS ADOS</div>
-        <div class="event-time"><time datetime="2027-03-13T17:00:00+01:00">Sat, Mar 13 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/on-a-echange-nos-ados-105752/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-105772" data-atlas-row data-atlas-ends="2027-03-13T18:00:00Z" data-atlas-show="k91dfc360bb">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">TOUT EST BON DANS LE BRETON</div>
-        <div class="event-time"><time datetime="2027-03-13T19:00:00+01:00">Sat, Mar 13 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tout-est-bon-dans-le-breton-105772/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-105811" data-atlas-row data-atlas-ends="2027-03-14T16:30:00Z" data-atlas-show="k98b0b577b8">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ON A ECHANGE NOS ADOS</div>
-        <div class="event-time"><time datetime="2027-03-14T17:30:00+01:00">Sun, Mar 14 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/on-a-echange-nos-ados-105811/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1078,83 +834,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-105944" data-atlas-row data-atlas-ends="2027-03-19T20:00:00Z" data-atlas-show="k316f21ead0">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">GIRL POWER</div>
-        <div class="event-time"><time datetime="2027-03-19T21:00:00+01:00">Fri, Mar 19 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/girl-power-105944/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-105992" data-atlas-row data-atlas-ends="2027-03-20T18:00:00Z" data-atlas-show="k91dfc360bb">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">TOUT EST BON DANS LE BRETON</div>
-        <div class="event-time"><time datetime="2027-03-20T19:00:00+01:00">Sat, Mar 20 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tout-est-bon-dans-le-breton-105992/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-106002" data-atlas-row data-atlas-ends="2027-03-20T19:45:00Z" data-atlas-show="k316f21ead0">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">GIRL POWER</div>
-        <div class="event-time"><time datetime="2027-03-20T20:45:00+01:00">Sat, Mar 20 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/girl-power-106002/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-106029" data-atlas-row data-atlas-ends="2027-03-21T16:30:00Z" data-atlas-show="k316f21ead0">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">GIRL POWER</div>
-        <div class="event-time"><time datetime="2027-03-21T17:30:00+01:00">Sun, Mar 21 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/girl-power-106029/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108035" data-atlas-row data-atlas-ends="2027-03-24T19:00:00Z" data-atlas-show="kabbc402a3c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PIERRE-EMMANUEL BARRE ET AYMERIC LOMPRET - PIERRE-EMMANUEL BARRE</div>
-        <div class="event-time"><time datetime="2027-03-24T20:00:00+01:00">Wed, Mar 24 · 20:00</time></div>
-      </div>
+      <div class="event-title">PIERRE-EMMANUEL BARRE ET AYMERIC LOMPRET - PIERRE-EMMANUEL BARRE</div>
       <div class="event-meta"><span>LE LIBERTE - RENNES</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/pierre-emmanuel-barre-et-aymeric-lompret-pierre-emmanuel-barre-108035/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Fri, Mar 26</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-108035" data-atlas-row data-atlas-ends="2027-03-24T19:00:00Z" data-atlas-show="kabbc402a3c"><time datetime="2027-03-24T20:00:00+01:00">Wed, Mar 24 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/pierre-emmanuel-barre-et-aymeric-lompret-pierre-emmanuel-barre-108035/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-108054" data-atlas-row data-atlas-ends="2027-03-25T19:00:00Z" data-atlas-show="kabbc402a3c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PIERRE-EMMANUEL BARRE ET AYMERIC LOMPRET - PIERRE-EMMANUEL BARRE</div>
-        <div class="event-time"><time datetime="2027-03-25T20:00:00+01:00">Thu, Mar 25 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>LE LIBERTE - RENNES</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/pierre-emmanuel-barre-et-aymeric-lompret-pierre-emmanuel-barre-108054/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Mar 25</span><span class="event-day-times"><div class="event-card" id="event-108054" data-atlas-row data-atlas-ends="2027-03-25T19:00:00Z" data-atlas-show="kabbc402a3c"><a class="time-chip" href="/comedy-atlas/event/pierre-emmanuel-barre-et-aymeric-lompret-pierre-emmanuel-barre-108054/" aria-label="Thu, Mar 25 · 20:00 – view &amp; tickets"><time datetime="2027-03-25T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Mar 26</span><span class="event-day-times"><div class="event-card" id="event-108084" data-atlas-row data-atlas-ends="2027-03-26T19:00:00Z" data-atlas-show="kabbc402a3c"><a class="time-chip" href="/comedy-atlas/event/pierre-emmanuel-barre-et-aymeric-lompret-pierre-emmanuel-barre-108084/" aria-label="Fri, Mar 26 · 20:00 – view &amp; tickets"><time datetime="2027-03-26T20:00:00+01:00">20:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-108056" data-atlas-row data-atlas-ends="2027-03-25T19:00:00Z" data-atlas-show="k3c64492eea">
   <div class="event-card-inner">
@@ -1182,19 +879,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108084" data-atlas-row data-atlas-ends="2027-03-26T19:00:00Z" data-atlas-show="kabbc402a3c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PIERRE-EMMANUEL BARRE ET AYMERIC LOMPRET - PIERRE-EMMANUEL BARRE</div>
-        <div class="event-time"><time datetime="2027-03-26T20:00:00+01:00">Fri, Mar 26 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>LE LIBERTE - RENNES</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/pierre-emmanuel-barre-et-aymeric-lompret-pierre-emmanuel-barre-108084/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-108123" data-atlas-row data-atlas-ends="2027-03-27T19:00:00Z" data-atlas-show="k1fb50af81a">
   <div class="event-card-inner">
     
@@ -1208,70 +892,25 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108251" data-atlas-row data-atlas-ends="2027-04-02T19:00:00Z" data-atlas-show="k9af2451631">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE DINER DE CONS</div>
-        <div class="event-time"><time datetime="2027-04-02T21:00:00+02:00">Fri, Apr 2 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-diner-de-cons-108251/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-120541" data-atlas-row data-atlas-ends="2027-04-03T18:45:00Z" data-atlas-show="k48c126d67c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE CONNARD PARFAIT N&#x27;EXISTE PAS</div>
-        <div class="event-time"><time datetime="2027-04-03T20:45:00+02:00">Sat, Apr 3 · 20:45</time></div>
-      </div>
+      <div class="event-title">RENCARD EN TERRE INCONNUE</div>
       <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-connard-parfait-n-existe-pas-120541/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sun, Apr 11</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-120689" data-atlas-row data-atlas-ends="2027-04-08T18:00:00Z" data-atlas-show="k07060f493d"><time datetime="2027-04-08T20:00:00+02:00">Thu, Apr 8 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/rencard-en-terre-inconnue-120689/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-108314" data-atlas-row data-atlas-ends="2027-04-04T15:30:00Z" data-atlas-show="k9af2451631">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE DINER DE CONS</div>
-        <div class="event-time"><time datetime="2027-04-04T17:30:00+02:00">Sun, Apr 4 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-diner-de-cons-108314/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Apr 9</span><span class="event-day-times"><div class="event-card" id="event-120692" data-atlas-row data-atlas-ends="2027-04-09T19:00:00Z" data-atlas-show="k07060f493d"><a class="time-chip" href="/comedy-atlas/event/rencard-en-terre-inconnue-120692/" aria-label="Fri, Apr 9 · 21:00 – view &amp; tickets"><time datetime="2027-04-09T21:00:00+02:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 10</span><span class="event-day-times"><div class="event-card" id="event-120694" data-atlas-row data-atlas-ends="2027-04-10T18:45:00Z" data-atlas-show="k07060f493d"><a class="time-chip" href="/comedy-atlas/event/rencard-en-terre-inconnue-120694/" aria-label="Sat, Apr 10 · 20:45 – view &amp; tickets"><time datetime="2027-04-10T20:45:00+02:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Apr 11</span><span class="event-day-times"><div class="event-card" id="event-120695" data-atlas-row data-atlas-ends="2027-04-11T15:30:00Z" data-atlas-show="k07060f493d"><a class="time-chip" href="/comedy-atlas/event/rencard-en-terre-inconnue-120695/" aria-label="Sun, Apr 11 · 17:30 – view &amp; tickets"><time datetime="2027-04-11T17:30:00+02:00">17:30</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-120689" data-atlas-row data-atlas-ends="2027-04-08T18:00:00Z" data-atlas-show="k07060f493d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">RENCARD EN TERRE INCONNUE</div>
-        <div class="event-time"><time datetime="2027-04-08T20:00:00+02:00">Thu, Apr 8 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/rencard-en-terre-inconnue-120689/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-120692" data-atlas-row data-atlas-ends="2027-04-09T19:00:00Z" data-atlas-show="k07060f493d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">RENCARD EN TERRE INCONNUE</div>
-        <div class="event-time"><time datetime="2027-04-09T21:00:00+02:00">Fri, Apr 9 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/rencard-en-terre-inconnue-120692/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-120556" data-atlas-row data-atlas-ends="2027-04-10T16:00:00Z" data-atlas-show="kbfacc34e28">
   <div class="event-card-inner">
@@ -1283,19 +922,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Comédie de Rennes</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/nuit-d-ivresse-120556/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-120694" data-atlas-row data-atlas-ends="2027-04-10T18:45:00Z" data-atlas-show="k07060f493d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">RENCARD EN TERRE INCONNUE</div>
-        <div class="event-time"><time datetime="2027-04-10T20:45:00+02:00">Sat, Apr 10 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/rencard-en-terre-inconnue-120694/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1312,19 +938,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-120695" data-atlas-row data-atlas-ends="2027-04-11T15:30:00Z" data-atlas-show="k07060f493d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">RENCARD EN TERRE INCONNUE</div>
-        <div class="event-time"><time datetime="2027-04-11T17:30:00+02:00">Sun, Apr 11 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/rencard-en-terre-inconnue-120695/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-106638" data-atlas-row data-atlas-ends="2027-04-13T18:00:00Z" data-atlas-show="k542bc6d013">
   <div class="event-card-inner">
     
@@ -1335,45 +948,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>LE LIBERTE - RENNES</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/michele-laroque-et-kad-merad-106638/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-120580" data-atlas-row data-atlas-ends="2027-04-16T19:00:00Z" data-atlas-show="k3e946bf506">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MARIES AU PREMIER RINGARD</div>
-        <div class="event-time"><time datetime="2027-04-16T21:00:00+02:00">Fri, Apr 16 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-120580/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-120584" data-atlas-row data-atlas-ends="2027-04-17T18:45:00Z" data-atlas-show="k3e946bf506">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MARIES AU PREMIER RINGARD</div>
-        <div class="event-time"><time datetime="2027-04-17T20:45:00+02:00">Sat, Apr 17 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-120584/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-120591" data-atlas-row data-atlas-ends="2027-04-18T17:30:00Z" data-atlas-show="k3e946bf506">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MARIES AU PREMIER RINGARD</div>
-        <div class="event-time"><time datetime="2027-04-18T19:30:00+02:00">Sun, Apr 18 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Rennes</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-120591/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1455,19 +1029,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-109892" data-atlas-row data-atlas-ends="2028-03-12T16:00:00Z" data-atlas-show="k95f3b6009d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">BOODER</div>
-        <div class="event-time"><time datetime="2028-03-12T17:00:00+01:00">Sun, Mar 12 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>LE LIBERTE - RENNES</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/booder-109892/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-110823" data-atlas-row data-atlas-ends="2028-03-18T19:00:00Z" data-atlas-show="kce8dc35978">
   <div class="event-card-inner">
     
@@ -1516,6 +1077,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

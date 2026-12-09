@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -194,31 +219,55 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 
 <section id="atlas-city-venues"><h2 class="section-heading">Comedy venues in Den Haag</h2><ul><li>ComedyCity The Hague <span class="place-meta">7 upcoming shows</span></li></ul></section><section id="atlas-city-nights"><h2 class="section-heading">Regular nights in Den Haag</h2><ul><li>Prime Time Friday (NL) at ComedyCity The Hague <span class="place-meta">11 upcoming dates, every Friday; next Fri 11 Dec</span></li><li>Prime Time Saturday (NL) at ComedyCity The Hague <span class="place-meta">11 upcoming dates, every Saturday; next Sat 12 Dec</span></li><li>Burgers &amp; Comedy (English) Open mic with new and experienced comedians at ComedyCity The Hague <span class="place-meta">7 upcoming dates, every Thursday; next Thu 10 Dec</span></li></ul></section>
 <h2 class="section-heading">Upcoming shows</h2>
-<div class="event-card" id="event-114102" data-atlas-row data-atlas-ends="2026-12-10T19:00:00Z" data-atlas-show="k87a896fb42">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Burgers &amp; Comedy (English) Open mic with new and experienced comedians</div>
-        <div class="event-time"><time datetime="2026-12-10T20:00:00+01:00">Thu, Dec 10 · 20:00</time></div>
-      </div>
+      <div class="event-title">Burgers &amp; Comedy (English) Open mic with new and experienced comedians</div>
       <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/burgers-comedy-english-open-mic-with-new-and-experienced-comedians-114102/">View &amp; tickets →</a>
+      <div class="event-cadence">7 dates, through Thu, Feb 11</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-114102" data-atlas-row data-atlas-ends="2026-12-10T19:00:00Z" data-atlas-show="k87a896fb42"><time datetime="2026-12-10T20:00:00+01:00">Thu, Dec 10 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/burgers-comedy-english-open-mic-with-new-and-experienced-comedians-114102/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>6 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Dec 17</span><span class="event-day-times"><div class="event-card" id="event-114103" data-atlas-row data-atlas-ends="2026-12-17T19:00:00Z" data-atlas-show="k87a896fb42"><a class="time-chip" href="/comedy-atlas/event/burgers-comedy-english-open-mic-with-new-and-experienced-comedians-114103/" aria-label="Thu, Dec 17 · 20:00 – view &amp; tickets"><time datetime="2026-12-17T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Dec 24</span><span class="event-day-times"><div class="event-card" id="event-114105" data-atlas-row data-atlas-ends="2026-12-24T19:00:00Z" data-atlas-show="k87a896fb42"><a class="time-chip" href="/comedy-atlas/event/burgers-comedy-english-open-mic-with-new-and-experienced-comedians-114105/" aria-label="Thu, Dec 24 · 20:00 – view &amp; tickets"><time datetime="2026-12-24T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Jan 21</span><span class="event-day-times"><div class="event-card" id="event-114116" data-atlas-row data-atlas-ends="2027-01-21T19:00:00Z" data-atlas-show="k87a896fb42"><a class="time-chip" href="/comedy-atlas/event/burgers-comedy-english-open-mic-with-new-and-experienced-comedians-114116/" aria-label="Thu, Jan 21 · 20:00 – view &amp; tickets"><time datetime="2027-01-21T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Jan 28</span><span class="event-day-times"><div class="event-card" id="event-114122" data-atlas-row data-atlas-ends="2027-01-28T19:00:00Z" data-atlas-show="k87a896fb42"><a class="time-chip" href="/comedy-atlas/event/burgers-comedy-english-open-mic-with-new-and-experienced-comedians-114122/" aria-label="Thu, Jan 28 · 20:00 – view &amp; tickets"><time datetime="2027-01-28T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Feb 4</span><span class="event-day-times"><div class="event-card" id="event-114128" data-atlas-row data-atlas-ends="2027-02-04T19:00:00Z" data-atlas-show="k87a896fb42"><a class="time-chip" href="/comedy-atlas/event/burgers-comedy-english-open-mic-with-new-and-experienced-comedians-114128/" aria-label="Thu, Feb 4 · 20:00 – view &amp; tickets"><time datetime="2027-02-04T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Feb 11</span><span class="event-day-times"><div class="event-card" id="event-114134" data-atlas-row data-atlas-ends="2027-02-11T19:00:00Z" data-atlas-show="k87a896fb42"><a class="time-chip" href="/comedy-atlas/event/burgers-comedy-english-open-mic-with-new-and-experienced-comedians-114134/" aria-label="Thu, Feb 11 · 20:00 – view &amp; tickets"><time datetime="2027-02-11T20:00:00+01:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-43764" data-atlas-row data-atlas-ends="2026-12-11T19:30:00Z" data-atlas-show="kb4ffd41c22">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Friday (NL)</div>
-        <div class="event-time"><time datetime="2026-12-11T20:30:00+01:00">Fri, Dec 11 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-friday-nl-43764/">View &amp; tickets →</a>
+      <div class="event-title">Prime Time Friday (NL)</div>
+      <div class="event-meta"><span>ComedyCity The Hague</span></div>
+      <div class="event-cadence">11 dates, through Fri, Feb 26</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-43764" data-atlas-row data-atlas-ends="2026-12-11T19:30:00Z" data-atlas-show="kb4ffd41c22"><time datetime="2026-12-11T20:30:00+01:00">Fri, Dec 11 · 20:30</time><a class="ticket-link" href="/comedy-atlas/event/prime-time-friday-nl-43764/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>10 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Dec 18</span><span class="event-day-times"><div class="event-card" id="event-43772" data-atlas-row data-atlas-ends="2026-12-18T19:30:00Z" data-atlas-show="kb4ffd41c22"><a class="time-chip" href="/comedy-atlas/event/prime-time-friday-nl-43772/" aria-label="Fri, Dec 18 · 20:30 – view &amp; tickets"><time datetime="2026-12-18T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Dec 25</span><span class="event-day-times"><div class="event-card" id="event-76716" data-atlas-row data-atlas-ends="2026-12-25T19:30:00Z" data-atlas-show="kb4ffd41c22"><a class="time-chip" href="/comedy-atlas/event/prime-time-friday-nl-76716/" aria-label="Fri, Dec 25 · 20:30 – view &amp; tickets"><time datetime="2026-12-25T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jan 8</span><span class="event-day-times"><div class="event-card" id="event-114106" data-atlas-row data-atlas-ends="2027-01-08T19:30:00Z" data-atlas-show="kb4ffd41c22"><a class="time-chip" href="/comedy-atlas/event/prime-time-friday-nl-114106/" aria-label="Fri, Jan 8 · 20:30 – view &amp; tickets"><time datetime="2027-01-08T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jan 15</span><span class="event-day-times"><div class="event-card" id="event-114111" data-atlas-row data-atlas-ends="2027-01-15T19:30:00Z" data-atlas-show="kb4ffd41c22"><a class="time-chip" href="/comedy-atlas/event/prime-time-friday-nl-114111/" aria-label="Fri, Jan 15 · 20:30 – view &amp; tickets"><time datetime="2027-01-15T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jan 22</span><span class="event-day-times"><div class="event-card" id="event-114117" data-atlas-row data-atlas-ends="2027-01-22T19:30:00Z" data-atlas-show="kb4ffd41c22"><a class="time-chip" href="/comedy-atlas/event/prime-time-friday-nl-114117/" aria-label="Fri, Jan 22 · 20:30 – view &amp; tickets"><time datetime="2027-01-22T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jan 29</span><span class="event-day-times"><div class="event-card" id="event-114123" data-atlas-row data-atlas-ends="2027-01-29T19:30:00Z" data-atlas-show="kb4ffd41c22"><a class="time-chip" href="/comedy-atlas/event/prime-time-friday-nl-114123/" aria-label="Fri, Jan 29 · 20:30 – view &amp; tickets"><time datetime="2027-01-29T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Feb 5</span><span class="event-day-times"><div class="event-card" id="event-114130" data-atlas-row data-atlas-ends="2027-02-05T19:30:00Z" data-atlas-show="kb4ffd41c22"><a class="time-chip" href="/comedy-atlas/event/prime-time-friday-nl-114130/" aria-label="Fri, Feb 5 · 20:30 – view &amp; tickets"><time datetime="2027-02-05T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Feb 12</span><span class="event-day-times"><div class="event-card" id="event-114136" data-atlas-row data-atlas-ends="2027-02-12T19:30:00Z" data-atlas-show="kb4ffd41c22"><a class="time-chip" href="/comedy-atlas/event/prime-time-friday-nl-114136/" aria-label="Fri, Feb 12 · 20:30 – view &amp; tickets"><time datetime="2027-02-12T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Feb 19</span><span class="event-day-times"><div class="event-card" id="event-114140" data-atlas-row data-atlas-ends="2027-02-19T19:30:00Z" data-atlas-show="kb4ffd41c22"><a class="time-chip" href="/comedy-atlas/event/prime-time-friday-nl-114140/" aria-label="Fri, Feb 19 · 20:30 – view &amp; tickets"><time datetime="2027-02-19T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Feb 26</span><span class="event-day-times"><div class="event-card" id="event-114146" data-atlas-row data-atlas-ends="2027-02-26T19:30:00Z" data-atlas-show="kb4ffd41c22"><a class="time-chip" href="/comedy-atlas/event/prime-time-friday-nl-114146/" aria-label="Fri, Feb 26 · 20:30 – view &amp; tickets"><time datetime="2027-02-26T20:30:00+01:00">20:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-84355" data-atlas-row data-atlas-ends="2026-12-11T19:30:00Z" data-atlas-show="kc27b66ecda">
   <div class="event-card-inner">
@@ -233,18 +282,32 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-75423" data-atlas-row data-atlas-ends="2026-12-12T19:30:00Z" data-atlas-show="k69da22fbcd">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Saturday (NL)</div>
-        <div class="event-time"><time datetime="2026-12-12T20:30:00+01:00">Sat, Dec 12 · 20:30</time></div>
-      </div>
+      <div class="event-title">Prime Time Saturday (NL)</div>
       <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-saturday-nl-75423/">View &amp; tickets →</a>
+      <div class="event-cadence">11 dates, through Sat, Feb 27</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-75423" data-atlas-row data-atlas-ends="2026-12-12T19:30:00Z" data-atlas-show="k69da22fbcd"><time datetime="2026-12-12T20:30:00+01:00">Sat, Dec 12 · 20:30</time><a class="ticket-link" href="/comedy-atlas/event/prime-time-saturday-nl-75423/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>10 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Dec 19</span><span class="event-day-times"><div class="event-card" id="event-43774" data-atlas-row data-atlas-ends="2026-12-19T19:30:00Z" data-atlas-show="k69da22fbcd"><a class="time-chip" href="/comedy-atlas/event/prime-time-saturday-nl-43774/" aria-label="Sat, Dec 19 · 20:30 – view &amp; tickets"><time datetime="2026-12-19T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Dec 26</span><span class="event-day-times"><div class="event-card" id="event-43777" data-atlas-row data-atlas-ends="2026-12-26T19:30:00Z" data-atlas-show="k69da22fbcd"><a class="time-chip" href="/comedy-atlas/event/prime-time-saturday-nl-43777/" aria-label="Sat, Dec 26 · 20:30 – view &amp; tickets"><time datetime="2026-12-26T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 9</span><span class="event-day-times"><div class="event-card" id="event-114109" data-atlas-row data-atlas-ends="2027-01-09T19:30:00Z" data-atlas-show="k69da22fbcd"><a class="time-chip" href="/comedy-atlas/event/prime-time-saturday-nl-114109/" aria-label="Sat, Jan 9 · 20:30 – view &amp; tickets"><time datetime="2027-01-09T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 16</span><span class="event-day-times"><div class="event-card" id="event-114114" data-atlas-row data-atlas-ends="2027-01-16T19:30:00Z" data-atlas-show="k69da22fbcd"><a class="time-chip" href="/comedy-atlas/event/prime-time-saturday-nl-114114/" aria-label="Sat, Jan 16 · 20:30 – view &amp; tickets"><time datetime="2027-01-16T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 23</span><span class="event-day-times"><div class="event-card" id="event-114121" data-atlas-row data-atlas-ends="2027-01-23T19:30:00Z" data-atlas-show="k69da22fbcd"><a class="time-chip" href="/comedy-atlas/event/prime-time-saturday-nl-114121/" aria-label="Sat, Jan 23 · 20:30 – view &amp; tickets"><time datetime="2027-01-23T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 30</span><span class="event-day-times"><div class="event-card" id="event-114125" data-atlas-row data-atlas-ends="2027-01-30T19:30:00Z" data-atlas-show="k69da22fbcd"><a class="time-chip" href="/comedy-atlas/event/prime-time-saturday-nl-114125/" aria-label="Sat, Jan 30 · 20:30 – view &amp; tickets"><time datetime="2027-01-30T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 6</span><span class="event-day-times"><div class="event-card" id="event-114133" data-atlas-row data-atlas-ends="2027-02-06T19:30:00Z" data-atlas-show="k69da22fbcd"><a class="time-chip" href="/comedy-atlas/event/prime-time-saturday-nl-114133/" aria-label="Sat, Feb 6 · 20:30 – view &amp; tickets"><time datetime="2027-02-06T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 13</span><span class="event-day-times"><div class="event-card" id="event-114139" data-atlas-row data-atlas-ends="2027-02-13T19:30:00Z" data-atlas-show="k69da22fbcd"><a class="time-chip" href="/comedy-atlas/event/prime-time-saturday-nl-114139/" aria-label="Sat, Feb 13 · 20:30 – view &amp; tickets"><time datetime="2027-02-13T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 20</span><span class="event-day-times"><div class="event-card" id="event-114144" data-atlas-row data-atlas-ends="2027-02-20T19:30:00Z" data-atlas-show="k69da22fbcd"><a class="time-chip" href="/comedy-atlas/event/prime-time-saturday-nl-114144/" aria-label="Sat, Feb 20 · 20:30 – view &amp; tickets"><time datetime="2027-02-20T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 27</span><span class="event-day-times"><div class="event-card" id="event-114147" data-atlas-row data-atlas-ends="2027-02-27T19:30:00Z" data-atlas-show="k69da22fbcd"><a class="time-chip" href="/comedy-atlas/event/prime-time-saturday-nl-114147/" aria-label="Sat, Feb 27 · 20:30 – view &amp; tickets"><time datetime="2027-02-27T20:30:00+01:00">20:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-92734" data-atlas-row data-atlas-ends="2026-12-12T19:30:00Z" data-atlas-show="k2056fb6963">
   <div class="event-card-inner">
@@ -256,32 +319,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>ComedyCity The Hague</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/prime-time-saturday-nl-met-matthijs-wagenaar-chris-van-der-ende-en-meer/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114103" data-atlas-row data-atlas-ends="2026-12-17T19:00:00Z" data-atlas-show="k87a896fb42">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Burgers &amp; Comedy (English) Open mic with new and experienced comedians</div>
-        <div class="event-time"><time datetime="2026-12-17T20:00:00+01:00">Thu, Dec 17 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/burgers-comedy-english-open-mic-with-new-and-experienced-comedians-114103/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-43772" data-atlas-row data-atlas-ends="2026-12-18T19:30:00Z" data-atlas-show="kb4ffd41c22">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Friday (NL)</div>
-        <div class="event-time"><time datetime="2026-12-18T20:30:00+01:00">Fri, Dec 18 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-friday-nl-43772/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -298,19 +335,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-43774" data-atlas-row data-atlas-ends="2026-12-19T19:30:00Z" data-atlas-show="k69da22fbcd">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Saturday (NL)</div>
-        <div class="event-time"><time datetime="2026-12-19T20:30:00+01:00">Sat, Dec 19 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-saturday-nl-43774/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-92736" data-atlas-row data-atlas-ends="2026-12-19T19:30:00Z" data-atlas-show="kda17778158">
   <div class="event-card-inner">
     
@@ -324,306 +348,7 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-114105" data-atlas-row data-atlas-ends="2026-12-24T19:00:00Z" data-atlas-show="k87a896fb42">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Burgers &amp; Comedy (English) Open mic with new and experienced comedians</div>
-        <div class="event-time"><time datetime="2026-12-24T20:00:00+01:00">Thu, Dec 24 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/burgers-comedy-english-open-mic-with-new-and-experienced-comedians-114105/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-76716" data-atlas-row data-atlas-ends="2026-12-25T19:30:00Z" data-atlas-show="kb4ffd41c22">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Friday (NL)</div>
-        <div class="event-time"><time datetime="2026-12-25T20:30:00+01:00">Fri, Dec 25 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-friday-nl-76716/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-43777" data-atlas-row data-atlas-ends="2026-12-26T19:30:00Z" data-atlas-show="k69da22fbcd">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Saturday (NL)</div>
-        <div class="event-time"><time datetime="2026-12-26T20:30:00+01:00">Sat, Dec 26 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-saturday-nl-43777/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114106" data-atlas-row data-atlas-ends="2027-01-08T19:30:00Z" data-atlas-show="kb4ffd41c22">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Friday (NL)</div>
-        <div class="event-time"><time datetime="2027-01-08T20:30:00+01:00">Fri, Jan 8 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-friday-nl-114106/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114109" data-atlas-row data-atlas-ends="2027-01-09T19:30:00Z" data-atlas-show="k69da22fbcd">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Saturday (NL)</div>
-        <div class="event-time"><time datetime="2027-01-09T20:30:00+01:00">Sat, Jan 9 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-saturday-nl-114109/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114111" data-atlas-row data-atlas-ends="2027-01-15T19:30:00Z" data-atlas-show="kb4ffd41c22">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Friday (NL)</div>
-        <div class="event-time"><time datetime="2027-01-15T20:30:00+01:00">Fri, Jan 15 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-friday-nl-114111/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114114" data-atlas-row data-atlas-ends="2027-01-16T19:30:00Z" data-atlas-show="k69da22fbcd">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Saturday (NL)</div>
-        <div class="event-time"><time datetime="2027-01-16T20:30:00+01:00">Sat, Jan 16 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-saturday-nl-114114/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114116" data-atlas-row data-atlas-ends="2027-01-21T19:00:00Z" data-atlas-show="k87a896fb42">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Burgers &amp; Comedy (English) Open mic with new and experienced comedians</div>
-        <div class="event-time"><time datetime="2027-01-21T20:00:00+01:00">Thu, Jan 21 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/burgers-comedy-english-open-mic-with-new-and-experienced-comedians-114116/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114117" data-atlas-row data-atlas-ends="2027-01-22T19:30:00Z" data-atlas-show="kb4ffd41c22">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Friday (NL)</div>
-        <div class="event-time"><time datetime="2027-01-22T20:30:00+01:00">Fri, Jan 22 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-friday-nl-114117/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114121" data-atlas-row data-atlas-ends="2027-01-23T19:30:00Z" data-atlas-show="k69da22fbcd">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Saturday (NL)</div>
-        <div class="event-time"><time datetime="2027-01-23T20:30:00+01:00">Sat, Jan 23 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-saturday-nl-114121/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114122" data-atlas-row data-atlas-ends="2027-01-28T19:00:00Z" data-atlas-show="k87a896fb42">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Burgers &amp; Comedy (English) Open mic with new and experienced comedians</div>
-        <div class="event-time"><time datetime="2027-01-28T20:00:00+01:00">Thu, Jan 28 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/burgers-comedy-english-open-mic-with-new-and-experienced-comedians-114122/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114123" data-atlas-row data-atlas-ends="2027-01-29T19:30:00Z" data-atlas-show="kb4ffd41c22">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Friday (NL)</div>
-        <div class="event-time"><time datetime="2027-01-29T20:30:00+01:00">Fri, Jan 29 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-friday-nl-114123/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114125" data-atlas-row data-atlas-ends="2027-01-30T19:30:00Z" data-atlas-show="k69da22fbcd">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Saturday (NL)</div>
-        <div class="event-time"><time datetime="2027-01-30T20:30:00+01:00">Sat, Jan 30 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-saturday-nl-114125/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114128" data-atlas-row data-atlas-ends="2027-02-04T19:00:00Z" data-atlas-show="k87a896fb42">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Burgers &amp; Comedy (English) Open mic with new and experienced comedians</div>
-        <div class="event-time"><time datetime="2027-02-04T20:00:00+01:00">Thu, Feb 4 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/burgers-comedy-english-open-mic-with-new-and-experienced-comedians-114128/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114130" data-atlas-row data-atlas-ends="2027-02-05T19:30:00Z" data-atlas-show="kb4ffd41c22">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Friday (NL)</div>
-        <div class="event-time"><time datetime="2027-02-05T20:30:00+01:00">Fri, Feb 5 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-friday-nl-114130/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114133" data-atlas-row data-atlas-ends="2027-02-06T19:30:00Z" data-atlas-show="k69da22fbcd">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Saturday (NL)</div>
-        <div class="event-time"><time datetime="2027-02-06T20:30:00+01:00">Sat, Feb 6 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-saturday-nl-114133/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114134" data-atlas-row data-atlas-ends="2027-02-11T19:00:00Z" data-atlas-show="k87a896fb42">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Burgers &amp; Comedy (English) Open mic with new and experienced comedians</div>
-        <div class="event-time"><time datetime="2027-02-11T20:00:00+01:00">Thu, Feb 11 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/burgers-comedy-english-open-mic-with-new-and-experienced-comedians-114134/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114136" data-atlas-row data-atlas-ends="2027-02-12T19:30:00Z" data-atlas-show="kb4ffd41c22">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Friday (NL)</div>
-        <div class="event-time"><time datetime="2027-02-12T20:30:00+01:00">Fri, Feb 12 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-friday-nl-114136/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114139" data-atlas-row data-atlas-ends="2027-02-13T19:30:00Z" data-atlas-show="k69da22fbcd">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Saturday (NL)</div>
-        <div class="event-time"><time datetime="2027-02-13T20:30:00+01:00">Sat, Feb 13 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-saturday-nl-114139/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114140" data-atlas-row data-atlas-ends="2027-02-19T19:30:00Z" data-atlas-show="kb4ffd41c22">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Friday (NL)</div>
-        <div class="event-time"><time datetime="2027-02-19T20:30:00+01:00">Fri, Feb 19 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-friday-nl-114140/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114144" data-atlas-row data-atlas-ends="2027-02-20T19:30:00Z" data-atlas-show="k69da22fbcd">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Saturday (NL)</div>
-        <div class="event-time"><time datetime="2027-02-20T20:30:00+01:00">Sat, Feb 20 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-saturday-nl-114144/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114146" data-atlas-row data-atlas-ends="2027-02-26T19:30:00Z" data-atlas-show="kb4ffd41c22">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Friday (NL)</div>
-        <div class="event-time"><time datetime="2027-02-26T20:30:00+01:00">Fri, Feb 26 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-friday-nl-114146/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114147" data-atlas-row data-atlas-ends="2027-02-27T19:30:00Z" data-atlas-show="k69da22fbcd">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Prime Time Saturday (NL)</div>
-        <div class="event-time"><time datetime="2027-02-27T20:30:00+01:00">Sat, Feb 27 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>ComedyCity The Hague</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/prime-time-saturday-nl-114147/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<section id="atlas-city-comics"><h2 class="section-heading">Comedians recently on a Den Haag bill</h2><div class="chip-row"><a class="chip" href="/comedy-atlas/comic/chris-van-der-ende/">Chris van der Ende</a></div></section><section id="atlas-city-nearby"><h2 class="section-heading">Nearby comedy cities</h2><ul><li><a href="/comedy-atlas/city/rotterdam/">Comedy in Rotterdam</a> <span class="place-meta">14 upcoming shows · about 21 km away</span></li><li><a href="/comedy-atlas/city/haarlem/">Comedy in Haarlem</a> <span class="place-meta">1 upcoming show · about 41 km away</span></li><li><a href="/comedy-atlas/city/amsterdam/">Comedy in Amsterdam</a> <span class="place-meta">64 upcoming shows · about 52 km away</span></li><li><a href="/comedy-atlas/city/utrecht/">Comedy in Utrecht</a> <span class="place-meta">1 upcoming show · about 55 km away</span></li><li><a href="/comedy-atlas/city/hilversum/">Comedy in Hilversum</a> <span class="place-meta">1 upcoming show · about 61 km away</span></li></ul></section>
+<section id="atlas-city-comics"><h2 class="section-heading">Comedians recently on a Den Haag bill</h2><div class="chip-row"><a class="chip" href="/comedy-atlas/comic/chris-van-der-ende/">Chris van der Ende</a></div></section><section id="atlas-city-nearby"><h2 class="section-heading">Nearby comedy cities</h2><ul><li><a href="/comedy-atlas/city/rotterdam/">Comedy in Rotterdam</a> <span class="place-meta">14 upcoming shows · about 21 km away</span></li><li><a href="/comedy-atlas/city/haarlem/">Comedy in Haarlem</a> <span class="place-meta">1 upcoming show · about 41 km away</span></li><li><a href="/comedy-atlas/city/amsterdam/">Comedy in Amsterdam</a> <span class="place-meta">63 upcoming shows · about 52 km away</span></li><li><a href="/comedy-atlas/city/utrecht/">Comedy in Utrecht</a> <span class="place-meta">1 upcoming show · about 55 km away</span></li><li><a href="/comedy-atlas/city/hilversum/">Comedy in Hilversum</a> <span class="place-meta">1 upcoming show · about 61 km away</span></li></ul></section>
 <p style="margin-top:20px"><a href="/comedy-atlas/search/?q=Den%20Haag&amp;type=event" class="back-link">Search Den Haag shows →</a></p>
 <p style="margin-top:4px"><a href="/comedy-atlas/comics/#city-den-haag" class="back-link">See comedians in Den Haag →</a></p>
 <p style="margin-top:8px"><a href="/comedy-atlas/city-guide/den-haag/" class="back-link">Read the Den Haag comedy guide →</a></p>
@@ -658,6 +383,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -207,44 +232,51 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-84659" data-atlas-row data-atlas-ends="2026-12-11T20:00:00Z" data-atlas-show="k3374af9536">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Nuit d&#x27;Ivresse</div>
-        <div class="event-time"><time datetime="2026-12-11T21:00:00+01:00">Fri, Dec 11 · 21:00</time></div>
-      </div>
+      <div class="event-title">Nuit d&#x27;Ivresse</div>
       <div class="event-meta"><span>L&#x27;Azile La Rochelle</span><span class="sep">·</span><span>France comedy sessions</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/nuit-d-ivresse/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Dec 12</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-84659" data-atlas-row data-atlas-ends="2026-12-11T20:00:00Z" data-atlas-show="k3374af9536"><time datetime="2026-12-11T21:00:00+01:00">Fri, Dec 11 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/nuit-d-ivresse/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Dec 12</span><span class="event-day-times"><div class="event-card" id="event-84660" data-atlas-row data-atlas-ends="2026-12-12T20:00:00Z" data-atlas-show="k3374af9536"><a class="time-chip" href="/comedy-atlas/event/nuit-d-ivresse-84660/" aria-label="Sat, Dec 12 · 21:00 – view &amp; tickets"><time datetime="2026-12-12T21:00:00+01:00">21:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-93909" data-atlas-row data-atlas-ends="2026-12-12T10:00:00Z" data-atlas-show="k253dca27f2">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE COFFRE MAGIQUE DE NOEL</div>
-        <div class="event-time"><time datetime="2026-12-12T11:00:00+01:00">Sat, Dec 12 · 11:00</time></div>
-      </div>
+      <div class="event-title">LE COFFRE MAGIQUE DE NOEL</div>
       <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-coffre-magique-de-noel-93909/">View &amp; tickets →</a>
+      <div class="event-cadence">12 dates, through Wed, Dec 30</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-93909" data-atlas-row data-atlas-ends="2026-12-12T10:00:00Z" data-atlas-show="k253dca27f2"><time datetime="2026-12-12T11:00:00+01:00">Sat, Dec 12 · 11:00</time><a class="ticket-link" href="/comedy-atlas/event/le-coffre-magique-de-noel-93909/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-84660" data-atlas-row data-atlas-ends="2026-12-12T20:00:00Z" data-atlas-show="k3374af9536">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Nuit d&#x27;Ivresse</div>
-        <div class="event-time"><time datetime="2026-12-12T21:00:00+01:00">Sat, Dec 12 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>L&#x27;Azile La Rochelle</span><span class="sep">·</span><span>France comedy sessions</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/nuit-d-ivresse-84660/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>11 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Dec 20</span><span class="event-day-times"><div class="event-card" id="event-94372" data-atlas-row data-atlas-ends="2026-12-20T10:00:00Z" data-atlas-show="k253dca27f2"><a class="time-chip" href="/comedy-atlas/event/le-coffre-magique-de-noel-94372/" aria-label="Sun, Dec 20 · 11:00 – view &amp; tickets"><time datetime="2026-12-20T11:00:00+01:00">11:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Dec 21</span><span class="event-day-times"><div class="event-card" id="event-94429" data-atlas-row data-atlas-ends="2026-12-21T10:00:00Z" data-atlas-show="k253dca27f2"><a class="time-chip" href="/comedy-atlas/event/le-coffre-magique-de-noel-94429/" aria-label="Mon, Dec 21 · 11:00 – view &amp; tickets"><time datetime="2026-12-21T11:00:00+01:00">11:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Dec 22</span><span class="event-day-times"><div class="event-card" id="event-94455" data-atlas-row data-atlas-ends="2026-12-22T10:00:00Z" data-atlas-show="k253dca27f2"><a class="time-chip" href="/comedy-atlas/event/le-coffre-magique-de-noel-94455/" aria-label="Tue, Dec 22 · 11:00 – view &amp; tickets"><time datetime="2026-12-22T11:00:00+01:00">11:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Dec 23</span><span class="event-day-times"><div class="event-card" id="event-94493" data-atlas-row data-atlas-ends="2026-12-23T10:00:00Z" data-atlas-show="k253dca27f2"><a class="time-chip" href="/comedy-atlas/event/le-coffre-magique-de-noel-94493/" aria-label="Wed, Dec 23 · 11:00 – view &amp; tickets"><time datetime="2026-12-23T11:00:00+01:00">11:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Dec 24</span><span class="event-day-times"><div class="event-card" id="event-94540" data-atlas-row data-atlas-ends="2026-12-24T10:00:00Z" data-atlas-show="k253dca27f2"><a class="time-chip" href="/comedy-atlas/event/le-coffre-magique-de-noel-94540/" aria-label="Thu, Dec 24 · 11:00 – view &amp; tickets"><time datetime="2026-12-24T11:00:00+01:00">11:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Dec 25</span><span class="event-day-times"><div class="event-card" id="event-94562" data-atlas-row data-atlas-ends="2026-12-25T10:00:00Z" data-atlas-show="k253dca27f2"><a class="time-chip" href="/comedy-atlas/event/le-coffre-magique-de-noel-94562/" aria-label="Fri, Dec 25 · 11:00 – view &amp; tickets"><time datetime="2026-12-25T11:00:00+01:00">11:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Dec 26</span><span class="event-day-times"><div class="event-card" id="event-94577" data-atlas-row data-atlas-ends="2026-12-26T10:00:00Z" data-atlas-show="k253dca27f2"><a class="time-chip" href="/comedy-atlas/event/le-coffre-magique-de-noel-94577/" aria-label="Sat, Dec 26 · 11:00 – view &amp; tickets"><time datetime="2026-12-26T11:00:00+01:00">11:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Dec 27</span><span class="event-day-times"><div class="event-card" id="event-94649" data-atlas-row data-atlas-ends="2026-12-27T10:00:00Z" data-atlas-show="k253dca27f2"><a class="time-chip" href="/comedy-atlas/event/le-coffre-magique-de-noel-94649/" aria-label="Sun, Dec 27 · 11:00 – view &amp; tickets"><time datetime="2026-12-27T11:00:00+01:00">11:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Dec 28</span><span class="event-day-times"><div class="event-card" id="event-94700" data-atlas-row data-atlas-ends="2026-12-28T10:00:00Z" data-atlas-show="k253dca27f2"><a class="time-chip" href="/comedy-atlas/event/le-coffre-magique-de-noel-94700/" aria-label="Mon, Dec 28 · 11:00 – view &amp; tickets"><time datetime="2026-12-28T11:00:00+01:00">11:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Dec 29</span><span class="event-day-times"><div class="event-card" id="event-94731" data-atlas-row data-atlas-ends="2026-12-29T10:00:00Z" data-atlas-show="k253dca27f2"><a class="time-chip" href="/comedy-atlas/event/le-coffre-magique-de-noel-94731/" aria-label="Tue, Dec 29 · 11:00 – view &amp; tickets"><time datetime="2026-12-29T11:00:00+01:00">11:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Dec 30</span><span class="event-day-times"><div class="event-card" id="event-94778" data-atlas-row data-atlas-ends="2026-12-30T10:00:00Z" data-atlas-show="k253dca27f2"><a class="time-chip" href="/comedy-atlas/event/le-coffre-magique-de-noel-94778/" aria-label="Wed, Dec 30 · 11:00 – view &amp; tickets"><time datetime="2026-12-30T11:00:00+01:00">11:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-93992" data-atlas-row data-atlas-ends="2026-12-12T20:00:00Z" data-atlas-show="kb5bd89f682">
   <div class="event-card-inner">
@@ -269,149 +301,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Comédie La Rochelle</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/la-la-mour/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94372" data-atlas-row data-atlas-ends="2026-12-20T10:00:00Z" data-atlas-show="k253dca27f2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE COFFRE MAGIQUE DE NOEL</div>
-        <div class="event-time"><time datetime="2026-12-20T11:00:00+01:00">Sun, Dec 20 · 11:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-coffre-magique-de-noel-94372/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94429" data-atlas-row data-atlas-ends="2026-12-21T10:00:00Z" data-atlas-show="k253dca27f2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE COFFRE MAGIQUE DE NOEL</div>
-        <div class="event-time"><time datetime="2026-12-21T11:00:00+01:00">Mon, Dec 21 · 11:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-coffre-magique-de-noel-94429/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94455" data-atlas-row data-atlas-ends="2026-12-22T10:00:00Z" data-atlas-show="k253dca27f2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE COFFRE MAGIQUE DE NOEL</div>
-        <div class="event-time"><time datetime="2026-12-22T11:00:00+01:00">Tue, Dec 22 · 11:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-coffre-magique-de-noel-94455/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94493" data-atlas-row data-atlas-ends="2026-12-23T10:00:00Z" data-atlas-show="k253dca27f2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE COFFRE MAGIQUE DE NOEL</div>
-        <div class="event-time"><time datetime="2026-12-23T11:00:00+01:00">Wed, Dec 23 · 11:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-coffre-magique-de-noel-94493/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94540" data-atlas-row data-atlas-ends="2026-12-24T10:00:00Z" data-atlas-show="k253dca27f2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE COFFRE MAGIQUE DE NOEL</div>
-        <div class="event-time"><time datetime="2026-12-24T11:00:00+01:00">Thu, Dec 24 · 11:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-coffre-magique-de-noel-94540/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94562" data-atlas-row data-atlas-ends="2026-12-25T10:00:00Z" data-atlas-show="k253dca27f2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE COFFRE MAGIQUE DE NOEL</div>
-        <div class="event-time"><time datetime="2026-12-25T11:00:00+01:00">Fri, Dec 25 · 11:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-coffre-magique-de-noel-94562/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94577" data-atlas-row data-atlas-ends="2026-12-26T10:00:00Z" data-atlas-show="k253dca27f2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE COFFRE MAGIQUE DE NOEL</div>
-        <div class="event-time"><time datetime="2026-12-26T11:00:00+01:00">Sat, Dec 26 · 11:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-coffre-magique-de-noel-94577/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94649" data-atlas-row data-atlas-ends="2026-12-27T10:00:00Z" data-atlas-show="k253dca27f2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE COFFRE MAGIQUE DE NOEL</div>
-        <div class="event-time"><time datetime="2026-12-27T11:00:00+01:00">Sun, Dec 27 · 11:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-coffre-magique-de-noel-94649/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94700" data-atlas-row data-atlas-ends="2026-12-28T10:00:00Z" data-atlas-show="k253dca27f2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE COFFRE MAGIQUE DE NOEL</div>
-        <div class="event-time"><time datetime="2026-12-28T11:00:00+01:00">Mon, Dec 28 · 11:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-coffre-magique-de-noel-94700/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94731" data-atlas-row data-atlas-ends="2026-12-29T10:00:00Z" data-atlas-show="k253dca27f2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE COFFRE MAGIQUE DE NOEL</div>
-        <div class="event-time"><time datetime="2026-12-29T11:00:00+01:00">Tue, Dec 29 · 11:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-coffre-magique-de-noel-94731/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94778" data-atlas-row data-atlas-ends="2026-12-30T10:00:00Z" data-atlas-show="k253dca27f2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE COFFRE MAGIQUE DE NOEL</div>
-        <div class="event-time"><time datetime="2026-12-30T11:00:00+01:00">Wed, Dec 30 · 11:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-coffre-magique-de-noel-94778/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -441,18 +330,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-95160" data-atlas-row data-atlas-ends="2027-01-09T15:00:00Z" data-atlas-show="k0b37b2fc11">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PAPY FAIT SON ADO</div>
-        <div class="event-time"><time datetime="2027-01-09T16:00:00+01:00">Sat, Jan 9 · 16:00</time></div>
-      </div>
+      <div class="event-title">PAPY FAIT SON ADO</div>
       <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/papy-fait-son-ado-95160/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Jan 30</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-95160" data-atlas-row data-atlas-ends="2027-01-09T15:00:00Z" data-atlas-show="k0b37b2fc11"><time datetime="2027-01-09T16:00:00+01:00">Sat, Jan 9 · 16:00</time><a class="ticket-link" href="/comedy-atlas/event/papy-fait-son-ado-95160/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jan 16</span><span class="event-day-times"><div class="event-card" id="event-95419" data-atlas-row data-atlas-ends="2027-01-16T15:00:00Z" data-atlas-show="k0b37b2fc11"><a class="time-chip" href="/comedy-atlas/event/papy-fait-son-ado-95419/" aria-label="Sat, Jan 16 · 16:00 – view &amp; tickets"><time datetime="2027-01-16T16:00:00+01:00">16:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 30</span><span class="event-day-times"><div class="event-card" id="event-95898" data-atlas-row data-atlas-ends="2027-01-30T15:00:00Z" data-atlas-show="k0b37b2fc11"><a class="time-chip" href="/comedy-atlas/event/papy-fait-son-ado-95898/" aria-label="Sat, Jan 30 · 16:00 – view &amp; tickets"><time datetime="2027-01-30T16:00:00+01:00">16:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-119154" data-atlas-row data-atlas-ends="2027-01-10T17:00:00Z" data-atlas-show="k3c185bd3d5">
   <div class="event-card-inner">
@@ -480,19 +375,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-95419" data-atlas-row data-atlas-ends="2027-01-16T15:00:00Z" data-atlas-show="k0b37b2fc11">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PAPY FAIT SON ADO</div>
-        <div class="event-time"><time datetime="2027-01-16T16:00:00+01:00">Sat, Jan 16 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/papy-fait-son-ado-95419/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-95545" data-atlas-row data-atlas-ends="2027-01-19T19:30:00Z" data-atlas-show="k21b8e323bb">
   <div class="event-card-inner">
     
@@ -516,19 +398,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Comédie La Rochelle</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/sebastien-wust-95877/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95898" data-atlas-row data-atlas-ends="2027-01-30T15:00:00Z" data-atlas-show="k0b37b2fc11">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PAPY FAIT SON ADO</div>
-        <div class="event-time"><time datetime="2027-01-30T16:00:00+01:00">Sat, Jan 30 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/papy-fait-son-ado-95898/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -649,18 +518,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-107850" data-atlas-row data-atlas-ends="2027-03-16T19:30:00Z" data-atlas-show="k6ca213c342">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">TAIS TOI MON COEUR</div>
-        <div class="event-time"><time datetime="2027-03-16T20:30:00+01:00">Tue, Mar 16 · 20:30</time></div>
-      </div>
+      <div class="event-title">TAIS TOI MON COEUR</div>
       <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tais-toi-mon-coeur-107850/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Thu, Mar 25</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-107850" data-atlas-row data-atlas-ends="2027-03-16T19:30:00Z" data-atlas-show="k6ca213c342"><time datetime="2027-03-16T20:30:00+01:00">Tue, Mar 16 · 20:30</time><a class="ticket-link" href="/comedy-atlas/event/tais-toi-mon-coeur-107850/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Mar 25</span><span class="event-day-times"><div class="event-card" id="event-108044" data-atlas-row data-atlas-ends="2027-03-25T17:00:00Z" data-atlas-show="k6ca213c342"><a class="time-chip" href="/comedy-atlas/event/tais-toi-mon-coeur-108044/" aria-label="Thu, Mar 25 · 18:00 – view &amp; tickets"><time datetime="2027-03-25T18:00:00+01:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-107952" data-atlas-row data-atlas-ends="2027-03-19T20:00:00Z" data-atlas-show="k5b2a8e91ac">
   <div class="event-card-inner">
@@ -685,19 +559,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/kino-107990/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108044" data-atlas-row data-atlas-ends="2027-03-25T17:00:00Z" data-atlas-show="k6ca213c342">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">TAIS TOI MON COEUR</div>
-        <div class="event-time"><time datetime="2027-03-25T18:00:00+01:00">Thu, Mar 25 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tais-toi-mon-coeur-108044/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -727,213 +588,55 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108165" data-atlas-row data-atlas-ends="2027-03-30T18:30:00Z" data-atlas-show="k49d23469fc">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">BRAQUAGE PROZAC ET SEXE A PILES</div>
-        <div class="event-time"><time datetime="2027-03-30T20:30:00+02:00">Tue, Mar 30 · 20:30</time></div>
-      </div>
+      <div class="event-title">BRAQUAGE PROZAC ET SEXE A PILES</div>
       <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/braquage-prozac-et-sexe-a-piles/">View &amp; tickets →</a>
+      <div class="event-cadence">6 dates, through Sun, Apr 4</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-108165" data-atlas-row data-atlas-ends="2027-03-30T18:30:00Z" data-atlas-show="k49d23469fc"><time datetime="2027-03-30T20:30:00+02:00">Tue, Mar 30 · 20:30</time><a class="ticket-link" href="/comedy-atlas/event/braquage-prozac-et-sexe-a-piles/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>5 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Mar 31</span><span class="event-day-times"><div class="event-card" id="event-108182" data-atlas-row data-atlas-ends="2027-03-31T18:30:00Z" data-atlas-show="k49d23469fc"><a class="time-chip" href="/comedy-atlas/event/braquage-prozac-et-sexe-a-piles-108182/" aria-label="Wed, Mar 31 · 20:30 – view &amp; tickets"><time datetime="2027-03-31T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Apr 1</span><span class="event-day-times"><div class="event-card" id="event-108208" data-atlas-row data-atlas-ends="2027-04-01T18:30:00Z" data-atlas-show="k49d23469fc"><a class="time-chip" href="/comedy-atlas/event/braquage-prozac-et-sexe-a-piles-108208/" aria-label="Thu, Apr 1 · 20:30 – view &amp; tickets"><time datetime="2027-04-01T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 2</span><span class="event-day-times"><div class="event-card" id="event-108216" data-atlas-row data-atlas-ends="2027-04-02T16:30:00Z" data-atlas-show="k49d23469fc"><a class="time-chip" href="/comedy-atlas/event/braquage-prozac-et-sexe-a-piles-108216/" aria-label="Fri, Apr 2 · 18:30 – view &amp; tickets"><time datetime="2027-04-02T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 3</span><span class="event-day-times"><div class="event-card" id="event-108262" data-atlas-row data-atlas-ends="2027-04-03T16:30:00Z" data-atlas-show="k49d23469fc"><a class="time-chip" href="/comedy-atlas/event/braquage-prozac-et-sexe-a-piles-108262/" aria-label="Sat, Apr 3 · 18:30 – view &amp; tickets"><time datetime="2027-04-03T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Apr 4</span><span class="event-day-times"><div class="event-card" id="event-108306" data-atlas-row data-atlas-ends="2027-04-04T13:30:00Z" data-atlas-show="k49d23469fc"><a class="time-chip" href="/comedy-atlas/event/braquage-prozac-et-sexe-a-piles-108306/" aria-label="Sun, Apr 4 · 15:30 – view &amp; tickets"><time datetime="2027-04-04T15:30:00+02:00">15:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-108182" data-atlas-row data-atlas-ends="2027-03-31T18:30:00Z" data-atlas-show="k49d23469fc">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">BRAQUAGE PROZAC ET SEXE A PILES</div>
-        <div class="event-time"><time datetime="2027-03-31T20:30:00+02:00">Wed, Mar 31 · 20:30</time></div>
-      </div>
+      <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
       <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/braquage-prozac-et-sexe-a-piles-108182/">View &amp; tickets →</a>
+      <div class="event-cadence">12 dates, through Sun, Apr 18</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-108334" data-atlas-row data-atlas-ends="2027-04-06T18:30:00Z" data-atlas-show="k34297cd354"><time datetime="2027-04-06T20:30:00+02:00">Tue, Apr 6 · 20:30</time><a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108334/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-108208" data-atlas-row data-atlas-ends="2027-04-01T18:30:00Z" data-atlas-show="k49d23469fc">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">BRAQUAGE PROZAC ET SEXE A PILES</div>
-        <div class="event-time"><time datetime="2027-04-01T20:30:00+02:00">Thu, Apr 1 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/braquage-prozac-et-sexe-a-piles-108208/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>11 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Apr 7</span><span class="event-day-times"><div class="event-card" id="event-108345" data-atlas-row data-atlas-ends="2027-04-07T18:30:00Z" data-atlas-show="k34297cd354"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108345/" aria-label="Wed, Apr 7 · 20:30 – view &amp; tickets"><time datetime="2027-04-07T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Apr 8</span><span class="event-day-times"><div class="event-card" id="event-108352" data-atlas-row data-atlas-ends="2027-04-08T16:30:00Z" data-atlas-show="k34297cd354"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108352/" aria-label="Thu, Apr 8 · 18:30 – view &amp; tickets"><time datetime="2027-04-08T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 9</span><span class="event-day-times"><div class="event-card" id="event-108379" data-atlas-row data-atlas-ends="2027-04-09T16:30:00Z" data-atlas-show="k34297cd354"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108379/" aria-label="Fri, Apr 9 · 18:30 – view &amp; tickets"><time datetime="2027-04-09T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 10</span><span class="event-day-times"><div class="event-card" id="event-108414" data-atlas-row data-atlas-ends="2027-04-10T16:30:00Z" data-atlas-show="k34297cd354"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108414/" aria-label="Sat, Apr 10 · 18:30 – view &amp; tickets"><time datetime="2027-04-10T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Apr 11</span><span class="event-day-times"><div class="event-card" id="event-108444" data-atlas-row data-atlas-ends="2027-04-11T13:30:00Z" data-atlas-show="k34297cd354"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108444/" aria-label="Sun, Apr 11 · 15:30 – view &amp; tickets"><time datetime="2027-04-11T15:30:00+02:00">15:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Apr 13</span><span class="event-day-times"><div class="event-card" id="event-108472" data-atlas-row data-atlas-ends="2027-04-13T18:30:00Z" data-atlas-show="k34297cd354"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108472/" aria-label="Tue, Apr 13 · 20:30 – view &amp; tickets"><time datetime="2027-04-13T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Apr 14</span><span class="event-day-times"><div class="event-card" id="event-108487" data-atlas-row data-atlas-ends="2027-04-14T18:30:00Z" data-atlas-show="k34297cd354"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108487/" aria-label="Wed, Apr 14 · 20:30 – view &amp; tickets"><time datetime="2027-04-14T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Apr 15</span><span class="event-day-times"><div class="event-card" id="event-108506" data-atlas-row data-atlas-ends="2027-04-15T18:30:00Z" data-atlas-show="k34297cd354"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108506/" aria-label="Thu, Apr 15 · 20:30 – view &amp; tickets"><time datetime="2027-04-15T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 16</span><span class="event-day-times"><div class="event-card" id="event-108512" data-atlas-row data-atlas-ends="2027-04-16T16:30:00Z" data-atlas-show="k34297cd354"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108512/" aria-label="Fri, Apr 16 · 18:30 – view &amp; tickets"><time datetime="2027-04-16T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 17</span><span class="event-day-times"><div class="event-card" id="event-108539" data-atlas-row data-atlas-ends="2027-04-17T16:30:00Z" data-atlas-show="k34297cd354"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108539/" aria-label="Sat, Apr 17 · 18:30 – view &amp; tickets"><time datetime="2027-04-17T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Apr 18</span><span class="event-day-times"><div class="event-card" id="event-108567" data-atlas-row data-atlas-ends="2027-04-18T15:30:00Z" data-atlas-show="k34297cd354"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108567/" aria-label="Sun, Apr 18 · 17:30 – view &amp; tickets"><time datetime="2027-04-18T17:30:00+02:00">17:30</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-108216" data-atlas-row data-atlas-ends="2027-04-02T16:30:00Z" data-atlas-show="k49d23469fc">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">BRAQUAGE PROZAC ET SEXE A PILES</div>
-        <div class="event-time"><time datetime="2027-04-02T18:30:00+02:00">Fri, Apr 2 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/braquage-prozac-et-sexe-a-piles-108216/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108262" data-atlas-row data-atlas-ends="2027-04-03T16:30:00Z" data-atlas-show="k49d23469fc">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">BRAQUAGE PROZAC ET SEXE A PILES</div>
-        <div class="event-time"><time datetime="2027-04-03T18:30:00+02:00">Sat, Apr 3 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/braquage-prozac-et-sexe-a-piles-108262/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108306" data-atlas-row data-atlas-ends="2027-04-04T13:30:00Z" data-atlas-show="k49d23469fc">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">BRAQUAGE PROZAC ET SEXE A PILES</div>
-        <div class="event-time"><time datetime="2027-04-04T15:30:00+02:00">Sun, Apr 4 · 15:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/braquage-prozac-et-sexe-a-piles-108306/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108334" data-atlas-row data-atlas-ends="2027-04-06T18:30:00Z" data-atlas-show="k34297cd354">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-06T20:30:00+02:00">Tue, Apr 6 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108334/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108345" data-atlas-row data-atlas-ends="2027-04-07T18:30:00Z" data-atlas-show="k34297cd354">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-07T20:30:00+02:00">Wed, Apr 7 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108345/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108352" data-atlas-row data-atlas-ends="2027-04-08T16:30:00Z" data-atlas-show="k34297cd354">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-08T18:30:00+02:00">Thu, Apr 8 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108352/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108379" data-atlas-row data-atlas-ends="2027-04-09T16:30:00Z" data-atlas-show="k34297cd354">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-09T18:30:00+02:00">Fri, Apr 9 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108379/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108414" data-atlas-row data-atlas-ends="2027-04-10T16:30:00Z" data-atlas-show="k34297cd354">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-10T18:30:00+02:00">Sat, Apr 10 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108414/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108444" data-atlas-row data-atlas-ends="2027-04-11T13:30:00Z" data-atlas-show="k34297cd354">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-11T15:30:00+02:00">Sun, Apr 11 · 15:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108444/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108472" data-atlas-row data-atlas-ends="2027-04-13T18:30:00Z" data-atlas-show="k34297cd354">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-13T20:30:00+02:00">Tue, Apr 13 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108472/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108487" data-atlas-row data-atlas-ends="2027-04-14T18:30:00Z" data-atlas-show="k34297cd354">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-14T20:30:00+02:00">Wed, Apr 14 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108487/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108506" data-atlas-row data-atlas-ends="2027-04-15T18:30:00Z" data-atlas-show="k34297cd354">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-15T20:30:00+02:00">Thu, Apr 15 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108506/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108512" data-atlas-row data-atlas-ends="2027-04-16T16:30:00Z" data-atlas-show="k34297cd354">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-16T18:30:00+02:00">Fri, Apr 16 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108512/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-108530" data-atlas-row data-atlas-ends="2027-04-16T19:00:00Z" data-atlas-show="k76e30aa3a2">
   <div class="event-card-inner">
@@ -945,19 +648,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/marie-de-brauer-108530/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108539" data-atlas-row data-atlas-ends="2027-04-17T16:30:00Z" data-atlas-show="k34297cd354">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-17T18:30:00+02:00">Sat, Apr 17 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108539/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -974,57 +664,27 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108567" data-atlas-row data-atlas-ends="2027-04-18T15:30:00Z" data-atlas-show="k34297cd354">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-18T17:30:00+02:00">Sun, Apr 18 · 17:30</time></div>
-      </div>
+      <div class="event-title">LA FOLLE DU 5EME</div>
       <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108567/">View &amp; tickets →</a>
+      <div class="event-cadence">6 dates, through Sun, Apr 25</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-116909" data-atlas-row data-atlas-ends="2027-04-20T18:30:00Z" data-atlas-show="kcf3918da1e"><time datetime="2027-04-20T20:30:00+02:00">Tue, Apr 20 · 20:30</time><a class="ticket-link" href="/comedy-atlas/event/la-folle-du-5eme-116909/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-116909" data-atlas-row data-atlas-ends="2027-04-20T18:30:00Z" data-atlas-show="kcf3918da1e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA FOLLE DU 5EME</div>
-        <div class="event-time"><time datetime="2027-04-20T20:30:00+02:00">Tue, Apr 20 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-folle-du-5eme-116909/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>5 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Apr 21</span><span class="event-day-times"><div class="event-card" id="event-116911" data-atlas-row data-atlas-ends="2027-04-21T16:30:00Z" data-atlas-show="kcf3918da1e"><a class="time-chip" href="/comedy-atlas/event/la-folle-du-5eme-116911/" aria-label="Wed, Apr 21 · 18:30 – view &amp; tickets"><time datetime="2027-04-21T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Apr 22</span><span class="event-day-times"><div class="event-card" id="event-116915" data-atlas-row data-atlas-ends="2027-04-22T16:30:00Z" data-atlas-show="kcf3918da1e"><a class="time-chip" href="/comedy-atlas/event/la-folle-du-5eme-116915/" aria-label="Thu, Apr 22 · 18:30 – view &amp; tickets"><time datetime="2027-04-22T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 23</span><span class="event-day-times"><div class="event-card" id="event-116918" data-atlas-row data-atlas-ends="2027-04-23T16:30:00Z" data-atlas-show="kcf3918da1e"><a class="time-chip" href="/comedy-atlas/event/la-folle-du-5eme-116918/" aria-label="Fri, Apr 23 · 18:30 – view &amp; tickets"><time datetime="2027-04-23T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 24</span><span class="event-day-times"><div class="event-card" id="event-116921" data-atlas-row data-atlas-ends="2027-04-24T16:30:00Z" data-atlas-show="kcf3918da1e"><a class="time-chip" href="/comedy-atlas/event/la-folle-du-5eme-116921/" aria-label="Sat, Apr 24 · 18:30 – view &amp; tickets"><time datetime="2027-04-24T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Apr 25</span><span class="event-day-times"><div class="event-card" id="event-116923" data-atlas-row data-atlas-ends="2027-04-25T13:30:00Z" data-atlas-show="kcf3918da1e"><a class="time-chip" href="/comedy-atlas/event/la-folle-du-5eme-116923/" aria-label="Sun, Apr 25 · 15:30 – view &amp; tickets"><time datetime="2027-04-25T15:30:00+02:00">15:30</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-116911" data-atlas-row data-atlas-ends="2027-04-21T16:30:00Z" data-atlas-show="kcf3918da1e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA FOLLE DU 5EME</div>
-        <div class="event-time"><time datetime="2027-04-21T18:30:00+02:00">Wed, Apr 21 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-folle-du-5eme-116911/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-116915" data-atlas-row data-atlas-ends="2027-04-22T16:30:00Z" data-atlas-show="kcf3918da1e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA FOLLE DU 5EME</div>
-        <div class="event-time"><time datetime="2027-04-22T18:30:00+02:00">Thu, Apr 22 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-folle-du-5eme-116915/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-108618" data-atlas-row data-atlas-ends="2027-04-22T19:00:00Z" data-atlas-show="k30203c326e">
   <div class="event-card-inner">
@@ -1036,45 +696,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/tom-boudet-108618/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-116918" data-atlas-row data-atlas-ends="2027-04-23T16:30:00Z" data-atlas-show="kcf3918da1e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA FOLLE DU 5EME</div>
-        <div class="event-time"><time datetime="2027-04-23T18:30:00+02:00">Fri, Apr 23 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-folle-du-5eme-116918/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-116921" data-atlas-row data-atlas-ends="2027-04-24T16:30:00Z" data-atlas-show="kcf3918da1e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA FOLLE DU 5EME</div>
-        <div class="event-time"><time datetime="2027-04-24T18:30:00+02:00">Sat, Apr 24 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-folle-du-5eme-116921/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-116923" data-atlas-row data-atlas-ends="2027-04-25T13:30:00Z" data-atlas-show="kcf3918da1e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA FOLLE DU 5EME</div>
-        <div class="event-time"><time datetime="2027-04-25T15:30:00+02:00">Sun, Apr 25 · 15:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-folle-du-5eme-116923/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1091,551 +712,111 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108804" data-atlas-row data-atlas-ends="2027-05-04T18:30:00Z" data-atlas-show="k4dd572f037">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MARIES AU PREMIER RINGARD</div>
-        <div class="event-time"><time datetime="2027-05-04T20:30:00+02:00">Tue, May 4 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-108804/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108812" data-atlas-row data-atlas-ends="2027-05-05T18:30:00Z" data-atlas-show="k4dd572f037">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MARIES AU PREMIER RINGARD</div>
-        <div class="event-time"><time datetime="2027-05-05T20:30:00+02:00">Wed, May 5 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-108812/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108820" data-atlas-row data-atlas-ends="2027-05-06T18:30:00Z" data-atlas-show="k4dd572f037">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MARIES AU PREMIER RINGARD</div>
-        <div class="event-time"><time datetime="2027-05-06T20:30:00+02:00">Thu, May 6 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-108820/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108822" data-atlas-row data-atlas-ends="2027-05-07T16:30:00Z" data-atlas-show="k4dd572f037">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MARIES AU PREMIER RINGARD</div>
-        <div class="event-time"><time datetime="2027-05-07T18:30:00+02:00">Fri, May 7 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-108822/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108837" data-atlas-row data-atlas-ends="2027-05-08T16:30:00Z" data-atlas-show="k4dd572f037">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MARIES AU PREMIER RINGARD</div>
-        <div class="event-time"><time datetime="2027-05-08T18:30:00+02:00">Sat, May 8 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-108837/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109000" data-atlas-row data-atlas-ends="2027-05-09T13:30:00Z" data-atlas-show="k4dd572f037">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MARIES AU PREMIER RINGARD</div>
-        <div class="event-time"><time datetime="2027-05-09T15:30:00+02:00">Sun, May 9 · 15:30</time></div>
-      </div>
+      <div class="event-title">MARIES AU PREMIER RINGARD</div>
       <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-109000/">View &amp; tickets →</a>
+      <div class="event-cadence">12 dates, through Sun, May 16</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-108804" data-atlas-row data-atlas-ends="2027-05-04T18:30:00Z" data-atlas-show="k4dd572f037"><time datetime="2027-05-04T20:30:00+02:00">Tue, May 4 · 20:30</time><a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-108804/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>11 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, May 5</span><span class="event-day-times"><div class="event-card" id="event-108812" data-atlas-row data-atlas-ends="2027-05-05T18:30:00Z" data-atlas-show="k4dd572f037"><a class="time-chip" href="/comedy-atlas/event/maries-au-premier-ringard-108812/" aria-label="Wed, May 5 · 20:30 – view &amp; tickets"><time datetime="2027-05-05T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, May 6</span><span class="event-day-times"><div class="event-card" id="event-108820" data-atlas-row data-atlas-ends="2027-05-06T18:30:00Z" data-atlas-show="k4dd572f037"><a class="time-chip" href="/comedy-atlas/event/maries-au-premier-ringard-108820/" aria-label="Thu, May 6 · 20:30 – view &amp; tickets"><time datetime="2027-05-06T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, May 7</span><span class="event-day-times"><div class="event-card" id="event-108822" data-atlas-row data-atlas-ends="2027-05-07T16:30:00Z" data-atlas-show="k4dd572f037"><a class="time-chip" href="/comedy-atlas/event/maries-au-premier-ringard-108822/" aria-label="Fri, May 7 · 18:30 – view &amp; tickets"><time datetime="2027-05-07T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 8</span><span class="event-day-times"><div class="event-card" id="event-108837" data-atlas-row data-atlas-ends="2027-05-08T16:30:00Z" data-atlas-show="k4dd572f037"><a class="time-chip" href="/comedy-atlas/event/maries-au-premier-ringard-108837/" aria-label="Sat, May 8 · 18:30 – view &amp; tickets"><time datetime="2027-05-08T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, May 9</span><span class="event-day-times"><div class="event-card" id="event-109000" data-atlas-row data-atlas-ends="2027-05-09T13:30:00Z" data-atlas-show="k4dd572f037"><a class="time-chip" href="/comedy-atlas/event/maries-au-premier-ringard-109000/" aria-label="Sun, May 9 · 15:30 – view &amp; tickets"><time datetime="2027-05-09T15:30:00+02:00">15:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, May 11</span><span class="event-day-times"><div class="event-card" id="event-109035" data-atlas-row data-atlas-ends="2027-05-11T18:30:00Z" data-atlas-show="k4dd572f037"><a class="time-chip" href="/comedy-atlas/event/maries-au-premier-ringard-109035/" aria-label="Tue, May 11 · 20:30 – view &amp; tickets"><time datetime="2027-05-11T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, May 12</span><span class="event-day-times"><div class="event-card" id="event-109049" data-atlas-row data-atlas-ends="2027-05-12T18:30:00Z" data-atlas-show="k4dd572f037"><a class="time-chip" href="/comedy-atlas/event/maries-au-premier-ringard-109049/" aria-label="Wed, May 12 · 20:30 – view &amp; tickets"><time datetime="2027-05-12T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, May 13</span><span class="event-day-times"><div class="event-card" id="event-109063" data-atlas-row data-atlas-ends="2027-05-13T18:30:00Z" data-atlas-show="k4dd572f037"><a class="time-chip" href="/comedy-atlas/event/maries-au-premier-ringard-109063/" aria-label="Thu, May 13 · 20:30 – view &amp; tickets"><time datetime="2027-05-13T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, May 14</span><span class="event-day-times"><div class="event-card" id="event-109072" data-atlas-row data-atlas-ends="2027-05-14T16:30:00Z" data-atlas-show="k4dd572f037"><a class="time-chip" href="/comedy-atlas/event/maries-au-premier-ringard-109072/" aria-label="Fri, May 14 · 18:30 – view &amp; tickets"><time datetime="2027-05-14T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 15</span><span class="event-day-times"><div class="event-card" id="event-109102" data-atlas-row data-atlas-ends="2027-05-15T16:30:00Z" data-atlas-show="k4dd572f037"><a class="time-chip" href="/comedy-atlas/event/maries-au-premier-ringard-109102/" aria-label="Sat, May 15 · 18:30 – view &amp; tickets"><time datetime="2027-05-15T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, May 16</span><span class="event-day-times"><div class="event-card" id="event-109115" data-atlas-row data-atlas-ends="2027-05-16T13:30:00Z" data-atlas-show="k4dd572f037"><a class="time-chip" href="/comedy-atlas/event/maries-au-premier-ringard-109115/" aria-label="Sun, May 16 · 15:30 – view &amp; tickets"><time datetime="2027-05-16T15:30:00+02:00">15:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-109035" data-atlas-row data-atlas-ends="2027-05-11T18:30:00Z" data-atlas-show="k4dd572f037">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MARIES AU PREMIER RINGARD</div>
-        <div class="event-time"><time datetime="2027-05-11T20:30:00+02:00">Tue, May 11 · 20:30</time></div>
-      </div>
+      <div class="event-title">SOIREE ENTRE MEUFS</div>
       <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-109035/">View &amp; tickets →</a>
+      <div class="event-cadence">10 dates, through Sat, Jun 12</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-110112" data-atlas-row data-atlas-ends="2027-06-01T18:30:00Z" data-atlas-show="k43843c5cc7"><time datetime="2027-06-01T20:30:00+02:00">Tue, Jun 1 · 20:30</time><a class="ticket-link" href="/comedy-atlas/event/soiree-entre-meufs-110112/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>9 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Jun 2</span><span class="event-day-times"><div class="event-card" id="event-110118" data-atlas-row data-atlas-ends="2027-06-02T18:30:00Z" data-atlas-show="k43843c5cc7"><a class="time-chip" href="/comedy-atlas/event/soiree-entre-meufs-110118/" aria-label="Wed, Jun 2 · 20:30 – view &amp; tickets"><time datetime="2027-06-02T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Jun 3</span><span class="event-day-times"><div class="event-card" id="event-110128" data-atlas-row data-atlas-ends="2027-06-03T18:30:00Z" data-atlas-show="k43843c5cc7"><a class="time-chip" href="/comedy-atlas/event/soiree-entre-meufs-110128/" aria-label="Thu, Jun 3 · 20:30 – view &amp; tickets"><time datetime="2027-06-03T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jun 4</span><span class="event-day-times"><div class="event-card" id="event-110131" data-atlas-row data-atlas-ends="2027-06-04T16:30:00Z" data-atlas-show="k43843c5cc7"><a class="time-chip" href="/comedy-atlas/event/soiree-entre-meufs-110131/" aria-label="Fri, Jun 4 · 18:30 – view &amp; tickets"><time datetime="2027-06-04T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jun 5</span><span class="event-day-times"><div class="event-card" id="event-110146" data-atlas-row data-atlas-ends="2027-06-05T16:30:00Z" data-atlas-show="k43843c5cc7"><a class="time-chip" href="/comedy-atlas/event/soiree-entre-meufs-110146/" aria-label="Sat, Jun 5 · 18:30 – view &amp; tickets"><time datetime="2027-06-05T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Jun 8</span><span class="event-day-times"><div class="event-card" id="event-110172" data-atlas-row data-atlas-ends="2027-06-08T18:30:00Z" data-atlas-show="k43843c5cc7"><a class="time-chip" href="/comedy-atlas/event/soiree-entre-meufs-110172/" aria-label="Tue, Jun 8 · 20:30 – view &amp; tickets"><time datetime="2027-06-08T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jun 9</span><span class="event-day-times"><div class="event-card" id="event-110174" data-atlas-row data-atlas-ends="2027-06-09T18:30:00Z" data-atlas-show="k43843c5cc7"><a class="time-chip" href="/comedy-atlas/event/soiree-entre-meufs-110174/" aria-label="Wed, Jun 9 · 20:30 – view &amp; tickets"><time datetime="2027-06-09T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Jun 10</span><span class="event-day-times"><div class="event-card" id="event-110182" data-atlas-row data-atlas-ends="2027-06-10T18:30:00Z" data-atlas-show="k43843c5cc7"><a class="time-chip" href="/comedy-atlas/event/soiree-entre-meufs-110182/" aria-label="Thu, Jun 10 · 20:30 – view &amp; tickets"><time datetime="2027-06-10T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jun 11</span><span class="event-day-times"><div class="event-card" id="event-110188" data-atlas-row data-atlas-ends="2027-06-11T16:30:00Z" data-atlas-show="k43843c5cc7"><a class="time-chip" href="/comedy-atlas/event/soiree-entre-meufs-110188/" aria-label="Fri, Jun 11 · 18:30 – view &amp; tickets"><time datetime="2027-06-11T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jun 12</span><span class="event-day-times"><div class="event-card" id="event-110200" data-atlas-row data-atlas-ends="2027-06-12T16:30:00Z" data-atlas-show="k43843c5cc7"><a class="time-chip" href="/comedy-atlas/event/soiree-entre-meufs-110200/" aria-label="Sat, Jun 12 · 18:30 – view &amp; tickets"><time datetime="2027-06-12T18:30:00+02:00">18:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-109049" data-atlas-row data-atlas-ends="2027-05-12T18:30:00Z" data-atlas-show="k4dd572f037">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MARIES AU PREMIER RINGARD</div>
-        <div class="event-time"><time datetime="2027-05-12T20:30:00+02:00">Wed, May 12 · 20:30</time></div>
-      </div>
+      <div class="event-title">LA PERRUCHE</div>
       <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-109049/">View &amp; tickets →</a>
+      <div class="event-cadence">10 dates, through Sat, Jun 26</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-110220" data-atlas-row data-atlas-ends="2027-06-15T18:30:00Z" data-atlas-show="k77244898ad"><time datetime="2027-06-15T20:30:00+02:00">Tue, Jun 15 · 20:30</time><a class="ticket-link" href="/comedy-atlas/event/la-perruche-110220/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>9 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Jun 16</span><span class="event-day-times"><div class="event-card" id="event-110222" data-atlas-row data-atlas-ends="2027-06-16T18:30:00Z" data-atlas-show="k77244898ad"><a class="time-chip" href="/comedy-atlas/event/la-perruche-110222/" aria-label="Wed, Jun 16 · 20:30 – view &amp; tickets"><time datetime="2027-06-16T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Jun 17</span><span class="event-day-times"><div class="event-card" id="event-110227" data-atlas-row data-atlas-ends="2027-06-17T18:30:00Z" data-atlas-show="k77244898ad"><a class="time-chip" href="/comedy-atlas/event/la-perruche-110227/" aria-label="Thu, Jun 17 · 20:30 – view &amp; tickets"><time datetime="2027-06-17T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jun 18</span><span class="event-day-times"><div class="event-card" id="event-110230" data-atlas-row data-atlas-ends="2027-06-18T16:30:00Z" data-atlas-show="k77244898ad"><a class="time-chip" href="/comedy-atlas/event/la-perruche-110230/" aria-label="Fri, Jun 18 · 18:30 – view &amp; tickets"><time datetime="2027-06-18T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jun 19</span><span class="event-day-times"><div class="event-card" id="event-110242" data-atlas-row data-atlas-ends="2027-06-19T16:30:00Z" data-atlas-show="k77244898ad"><a class="time-chip" href="/comedy-atlas/event/la-perruche-110242/" aria-label="Sat, Jun 19 · 18:30 – view &amp; tickets"><time datetime="2027-06-19T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Jun 22</span><span class="event-day-times"><div class="event-card" id="event-110256" data-atlas-row data-atlas-ends="2027-06-22T18:30:00Z" data-atlas-show="k77244898ad"><a class="time-chip" href="/comedy-atlas/event/la-perruche-110256/" aria-label="Tue, Jun 22 · 20:30 – view &amp; tickets"><time datetime="2027-06-22T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jun 23</span><span class="event-day-times"><div class="event-card" id="event-110257" data-atlas-row data-atlas-ends="2027-06-23T16:30:00Z" data-atlas-show="k77244898ad"><a class="time-chip" href="/comedy-atlas/event/la-perruche-110257/" aria-label="Wed, Jun 23 · 18:30 – view &amp; tickets"><time datetime="2027-06-23T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Jun 24</span><span class="event-day-times"><div class="event-card" id="event-110262" data-atlas-row data-atlas-ends="2027-06-24T18:30:00Z" data-atlas-show="k77244898ad"><a class="time-chip" href="/comedy-atlas/event/la-perruche-110262/" aria-label="Thu, Jun 24 · 20:30 – view &amp; tickets"><time datetime="2027-06-24T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jun 25</span><span class="event-day-times"><div class="event-card" id="event-110266" data-atlas-row data-atlas-ends="2027-06-25T16:30:00Z" data-atlas-show="k77244898ad"><a class="time-chip" href="/comedy-atlas/event/la-perruche-110266/" aria-label="Fri, Jun 25 · 18:30 – view &amp; tickets"><time datetime="2027-06-25T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jun 26</span><span class="event-day-times"><div class="event-card" id="event-110272" data-atlas-row data-atlas-ends="2027-06-26T16:30:00Z" data-atlas-show="k77244898ad"><a class="time-chip" href="/comedy-atlas/event/la-perruche-110272/" aria-label="Sat, Jun 26 · 18:30 – view &amp; tickets"><time datetime="2027-06-26T18:30:00+02:00">18:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-109063" data-atlas-row data-atlas-ends="2027-05-13T18:30:00Z" data-atlas-show="k4dd572f037">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MARIES AU PREMIER RINGARD</div>
-        <div class="event-time"><time datetime="2027-05-13T20:30:00+02:00">Thu, May 13 · 20:30</time></div>
-      </div>
+      <div class="event-title">LES HOMMES PREFERENT LES EMMERDEUSES</div>
       <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-109063/">View &amp; tickets →</a>
+      <div class="event-cadence">10 dates, through Sat, Jul 10</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-110282" data-atlas-row data-atlas-ends="2027-06-29T18:30:00Z" data-atlas-show="kea05aadfd5"><time datetime="2027-06-29T20:30:00+02:00">Tue, Jun 29 · 20:30</time><a class="ticket-link" href="/comedy-atlas/event/les-hommes-preferent-les-emmerdeuses-110282/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-109072" data-atlas-row data-atlas-ends="2027-05-14T16:30:00Z" data-atlas-show="k4dd572f037">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MARIES AU PREMIER RINGARD</div>
-        <div class="event-time"><time datetime="2027-05-14T18:30:00+02:00">Fri, May 14 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-109072/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>9 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Jun 30</span><span class="event-day-times"><div class="event-card" id="event-110285" data-atlas-row data-atlas-ends="2027-06-30T18:30:00Z" data-atlas-show="kea05aadfd5"><a class="time-chip" href="/comedy-atlas/event/les-hommes-preferent-les-emmerdeuses-110285/" aria-label="Wed, Jun 30 · 20:30 – view &amp; tickets"><time datetime="2027-06-30T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Jul 1</span><span class="event-day-times"><div class="event-card" id="event-110287" data-atlas-row data-atlas-ends="2027-07-01T18:30:00Z" data-atlas-show="kea05aadfd5"><a class="time-chip" href="/comedy-atlas/event/les-hommes-preferent-les-emmerdeuses-110287/" aria-label="Thu, Jul 1 · 20:30 – view &amp; tickets"><time datetime="2027-07-01T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jul 2</span><span class="event-day-times"><div class="event-card" id="event-110291" data-atlas-row data-atlas-ends="2027-07-02T18:30:00Z" data-atlas-show="kea05aadfd5"><a class="time-chip" href="/comedy-atlas/event/les-hommes-preferent-les-emmerdeuses-110291/" aria-label="Fri, Jul 2 · 20:30 – view &amp; tickets"><time datetime="2027-07-02T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jul 3</span><span class="event-day-times"><div class="event-card" id="event-110294" data-atlas-row data-atlas-ends="2027-07-03T18:30:00Z" data-atlas-show="kea05aadfd5"><a class="time-chip" href="/comedy-atlas/event/les-hommes-preferent-les-emmerdeuses-110294/" aria-label="Sat, Jul 3 · 20:30 – view &amp; tickets"><time datetime="2027-07-03T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Jul 6</span><span class="event-day-times"><div class="event-card" id="event-110295" data-atlas-row data-atlas-ends="2027-07-06T18:30:00Z" data-atlas-show="kea05aadfd5"><a class="time-chip" href="/comedy-atlas/event/les-hommes-preferent-les-emmerdeuses-110295/" aria-label="Tue, Jul 6 · 20:30 – view &amp; tickets"><time datetime="2027-07-06T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jul 7</span><span class="event-day-times"><div class="event-card" id="event-110296" data-atlas-row data-atlas-ends="2027-07-07T18:30:00Z" data-atlas-show="kea05aadfd5"><a class="time-chip" href="/comedy-atlas/event/les-hommes-preferent-les-emmerdeuses-110296/" aria-label="Wed, Jul 7 · 20:30 – view &amp; tickets"><time datetime="2027-07-07T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Jul 8</span><span class="event-day-times"><div class="event-card" id="event-110299" data-atlas-row data-atlas-ends="2027-07-08T18:30:00Z" data-atlas-show="kea05aadfd5"><a class="time-chip" href="/comedy-atlas/event/les-hommes-preferent-les-emmerdeuses-110299/" aria-label="Thu, Jul 8 · 20:30 – view &amp; tickets"><time datetime="2027-07-08T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jul 9</span><span class="event-day-times"><div class="event-card" id="event-110301" data-atlas-row data-atlas-ends="2027-07-09T18:30:00Z" data-atlas-show="kea05aadfd5"><a class="time-chip" href="/comedy-atlas/event/les-hommes-preferent-les-emmerdeuses-110301/" aria-label="Fri, Jul 9 · 20:30 – view &amp; tickets"><time datetime="2027-07-09T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jul 10</span><span class="event-day-times"><div class="event-card" id="event-110305" data-atlas-row data-atlas-ends="2027-07-10T18:30:00Z" data-atlas-show="kea05aadfd5"><a class="time-chip" href="/comedy-atlas/event/les-hommes-preferent-les-emmerdeuses-110305/" aria-label="Sat, Jul 10 · 20:30 – view &amp; tickets"><time datetime="2027-07-10T20:30:00+02:00">20:30</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-109102" data-atlas-row data-atlas-ends="2027-05-15T16:30:00Z" data-atlas-show="k4dd572f037">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MARIES AU PREMIER RINGARD</div>
-        <div class="event-time"><time datetime="2027-05-15T18:30:00+02:00">Sat, May 15 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-109102/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109115" data-atlas-row data-atlas-ends="2027-05-16T13:30:00Z" data-atlas-show="k4dd572f037">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MARIES AU PREMIER RINGARD</div>
-        <div class="event-time"><time datetime="2027-05-16T15:30:00+02:00">Sun, May 16 · 15:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-109115/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110112" data-atlas-row data-atlas-ends="2027-06-01T18:30:00Z" data-atlas-show="k43843c5cc7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOIREE ENTRE MEUFS</div>
-        <div class="event-time"><time datetime="2027-06-01T20:30:00+02:00">Tue, Jun 1 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/soiree-entre-meufs-110112/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110118" data-atlas-row data-atlas-ends="2027-06-02T18:30:00Z" data-atlas-show="k43843c5cc7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOIREE ENTRE MEUFS</div>
-        <div class="event-time"><time datetime="2027-06-02T20:30:00+02:00">Wed, Jun 2 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/soiree-entre-meufs-110118/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110128" data-atlas-row data-atlas-ends="2027-06-03T18:30:00Z" data-atlas-show="k43843c5cc7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOIREE ENTRE MEUFS</div>
-        <div class="event-time"><time datetime="2027-06-03T20:30:00+02:00">Thu, Jun 3 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/soiree-entre-meufs-110128/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110131" data-atlas-row data-atlas-ends="2027-06-04T16:30:00Z" data-atlas-show="k43843c5cc7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOIREE ENTRE MEUFS</div>
-        <div class="event-time"><time datetime="2027-06-04T18:30:00+02:00">Fri, Jun 4 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/soiree-entre-meufs-110131/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110146" data-atlas-row data-atlas-ends="2027-06-05T16:30:00Z" data-atlas-show="k43843c5cc7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOIREE ENTRE MEUFS</div>
-        <div class="event-time"><time datetime="2027-06-05T18:30:00+02:00">Sat, Jun 5 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/soiree-entre-meufs-110146/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110172" data-atlas-row data-atlas-ends="2027-06-08T18:30:00Z" data-atlas-show="k43843c5cc7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOIREE ENTRE MEUFS</div>
-        <div class="event-time"><time datetime="2027-06-08T20:30:00+02:00">Tue, Jun 8 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/soiree-entre-meufs-110172/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110174" data-atlas-row data-atlas-ends="2027-06-09T18:30:00Z" data-atlas-show="k43843c5cc7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOIREE ENTRE MEUFS</div>
-        <div class="event-time"><time datetime="2027-06-09T20:30:00+02:00">Wed, Jun 9 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/soiree-entre-meufs-110174/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110182" data-atlas-row data-atlas-ends="2027-06-10T18:30:00Z" data-atlas-show="k43843c5cc7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOIREE ENTRE MEUFS</div>
-        <div class="event-time"><time datetime="2027-06-10T20:30:00+02:00">Thu, Jun 10 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/soiree-entre-meufs-110182/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110188" data-atlas-row data-atlas-ends="2027-06-11T16:30:00Z" data-atlas-show="k43843c5cc7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOIREE ENTRE MEUFS</div>
-        <div class="event-time"><time datetime="2027-06-11T18:30:00+02:00">Fri, Jun 11 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/soiree-entre-meufs-110188/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110200" data-atlas-row data-atlas-ends="2027-06-12T16:30:00Z" data-atlas-show="k43843c5cc7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOIREE ENTRE MEUFS</div>
-        <div class="event-time"><time datetime="2027-06-12T18:30:00+02:00">Sat, Jun 12 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/soiree-entre-meufs-110200/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110220" data-atlas-row data-atlas-ends="2027-06-15T18:30:00Z" data-atlas-show="k77244898ad">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA PERRUCHE</div>
-        <div class="event-time"><time datetime="2027-06-15T20:30:00+02:00">Tue, Jun 15 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-perruche-110220/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110222" data-atlas-row data-atlas-ends="2027-06-16T18:30:00Z" data-atlas-show="k77244898ad">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA PERRUCHE</div>
-        <div class="event-time"><time datetime="2027-06-16T20:30:00+02:00">Wed, Jun 16 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-perruche-110222/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110227" data-atlas-row data-atlas-ends="2027-06-17T18:30:00Z" data-atlas-show="k77244898ad">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA PERRUCHE</div>
-        <div class="event-time"><time datetime="2027-06-17T20:30:00+02:00">Thu, Jun 17 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-perruche-110227/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110230" data-atlas-row data-atlas-ends="2027-06-18T16:30:00Z" data-atlas-show="k77244898ad">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA PERRUCHE</div>
-        <div class="event-time"><time datetime="2027-06-18T18:30:00+02:00">Fri, Jun 18 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-perruche-110230/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110242" data-atlas-row data-atlas-ends="2027-06-19T16:30:00Z" data-atlas-show="k77244898ad">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA PERRUCHE</div>
-        <div class="event-time"><time datetime="2027-06-19T18:30:00+02:00">Sat, Jun 19 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-perruche-110242/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110256" data-atlas-row data-atlas-ends="2027-06-22T18:30:00Z" data-atlas-show="k77244898ad">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA PERRUCHE</div>
-        <div class="event-time"><time datetime="2027-06-22T20:30:00+02:00">Tue, Jun 22 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-perruche-110256/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110257" data-atlas-row data-atlas-ends="2027-06-23T16:30:00Z" data-atlas-show="k77244898ad">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA PERRUCHE</div>
-        <div class="event-time"><time datetime="2027-06-23T18:30:00+02:00">Wed, Jun 23 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-perruche-110257/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110262" data-atlas-row data-atlas-ends="2027-06-24T18:30:00Z" data-atlas-show="k77244898ad">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA PERRUCHE</div>
-        <div class="event-time"><time datetime="2027-06-24T20:30:00+02:00">Thu, Jun 24 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-perruche-110262/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110266" data-atlas-row data-atlas-ends="2027-06-25T16:30:00Z" data-atlas-show="k77244898ad">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA PERRUCHE</div>
-        <div class="event-time"><time datetime="2027-06-25T18:30:00+02:00">Fri, Jun 25 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-perruche-110266/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110272" data-atlas-row data-atlas-ends="2027-06-26T16:30:00Z" data-atlas-show="k77244898ad">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA PERRUCHE</div>
-        <div class="event-time"><time datetime="2027-06-26T18:30:00+02:00">Sat, Jun 26 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-perruche-110272/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110282" data-atlas-row data-atlas-ends="2027-06-29T18:30:00Z" data-atlas-show="kea05aadfd5">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES HOMMES PREFERENT LES EMMERDEUSES</div>
-        <div class="event-time"><time datetime="2027-06-29T20:30:00+02:00">Tue, Jun 29 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-hommes-preferent-les-emmerdeuses-110282/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110285" data-atlas-row data-atlas-ends="2027-06-30T18:30:00Z" data-atlas-show="kea05aadfd5">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES HOMMES PREFERENT LES EMMERDEUSES</div>
-        <div class="event-time"><time datetime="2027-06-30T20:30:00+02:00">Wed, Jun 30 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-hommes-preferent-les-emmerdeuses-110285/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110287" data-atlas-row data-atlas-ends="2027-07-01T18:30:00Z" data-atlas-show="kea05aadfd5">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES HOMMES PREFERENT LES EMMERDEUSES</div>
-        <div class="event-time"><time datetime="2027-07-01T20:30:00+02:00">Thu, Jul 1 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-hommes-preferent-les-emmerdeuses-110287/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110291" data-atlas-row data-atlas-ends="2027-07-02T18:30:00Z" data-atlas-show="kea05aadfd5">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES HOMMES PREFERENT LES EMMERDEUSES</div>
-        <div class="event-time"><time datetime="2027-07-02T20:30:00+02:00">Fri, Jul 2 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-hommes-preferent-les-emmerdeuses-110291/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110294" data-atlas-row data-atlas-ends="2027-07-03T18:30:00Z" data-atlas-show="kea05aadfd5">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES HOMMES PREFERENT LES EMMERDEUSES</div>
-        <div class="event-time"><time datetime="2027-07-03T20:30:00+02:00">Sat, Jul 3 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-hommes-preferent-les-emmerdeuses-110294/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110295" data-atlas-row data-atlas-ends="2027-07-06T18:30:00Z" data-atlas-show="kea05aadfd5">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES HOMMES PREFERENT LES EMMERDEUSES</div>
-        <div class="event-time"><time datetime="2027-07-06T20:30:00+02:00">Tue, Jul 6 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-hommes-preferent-les-emmerdeuses-110295/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110296" data-atlas-row data-atlas-ends="2027-07-07T18:30:00Z" data-atlas-show="kea05aadfd5">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES HOMMES PREFERENT LES EMMERDEUSES</div>
-        <div class="event-time"><time datetime="2027-07-07T20:30:00+02:00">Wed, Jul 7 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-hommes-preferent-les-emmerdeuses-110296/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110299" data-atlas-row data-atlas-ends="2027-07-08T18:30:00Z" data-atlas-show="kea05aadfd5">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES HOMMES PREFERENT LES EMMERDEUSES</div>
-        <div class="event-time"><time datetime="2027-07-08T20:30:00+02:00">Thu, Jul 8 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-hommes-preferent-les-emmerdeuses-110299/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110301" data-atlas-row data-atlas-ends="2027-07-09T18:30:00Z" data-atlas-show="kea05aadfd5">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES HOMMES PREFERENT LES EMMERDEUSES</div>
-        <div class="event-time"><time datetime="2027-07-09T20:30:00+02:00">Fri, Jul 9 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-hommes-preferent-les-emmerdeuses-110301/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110305" data-atlas-row data-atlas-ends="2027-07-10T18:30:00Z" data-atlas-show="kea05aadfd5">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES HOMMES PREFERENT LES EMMERDEUSES</div>
-        <div class="event-time"><time datetime="2027-07-10T20:30:00+02:00">Sat, Jul 10 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie La Rochelle</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-hommes-preferent-les-emmerdeuses-110305/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-110336" data-atlas-row data-atlas-ends="2027-09-25T19:00:00Z" data-atlas-show="k89d83c0559">
   <div class="event-card-inner">
@@ -1815,6 +996,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

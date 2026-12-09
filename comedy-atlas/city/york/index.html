@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -207,18 +232,27 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-46821" data-atlas-row data-atlas-ends="2026-12-12T20:00:00Z" data-atlas-show="k5919ba0980">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laugh Out Loud Comedy Club - York</div>
-        <div class="event-time"><time datetime="2026-12-12T20:00:00+00:00">Sat, Dec 12 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>York Barbican</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laugh-out-loud-comedy-club-york-46821/">View &amp; tickets →</a>
+      <div class="event-title">Laugh Out Loud Comedy Club - York</div>
+      <div class="event-meta"><span>York Barbican</span></div>
+      <div class="event-cadence">6 dates, through Sat, Aug 21</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-46821" data-atlas-row data-atlas-ends="2026-12-12T20:00:00Z" data-atlas-show="k5919ba0980"><time datetime="2026-12-12T20:00:00+00:00">Sat, Dec 12 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/laugh-out-loud-comedy-club-york-46821/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>5 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jan 23</span><span class="event-day-times"><div class="event-card" id="event-114032" data-atlas-row data-atlas-ends="2027-01-23T20:00:00Z" data-atlas-show="k5919ba0980"><a class="time-chip" href="/comedy-atlas/event/laugh-out-loud-comedy-club-york-114032/" aria-label="Sat, Jan 23 · 20:00 – view &amp; tickets"><time datetime="2027-01-23T20:00:00+00:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 20</span><span class="event-day-times"><div class="event-card" id="event-114034" data-atlas-row data-atlas-ends="2027-02-20T20:00:00Z" data-atlas-show="k5919ba0980"><a class="time-chip" href="/comedy-atlas/event/laugh-out-loud-comedy-club-york-114034/" aria-label="Sat, Feb 20 · 20:00 – view &amp; tickets"><time datetime="2027-02-20T20:00:00+00:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 13</span><span class="event-day-times"><div class="event-card" id="event-114035" data-atlas-row data-atlas-ends="2027-03-13T20:00:00Z" data-atlas-show="k5919ba0980"><a class="time-chip" href="/comedy-atlas/event/laugh-out-loud-comedy-club-york-114035/" aria-label="Sat, Mar 13 · 20:00 – view &amp; tickets"><time datetime="2027-03-13T20:00:00+00:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 15</span><span class="event-day-times"><div class="event-card" id="event-114047" data-atlas-row data-atlas-ends="2027-05-15T19:00:00Z" data-atlas-show="k5919ba0980"><a class="time-chip" href="/comedy-atlas/event/laugh-out-loud-comedy-club-york-114047/" aria-label="Sat, May 15 · 20:00 – view &amp; tickets"><time datetime="2027-05-15T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Aug 21</span><span class="event-day-times"><div class="event-card" id="event-114051" data-atlas-row data-atlas-ends="2027-08-21T19:00:00Z" data-atlas-show="k5919ba0980"><a class="time-chip" href="/comedy-atlas/event/laugh-out-loud-comedy-club-york-114051/" aria-label="Sat, Aug 21 · 20:00 – view &amp; tickets"><time datetime="2027-08-21T20:00:00+01:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-67611" data-atlas-row data-atlas-ends="2026-12-31T18:00:00Z" data-atlas-show="kfdc5a521a5">
   <div class="event-card-inner">
@@ -233,31 +267,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-114029" data-atlas-row data-atlas-ends="2027-01-09T20:00:00Z" data-atlas-show="k52f1d8340d">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laugh Out Loud Comedy Club - York</div>
-        <div class="event-time"><time datetime="2027-01-09T20:00:00+00:00">Sat, Jan 9 · 20:00</time></div>
-      </div>
+      <div class="event-title">Laugh Out Loud Comedy Club - York</div>
       <div class="event-meta"><span>The Basement, City Screen Picturehouse</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laugh-out-loud-comedy-club-york-114029/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, May 1</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-114029" data-atlas-row data-atlas-ends="2027-01-09T20:00:00Z" data-atlas-show="k52f1d8340d"><time datetime="2027-01-09T20:00:00+00:00">Sat, Jan 9 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/laugh-out-loud-comedy-club-york-114029/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-114032" data-atlas-row data-atlas-ends="2027-01-23T20:00:00Z" data-atlas-show="k5919ba0980">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laugh Out Loud Comedy Club - York</div>
-        <div class="event-time"><time datetime="2027-01-23T20:00:00+00:00">Sat, Jan 23 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>York Barbican</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laugh-out-loud-comedy-club-york-114032/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Apr 3</span><span class="event-day-times"><div class="event-card" id="event-114037" data-atlas-row data-atlas-ends="2027-04-03T19:00:00Z" data-atlas-show="k52f1d8340d"><a class="time-chip" href="/comedy-atlas/event/laugh-out-loud-comedy-club-york-114037/" aria-label="Sat, Apr 3 · 20:00 – view &amp; tickets"><time datetime="2027-04-03T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 1</span><span class="event-day-times"><div class="event-card" id="event-114042" data-atlas-row data-atlas-ends="2027-05-01T19:00:00Z" data-atlas-show="k52f1d8340d"><a class="time-chip" href="/comedy-atlas/event/laugh-out-loud-comedy-club-york-114042/" aria-label="Sat, May 1 · 20:00 – view &amp; tickets"><time datetime="2027-05-01T20:00:00+01:00">20:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-47025" data-atlas-row data-atlas-ends="2027-01-27T19:30:00Z" data-atlas-show="k98296ba421">
   <div class="event-card-inner">
@@ -298,122 +325,77 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-71933" data-atlas-row data-atlas-ends="2027-02-15T18:00:00Z" data-atlas-show="kd60d558892">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ricky Gervais - Venue Premium Tickets</div>
-        <div class="event-time"><time datetime="2027-02-15T18:00:00+00:00">Mon, Feb 15 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>York Barbican</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ricky-gervais-venue-premium-tickets-71933/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-70292" data-atlas-row data-atlas-ends="2027-02-15T19:30:00Z" data-atlas-show="k1498010d80">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ricky Gervais: Legend</div>
-        <div class="event-time"><time datetime="2027-02-15T19:30:00+00:00">Mon, Feb 15 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>York Barbican</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ricky-gervais-legend-70292/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-75580" data-atlas-row data-atlas-ends="2027-02-16T18:00:00Z" data-atlas-show="kd60d558892">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ricky Gervais - Venue Premium Tickets</div>
-        <div class="event-time"><time datetime="2027-02-16T18:00:00+00:00">Tue, Feb 16 · 18:00</time></div>
-      </div>
+      <div class="event-title">Ricky Gervais - Venue Premium Tickets</div>
       <div class="event-meta"><span>York Barbican</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ricky-gervais-venue-premium-tickets-75580/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Tue, Feb 16</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-71933" data-atlas-row data-atlas-ends="2027-02-15T18:00:00Z" data-atlas-show="kd60d558892"><time datetime="2027-02-15T18:00:00+00:00">Mon, Feb 15 · 18:00</time><a class="ticket-link" href="/comedy-atlas/event/ricky-gervais-venue-premium-tickets-71933/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Feb 16</span><span class="event-day-times"><div class="event-card" id="event-75580" data-atlas-row data-atlas-ends="2027-02-16T18:00:00Z" data-atlas-show="kd60d558892"><a class="time-chip" href="/comedy-atlas/event/ricky-gervais-venue-premium-tickets-75580/" aria-label="Tue, Feb 16 · 18:00 – view &amp; tickets"><time datetime="2027-02-16T18:00:00+00:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-73931" data-atlas-row data-atlas-ends="2027-02-16T19:30:00Z" data-atlas-show="k1498010d80">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ricky Gervais: Legend</div>
-        <div class="event-time"><time datetime="2027-02-16T19:30:00+00:00">Tue, Feb 16 · 19:30</time></div>
-      </div>
+      <div class="event-title">Ricky Gervais: Legend</div>
       <div class="event-meta"><span>York Barbican</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ricky-gervais-legend-73931/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Tue, Feb 16</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-70292" data-atlas-row data-atlas-ends="2027-02-15T19:30:00Z" data-atlas-show="k1498010d80"><time datetime="2027-02-15T19:30:00+00:00">Mon, Feb 15 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/ricky-gervais-legend-70292/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Feb 16</span><span class="event-day-times"><div class="event-card" id="event-73931" data-atlas-row data-atlas-ends="2027-02-16T19:30:00Z" data-atlas-show="k1498010d80"><a class="time-chip" href="/comedy-atlas/event/ricky-gervais-legend-73931/" aria-label="Tue, Feb 16 · 19:30 – view &amp; tickets"><time datetime="2027-02-16T19:30:00+00:00">19:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-47284" data-atlas-row data-atlas-ends="2027-02-20T18:00:00Z" data-atlas-show="kb335a4f284">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Greg Davies - Full Fat Legend - Venue Premium Tickets</div>
-        <div class="event-time"><time datetime="2027-02-20T18:00:00+00:00">Sat, Feb 20 · 18:00</time></div>
-      </div>
+      <div class="event-title">Greg Davies - Full Fat Legend - Venue Premium Tickets</div>
       <div class="event-meta"><span>York Barbican</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/greg-davies-full-fat-legend-venue-premium-tickets/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, Feb 21</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-47284" data-atlas-row data-atlas-ends="2027-02-20T18:00:00Z" data-atlas-show="kb335a4f284"><time datetime="2027-02-20T18:00:00+00:00">Sat, Feb 20 · 18:00</time><a class="ticket-link" href="/comedy-atlas/event/greg-davies-full-fat-legend-venue-premium-tickets/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Feb 21</span><span class="event-day-times"><div class="event-card" id="event-47307" data-atlas-row data-atlas-ends="2027-02-21T18:00:00Z" data-atlas-show="kb335a4f284"><a class="time-chip" href="/comedy-atlas/event/greg-davies-full-fat-legend-venue-premium-tickets-47307/" aria-label="Sun, Feb 21 · 18:00 – view &amp; tickets"><time datetime="2027-02-21T18:00:00+00:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-47287" data-atlas-row data-atlas-ends="2027-02-20T19:00:00Z" data-atlas-show="k4886a300a7">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Greg Davies - Full Fat Legend</div>
-        <div class="event-time"><time datetime="2027-02-20T19:00:00+00:00">Sat, Feb 20 · 19:00</time></div>
-      </div>
+      <div class="event-title">Greg Davies - Full Fat Legend</div>
       <div class="event-meta"><span>York Barbican</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/greg-davies-full-fat-legend-47287/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, Feb 21</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-47287" data-atlas-row data-atlas-ends="2027-02-20T19:00:00Z" data-atlas-show="k4886a300a7"><time datetime="2027-02-20T19:00:00+00:00">Sat, Feb 20 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/greg-davies-full-fat-legend-47287/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-114034" data-atlas-row data-atlas-ends="2027-02-20T20:00:00Z" data-atlas-show="k5919ba0980">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laugh Out Loud Comedy Club - York</div>
-        <div class="event-time"><time datetime="2027-02-20T20:00:00+00:00">Sat, Feb 20 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>York Barbican</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laugh-out-loud-comedy-club-york-114034/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Feb 21</span><span class="event-day-times"><div class="event-card" id="event-47308" data-atlas-row data-atlas-ends="2027-02-21T19:00:00Z" data-atlas-show="k4886a300a7"><a class="time-chip" href="/comedy-atlas/event/greg-davies-full-fat-legend-47308/" aria-label="Sun, Feb 21 · 19:00 – view &amp; tickets"><time datetime="2027-02-21T19:00:00+00:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-47307" data-atlas-row data-atlas-ends="2027-02-21T18:00:00Z" data-atlas-show="kb335a4f284">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Greg Davies - Full Fat Legend - Venue Premium Tickets</div>
-        <div class="event-time"><time datetime="2027-02-21T18:00:00+00:00">Sun, Feb 21 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>York Barbican</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/greg-davies-full-fat-legend-venue-premium-tickets-47307/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-47308" data-atlas-row data-atlas-ends="2027-02-21T19:00:00Z" data-atlas-show="k4886a300a7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Greg Davies - Full Fat Legend</div>
-        <div class="event-time"><time datetime="2027-02-21T19:00:00+00:00">Sun, Feb 21 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>York Barbican</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/greg-davies-full-fat-legend-47308/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-47367" data-atlas-row data-atlas-ends="2027-02-27T18:00:00Z" data-atlas-show="k8f6c89a00c">
   <div class="event-card-inner">
@@ -467,31 +449,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-63379" data-atlas-row data-atlas-ends="2027-03-10T19:30:00Z" data-atlas-show="k8fcef2f119">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chloe Petts: Call Me by My Surname</div>
-        <div class="event-time"><time datetime="2027-03-10T19:30:00+00:00">Wed, Mar 10 · 19:30</time></div>
-      </div>
+      <div class="event-title">Chloe Petts: Call Me by My Surname</div>
       <div class="event-meta"><span>The Crescent</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chloe-petts-call-me-by-my-surname-63379/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Thu, Mar 11</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-63379" data-atlas-row data-atlas-ends="2027-03-10T19:30:00Z" data-atlas-show="k8fcef2f119"><time datetime="2027-03-10T19:30:00+00:00">Wed, Mar 10 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/chloe-petts-call-me-by-my-surname-63379/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-47495" data-atlas-row data-atlas-ends="2027-03-11T19:30:00Z" data-atlas-show="k8fcef2f119">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chloe Petts: Call Me by My Surname</div>
-        <div class="event-time"><time datetime="2027-03-11T19:30:00+00:00">Thu, Mar 11 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Crescent</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chloe-petts-call-me-by-my-surname-47495/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Mar 11</span><span class="event-day-times"><div class="event-card" id="event-47495" data-atlas-row data-atlas-ends="2027-03-11T19:30:00Z" data-atlas-show="k8fcef2f119"><a class="time-chip" href="/comedy-atlas/event/chloe-petts-call-me-by-my-surname-47495/" aria-label="Thu, Mar 11 · 19:30 – view &amp; tickets"><time datetime="2027-03-11T19:30:00+00:00">19:30</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-47522" data-atlas-row data-atlas-ends="2027-03-13T13:30:00Z" data-atlas-show="kd78514399d">
   <div class="event-card-inner">
@@ -516,19 +490,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>York Barbican</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/alan-carr-have-i-said-too-much-47524/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114035" data-atlas-row data-atlas-ends="2027-03-13T20:00:00Z" data-atlas-show="k5919ba0980">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laugh Out Loud Comedy Club - York</div>
-        <div class="event-time"><time datetime="2027-03-13T20:00:00+00:00">Sat, Mar 13 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>York Barbican</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laugh-out-loud-comedy-club-york-114035/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -607,19 +568,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>York Barbican</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/roy-chubby-brown-venue-premium-tickets/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114037" data-atlas-row data-atlas-ends="2027-04-03T19:00:00Z" data-atlas-show="k52f1d8340d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laugh Out Loud Comedy Club - York</div>
-        <div class="event-time"><time datetime="2027-04-03T20:00:00+01:00">Sat, Apr 3 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>The Basement, City Screen Picturehouse</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laugh-out-loud-comedy-club-york-114037/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -740,19 +688,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-114042" data-atlas-row data-atlas-ends="2027-05-01T19:00:00Z" data-atlas-show="k52f1d8340d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laugh Out Loud Comedy Club - York</div>
-        <div class="event-time"><time datetime="2027-05-01T20:00:00+01:00">Sat, May 1 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>The Basement, City Screen Picturehouse</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laugh-out-loud-comedy-club-york-114042/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-47922" data-atlas-row data-atlas-ends="2027-05-05T18:00:00Z" data-atlas-show="ke4db63c3a8">
   <div class="event-card-inner">
     
@@ -844,31 +779,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-48009" data-atlas-row data-atlas-ends="2027-05-14T18:30:00Z" data-atlas-show="k8a5e5d0cc4">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Scott Bennett - Stuff</div>
-        <div class="event-time"><time datetime="2027-05-14T19:30:00+01:00">Fri, May 14 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>York Barbican</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/scott-bennett-stuff-48009/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114047" data-atlas-row data-atlas-ends="2027-05-15T19:00:00Z" data-atlas-show="k5919ba0980">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laugh Out Loud Comedy Club - York</div>
-        <div class="event-time"><time datetime="2027-05-15T20:00:00+01:00">Sat, May 15 · 20:00</time></div>
-      </div>
+      <div class="event-title">Scott Bennett - Stuff</div>
       <div class="event-meta"><span>York Barbican</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laugh-out-loud-comedy-club-york-114047/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Jul 17</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-48009" data-atlas-row data-atlas-ends="2027-05-14T18:30:00Z" data-atlas-show="k8a5e5d0cc4"><time datetime="2027-05-14T19:30:00+01:00">Fri, May 14 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/scott-bennett-stuff-48009/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jul 17</span><span class="event-day-times"><div class="event-card" id="event-89443" data-atlas-row data-atlas-ends="2027-07-17T18:30:00Z" data-atlas-show="k8a5e5d0cc4"><a class="time-chip" href="/comedy-atlas/event/scott-bennett-stuff-89443/" aria-label="Sat, Jul 17 · 19:30 – view &amp; tickets"><time datetime="2027-07-17T19:30:00+01:00">19:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-92924" data-atlas-row data-atlas-ends="2027-05-25T18:00:00Z" data-atlas-show="kb446480e49">
   <div class="event-card-inner">
@@ -961,32 +888,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-89443" data-atlas-row data-atlas-ends="2027-07-17T18:30:00Z" data-atlas-show="k8a5e5d0cc4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Scott Bennett - Stuff</div>
-        <div class="event-time"><time datetime="2027-07-17T19:30:00+01:00">Sat, Jul 17 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>York Barbican</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/scott-bennett-stuff-89443/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114051" data-atlas-row data-atlas-ends="2027-08-21T19:00:00Z" data-atlas-show="k5919ba0980">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laugh Out Loud Comedy Club - York</div>
-        <div class="event-time"><time datetime="2027-08-21T20:00:00+01:00">Sat, Aug 21 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>York Barbican</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laugh-out-loud-comedy-club-york-114051/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-77061" data-atlas-row data-atlas-ends="2027-10-10T19:00:00Z" data-atlas-show="ka003f67c34">
   <div class="event-card-inner">
     
@@ -1026,31 +927,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-75749" data-atlas-row data-atlas-ends="2027-10-20T18:00:00Z" data-atlas-show="k1bca7c2c74">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Tom Houghton: How The Mighty</div>
-        <div class="event-time"><time datetime="2027-10-20T19:00:00+01:00">Wed, Oct 20 · 19:00</time></div>
-      </div>
+      <div class="event-title">Tom Houghton: How The Mighty</div>
       <div class="event-meta"><span>The Crescent</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tom-houghton-how-the-mighty-75749/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Wed, Oct 20</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-75749" data-atlas-row data-atlas-ends="2027-10-20T18:00:00Z" data-atlas-show="k1bca7c2c74"><time datetime="2027-10-20T19:00:00+01:00">Wed, Oct 20 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/tom-houghton-how-the-mighty-75749/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-75750" data-atlas-row data-atlas-ends="2027-10-20T18:30:00Z" data-atlas-show="ka10fa1b7d4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Tom Houghton: How the Mighty</div>
-        <div class="event-time"><time datetime="2027-10-20T19:30:00+01:00">Wed, Oct 20 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Crescent</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tom-houghton-how-the-mighty-75750/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Oct 20</span><span class="event-day-times"><div class="event-card" id="event-75750" data-atlas-row data-atlas-ends="2027-10-20T18:30:00Z" data-atlas-show="ka10fa1b7d4"><a class="time-chip" href="/comedy-atlas/event/tom-houghton-how-the-mighty-75750/" aria-label="Wed, Oct 20 · 19:30 – view &amp; tickets"><time datetime="2027-10-20T19:30:00+01:00">19:30</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-48430" data-atlas-row data-atlas-ends="2027-12-11T18:00:00Z" data-atlas-show="kb51a9b9e31">
   <div class="event-card-inner">
@@ -1191,6 +1084,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

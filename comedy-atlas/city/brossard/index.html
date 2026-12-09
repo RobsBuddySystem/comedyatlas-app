@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -194,31 +219,43 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 
 <section id="atlas-city-venues"><h2 class="section-heading">Comedy venues in Brossard</h2><ul><li>Théâtre Manuvie <span class="place-meta">44 upcoming shows</span></li><li>Le Club DIX30 <span class="place-meta">28 upcoming shows</span></li></ul></section>
 <h2 class="section-heading">Upcoming shows</h2>
-<div class="event-card" id="event-45058" data-atlas-row data-atlas-ends="2026-12-11T01:00:00Z" data-atlas-show="k04316fd785">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Sam Breton - Ga-lé aller</div>
-        <div class="event-time"><time datetime="2026-12-10T20:00:00-05:00">Thu, Dec 10 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sam-breton-ga-le-aller-45058/">View &amp; tickets →</a>
+      <div class="event-title">Sam Breton - Ga-lé aller</div>
+      <div class="event-meta"><span>Théâtre Manuvie</span></div>
+      <div class="event-cadence">3 dates, through Thu, Jan 28</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-45058" data-atlas-row data-atlas-ends="2026-12-11T01:00:00Z" data-atlas-show="k04316fd785"><time datetime="2026-12-10T20:00:00-05:00">Thu, Dec 10 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/sam-breton-ga-le-aller-45058/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Jan 27</span><span class="event-day-times"><div class="event-card" id="event-114026" data-atlas-row data-atlas-ends="2027-01-28T01:00:00Z" data-atlas-show="k04316fd785"><a class="time-chip" href="/comedy-atlas/event/sam-breton-ga-le-aller-114026/" aria-label="Wed, Jan 27 · 20:00 – view &amp; tickets"><time datetime="2027-01-27T20:00:00-05:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Jan 28</span><span class="event-day-times"><div class="event-card" id="event-70250" data-atlas-row data-atlas-ends="2027-01-29T01:00:00Z" data-atlas-show="k04316fd785"><a class="time-chip" href="/comedy-atlas/event/sam-breton-ga-le-aller-70250/" aria-label="Thu, Jan 28 · 20:00 – view &amp; tickets"><time datetime="2027-01-28T20:00:00-05:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-45060" data-atlas-row data-atlas-ends="2026-12-12T01:00:00Z" data-atlas-show="kc8929947ec">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Pierre Hébert</div>
-        <div class="event-time"><time datetime="2026-12-11T20:00:00-05:00">Fri, Dec 11 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/pierre-hebert/">View &amp; tickets →</a>
+      <div class="event-title">Pierre Hébert</div>
+      <div class="event-meta"><span>Théâtre Manuvie</span></div>
+      <div class="event-cadence">3 dates, through Fri, Feb 26</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-45060" data-atlas-row data-atlas-ends="2026-12-12T01:00:00Z" data-atlas-show="kc8929947ec"><time datetime="2026-12-11T20:00:00-05:00">Fri, Dec 11 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/pierre-hebert/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Jan 26</span><span class="event-day-times"><div class="event-card" id="event-45109" data-atlas-row data-atlas-ends="2027-01-27T01:00:00Z" data-atlas-show="kc8929947ec"><a class="time-chip" href="/comedy-atlas/event/pierre-hebert-45109/" aria-label="Tue, Jan 26 · 20:00 – view &amp; tickets"><time datetime="2027-01-26T20:00:00-05:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Feb 26</span><span class="event-day-times"><div class="event-card" id="event-120065" data-atlas-row data-atlas-ends="2027-02-27T01:00:00Z" data-atlas-show="kc8929947ec"><a class="time-chip" href="/comedy-atlas/event/pierre-hebert-120065/" aria-label="Fri, Feb 26 · 20:00 – view &amp; tickets"><time datetime="2027-02-26T20:00:00-05:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-45066" data-atlas-row data-atlas-ends="2026-12-17T01:00:00Z" data-atlas-show="k6b0892537d">
   <div class="event-card-inner">
@@ -233,18 +270,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-45070" data-atlas-row data-atlas-ends="2026-12-18T01:00:00Z" data-atlas-show="kb546476be1">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Simon Gouache - Pour l&#x27;instant</div>
-        <div class="event-time"><time datetime="2026-12-17T20:00:00-05:00">Thu, Dec 17 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/simon-gouache-pour-l-instant-45070/">View &amp; tickets →</a>
+      <div class="event-title">Simon Gouache - Pour l&#x27;instant</div>
+      <div class="event-meta"><span>Théâtre Manuvie</span></div>
+      <div class="event-cadence">3 dates, through Sat, Jan 9</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-45070" data-atlas-row data-atlas-ends="2026-12-18T01:00:00Z" data-atlas-show="kb546476be1"><time datetime="2026-12-17T20:00:00-05:00">Thu, Dec 17 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/simon-gouache-pour-l-instant-45070/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jan 8</span><span class="event-day-times"><div class="event-card" id="event-114024" data-atlas-row data-atlas-ends="2027-01-09T01:00:00Z" data-atlas-show="kb546476be1"><a class="time-chip" href="/comedy-atlas/event/simon-gouache-pour-l-instant-114024/" aria-label="Fri, Jan 8 · 20:00 – view &amp; tickets"><time datetime="2027-01-08T20:00:00-05:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 9</span><span class="event-day-times"><div class="event-card" id="event-80050" data-atlas-row data-atlas-ends="2027-01-10T01:00:00Z" data-atlas-show="kb546476be1"><a class="time-chip" href="/comedy-atlas/event/simon-gouache-pour-l-instant-80050/" aria-label="Sat, Jan 9 · 20:00 – view &amp; tickets"><time datetime="2027-01-09T20:00:00-05:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-45075" data-atlas-row data-atlas-ends="2026-12-22T01:00:00Z" data-atlas-show="kf347ce99d9">
   <div class="event-card-inner">
@@ -272,31 +315,43 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-45078" data-atlas-row data-atlas-ends="2027-01-07T01:00:00Z" data-atlas-show="k26abcf5b3f">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Guy Nantel</div>
-        <div class="event-time"><time datetime="2027-01-06T20:00:00-05:00">Wed, Jan 6 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/guy-nantel-45078/">View &amp; tickets →</a>
+      <div class="event-title">Guy Nantel</div>
+      <div class="event-meta"><span>Théâtre Manuvie</span></div>
+      <div class="event-cadence">3 dates, through Sun, Apr 25</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-45078" data-atlas-row data-atlas-ends="2027-01-07T01:00:00Z" data-atlas-show="k26abcf5b3f"><time datetime="2027-01-06T20:00:00-05:00">Wed, Jan 6 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/guy-nantel-45078/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Apr 1</span><span class="event-day-times"><div class="event-card" id="event-88388" data-atlas-row data-atlas-ends="2027-04-02T00:00:00Z" data-atlas-show="k26abcf5b3f"><a class="time-chip" href="/comedy-atlas/event/guy-nantel-88388/" aria-label="Thu, Apr 1 · 20:00 – view &amp; tickets"><time datetime="2027-04-01T20:00:00-04:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Apr 25</span><span class="event-day-times"><div class="event-card" id="event-117712" data-atlas-row data-atlas-ends="2027-04-26T00:00:00Z" data-atlas-show="k26abcf5b3f"><a class="time-chip" href="/comedy-atlas/event/guy-nantel-117712/" aria-label="Sun, Apr 25 · 20:00 – view &amp; tickets"><time datetime="2027-04-25T20:00:00-04:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-45079" data-atlas-row data-atlas-ends="2027-01-08T01:00:00Z" data-atlas-show="k9d3143f219">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Dom Babin</div>
-        <div class="event-time"><time datetime="2027-01-07T20:00:00-05:00">Thu, Jan 7 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/dom-babin-45079/">View &amp; tickets →</a>
+      <div class="event-title">Dom Babin</div>
+      <div class="event-meta"><span>Théâtre Manuvie</span></div>
+      <div class="event-cadence">3 dates, through Sat, Feb 27</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-45079" data-atlas-row data-atlas-ends="2027-01-08T01:00:00Z" data-atlas-show="k9d3143f219"><time datetime="2027-01-07T20:00:00-05:00">Thu, Jan 7 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/dom-babin-45079/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Jan 13</span><span class="event-day-times"><div class="event-card" id="event-114025" data-atlas-row data-atlas-ends="2027-01-14T01:00:00Z" data-atlas-show="k9d3143f219"><a class="time-chip" href="/comedy-atlas/event/dom-babin-114025/" aria-label="Wed, Jan 13 · 20:00 – view &amp; tickets"><time datetime="2027-01-13T20:00:00-05:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 27</span><span class="event-day-times"><div class="event-card" id="event-88387" data-atlas-row data-atlas-ends="2027-02-28T01:00:00Z" data-atlas-show="k9d3143f219"><a class="time-chip" href="/comedy-atlas/event/dom-babin-88387/" aria-label="Sat, Feb 27 · 20:00 – view &amp; tickets"><time datetime="2027-02-27T20:00:00-05:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-45080" data-atlas-row data-atlas-ends="2027-01-09T01:00:00Z" data-atlas-show="k58d2b79c53">
   <div class="event-card-inner">
@@ -311,57 +366,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-92703" data-atlas-row data-atlas-ends="2027-01-09T01:00:00Z" data-atlas-show="k58e15b0242">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Simon Gouache</div>
-        <div class="event-time"><time datetime="2027-01-08T20:00:00-05:00">Fri, Jan 8 · 20:00</time></div>
-      </div>
+      <div class="event-title">Simon Gouache</div>
       <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/simon-gouache-92703/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Jan 9</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-92703" data-atlas-row data-atlas-ends="2027-01-09T01:00:00Z" data-atlas-show="k58e15b0242"><time datetime="2027-01-08T20:00:00-05:00">Fri, Jan 8 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/simon-gouache-92703/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-114024" data-atlas-row data-atlas-ends="2027-01-09T01:00:00Z" data-atlas-show="kb546476be1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Simon Gouache - Pour l&#x27;instant</div>
-        <div class="event-time"><time datetime="2027-01-08T20:00:00-05:00">Fri, Jan 8 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/simon-gouache-pour-l-instant-114024/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jan 9</span><span class="event-day-times"><div class="event-card" id="event-76985" data-atlas-row data-atlas-ends="2027-01-10T01:00:00Z" data-atlas-show="k58e15b0242"><a class="time-chip" href="/comedy-atlas/event/simon-gouache/" aria-label="Sat, Jan 9 · 20:00 – view &amp; tickets"><time datetime="2027-01-09T20:00:00-05:00">20:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-76985" data-atlas-row data-atlas-ends="2027-01-10T01:00:00Z" data-atlas-show="k58e15b0242">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Simon Gouache</div>
-        <div class="event-time"><time datetime="2027-01-09T20:00:00-05:00">Sat, Jan 9 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/simon-gouache/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-80050" data-atlas-row data-atlas-ends="2027-01-10T01:00:00Z" data-atlas-show="kb546476be1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Simon Gouache - Pour l&#x27;instant</div>
-        <div class="event-time"><time datetime="2027-01-09T20:00:00-05:00">Sat, Jan 9 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/simon-gouache-pour-l-instant-80050/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-45083" data-atlas-row data-atlas-ends="2027-01-14T01:00:00Z" data-atlas-show="k8ad7b449d2">
   <div class="event-card-inner">
@@ -376,44 +397,41 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-114025" data-atlas-row data-atlas-ends="2027-01-14T01:00:00Z" data-atlas-show="k9d3143f219">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Dom Babin</div>
-        <div class="event-time"><time datetime="2027-01-13T20:00:00-05:00">Wed, Jan 13 · 20:00</time></div>
-      </div>
+      <div class="event-title">Richardson Zéphir</div>
+      <div class="event-meta"><span>Le Club DIX30</span></div>
+      <div class="event-cadence">2 dates, through Fri, May 21</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-45086" data-atlas-row data-atlas-ends="2027-01-15T01:00:00Z" data-atlas-show="kaa420aa1cf"><time datetime="2027-01-14T20:00:00-05:00">Thu, Jan 14 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/richardson-zephir/">View &amp; tickets →</a></div></div>
+      
+    </div>
+  </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, May 21</span><span class="event-day-times"><div class="event-card" id="event-90917" data-atlas-row data-atlas-ends="2027-05-22T00:00:00Z" data-atlas-show="kaa420aa1cf"><a class="time-chip" href="/comedy-atlas/event/richardson-zephir-90917/" aria-label="Fri, May 21 · 20:00 – view &amp; tickets"><time datetime="2027-05-21T20:00:00-04:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
+</div>
+<div class="event-group" data-atlas-group>
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-title">Megan Brouillard</div>
       <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/dom-babin-114025/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Wed, Apr 28</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-45087" data-atlas-row data-atlas-ends="2027-01-15T01:00:00Z" data-atlas-show="kd8c85826d2"><time datetime="2027-01-14T20:00:00-05:00">Thu, Jan 14 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/megan-brouillard/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-45086" data-atlas-row data-atlas-ends="2027-01-15T01:00:00Z" data-atlas-show="kaa420aa1cf">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Richardson Zéphir</div>
-        <div class="event-time"><time datetime="2027-01-14T20:00:00-05:00">Thu, Jan 14 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Le Club DIX30</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/richardson-zephir/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Apr 28</span><span class="event-day-times"><div class="event-card" id="event-86227" data-atlas-row data-atlas-ends="2027-04-29T00:00:00Z" data-atlas-show="kd8c85826d2"><a class="time-chip" href="/comedy-atlas/event/megan-brouillard-86227/" aria-label="Wed, Apr 28 · 20:00 – view &amp; tickets"><time datetime="2027-04-28T20:00:00-04:00">20:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-45087" data-atlas-row data-atlas-ends="2027-01-15T01:00:00Z" data-atlas-show="kd8c85826d2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Megan Brouillard</div>
-        <div class="event-time"><time datetime="2027-01-14T20:00:00-05:00">Thu, Jan 14 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/megan-brouillard/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-45092" data-atlas-row data-atlas-ends="2027-01-16T01:00:00Z" data-atlas-show="keea5f5a135">
   <div class="event-card-inner">
@@ -428,57 +446,66 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-45098" data-atlas-row data-atlas-ends="2027-01-17T01:00:00Z" data-atlas-show="k6707579142">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Christine Morency</div>
-        <div class="event-time"><time datetime="2027-01-16T20:00:00-05:00">Sat, Jan 16 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/christine-morency/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-45100" data-atlas-row data-atlas-ends="2027-01-20T01:00:00Z" data-atlas-show="k43f6b1b5c6">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Stéphane Rousseau</div>
-        <div class="event-time"><time datetime="2027-01-19T20:00:00-05:00">Tue, Jan 19 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/stephane-rousseau/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-45101" data-atlas-row data-atlas-ends="2027-01-21T01:00:00Z" data-atlas-show="k43f6b1b5c6">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Stéphane Rousseau</div>
-        <div class="event-time"><time datetime="2027-01-20T20:00:00-05:00">Wed, Jan 20 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/stephane-rousseau-45101/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-86225" data-atlas-row data-atlas-ends="2027-01-22T01:00:00Z" data-atlas-show="k8a6624fca2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Dominic Paquet - J&#x27;comprends la game</div>
-        <div class="event-time"><time datetime="2027-01-21T20:00:00-05:00">Thu, Jan 21 · 20:00</time></div>
-      </div>
+      <div class="event-title">Christine Morency</div>
       <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/dominic-paquet-j-comprends-la-game-86225/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, May 9</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-45098" data-atlas-row data-atlas-ends="2027-01-17T01:00:00Z" data-atlas-show="k6707579142"><time datetime="2027-01-16T20:00:00-05:00">Sat, Jan 16 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/christine-morency/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Mar 11</span><span class="event-day-times"><div class="event-card" id="event-45170" data-atlas-row data-atlas-ends="2027-03-12T01:00:00Z" data-atlas-show="k6707579142"><a class="time-chip" href="/comedy-atlas/event/christine-morency-45170/" aria-label="Thu, Mar 11 · 20:00 – view &amp; tickets"><time datetime="2027-03-11T20:00:00-05:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, May 9</span><span class="event-day-times"><div class="event-card" id="event-88389" data-atlas-row data-atlas-ends="2027-05-09T19:00:00Z" data-atlas-show="k6707579142"><a class="time-chip" href="/comedy-atlas/event/christine-morency-88389/" aria-label="Sun, May 9 · 15:00 – view &amp; tickets"><time datetime="2027-05-09T15:00:00-04:00">15:00</time></a></div></span></div>
+    </div>
+  </details>
+</div>
+<div class="event-group" data-atlas-group>
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-title">Stéphane Rousseau</div>
+      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
+      <div class="event-cadence">7 dates, through Sat, Jul 3</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-45100" data-atlas-row data-atlas-ends="2027-01-20T01:00:00Z" data-atlas-show="k43f6b1b5c6"><time datetime="2027-01-19T20:00:00-05:00">Tue, Jan 19 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/stephane-rousseau/">View &amp; tickets →</a></div></div>
+      
+    </div>
+  </div>
+  <details class="event-more">
+    <summary>6 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Jan 20</span><span class="event-day-times"><div class="event-card" id="event-45101" data-atlas-row data-atlas-ends="2027-01-21T01:00:00Z" data-atlas-show="k43f6b1b5c6"><a class="time-chip" href="/comedy-atlas/event/stephane-rousseau-45101/" aria-label="Wed, Jan 20 · 20:00 – view &amp; tickets"><time datetime="2027-01-20T20:00:00-05:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Apr 8</span><span class="event-day-times"><div class="event-card" id="event-45190" data-atlas-row data-atlas-ends="2027-04-09T00:00:00Z" data-atlas-show="k43f6b1b5c6"><a class="time-chip" href="/comedy-atlas/event/stephane-rousseau-45190/" aria-label="Thu, Apr 8 · 20:00 – view &amp; tickets"><time datetime="2027-04-08T20:00:00-04:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 9</span><span class="event-day-times"><div class="event-card" id="event-45191" data-atlas-row data-atlas-ends="2027-04-10T00:00:00Z" data-atlas-show="k43f6b1b5c6"><a class="time-chip" href="/comedy-atlas/event/stephane-rousseau-45191/" aria-label="Fri, Apr 9 · 20:00 – view &amp; tickets"><time datetime="2027-04-09T20:00:00-04:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, May 21</span><span class="event-day-times"><div class="event-card" id="event-45227" data-atlas-row data-atlas-ends="2027-05-22T00:00:00Z" data-atlas-show="k43f6b1b5c6"><a class="time-chip" href="/comedy-atlas/event/stephane-rousseau-45227/" aria-label="Fri, May 21 · 20:00 – view &amp; tickets"><time datetime="2027-05-21T20:00:00-04:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jul 2</span><span class="event-day-times"><div class="event-card" id="event-45235" data-atlas-row data-atlas-ends="2027-07-03T00:00:00Z" data-atlas-show="k43f6b1b5c6"><a class="time-chip" href="/comedy-atlas/event/stephane-rousseau-45235/" aria-label="Fri, Jul 2 · 20:00 – view &amp; tickets"><time datetime="2027-07-02T20:00:00-04:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jul 3</span><span class="event-day-times"><div class="event-card" id="event-45236" data-atlas-row data-atlas-ends="2027-07-04T00:00:00Z" data-atlas-show="k43f6b1b5c6"><a class="time-chip" href="/comedy-atlas/event/stephane-rousseau-45236/" aria-label="Sat, Jul 3 · 20:00 – view &amp; tickets"><time datetime="2027-07-03T20:00:00-04:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
+</div>
+<div class="event-group" data-atlas-group>
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-title">Dominic Paquet - J&#x27;comprends la game</div>
+      <div class="event-meta"><span>Théâtre Manuvie</span></div>
+      <div class="event-cadence">3 dates, through Thu, Feb 25</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-86225" data-atlas-row data-atlas-ends="2027-01-22T01:00:00Z" data-atlas-show="k8a6624fca2"><time datetime="2027-01-21T20:00:00-05:00">Thu, Jan 21 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/dominic-paquet-j-comprends-la-game-86225/">View &amp; tickets →</a></div></div>
+      
+    </div>
+  </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jan 22</span><span class="event-day-times"><div class="event-card" id="event-45103" data-atlas-row data-atlas-ends="2027-01-23T01:00:00Z" data-atlas-show="k8a6624fca2"><a class="time-chip" href="/comedy-atlas/event/dominic-paquet-j-comprends-la-game-45103/" aria-label="Fri, Jan 22 · 20:00 – view &amp; tickets"><time datetime="2027-01-22T20:00:00-05:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Feb 25</span><span class="event-day-times"><div class="event-card" id="event-114027" data-atlas-row data-atlas-ends="2027-02-26T01:00:00Z" data-atlas-show="k8a6624fca2"><a class="time-chip" href="/comedy-atlas/event/dominic-paquet-j-comprends-la-game-114027/" aria-label="Thu, Feb 25 · 20:00 – view &amp; tickets"><time datetime="2027-02-25T20:00:00-05:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-45102" data-atlas-row data-atlas-ends="2027-01-23T01:00:00Z" data-atlas-show="k4eb217b854">
   <div class="event-card-inner">
@@ -493,31 +520,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-45103" data-atlas-row data-atlas-ends="2027-01-23T01:00:00Z" data-atlas-show="k8a6624fca2">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Dominic Paquet - J&#x27;comprends la game</div>
-        <div class="event-time"><time datetime="2027-01-22T20:00:00-05:00">Fri, Jan 22 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/dominic-paquet-j-comprends-la-game-45103/">View &amp; tickets →</a>
+      <div class="event-title">Mariana Mazza</div>
+      <div class="event-meta"><span>Théâtre Manuvie</span></div>
+      <div class="event-cadence">2 dates, through Fri, Apr 2</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-45105" data-atlas-row data-atlas-ends="2027-01-24T01:00:00Z" data-atlas-show="kbd850b4c02"><time datetime="2027-01-23T20:00:00-05:00">Sat, Jan 23 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/mariana-mazza/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-45105" data-atlas-row data-atlas-ends="2027-01-24T01:00:00Z" data-atlas-show="kbd850b4c02">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Mariana Mazza</div>
-        <div class="event-time"><time datetime="2027-01-23T20:00:00-05:00">Sat, Jan 23 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/mariana-mazza/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Apr 2</span><span class="event-day-times"><div class="event-card" id="event-120066" data-atlas-row data-atlas-ends="2027-04-03T00:00:00Z" data-atlas-show="kbd850b4c02"><a class="time-chip" href="/comedy-atlas/event/mariana-mazza-120066/" aria-label="Fri, Apr 2 · 20:00 – view &amp; tickets"><time datetime="2027-04-02T20:00:00-04:00">20:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-45108" data-atlas-row data-atlas-ends="2027-01-24T01:00:00Z" data-atlas-show="k844f489905">
   <div class="event-card-inner">
@@ -532,70 +551,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-45109" data-atlas-row data-atlas-ends="2027-01-27T01:00:00Z" data-atlas-show="kc8929947ec">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Pierre Hébert</div>
-        <div class="event-time"><time datetime="2027-01-26T20:00:00-05:00">Tue, Jan 26 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/pierre-hebert-45109/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-92704" data-atlas-row data-atlas-ends="2027-01-28T01:00:00Z" data-atlas-show="k716a17c8d6">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Sam Breton</div>
-        <div class="event-time"><time datetime="2027-01-27T20:00:00-05:00">Wed, Jan 27 · 20:00</time></div>
-      </div>
+      <div class="event-title">Sam Breton</div>
       <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sam-breton-92704/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Thu, Jan 28</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-92704" data-atlas-row data-atlas-ends="2027-01-28T01:00:00Z" data-atlas-show="k716a17c8d6"><time datetime="2027-01-27T20:00:00-05:00">Wed, Jan 27 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/sam-breton-92704/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-114026" data-atlas-row data-atlas-ends="2027-01-28T01:00:00Z" data-atlas-show="k04316fd785">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Sam Breton - Ga-lé aller</div>
-        <div class="event-time"><time datetime="2027-01-27T20:00:00-05:00">Wed, Jan 27 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sam-breton-ga-le-aller-114026/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Jan 28</span><span class="event-day-times"><div class="event-card" id="event-68084" data-atlas-row data-atlas-ends="2027-01-29T01:00:00Z" data-atlas-show="k716a17c8d6"><a class="time-chip" href="/comedy-atlas/event/sam-breton/" aria-label="Thu, Jan 28 · 20:00 – view &amp; tickets"><time datetime="2027-01-28T20:00:00-05:00">20:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-68084" data-atlas-row data-atlas-ends="2027-01-29T01:00:00Z" data-atlas-show="k716a17c8d6">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Sam Breton</div>
-        <div class="event-time"><time datetime="2027-01-28T20:00:00-05:00">Thu, Jan 28 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sam-breton/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-70250" data-atlas-row data-atlas-ends="2027-01-29T01:00:00Z" data-atlas-show="k04316fd785">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Sam Breton - Ga-lé aller</div>
-        <div class="event-time"><time datetime="2027-01-28T20:00:00-05:00">Thu, Jan 28 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sam-breton-ga-le-aller-70250/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-45111" data-atlas-row data-atlas-ends="2027-01-30T01:00:00Z" data-atlas-show="k990f02e558">
   <div class="event-card-inner">
@@ -610,57 +582,61 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-45112" data-atlas-row data-atlas-ends="2027-01-30T01:00:00Z" data-atlas-show="k47d91f16b3">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Pierre-Yves Roy-Desmarais</div>
-        <div class="event-time"><time datetime="2027-01-29T20:00:00-05:00">Fri, Jan 29 · 20:00</time></div>
-      </div>
+      <div class="event-title">Pierre-Yves Roy-Desmarais</div>
       <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/pierre-yves-roy-desmarais-45112/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Fri, May 28</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-45112" data-atlas-row data-atlas-ends="2027-01-30T01:00:00Z" data-atlas-show="k47d91f16b3"><time datetime="2027-01-29T20:00:00-05:00">Fri, Jan 29 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/pierre-yves-roy-desmarais-45112/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-45113" data-atlas-row data-atlas-ends="2027-01-31T01:00:00Z" data-atlas-show="k47d91f16b3">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Pierre-Yves Roy-Desmarais</div>
-        <div class="event-time"><time datetime="2027-01-30T20:00:00-05:00">Sat, Jan 30 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/pierre-yves-roy-desmarais-45113/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jan 30</span><span class="event-day-times"><div class="event-card" id="event-45113" data-atlas-row data-atlas-ends="2027-01-31T01:00:00Z" data-atlas-show="k47d91f16b3"><a class="time-chip" href="/comedy-atlas/event/pierre-yves-roy-desmarais-45113/" aria-label="Sat, Jan 30 · 20:00 – view &amp; tickets"><time datetime="2027-01-30T20:00:00-05:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, May 27</span><span class="event-day-times"><div class="event-card" id="event-45228" data-atlas-row data-atlas-ends="2027-05-28T00:00:00Z" data-atlas-show="k47d91f16b3"><a class="time-chip" href="/comedy-atlas/event/pierre-yves-roy-desmarais-45228/" aria-label="Thu, May 27 · 20:00 – view &amp; tickets"><time datetime="2027-05-27T20:00:00-04:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, May 28</span><span class="event-day-times"><div class="event-card" id="event-45230" data-atlas-row data-atlas-ends="2027-05-29T00:00:00Z" data-atlas-show="k47d91f16b3"><a class="time-chip" href="/comedy-atlas/event/pierre-yves-roy-desmarais-45230/" aria-label="Fri, May 28 · 20:00 – view &amp; tickets"><time datetime="2027-05-28T20:00:00-04:00">20:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
-<div class="event-card" id="event-45114" data-atlas-row data-atlas-ends="2027-01-31T20:00:00Z" data-atlas-show="k40c13a7817">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">P-A Méthot</div>
-        <div class="event-time"><time datetime="2027-01-31T15:00:00-05:00">Sun, Jan 31 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/p-a-methot-45114/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-67956" data-atlas-row data-atlas-ends="2027-02-04T01:00:00Z" data-atlas-show="k2318455ec5">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Charles Brunet</div>
-        <div class="event-time"><time datetime="2027-02-03T20:00:00-05:00">Wed, Feb 3 · 20:00</time></div>
-      </div>
+      <div class="event-title">P-A Méthot</div>
       <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/charles-brunet-67956/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, May 22</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-45114" data-atlas-row data-atlas-ends="2027-01-31T20:00:00Z" data-atlas-show="k40c13a7817"><time datetime="2027-01-31T15:00:00-05:00">Sun, Jan 31 · 15:00</time><a class="ticket-link" href="/comedy-atlas/event/p-a-methot-45114/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, May 22</span><span class="event-day-times"><div class="event-card" id="event-92707" data-atlas-row data-atlas-ends="2027-05-23T00:00:00Z" data-atlas-show="k40c13a7817"><a class="time-chip" href="/comedy-atlas/event/p-a-methot-92707/" aria-label="Sat, May 22 · 20:00 – view &amp; tickets"><time datetime="2027-05-22T20:00:00-04:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
+</div>
+<div class="event-group" data-atlas-group>
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-title">Charles Brunet</div>
+      <div class="event-meta"><span>Théâtre Manuvie</span></div>
+      <div class="event-cadence">2 dates, through Sun, May 23</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-67956" data-atlas-row data-atlas-ends="2027-02-04T01:00:00Z" data-atlas-show="k2318455ec5"><time datetime="2027-02-03T20:00:00-05:00">Wed, Feb 3 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/charles-brunet-67956/">View &amp; tickets →</a></div></div>
+      
+    </div>
+  </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, May 23</span><span class="event-day-times"><div class="event-card" id="event-120068" data-atlas-row data-atlas-ends="2027-05-24T00:00:00Z" data-atlas-show="k2318455ec5"><a class="time-chip" href="/comedy-atlas/event/charles-brunet-120068/" aria-label="Sun, May 23 · 20:00 – view &amp; tickets"><time datetime="2027-05-23T20:00:00-04:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-45116" data-atlas-row data-atlas-ends="2027-02-05T01:00:00Z" data-atlas-show="k46bd1b3e97">
   <div class="event-card-inner">
@@ -688,44 +664,42 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-45119" data-atlas-row data-atlas-ends="2027-02-06T01:00:00Z" data-atlas-show="k9a5066070b">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Mibenson Sylvain</div>
-        <div class="event-time"><time datetime="2027-02-05T20:00:00-05:00">Fri, Feb 5 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Le Club DIX30</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/mibenson-sylvain/">View &amp; tickets →</a>
+      <div class="event-title">Mibenson Sylvain</div>
+      <div class="event-meta"><span>Le Club DIX30</span></div>
+      <div class="event-cadence">2 dates, through Thu, Apr 1</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-45119" data-atlas-row data-atlas-ends="2027-02-06T01:00:00Z" data-atlas-show="k9a5066070b"><time datetime="2027-02-05T20:00:00-05:00">Fri, Feb 5 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/mibenson-sylvain/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Apr 1</span><span class="event-day-times"><div class="event-card" id="event-70251" data-atlas-row data-atlas-ends="2027-04-02T00:00:00Z" data-atlas-show="k9a5066070b"><a class="time-chip" href="/comedy-atlas/event/mibenson-sylvain-70251/" aria-label="Thu, Apr 1 · 20:00 – view &amp; tickets"><time datetime="2027-04-01T20:00:00-04:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-45120" data-atlas-row data-atlas-ends="2027-02-06T01:00:00Z" data-atlas-show="k1fa0b86373">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jean-Michel Anctil</div>
-        <div class="event-time"><time datetime="2027-02-05T20:00:00-05:00">Fri, Feb 5 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jean-michel-anctil-45120/">View &amp; tickets →</a>
+      <div class="event-title">Jean-Michel Anctil</div>
+      <div class="event-meta"><span>Théâtre Manuvie</span></div>
+      <div class="event-cadence">3 dates, through Sun, Feb 14</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-45120" data-atlas-row data-atlas-ends="2027-02-06T01:00:00Z" data-atlas-show="k1fa0b86373"><time datetime="2027-02-05T20:00:00-05:00">Fri, Feb 5 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/jean-michel-anctil-45120/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-45125" data-atlas-row data-atlas-ends="2027-02-07T01:00:00Z" data-atlas-show="k1fa0b86373">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jean-Michel Anctil</div>
-        <div class="event-time"><time datetime="2027-02-06T20:00:00-05:00">Sat, Feb 6 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jean-michel-anctil-45125/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 6</span><span class="event-day-times"><div class="event-card" id="event-45125" data-atlas-row data-atlas-ends="2027-02-07T01:00:00Z" data-atlas-show="k1fa0b86373"><a class="time-chip" href="/comedy-atlas/event/jean-michel-anctil-45125/" aria-label="Sat, Feb 6 · 20:00 – view &amp; tickets"><time datetime="2027-02-06T20:00:00-05:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Feb 14</span><span class="event-day-times"><div class="event-card" id="event-92705" data-atlas-row data-atlas-ends="2027-02-14T20:00:00Z" data-atlas-show="k1fa0b86373"><a class="time-chip" href="/comedy-atlas/event/jean-michel-anctil-92705/" aria-label="Sun, Feb 14 · 15:00 – view &amp; tickets"><time datetime="2027-02-14T15:00:00-05:00">15:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-45128" data-atlas-row data-atlas-ends="2027-02-10T01:00:00Z" data-atlas-show="k7206ef4ce0">
   <div class="event-card-inner">
@@ -753,18 +727,25 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-45131" data-atlas-row data-atlas-ends="2027-02-12T01:00:00Z" data-atlas-show="kb65076f17f">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Boucar Diouf</div>
-        <div class="event-time"><time datetime="2027-02-11T20:00:00-05:00">Thu, Feb 11 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/boucar-diouf-45131/">View &amp; tickets →</a>
+      <div class="event-title">Boucar Diouf</div>
+      <div class="event-meta"><span>Théâtre Manuvie</span></div>
+      <div class="event-cadence">4 dates, through Wed, Apr 21</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-45131" data-atlas-row data-atlas-ends="2027-02-12T01:00:00Z" data-atlas-show="kb65076f17f"><time datetime="2027-02-11T20:00:00-05:00">Thu, Feb 11 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/boucar-diouf-45131/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Feb 12</span><span class="event-day-times"><div class="event-card" id="event-45134" data-atlas-row data-atlas-ends="2027-02-13T01:00:00Z" data-atlas-show="kb65076f17f"><a class="time-chip" href="/comedy-atlas/event/boucar-diouf-45134/" aria-label="Fri, Feb 12 · 20:00 – view &amp; tickets"><time datetime="2027-02-12T20:00:00-05:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Apr 20</span><span class="event-day-times"><div class="event-card" id="event-120067" data-atlas-row data-atlas-ends="2027-04-21T00:00:00Z" data-atlas-show="kb65076f17f"><a class="time-chip" href="/comedy-atlas/event/boucar-diouf-120067/" aria-label="Tue, Apr 20 · 20:00 – view &amp; tickets"><time datetime="2027-04-20T20:00:00-04:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Apr 21</span><span class="event-day-times"><div class="event-card" id="event-76711" data-atlas-row data-atlas-ends="2027-04-22T00:00:00Z" data-atlas-show="kb65076f17f"><a class="time-chip" href="/comedy-atlas/event/boucar-diouf-76711/" aria-label="Wed, Apr 21 · 20:00 – view &amp; tickets"><time datetime="2027-04-21T20:00:00-04:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-45133" data-atlas-row data-atlas-ends="2027-02-13T01:00:00Z" data-atlas-show="k37ca121eab">
   <div class="event-card-inner">
@@ -776,19 +757,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Le Club DIX30</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/charles-pellerin/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-45134" data-atlas-row data-atlas-ends="2027-02-13T01:00:00Z" data-atlas-show="kb65076f17f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Boucar Diouf</div>
-        <div class="event-time"><time datetime="2027-02-12T20:00:00-05:00">Fri, Feb 12 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/boucar-diouf-45134/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -805,19 +773,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-92705" data-atlas-row data-atlas-ends="2027-02-14T20:00:00Z" data-atlas-show="k1fa0b86373">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jean-Michel Anctil</div>
-        <div class="event-time"><time datetime="2027-02-14T15:00:00-05:00">Sun, Feb 14 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jean-michel-anctil-92705/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-92795" data-atlas-row data-atlas-ends="2027-02-26T01:00:00Z" data-atlas-show="k32911b5b85">
   <div class="event-card-inner">
     
@@ -828,45 +783,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Théâtre Manuvie</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/dominic-paquet-92795/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114027" data-atlas-row data-atlas-ends="2027-02-26T01:00:00Z" data-atlas-show="k8a6624fca2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Dominic Paquet - J&#x27;comprends la game</div>
-        <div class="event-time"><time datetime="2027-02-25T20:00:00-05:00">Thu, Feb 25 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/dominic-paquet-j-comprends-la-game-114027/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-120065" data-atlas-row data-atlas-ends="2027-02-27T01:00:00Z" data-atlas-show="kc8929947ec">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Pierre Hébert</div>
-        <div class="event-time"><time datetime="2027-02-26T20:00:00-05:00">Fri, Feb 26 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/pierre-hebert-120065/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-88387" data-atlas-row data-atlas-ends="2027-02-28T01:00:00Z" data-atlas-show="k9d3143f219">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Dom Babin</div>
-        <div class="event-time"><time datetime="2027-02-27T20:00:00-05:00">Sat, Feb 27 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/dom-babin-88387/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -893,19 +809,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/olivier-martineau-45159/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-45170" data-atlas-row data-atlas-ends="2027-03-12T01:00:00Z" data-atlas-show="k6707579142">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Christine Morency</div>
-        <div class="event-time"><time datetime="2027-03-11T20:00:00-05:00">Thu, Mar 11 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/christine-morency-45170/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1013,45 +916,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-70251" data-atlas-row data-atlas-ends="2027-04-02T00:00:00Z" data-atlas-show="k9a5066070b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Mibenson Sylvain</div>
-        <div class="event-time"><time datetime="2027-04-01T20:00:00-04:00">Thu, Apr 1 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Le Club DIX30</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/mibenson-sylvain-70251/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-88388" data-atlas-row data-atlas-ends="2027-04-02T00:00:00Z" data-atlas-show="k26abcf5b3f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Guy Nantel</div>
-        <div class="event-time"><time datetime="2027-04-01T20:00:00-04:00">Thu, Apr 1 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/guy-nantel-88388/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-120066" data-atlas-row data-atlas-ends="2027-04-03T00:00:00Z" data-atlas-show="kbd850b4c02">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Mariana Mazza</div>
-        <div class="event-time"><time datetime="2027-04-02T20:00:00-04:00">Fri, Apr 2 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/mariana-mazza-120066/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-45188" data-atlas-row data-atlas-ends="2027-04-07T00:00:00Z" data-atlas-show="kfd40301914">
   <div class="event-card-inner">
     
@@ -1078,32 +942,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-45190" data-atlas-row data-atlas-ends="2027-04-09T00:00:00Z" data-atlas-show="k43f6b1b5c6">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Stéphane Rousseau</div>
-        <div class="event-time"><time datetime="2027-04-08T20:00:00-04:00">Thu, Apr 8 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/stephane-rousseau-45190/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-45191" data-atlas-row data-atlas-ends="2027-04-10T00:00:00Z" data-atlas-show="k43f6b1b5c6">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Stéphane Rousseau</div>
-        <div class="event-time"><time datetime="2027-04-09T20:00:00-04:00">Fri, Apr 9 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/stephane-rousseau-45191/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-59494" data-atlas-row data-atlas-ends="2027-04-10T00:00:00Z" data-atlas-show="kdcc6cbf044">
   <div class="event-card-inner">
     
@@ -1117,18 +955,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-59495" data-atlas-row data-atlas-ends="2027-04-17T00:00:00Z" data-atlas-show="kee10163498">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Neev</div>
-        <div class="event-time"><time datetime="2027-04-16T20:00:00-04:00">Fri, Apr 16 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Le Club DIX30</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/neev/">View &amp; tickets →</a>
+      <div class="event-title">Neev</div>
+      <div class="event-meta"><span>Le Club DIX30</span></div>
+      <div class="event-cadence">2 dates, through Fri, Jul 30</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-59495" data-atlas-row data-atlas-ends="2027-04-17T00:00:00Z" data-atlas-show="kee10163498"><time datetime="2027-04-16T20:00:00-04:00">Fri, Apr 16 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/neev/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jul 30</span><span class="event-day-times"><div class="event-card" id="event-120069" data-atlas-row data-atlas-ends="2027-07-31T00:00:00Z" data-atlas-show="kee10163498"><a class="time-chip" href="/comedy-atlas/event/neev-120069/" aria-label="Fri, Jul 30 · 20:00 – view &amp; tickets"><time datetime="2027-07-30T20:00:00-04:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-75412" data-atlas-row data-atlas-ends="2027-04-18T00:00:00Z" data-atlas-show="k55278d3f7f">
   <div class="event-card-inner">
@@ -1140,19 +983,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Théâtre Manuvie</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/patrick-groulx-75412/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-120067" data-atlas-row data-atlas-ends="2027-04-21T00:00:00Z" data-atlas-show="kb65076f17f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Boucar Diouf</div>
-        <div class="event-time"><time datetime="2027-04-20T20:00:00-04:00">Tue, Apr 20 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/boucar-diouf-120067/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1169,70 +999,25 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-76711" data-atlas-row data-atlas-ends="2027-04-22T00:00:00Z" data-atlas-show="kb65076f17f">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Boucar Diouf</div>
-        <div class="event-time"><time datetime="2027-04-21T20:00:00-04:00">Wed, Apr 21 · 20:00</time></div>
-      </div>
+      <div class="event-title">Louis-Jose Houde</div>
       <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/boucar-diouf-76711/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Thu, May 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-73476" data-atlas-row data-atlas-ends="2027-04-23T00:00:00Z" data-atlas-show="k90d8f9986c"><time datetime="2027-04-22T20:00:00-04:00">Thu, Apr 22 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/louis-jose-houde-73476/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-73476" data-atlas-row data-atlas-ends="2027-04-23T00:00:00Z" data-atlas-show="k90d8f9986c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Louis-Jose Houde</div>
-        <div class="event-time"><time datetime="2027-04-22T20:00:00-04:00">Thu, Apr 22 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/louis-jose-houde-73476/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Apr 23</span><span class="event-day-times"><div class="event-card" id="event-73477" data-atlas-row data-atlas-ends="2027-04-24T00:00:00Z" data-atlas-show="k90d8f9986c"><a class="time-chip" href="/comedy-atlas/event/louis-jose-houde-73477/" aria-label="Fri, Apr 23 · 20:00 – view &amp; tickets"><time datetime="2027-04-23T20:00:00-04:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 24</span><span class="event-day-times"><div class="event-card" id="event-73478" data-atlas-row data-atlas-ends="2027-04-25T00:00:00Z" data-atlas-show="k90d8f9986c"><a class="time-chip" href="/comedy-atlas/event/louis-jose-houde-73478/" aria-label="Sat, Apr 24 · 20:00 – view &amp; tickets"><time datetime="2027-04-24T20:00:00-04:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, May 13</span><span class="event-day-times"><div class="event-card" id="event-92706" data-atlas-row data-atlas-ends="2027-05-14T00:00:00Z" data-atlas-show="k90d8f9986c"><a class="time-chip" href="/comedy-atlas/event/louis-jose-houde-92706/" aria-label="Thu, May 13 · 20:00 – view &amp; tickets"><time datetime="2027-05-13T20:00:00-04:00">20:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-73477" data-atlas-row data-atlas-ends="2027-04-24T00:00:00Z" data-atlas-show="k90d8f9986c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Louis-Jose Houde</div>
-        <div class="event-time"><time datetime="2027-04-23T20:00:00-04:00">Fri, Apr 23 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/louis-jose-houde-73477/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-73478" data-atlas-row data-atlas-ends="2027-04-25T00:00:00Z" data-atlas-show="k90d8f9986c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Louis-Jose Houde</div>
-        <div class="event-time"><time datetime="2027-04-24T20:00:00-04:00">Sat, Apr 24 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/louis-jose-houde-73478/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-117712" data-atlas-row data-atlas-ends="2027-04-26T00:00:00Z" data-atlas-show="k26abcf5b3f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Guy Nantel</div>
-        <div class="event-time"><time datetime="2027-04-25T20:00:00-04:00">Sun, Apr 25 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/guy-nantel-117712/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-45204" data-atlas-row data-atlas-ends="2027-04-28T00:00:00Z" data-atlas-show="kf840c3d7da">
   <div class="event-card-inner">
@@ -1244,19 +1029,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/michel-barrette-45204/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-86227" data-atlas-row data-atlas-ends="2027-04-29T00:00:00Z" data-atlas-show="kd8c85826d2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Megan Brouillard</div>
-        <div class="event-time"><time datetime="2027-04-28T20:00:00-04:00">Wed, Apr 28 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/megan-brouillard-86227/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1312,44 +1084,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-88389" data-atlas-row data-atlas-ends="2027-05-09T19:00:00Z" data-atlas-show="k6707579142">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Christine Morency</div>
-        <div class="event-time"><time datetime="2027-05-09T15:00:00-04:00">Sun, May 9 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/christine-morency-88389/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-92706" data-atlas-row data-atlas-ends="2027-05-14T00:00:00Z" data-atlas-show="k90d8f9986c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Louis-Jose Houde</div>
-        <div class="event-time"><time datetime="2027-05-13T20:00:00-04:00">Thu, May 13 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/louis-jose-houde-92706/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-45215" data-atlas-row data-atlas-ends="2027-05-15T00:00:00Z" data-atlas-show="k085eb91d01">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Andre Sauve</div>
-        <div class="event-time"><time datetime="2027-05-14T20:00:00-04:00">Fri, May 14 · 20:00</time></div>
-      </div>
+      <div class="event-title">Andre Sauve</div>
       <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/andre-sauve-45215/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, May 15</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-45215" data-atlas-row data-atlas-ends="2027-05-15T00:00:00Z" data-atlas-show="k085eb91d01"><time datetime="2027-05-14T20:00:00-04:00">Fri, May 14 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/andre-sauve-45215/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, May 15</span><span class="event-day-times"><div class="event-card" id="event-45218" data-atlas-row data-atlas-ends="2027-05-16T00:00:00Z" data-atlas-show="k085eb91d01"><a class="time-chip" href="/comedy-atlas/event/andre-sauve-45218/" aria-label="Sat, May 15 · 20:00 – view &amp; tickets"><time datetime="2027-05-15T20:00:00-04:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-45216" data-atlas-row data-atlas-ends="2027-05-15T00:00:00Z" data-atlas-show="k5e45e3e805">
   <div class="event-card-inner">
@@ -1361,19 +1112,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Le Club DIX30</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/tommy-neron/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-45218" data-atlas-row data-atlas-ends="2027-05-16T00:00:00Z" data-atlas-show="k085eb91d01">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Andre Sauve</div>
-        <div class="event-time"><time datetime="2027-05-15T20:00:00-04:00">Sat, May 15 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/andre-sauve-45218/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1429,109 +1167,25 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-45227" data-atlas-row data-atlas-ends="2027-05-22T00:00:00Z" data-atlas-show="k43f6b1b5c6">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Stéphane Rousseau</div>
-        <div class="event-time"><time datetime="2027-05-21T20:00:00-04:00">Fri, May 21 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/stephane-rousseau-45227/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-90917" data-atlas-row data-atlas-ends="2027-05-22T00:00:00Z" data-atlas-show="kaa420aa1cf">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Richardson Zéphir</div>
-        <div class="event-time"><time datetime="2027-05-21T20:00:00-04:00">Fri, May 21 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Le Club DIX30</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/richardson-zephir-90917/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-92707" data-atlas-row data-atlas-ends="2027-05-23T00:00:00Z" data-atlas-show="k40c13a7817">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">P-A Méthot</div>
-        <div class="event-time"><time datetime="2027-05-22T20:00:00-04:00">Sat, May 22 · 20:00</time></div>
-      </div>
+      <div class="event-title">Jean-Marc Parent</div>
       <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/p-a-methot-92707/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Wed, Jul 7</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-68088" data-atlas-row data-atlas-ends="2027-05-26T00:00:00Z" data-atlas-show="ke7be5b4ab7"><time datetime="2027-05-25T20:00:00-04:00">Tue, May 25 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/jean-marc-parent/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-120068" data-atlas-row data-atlas-ends="2027-05-24T00:00:00Z" data-atlas-show="k2318455ec5">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Charles Brunet</div>
-        <div class="event-time"><time datetime="2027-05-23T20:00:00-04:00">Sun, May 23 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/charles-brunet-120068/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, May 26</span><span class="event-day-times"><div class="event-card" id="event-68089" data-atlas-row data-atlas-ends="2027-05-27T00:00:00Z" data-atlas-show="ke7be5b4ab7"><a class="time-chip" href="/comedy-atlas/event/jean-marc-parent-68089/" aria-label="Wed, May 26 · 20:00 – view &amp; tickets"><time datetime="2027-05-26T20:00:00-04:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Jul 6</span><span class="event-day-times"><div class="event-card" id="event-73479" data-atlas-row data-atlas-ends="2027-07-07T00:00:00Z" data-atlas-show="ke7be5b4ab7"><a class="time-chip" href="/comedy-atlas/event/jean-marc-parent-73479/" aria-label="Tue, Jul 6 · 20:00 – view &amp; tickets"><time datetime="2027-07-06T20:00:00-04:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jul 7</span><span class="event-day-times"><div class="event-card" id="event-73480" data-atlas-row data-atlas-ends="2027-07-08T00:00:00Z" data-atlas-show="ke7be5b4ab7"><a class="time-chip" href="/comedy-atlas/event/jean-marc-parent-73480/" aria-label="Wed, Jul 7 · 20:00 – view &amp; tickets"><time datetime="2027-07-07T20:00:00-04:00">20:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-68088" data-atlas-row data-atlas-ends="2027-05-26T00:00:00Z" data-atlas-show="ke7be5b4ab7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jean-Marc Parent</div>
-        <div class="event-time"><time datetime="2027-05-25T20:00:00-04:00">Tue, May 25 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jean-marc-parent/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-68089" data-atlas-row data-atlas-ends="2027-05-27T00:00:00Z" data-atlas-show="ke7be5b4ab7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jean-Marc Parent</div>
-        <div class="event-time"><time datetime="2027-05-26T20:00:00-04:00">Wed, May 26 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jean-marc-parent-68089/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-45228" data-atlas-row data-atlas-ends="2027-05-28T00:00:00Z" data-atlas-show="k47d91f16b3">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Pierre-Yves Roy-Desmarais</div>
-        <div class="event-time"><time datetime="2027-05-27T20:00:00-04:00">Thu, May 27 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/pierre-yves-roy-desmarais-45228/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-45230" data-atlas-row data-atlas-ends="2027-05-29T00:00:00Z" data-atlas-show="k47d91f16b3">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Pierre-Yves Roy-Desmarais</div>
-        <div class="event-time"><time datetime="2027-05-28T20:00:00-04:00">Fri, May 28 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/pierre-yves-roy-desmarais-45230/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-91069" data-atlas-row data-atlas-ends="2027-06-12T00:00:00Z" data-atlas-show="k99c77905b3">
   <div class="event-card-inner">
@@ -1585,96 +1239,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-45235" data-atlas-row data-atlas-ends="2027-07-03T00:00:00Z" data-atlas-show="k43f6b1b5c6">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Stéphane Rousseau</div>
-        <div class="event-time"><time datetime="2027-07-02T20:00:00-04:00">Fri, Jul 2 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/stephane-rousseau-45235/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-45236" data-atlas-row data-atlas-ends="2027-07-04T00:00:00Z" data-atlas-show="k43f6b1b5c6">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Stéphane Rousseau</div>
-        <div class="event-time"><time datetime="2027-07-03T20:00:00-04:00">Sat, Jul 3 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/stephane-rousseau-45236/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-73479" data-atlas-row data-atlas-ends="2027-07-07T00:00:00Z" data-atlas-show="ke7be5b4ab7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jean-Marc Parent</div>
-        <div class="event-time"><time datetime="2027-07-06T20:00:00-04:00">Tue, Jul 6 · 20:00</time></div>
-      </div>
+      <div class="event-title">Tout Sur Le Sexe</div>
       <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jean-marc-parent-73479/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, Aug 22</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-114276" data-atlas-row data-atlas-ends="2027-08-20T00:00:00Z" data-atlas-show="kac79b6e0ab"><time datetime="2027-08-19T20:00:00-04:00">Thu, Aug 19 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/tout-sur-le-sexe/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-73480" data-atlas-row data-atlas-ends="2027-07-08T00:00:00Z" data-atlas-show="ke7be5b4ab7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jean-Marc Parent</div>
-        <div class="event-time"><time datetime="2027-07-07T20:00:00-04:00">Wed, Jul 7 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jean-marc-parent-73480/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Aug 22</span><span class="event-day-times"><div class="event-card" id="event-114277" data-atlas-row data-atlas-ends="2027-08-22T19:00:00Z" data-atlas-show="kac79b6e0ab"><a class="time-chip" href="/comedy-atlas/event/tout-sur-le-sexe-114277/" aria-label="Sun, Aug 22 · 15:00 – view &amp; tickets"><time datetime="2027-08-22T15:00:00-04:00">15:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-120069" data-atlas-row data-atlas-ends="2027-07-31T00:00:00Z" data-atlas-show="kee10163498">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Neev</div>
-        <div class="event-time"><time datetime="2027-07-30T20:00:00-04:00">Fri, Jul 30 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Le Club DIX30</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/neev-120069/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114276" data-atlas-row data-atlas-ends="2027-08-20T00:00:00Z" data-atlas-show="kac79b6e0ab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Tout Sur Le Sexe</div>
-        <div class="event-time"><time datetime="2027-08-19T20:00:00-04:00">Thu, Aug 19 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tout-sur-le-sexe/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114277" data-atlas-row data-atlas-ends="2027-08-22T19:00:00Z" data-atlas-show="kac79b6e0ab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Tout Sur Le Sexe</div>
-        <div class="event-time"><time datetime="2027-08-22T15:00:00-04:00">Sun, Aug 22 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre Manuvie</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tout-sur-le-sexe-114277/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-81229" data-atlas-row data-atlas-ends="2027-10-10T00:00:00Z" data-atlas-show="kd080e1d023">
   <div class="event-card-inner">
@@ -1750,6 +1331,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

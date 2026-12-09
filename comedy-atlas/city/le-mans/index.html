@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -187,25 +212,30 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
   <h1 class="atlas-wordmark">Comedy in Le Mans, France – stand-up shows tonight &amp; this week<span class="dot">.</span></h1>
   <div class="atlas-subtitle"><span data-atlas-count="upcoming show">58 upcoming shows</span> · Le Mans, France</div>
   <p class="atlas-promise">Current event-feed coverage: <span data-atlas-count="upcoming stand-up show">58 upcoming stand-up shows</span> at 5 venues in Le Mans: Comédie Le Mans, CENTRE DES EXPOSITIONS - LE FORUM, SALLE DES CONCERTS, MLC LES SAULNIERES, ANTARES - LE MANS. Neither count represents every comedy venue in Le Mans.</p>
-  <p class="atlas-promise">The listed dates run from 9 December 2026 to 6 April 2028. That is 154 showtimes across 58 distinct shows at 5 venues.</p>
-  <p class="atlas-today-cta" style="margin-top:8px"><a href="/comedy-atlas/calendar/2026-12-09/?city=Le%20Mans" class="back-link">See what's on in Le Mans today (1 show) →</a></p>
+  <p class="atlas-promise">The listed dates run from 10 December 2026 to 6 April 2028. That is 153 showtimes across 58 distinct shows at 5 venues.</p>
+  
 </header>
 <main id="main-content" tabindex="-1">
 
 <section id="atlas-city-venues"><h2 class="section-heading">Comedy venues in Le Mans</h2><ul><li>Comédie Le Mans <span class="place-meta">34 upcoming shows</span></li><li>CENTRE DES EXPOSITIONS - LE FORUM <span class="place-meta">15 upcoming shows</span></li><li>ANTARES - LE MANS <span class="place-meta">3 upcoming shows</span></li><li>MLC LES SAULNIERES <span class="place-meta">3 upcoming shows</span></li><li>SALLE DES CONCERTS <span class="place-meta">3 upcoming shows</span></li></ul></section><section id="atlas-city-nights"><h2 class="section-heading">Regular nights in Le Mans</h2><ul><li>UN ADO CA VA DEUX BONJOUR LES DEGATS at Comédie Le Mans <span class="place-meta">12 upcoming dates, every Saturday; next Sat 9 Jan</span></li></ul></section>
 <h2 class="section-heading">Upcoming shows</h2>
-<div class="event-card" id="event-93785" data-atlas-row data-atlas-ends="2026-12-10T18:00:00Z" data-atlas-show="k03608b9c24">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA FOLLE DU 5 EME</div>
-        <div class="event-time"><time datetime="2026-12-10T19:00:00+01:00">Thu, Dec 10 · 19:00</time></div>
-      </div>
+      <div class="event-title">LA FOLLE DU 5 EME</div>
       <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-folle-du-5-eme-93785/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Fri, Dec 11</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-93785" data-atlas-row data-atlas-ends="2026-12-10T18:00:00Z" data-atlas-show="k03608b9c24"><time datetime="2026-12-10T19:00:00+01:00">Thu, Dec 10 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/la-folle-du-5-eme-93785/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Dec 11</span><span class="event-day-times"><div class="event-card" id="event-93841" data-atlas-row data-atlas-ends="2026-12-11T17:30:00Z" data-atlas-show="k03608b9c24"><a class="time-chip" href="/comedy-atlas/event/la-folle-du-5-eme-93841/" aria-label="Fri, Dec 11 · 18:30 – view &amp; tickets"><time datetime="2026-12-11T18:30:00+01:00">18:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-96807" data-atlas-row data-atlas-ends="2026-12-10T19:00:00Z" data-atlas-show="k8a98b0a8c2">
   <div class="event-card-inner">
@@ -217,19 +247,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>CENTRE DES EXPOSITIONS - LE FORUM</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/verino-96807/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93841" data-atlas-row data-atlas-ends="2026-12-11T17:30:00Z" data-atlas-show="k03608b9c24">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA FOLLE DU 5 EME</div>
-        <div class="event-time"><time datetime="2026-12-11T18:30:00+01:00">Fri, Dec 11 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-folle-du-5-eme-93841/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -246,83 +263,34 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-94080" data-atlas-row data-atlas-ends="2026-12-14T19:30:00Z" data-atlas-show="kbba9ee58ce">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JE PREFERE QU&#x27;ON RESTE AMIS</div>
-        <div class="event-time"><time datetime="2026-12-14T20:30:00+01:00">Mon, Dec 14 · 20:30</time></div>
-      </div>
+      <div class="event-title">JE PREFERE QU&#x27;ON RESTE AMIS</div>
       <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94080/">View &amp; tickets →</a>
+      <div class="event-cadence">13 dates, through Sun, Dec 27</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-94080" data-atlas-row data-atlas-ends="2026-12-14T19:30:00Z" data-atlas-show="kbba9ee58ce"><time datetime="2026-12-14T20:30:00+01:00">Mon, Dec 14 · 20:30</time><a class="ticket-link" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94080/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-94105" data-atlas-row data-atlas-ends="2026-12-15T19:30:00Z" data-atlas-show="kbba9ee58ce">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JE PREFERE QU&#x27;ON RESTE AMIS</div>
-        <div class="event-time"><time datetime="2026-12-15T20:30:00+01:00">Tue, Dec 15 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94105/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>12 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Dec 15</span><span class="event-day-times"><div class="event-card" id="event-94105" data-atlas-row data-atlas-ends="2026-12-15T19:30:00Z" data-atlas-show="kbba9ee58ce"><a class="time-chip" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94105/" aria-label="Tue, Dec 15 · 20:30 – view &amp; tickets"><time datetime="2026-12-15T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Dec 16</span><span class="event-day-times"><div class="event-card" id="event-94142" data-atlas-row data-atlas-ends="2026-12-16T19:30:00Z" data-atlas-show="kbba9ee58ce"><a class="time-chip" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94142/" aria-label="Wed, Dec 16 · 20:30 – view &amp; tickets"><time datetime="2026-12-16T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Dec 17</span><span class="event-day-times"><div class="event-card" id="event-94201" data-atlas-row data-atlas-ends="2026-12-17T19:30:00Z" data-atlas-show="kbba9ee58ce"><a class="time-chip" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94201/" aria-label="Thu, Dec 17 · 20:30 – view &amp; tickets"><time datetime="2026-12-17T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Dec 18</span><span class="event-day-times"><div class="event-card" id="event-94222" data-atlas-row data-atlas-ends="2026-12-18T17:30:00Z" data-atlas-show="kbba9ee58ce"><a class="time-chip" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94222/" aria-label="Fri, Dec 18 · 18:30 – view &amp; tickets"><time datetime="2026-12-18T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Dec 19</span><span class="event-day-times"><div class="event-card" id="event-94323" data-atlas-row data-atlas-ends="2026-12-19T17:30:00Z" data-atlas-show="kbba9ee58ce"><a class="time-chip" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94323/" aria-label="Sat, Dec 19 · 18:30 – view &amp; tickets"><time datetime="2026-12-19T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Dec 20</span><span class="event-day-times"><div class="event-card" id="event-94379" data-atlas-row data-atlas-ends="2026-12-20T14:30:00Z" data-atlas-show="kbba9ee58ce"><a class="time-chip" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94379/" aria-label="Sun, Dec 20 · 15:30 – view &amp; tickets"><time datetime="2026-12-20T15:30:00+01:00">15:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Dec 21</span><span class="event-day-times"><div class="event-card" id="event-94451" data-atlas-row data-atlas-ends="2026-12-21T19:30:00Z" data-atlas-show="kbba9ee58ce"><a class="time-chip" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94451/" aria-label="Mon, Dec 21 · 20:30 – view &amp; tickets"><time datetime="2026-12-21T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Dec 22</span><span class="event-day-times"><div class="event-card" id="event-94480" data-atlas-row data-atlas-ends="2026-12-22T19:30:00Z" data-atlas-show="kbba9ee58ce"><a class="time-chip" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94480/" aria-label="Tue, Dec 22 · 20:30 – view &amp; tickets"><time datetime="2026-12-22T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Dec 23</span><span class="event-day-times"><div class="event-card" id="event-94526" data-atlas-row data-atlas-ends="2026-12-23T19:30:00Z" data-atlas-show="kbba9ee58ce"><a class="time-chip" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94526/" aria-label="Wed, Dec 23 · 20:30 – view &amp; tickets"><time datetime="2026-12-23T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Dec 24</span><span class="event-day-times"><div class="event-card" id="event-94554" data-atlas-row data-atlas-ends="2026-12-24T19:30:00Z" data-atlas-show="kbba9ee58ce"><a class="time-chip" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94554/" aria-label="Thu, Dec 24 · 20:30 – view &amp; tickets"><time datetime="2026-12-24T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Dec 26</span><span class="event-day-times"><div class="event-card" id="event-94610" data-atlas-row data-atlas-ends="2026-12-26T17:30:00Z" data-atlas-show="kbba9ee58ce"><a class="time-chip" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94610/" aria-label="Sat, Dec 26 · 18:30 – view &amp; tickets"><time datetime="2026-12-26T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Dec 27</span><span class="event-day-times"><div class="event-card" id="event-94663" data-atlas-row data-atlas-ends="2026-12-27T15:00:00Z" data-atlas-show="kbba9ee58ce"><a class="time-chip" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94663/" aria-label="Sun, Dec 27 · 16:00 – view &amp; tickets"><time datetime="2026-12-27T16:00:00+01:00">16:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-94142" data-atlas-row data-atlas-ends="2026-12-16T19:30:00Z" data-atlas-show="kbba9ee58ce">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JE PREFERE QU&#x27;ON RESTE AMIS</div>
-        <div class="event-time"><time datetime="2026-12-16T20:30:00+01:00">Wed, Dec 16 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94142/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94201" data-atlas-row data-atlas-ends="2026-12-17T19:30:00Z" data-atlas-show="kbba9ee58ce">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JE PREFERE QU&#x27;ON RESTE AMIS</div>
-        <div class="event-time"><time datetime="2026-12-17T20:30:00+01:00">Thu, Dec 17 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94201/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94222" data-atlas-row data-atlas-ends="2026-12-18T17:30:00Z" data-atlas-show="kbba9ee58ce">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JE PREFERE QU&#x27;ON RESTE AMIS</div>
-        <div class="event-time"><time datetime="2026-12-18T18:30:00+01:00">Fri, Dec 18 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94222/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94323" data-atlas-row data-atlas-ends="2026-12-19T17:30:00Z" data-atlas-show="kbba9ee58ce">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JE PREFERE QU&#x27;ON RESTE AMIS</div>
-        <div class="event-time"><time datetime="2026-12-19T18:30:00+01:00">Sat, Dec 19 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94323/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-94356" data-atlas-row data-atlas-ends="2026-12-19T20:00:00Z" data-atlas-show="k4c02f69358">
   <div class="event-card-inner">
@@ -334,97 +302,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Comédie Le Mans</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/la-la-mour-94356/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94379" data-atlas-row data-atlas-ends="2026-12-20T14:30:00Z" data-atlas-show="kbba9ee58ce">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JE PREFERE QU&#x27;ON RESTE AMIS</div>
-        <div class="event-time"><time datetime="2026-12-20T15:30:00+01:00">Sun, Dec 20 · 15:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94379/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94451" data-atlas-row data-atlas-ends="2026-12-21T19:30:00Z" data-atlas-show="kbba9ee58ce">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JE PREFERE QU&#x27;ON RESTE AMIS</div>
-        <div class="event-time"><time datetime="2026-12-21T20:30:00+01:00">Mon, Dec 21 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94451/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94480" data-atlas-row data-atlas-ends="2026-12-22T19:30:00Z" data-atlas-show="kbba9ee58ce">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JE PREFERE QU&#x27;ON RESTE AMIS</div>
-        <div class="event-time"><time datetime="2026-12-22T20:30:00+01:00">Tue, Dec 22 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94480/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94526" data-atlas-row data-atlas-ends="2026-12-23T19:30:00Z" data-atlas-show="kbba9ee58ce">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JE PREFERE QU&#x27;ON RESTE AMIS</div>
-        <div class="event-time"><time datetime="2026-12-23T20:30:00+01:00">Wed, Dec 23 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94526/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94554" data-atlas-row data-atlas-ends="2026-12-24T19:30:00Z" data-atlas-show="kbba9ee58ce">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JE PREFERE QU&#x27;ON RESTE AMIS</div>
-        <div class="event-time"><time datetime="2026-12-24T20:30:00+01:00">Thu, Dec 24 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94554/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94610" data-atlas-row data-atlas-ends="2026-12-26T17:30:00Z" data-atlas-show="kbba9ee58ce">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JE PREFERE QU&#x27;ON RESTE AMIS</div>
-        <div class="event-time"><time datetime="2026-12-26T18:30:00+01:00">Sat, Dec 26 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94610/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94663" data-atlas-row data-atlas-ends="2026-12-27T15:00:00Z" data-atlas-show="kbba9ee58ce">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JE PREFERE QU&#x27;ON RESTE AMIS</div>
-        <div class="event-time"><time datetime="2026-12-27T16:00:00+01:00">Sun, Dec 27 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/je-prefere-qu-on-reste-amis-94663/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -480,200 +357,80 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-94900" data-atlas-row data-atlas-ends="2026-12-31T22:30:00Z" data-atlas-show="k54e587b96b">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES FEMMES SONT PARFAITES</div>
-        <div class="event-time"><time datetime="2026-12-31T23:30:00+01:00">Thu, Dec 31 · 23:30</time></div>
-      </div>
+      <div class="event-title">LES FEMMES SONT PARFAITES</div>
       <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-femmes-sont-parfaites-94900/">View &amp; tickets →</a>
+      <div class="event-cadence">11 dates, through Sun, Jan 17</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-94900" data-atlas-row data-atlas-ends="2026-12-31T22:30:00Z" data-atlas-show="k54e587b96b"><time datetime="2026-12-31T23:30:00+01:00">Thu, Dec 31 · 23:30</time><a class="ticket-link" href="/comedy-atlas/event/les-femmes-sont-parfaites-94900/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>10 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jan 2</span><span class="event-day-times"><div class="event-card" id="event-94949" data-atlas-row data-atlas-ends="2027-01-02T17:30:00Z" data-atlas-show="k54e587b96b"><a class="time-chip" href="/comedy-atlas/event/les-femmes-sont-parfaites-94949/" aria-label="Sat, Jan 2 · 18:30 – view &amp; tickets"><time datetime="2027-01-02T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jan 3</span><span class="event-day-times"><div class="event-card" id="event-94985" data-atlas-row data-atlas-ends="2027-01-03T14:30:00Z" data-atlas-show="k54e587b96b"><a class="time-chip" href="/comedy-atlas/event/les-femmes-sont-parfaites-94985/" aria-label="Sun, Jan 3 · 15:30 – view &amp; tickets"><time datetime="2027-01-03T15:30:00+01:00">15:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Jan 7</span><span class="event-day-times"><div class="event-card" id="event-95093" data-atlas-row data-atlas-ends="2027-01-07T19:30:00Z" data-atlas-show="k54e587b96b"><a class="time-chip" href="/comedy-atlas/event/les-femmes-sont-parfaites-95093/" aria-label="Thu, Jan 7 · 20:30 – view &amp; tickets"><time datetime="2027-01-07T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jan 8</span><span class="event-day-times"><div class="event-card" id="event-95108" data-atlas-row data-atlas-ends="2027-01-08T17:30:00Z" data-atlas-show="k54e587b96b"><a class="time-chip" href="/comedy-atlas/event/les-femmes-sont-parfaites-95108/" aria-label="Fri, Jan 8 · 18:30 – view &amp; tickets"><time datetime="2027-01-08T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 9</span><span class="event-day-times"><div class="event-card" id="event-95183" data-atlas-row data-atlas-ends="2027-01-09T17:30:00Z" data-atlas-show="k54e587b96b"><a class="time-chip" href="/comedy-atlas/event/les-femmes-sont-parfaites-95183/" aria-label="Sat, Jan 9 · 18:30 – view &amp; tickets"><time datetime="2027-01-09T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jan 10</span><span class="event-day-times"><div class="event-card" id="event-95226" data-atlas-row data-atlas-ends="2027-01-10T14:30:00Z" data-atlas-show="k54e587b96b"><a class="time-chip" href="/comedy-atlas/event/les-femmes-sont-parfaites-95226/" aria-label="Sun, Jan 10 · 15:30 – view &amp; tickets"><time datetime="2027-01-10T15:30:00+01:00">15:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Jan 14</span><span class="event-day-times"><div class="event-card" id="event-95320" data-atlas-row data-atlas-ends="2027-01-14T17:30:00Z" data-atlas-show="k54e587b96b"><a class="time-chip" href="/comedy-atlas/event/les-femmes-sont-parfaites-95320/" aria-label="Thu, Jan 14 · 18:30 – view &amp; tickets"><time datetime="2027-01-14T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jan 15</span><span class="event-day-times"><div class="event-card" id="event-95361" data-atlas-row data-atlas-ends="2027-01-15T17:30:00Z" data-atlas-show="k54e587b96b"><a class="time-chip" href="/comedy-atlas/event/les-femmes-sont-parfaites-95361/" aria-label="Fri, Jan 15 · 18:30 – view &amp; tickets"><time datetime="2027-01-15T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 16</span><span class="event-day-times"><div class="event-card" id="event-95444" data-atlas-row data-atlas-ends="2027-01-16T17:30:00Z" data-atlas-show="k54e587b96b"><a class="time-chip" href="/comedy-atlas/event/les-femmes-sont-parfaites-95444/" aria-label="Sat, Jan 16 · 18:30 – view &amp; tickets"><time datetime="2027-01-16T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jan 17</span><span class="event-day-times"><div class="event-card" id="event-95502" data-atlas-row data-atlas-ends="2027-01-17T16:30:00Z" data-atlas-show="k54e587b96b"><a class="time-chip" href="/comedy-atlas/event/les-femmes-sont-parfaites-95502/" aria-label="Sun, Jan 17 · 17:30 – view &amp; tickets"><time datetime="2027-01-17T17:30:00+01:00">17:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-94949" data-atlas-row data-atlas-ends="2027-01-02T17:30:00Z" data-atlas-show="k54e587b96b">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES FEMMES SONT PARFAITES</div>
-        <div class="event-time"><time datetime="2027-01-02T18:30:00+01:00">Sat, Jan 2 · 18:30</time></div>
-      </div>
+      <div class="event-title">EN ATTENDANT LE DIVORCE MARIONS NOUS</div>
       <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-femmes-sont-parfaites-94949/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Wed, Jan 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-95030" data-atlas-row data-atlas-ends="2027-01-05T19:30:00Z" data-atlas-show="k0f36c360f3"><time datetime="2027-01-05T20:30:00+01:00">Tue, Jan 5 · 20:30</time><a class="ticket-link" href="/comedy-atlas/event/en-attendant-le-divorce-marions-nous/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Jan 6</span><span class="event-day-times"><div class="event-card" id="event-95056" data-atlas-row data-atlas-ends="2027-01-06T19:30:00Z" data-atlas-show="k0f36c360f3"><a class="time-chip" href="/comedy-atlas/event/en-attendant-le-divorce-marions-nous-95056/" aria-label="Wed, Jan 6 · 20:30 – view &amp; tickets"><time datetime="2027-01-06T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Jan 12</span><span class="event-day-times"><div class="event-card" id="event-95282" data-atlas-row data-atlas-ends="2027-01-12T19:30:00Z" data-atlas-show="k0f36c360f3"><a class="time-chip" href="/comedy-atlas/event/en-attendant-le-divorce-marions-nous-95282/" aria-label="Tue, Jan 12 · 20:30 – view &amp; tickets"><time datetime="2027-01-12T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jan 13</span><span class="event-day-times"><div class="event-card" id="event-95310" data-atlas-row data-atlas-ends="2027-01-13T19:30:00Z" data-atlas-show="k0f36c360f3"><a class="time-chip" href="/comedy-atlas/event/en-attendant-le-divorce-marions-nous-95310/" aria-label="Wed, Jan 13 · 20:30 – view &amp; tickets"><time datetime="2027-01-13T20:30:00+01:00">20:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-94985" data-atlas-row data-atlas-ends="2027-01-03T14:30:00Z" data-atlas-show="k54e587b96b">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES FEMMES SONT PARFAITES</div>
-        <div class="event-time"><time datetime="2027-01-03T15:30:00+01:00">Sun, Jan 3 · 15:30</time></div>
-      </div>
+      <div class="event-title">UN ADO CA VA DEUX BONJOUR LES DEGATS</div>
       <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-femmes-sont-parfaites-94985/">View &amp; tickets →</a>
+      <div class="event-cadence">Every Saturday · 12 dates</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-95159" data-atlas-row data-atlas-ends="2027-01-09T15:00:00Z" data-atlas-show="kbcc5ede50a"><time datetime="2027-01-09T16:00:00+01:00">Sat, Jan 9 · 16:00</time><a class="ticket-link" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-95030" data-atlas-row data-atlas-ends="2027-01-05T19:30:00Z" data-atlas-show="k0f36c360f3">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">EN ATTENDANT LE DIVORCE MARIONS NOUS</div>
-        <div class="event-time"><time datetime="2027-01-05T20:30:00+01:00">Tue, Jan 5 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/en-attendant-le-divorce-marions-nous/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>11 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jan 16</span><span class="event-day-times"><div class="event-card" id="event-95418" data-atlas-row data-atlas-ends="2027-01-16T15:00:00Z" data-atlas-show="kbcc5ede50a"><a class="time-chip" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-95418/" aria-label="Sat, Jan 16 · 16:00 – view &amp; tickets"><time datetime="2027-01-16T16:00:00+01:00">16:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 23</span><span class="event-day-times"><div class="event-card" id="event-95669" data-atlas-row data-atlas-ends="2027-01-23T15:00:00Z" data-atlas-show="kbcc5ede50a"><a class="time-chip" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-95669/" aria-label="Sat, Jan 23 · 16:00 – view &amp; tickets"><time datetime="2027-01-23T16:00:00+01:00">16:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 30</span><span class="event-day-times"><div class="event-card" id="event-95897" data-atlas-row data-atlas-ends="2027-01-30T15:00:00Z" data-atlas-show="kbcc5ede50a"><a class="time-chip" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-95897/" aria-label="Sat, Jan 30 · 16:00 – view &amp; tickets"><time datetime="2027-01-30T16:00:00+01:00">16:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 6</span><span class="event-day-times"><div class="event-card" id="event-96115" data-atlas-row data-atlas-ends="2027-02-06T15:00:00Z" data-atlas-show="kbcc5ede50a"><a class="time-chip" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-96115/" aria-label="Sat, Feb 6 · 16:00 – view &amp; tickets"><time datetime="2027-02-06T16:00:00+01:00">16:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 13</span><span class="event-day-times"><div class="event-card" id="event-104745" data-atlas-row data-atlas-ends="2027-02-13T15:00:00Z" data-atlas-show="kbcc5ede50a"><a class="time-chip" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-104745/" aria-label="Sat, Feb 13 · 16:00 – view &amp; tickets"><time datetime="2027-02-13T16:00:00+01:00">16:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 20</span><span class="event-day-times"><div class="event-card" id="event-105025" data-atlas-row data-atlas-ends="2027-02-20T15:00:00Z" data-atlas-show="kbcc5ede50a"><a class="time-chip" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-105025/" aria-label="Sat, Feb 20 · 16:00 – view &amp; tickets"><time datetime="2027-02-20T16:00:00+01:00">16:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 27</span><span class="event-day-times"><div class="event-card" id="event-105277" data-atlas-row data-atlas-ends="2027-02-27T15:00:00Z" data-atlas-show="kbcc5ede50a"><a class="time-chip" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-105277/" aria-label="Sat, Feb 27 · 16:00 – view &amp; tickets"><time datetime="2027-02-27T16:00:00+01:00">16:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 6</span><span class="event-day-times"><div class="event-card" id="event-105517" data-atlas-row data-atlas-ends="2027-03-06T15:00:00Z" data-atlas-show="kbcc5ede50a"><a class="time-chip" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-105517/" aria-label="Sat, Mar 6 · 16:00 – view &amp; tickets"><time datetime="2027-03-06T16:00:00+01:00">16:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 13</span><span class="event-day-times"><div class="event-card" id="event-105743" data-atlas-row data-atlas-ends="2027-03-13T15:00:00Z" data-atlas-show="kbcc5ede50a"><a class="time-chip" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-105743/" aria-label="Sat, Mar 13 · 16:00 – view &amp; tickets"><time datetime="2027-03-13T16:00:00+01:00">16:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 20</span><span class="event-day-times"><div class="event-card" id="event-105963" data-atlas-row data-atlas-ends="2027-03-20T15:00:00Z" data-atlas-show="kbcc5ede50a"><a class="time-chip" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-105963/" aria-label="Sat, Mar 20 · 16:00 – view &amp; tickets"><time datetime="2027-03-20T16:00:00+01:00">16:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 27</span><span class="event-day-times"><div class="event-card" id="event-106189" data-atlas-row data-atlas-ends="2027-03-27T15:00:00Z" data-atlas-show="kbcc5ede50a"><a class="time-chip" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-106189/" aria-label="Sat, Mar 27 · 16:00 – view &amp; tickets"><time datetime="2027-03-27T16:00:00+01:00">16:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-95056" data-atlas-row data-atlas-ends="2027-01-06T19:30:00Z" data-atlas-show="k0f36c360f3">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">EN ATTENDANT LE DIVORCE MARIONS NOUS</div>
-        <div class="event-time"><time datetime="2027-01-06T20:30:00+01:00">Wed, Jan 6 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/en-attendant-le-divorce-marions-nous-95056/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95093" data-atlas-row data-atlas-ends="2027-01-07T19:30:00Z" data-atlas-show="k54e587b96b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES FEMMES SONT PARFAITES</div>
-        <div class="event-time"><time datetime="2027-01-07T20:30:00+01:00">Thu, Jan 7 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-femmes-sont-parfaites-95093/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95108" data-atlas-row data-atlas-ends="2027-01-08T17:30:00Z" data-atlas-show="k54e587b96b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES FEMMES SONT PARFAITES</div>
-        <div class="event-time"><time datetime="2027-01-08T18:30:00+01:00">Fri, Jan 8 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-femmes-sont-parfaites-95108/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95159" data-atlas-row data-atlas-ends="2027-01-09T15:00:00Z" data-atlas-show="kbcc5ede50a">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO CA VA DEUX BONJOUR LES DEGATS</div>
-        <div class="event-time"><time datetime="2027-01-09T16:00:00+01:00">Sat, Jan 9 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95183" data-atlas-row data-atlas-ends="2027-01-09T17:30:00Z" data-atlas-show="k54e587b96b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES FEMMES SONT PARFAITES</div>
-        <div class="event-time"><time datetime="2027-01-09T18:30:00+01:00">Sat, Jan 9 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-femmes-sont-parfaites-95183/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95226" data-atlas-row data-atlas-ends="2027-01-10T14:30:00Z" data-atlas-show="k54e587b96b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES FEMMES SONT PARFAITES</div>
-        <div class="event-time"><time datetime="2027-01-10T15:30:00+01:00">Sun, Jan 10 · 15:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-femmes-sont-parfaites-95226/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95282" data-atlas-row data-atlas-ends="2027-01-12T19:30:00Z" data-atlas-show="k0f36c360f3">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">EN ATTENDANT LE DIVORCE MARIONS NOUS</div>
-        <div class="event-time"><time datetime="2027-01-12T20:30:00+01:00">Tue, Jan 12 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/en-attendant-le-divorce-marions-nous-95282/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95310" data-atlas-row data-atlas-ends="2027-01-13T19:30:00Z" data-atlas-show="k0f36c360f3">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">EN ATTENDANT LE DIVORCE MARIONS NOUS</div>
-        <div class="event-time"><time datetime="2027-01-13T20:30:00+01:00">Wed, Jan 13 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/en-attendant-le-divorce-marions-nous-95310/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95320" data-atlas-row data-atlas-ends="2027-01-14T17:30:00Z" data-atlas-show="k54e587b96b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES FEMMES SONT PARFAITES</div>
-        <div class="event-time"><time datetime="2027-01-14T18:30:00+01:00">Thu, Jan 14 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-femmes-sont-parfaites-95320/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95361" data-atlas-row data-atlas-ends="2027-01-15T17:30:00Z" data-atlas-show="k54e587b96b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES FEMMES SONT PARFAITES</div>
-        <div class="event-time"><time datetime="2027-01-15T18:30:00+01:00">Fri, Jan 15 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-femmes-sont-parfaites-95361/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95418" data-atlas-row data-atlas-ends="2027-01-16T15:00:00Z" data-atlas-show="kbcc5ede50a">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO CA VA DEUX BONJOUR LES DEGATS</div>
-        <div class="event-time"><time datetime="2027-01-16T16:00:00+01:00">Sat, Jan 16 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-95418/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-98223" data-atlas-row data-atlas-ends="2027-01-16T17:00:00Z" data-atlas-show="kb5c1621914">
   <div class="event-card-inner">
@@ -685,32 +442,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>CENTRE DES EXPOSITIONS - LE FORUM</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/la-guerre-des-sexes/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95444" data-atlas-row data-atlas-ends="2027-01-16T17:30:00Z" data-atlas-show="k54e587b96b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES FEMMES SONT PARFAITES</div>
-        <div class="event-time"><time datetime="2027-01-16T18:30:00+01:00">Sat, Jan 16 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-femmes-sont-parfaites-95444/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95502" data-atlas-row data-atlas-ends="2027-01-17T16:30:00Z" data-atlas-show="k54e587b96b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES FEMMES SONT PARFAITES</div>
-        <div class="event-time"><time datetime="2027-01-17T17:30:00+01:00">Sun, Jan 17 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-femmes-sont-parfaites-95502/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -740,19 +471,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-95669" data-atlas-row data-atlas-ends="2027-01-23T15:00:00Z" data-atlas-show="kbcc5ede50a">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO CA VA DEUX BONJOUR LES DEGATS</div>
-        <div class="event-time"><time datetime="2027-01-23T16:00:00+01:00">Sat, Jan 23 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-95669/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-95844" data-atlas-row data-atlas-ends="2027-01-28T20:00:00Z" data-atlas-show="k30b884bf0f">
   <div class="event-card-inner">
     
@@ -766,57 +484,33 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-95897" data-atlas-row data-atlas-ends="2027-01-30T15:00:00Z" data-atlas-show="kbcc5ede50a">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO CA VA DEUX BONJOUR LES DEGATS</div>
-        <div class="event-time"><time datetime="2027-01-30T16:00:00+01:00">Sat, Jan 30 · 16:00</time></div>
-      </div>
+      <div class="event-title">PAR ICI LA MONNAIE</div>
       <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-95897/">View &amp; tickets →</a>
+      <div class="event-cadence">12 dates, through Sun, Feb 14</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-96009" data-atlas-row data-atlas-ends="2027-02-02T19:30:00Z" data-atlas-show="kc8430ce9c4"><time datetime="2027-02-02T20:30:00+01:00">Tue, Feb 2 · 20:30</time><a class="ticket-link" href="/comedy-atlas/event/par-ici-la-monnaie-96009/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-96009" data-atlas-row data-atlas-ends="2027-02-02T19:30:00Z" data-atlas-show="kc8430ce9c4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PAR ICI LA MONNAIE</div>
-        <div class="event-time"><time datetime="2027-02-02T20:30:00+01:00">Tue, Feb 2 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/par-ici-la-monnaie-96009/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>11 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Feb 3</span><span class="event-day-times"><div class="event-card" id="event-96033" data-atlas-row data-atlas-ends="2027-02-03T19:30:00Z" data-atlas-show="kc8430ce9c4"><a class="time-chip" href="/comedy-atlas/event/par-ici-la-monnaie-96033/" aria-label="Wed, Feb 3 · 20:30 – view &amp; tickets"><time datetime="2027-02-03T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Feb 4</span><span class="event-day-times"><div class="event-card" id="event-96039" data-atlas-row data-atlas-ends="2027-02-04T17:30:00Z" data-atlas-show="kc8430ce9c4"><a class="time-chip" href="/comedy-atlas/event/par-ici-la-monnaie-96039/" aria-label="Thu, Feb 4 · 18:30 – view &amp; tickets"><time datetime="2027-02-04T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Feb 5</span><span class="event-day-times"><div class="event-card" id="event-96067" data-atlas-row data-atlas-ends="2027-02-05T17:30:00Z" data-atlas-show="kc8430ce9c4"><a class="time-chip" href="/comedy-atlas/event/par-ici-la-monnaie-96067/" aria-label="Fri, Feb 5 · 18:30 – view &amp; tickets"><time datetime="2027-02-05T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 6</span><span class="event-day-times"><div class="event-card" id="event-96136" data-atlas-row data-atlas-ends="2027-02-06T17:30:00Z" data-atlas-show="kc8430ce9c4"><a class="time-chip" href="/comedy-atlas/event/par-ici-la-monnaie-96136/" aria-label="Sat, Feb 6 · 18:30 – view &amp; tickets"><time datetime="2027-02-06T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Feb 7</span><span class="event-day-times"><div class="event-card" id="event-96172" data-atlas-row data-atlas-ends="2027-02-07T14:30:00Z" data-atlas-show="kc8430ce9c4"><a class="time-chip" href="/comedy-atlas/event/par-ici-la-monnaie-96172/" aria-label="Sun, Feb 7 · 15:30 – view &amp; tickets"><time datetime="2027-02-07T15:30:00+01:00">15:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Feb 9</span><span class="event-day-times"><div class="event-card" id="event-104584" data-atlas-row data-atlas-ends="2027-02-09T19:30:00Z" data-atlas-show="kc8430ce9c4"><a class="time-chip" href="/comedy-atlas/event/par-ici-la-monnaie-104584/" aria-label="Tue, Feb 9 · 20:30 – view &amp; tickets"><time datetime="2027-02-09T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Feb 10</span><span class="event-day-times"><div class="event-card" id="event-104615" data-atlas-row data-atlas-ends="2027-02-10T19:30:00Z" data-atlas-show="kc8430ce9c4"><a class="time-chip" href="/comedy-atlas/event/par-ici-la-monnaie-104615/" aria-label="Wed, Feb 10 · 20:30 – view &amp; tickets"><time datetime="2027-02-10T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Feb 11</span><span class="event-day-times"><div class="event-card" id="event-104659" data-atlas-row data-atlas-ends="2027-02-11T19:30:00Z" data-atlas-show="kc8430ce9c4"><a class="time-chip" href="/comedy-atlas/event/par-ici-la-monnaie-104659/" aria-label="Thu, Feb 11 · 20:30 – view &amp; tickets"><time datetime="2027-02-11T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Feb 12</span><span class="event-day-times"><div class="event-card" id="event-104682" data-atlas-row data-atlas-ends="2027-02-12T17:30:00Z" data-atlas-show="kc8430ce9c4"><a class="time-chip" href="/comedy-atlas/event/par-ici-la-monnaie-104682/" aria-label="Fri, Feb 12 · 18:30 – view &amp; tickets"><time datetime="2027-02-12T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 13</span><span class="event-day-times"><div class="event-card" id="event-104776" data-atlas-row data-atlas-ends="2027-02-13T17:30:00Z" data-atlas-show="kc8430ce9c4"><a class="time-chip" href="/comedy-atlas/event/par-ici-la-monnaie-104776/" aria-label="Sat, Feb 13 · 18:30 – view &amp; tickets"><time datetime="2027-02-13T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Feb 14</span><span class="event-day-times"><div class="event-card" id="event-104820" data-atlas-row data-atlas-ends="2027-02-14T14:30:00Z" data-atlas-show="kc8430ce9c4"><a class="time-chip" href="/comedy-atlas/event/par-ici-la-monnaie-104820/" aria-label="Sun, Feb 14 · 15:30 – view &amp; tickets"><time datetime="2027-02-14T15:30:00+01:00">15:30</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-96033" data-atlas-row data-atlas-ends="2027-02-03T19:30:00Z" data-atlas-show="kc8430ce9c4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PAR ICI LA MONNAIE</div>
-        <div class="event-time"><time datetime="2027-02-03T20:30:00+01:00">Wed, Feb 3 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/par-ici-la-monnaie-96033/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-96039" data-atlas-row data-atlas-ends="2027-02-04T17:30:00Z" data-atlas-show="kc8430ce9c4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PAR ICI LA MONNAIE</div>
-        <div class="event-time"><time datetime="2027-02-04T18:30:00+01:00">Thu, Feb 4 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/par-ici-la-monnaie-96039/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-96062" data-atlas-row data-atlas-ends="2027-02-04T20:00:00Z" data-atlas-show="kc085842796">
   <div class="event-card-inner">
@@ -828,19 +522,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Comédie Le Mans</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/justin-barthelemy-alors-la/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-96067" data-atlas-row data-atlas-ends="2027-02-05T17:30:00Z" data-atlas-show="kc8430ce9c4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PAR ICI LA MONNAIE</div>
-        <div class="event-time"><time datetime="2027-02-05T18:30:00+01:00">Fri, Feb 5 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/par-ici-la-monnaie-96067/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -857,32 +538,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-96115" data-atlas-row data-atlas-ends="2027-02-06T15:00:00Z" data-atlas-show="kbcc5ede50a">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO CA VA DEUX BONJOUR LES DEGATS</div>
-        <div class="event-time"><time datetime="2027-02-06T16:00:00+01:00">Sat, Feb 6 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-96115/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-96136" data-atlas-row data-atlas-ends="2027-02-06T17:30:00Z" data-atlas-show="kc8430ce9c4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PAR ICI LA MONNAIE</div>
-        <div class="event-time"><time datetime="2027-02-06T18:30:00+01:00">Sat, Feb 6 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/par-ici-la-monnaie-96136/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-98861" data-atlas-row data-atlas-ends="2027-02-06T19:00:00Z" data-atlas-show="k628ede55dc">
   <div class="event-card-inner">
     
@@ -896,97 +551,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-96172" data-atlas-row data-atlas-ends="2027-02-07T14:30:00Z" data-atlas-show="kc8430ce9c4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PAR ICI LA MONNAIE</div>
-        <div class="event-time"><time datetime="2027-02-07T15:30:00+01:00">Sun, Feb 7 · 15:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/par-ici-la-monnaie-96172/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-104584" data-atlas-row data-atlas-ends="2027-02-09T19:30:00Z" data-atlas-show="kc8430ce9c4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PAR ICI LA MONNAIE</div>
-        <div class="event-time"><time datetime="2027-02-09T20:30:00+01:00">Tue, Feb 9 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/par-ici-la-monnaie-104584/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-104615" data-atlas-row data-atlas-ends="2027-02-10T19:30:00Z" data-atlas-show="kc8430ce9c4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PAR ICI LA MONNAIE</div>
-        <div class="event-time"><time datetime="2027-02-10T20:30:00+01:00">Wed, Feb 10 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/par-ici-la-monnaie-104615/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-104659" data-atlas-row data-atlas-ends="2027-02-11T19:30:00Z" data-atlas-show="kc8430ce9c4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PAR ICI LA MONNAIE</div>
-        <div class="event-time"><time datetime="2027-02-11T20:30:00+01:00">Thu, Feb 11 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/par-ici-la-monnaie-104659/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-104682" data-atlas-row data-atlas-ends="2027-02-12T17:30:00Z" data-atlas-show="kc8430ce9c4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PAR ICI LA MONNAIE</div>
-        <div class="event-time"><time datetime="2027-02-12T18:30:00+01:00">Fri, Feb 12 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/par-ici-la-monnaie-104682/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-104745" data-atlas-row data-atlas-ends="2027-02-13T15:00:00Z" data-atlas-show="kbcc5ede50a">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO CA VA DEUX BONJOUR LES DEGATS</div>
-        <div class="event-time"><time datetime="2027-02-13T16:00:00+01:00">Sat, Feb 13 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-104745/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-104776" data-atlas-row data-atlas-ends="2027-02-13T17:30:00Z" data-atlas-show="kc8430ce9c4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PAR ICI LA MONNAIE</div>
-        <div class="event-time"><time datetime="2027-02-13T18:30:00+01:00">Sat, Feb 13 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/par-ici-la-monnaie-104776/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-107280" data-atlas-row data-atlas-ends="2027-02-13T19:30:00Z" data-atlas-show="k37d343704a">
   <div class="event-card-inner">
     
@@ -997,19 +561,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>CENTRE DES EXPOSITIONS - LE FORUM</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/potiche-107280/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-104820" data-atlas-row data-atlas-ends="2027-02-14T14:30:00Z" data-atlas-show="kc8430ce9c4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PAR ICI LA MONNAIE</div>
-        <div class="event-time"><time datetime="2027-02-14T15:30:00+01:00">Sun, Feb 14 · 15:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/par-ici-la-monnaie-104820/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1052,32 +603,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-105025" data-atlas-row data-atlas-ends="2027-02-20T15:00:00Z" data-atlas-show="kbcc5ede50a">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO CA VA DEUX BONJOUR LES DEGATS</div>
-        <div class="event-time"><time datetime="2027-02-20T16:00:00+01:00">Sat, Feb 20 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-105025/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-105277" data-atlas-row data-atlas-ends="2027-02-27T15:00:00Z" data-atlas-show="kbcc5ede50a">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO CA VA DEUX BONJOUR LES DEGATS</div>
-        <div class="event-time"><time datetime="2027-02-27T16:00:00+01:00">Sat, Feb 27 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-105277/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-107561" data-atlas-row data-atlas-ends="2027-03-02T19:30:00Z" data-atlas-show="k466849d272">
   <div class="event-card-inner">
     
@@ -1091,31 +616,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-105517" data-atlas-row data-atlas-ends="2027-03-06T15:00:00Z" data-atlas-show="kbcc5ede50a">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO CA VA DEUX BONJOUR LES DEGATS</div>
-        <div class="event-time"><time datetime="2027-03-06T16:00:00+01:00">Sat, Mar 6 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-105517/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-107755" data-atlas-row data-atlas-ends="2027-03-12T19:00:00Z" data-atlas-show="k4272f76dda">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES BODIN&#x27;S</div>
-        <div class="event-time"><time datetime="2027-03-12T20:00:00+01:00">Fri, Mar 12 · 20:00</time></div>
-      </div>
+      <div class="event-title">LES BODIN&#x27;S</div>
       <div class="event-meta"><span>ANTARES - LE MANS</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-bodin-s-107755/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, Mar 14</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-107755" data-atlas-row data-atlas-ends="2027-03-12T19:00:00Z" data-atlas-show="k4272f76dda"><time datetime="2027-03-12T20:00:00+01:00">Fri, Mar 12 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/les-bodin-s-107755/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Mar 13</span><span class="event-day-times"><div class="event-card" id="event-107804" data-atlas-row data-atlas-ends="2027-03-13T19:00:00Z" data-atlas-show="k4272f76dda"><a class="time-chip" href="/comedy-atlas/event/les-bodin-s-107804/" aria-label="Sat, Mar 13 · 20:00 – view &amp; tickets"><time datetime="2027-03-13T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Mar 14</span><span class="event-day-times"><div class="event-card" id="event-107828" data-atlas-row data-atlas-ends="2027-03-14T14:00:00Z" data-atlas-show="k4272f76dda"><a class="time-chip" href="/comedy-atlas/event/les-bodin-s-107828/" aria-label="Sun, Mar 14 · 15:00 – view &amp; tickets"><time datetime="2027-03-14T15:00:00+01:00">15:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-107777" data-atlas-row data-atlas-ends="2027-03-12T19:30:00Z" data-atlas-show="k53eff7473b">
   <div class="event-card-inner">
@@ -1143,45 +661,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-105743" data-atlas-row data-atlas-ends="2027-03-13T15:00:00Z" data-atlas-show="kbcc5ede50a">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO CA VA DEUX BONJOUR LES DEGATS</div>
-        <div class="event-time"><time datetime="2027-03-13T16:00:00+01:00">Sat, Mar 13 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-105743/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-107804" data-atlas-row data-atlas-ends="2027-03-13T19:00:00Z" data-atlas-show="k4272f76dda">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES BODIN&#x27;S</div>
-        <div class="event-time"><time datetime="2027-03-13T20:00:00+01:00">Sat, Mar 13 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>ANTARES - LE MANS</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-bodin-s-107804/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-107828" data-atlas-row data-atlas-ends="2027-03-14T14:00:00Z" data-atlas-show="k4272f76dda">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES BODIN&#x27;S</div>
-        <div class="event-time"><time datetime="2027-03-14T15:00:00+01:00">Sun, Mar 14 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>ANTARES - LE MANS</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-bodin-s-107828/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-107848" data-atlas-row data-atlas-ends="2027-03-16T19:00:00Z" data-atlas-show="kd4ee8472df">
   <div class="event-card-inner">
     
@@ -1195,31 +674,26 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-107851" data-atlas-row data-atlas-ends="2027-03-16T19:30:00Z" data-atlas-show="k1aaf19cfcc">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PANIK SUR LA HOTLINE</div>
-        <div class="event-time"><time datetime="2027-03-16T20:30:00+01:00">Tue, Mar 16 · 20:30</time></div>
-      </div>
+      <div class="event-title">PANIK SUR LA HOTLINE</div>
       <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/panik-sur-la-hotline/">View &amp; tickets →</a>
+      <div class="event-cadence">5 dates, through Sun, Mar 21</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-107851" data-atlas-row data-atlas-ends="2027-03-16T19:30:00Z" data-atlas-show="k1aaf19cfcc"><time datetime="2027-03-16T20:30:00+01:00">Tue, Mar 16 · 20:30</time><a class="ticket-link" href="/comedy-atlas/event/panik-sur-la-hotline/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-107879" data-atlas-row data-atlas-ends="2027-03-18T17:30:00Z" data-atlas-show="k1aaf19cfcc">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PANIK SUR LA HOTLINE</div>
-        <div class="event-time"><time datetime="2027-03-18T18:30:00+01:00">Thu, Mar 18 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/panik-sur-la-hotline-107879/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>4 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Mar 18</span><span class="event-day-times"><div class="event-card" id="event-107879" data-atlas-row data-atlas-ends="2027-03-18T17:30:00Z" data-atlas-show="k1aaf19cfcc"><a class="time-chip" href="/comedy-atlas/event/panik-sur-la-hotline-107879/" aria-label="Thu, Mar 18 · 18:30 – view &amp; tickets"><time datetime="2027-03-18T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Mar 19</span><span class="event-day-times"><div class="event-card" id="event-107911" data-atlas-row data-atlas-ends="2027-03-19T17:30:00Z" data-atlas-show="k1aaf19cfcc"><a class="time-chip" href="/comedy-atlas/event/panik-sur-la-hotline-107911/" aria-label="Fri, Mar 19 · 18:30 – view &amp; tickets"><time datetime="2027-03-19T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 20</span><span class="event-day-times"><div class="event-card" id="event-107958" data-atlas-row data-atlas-ends="2027-03-20T17:30:00Z" data-atlas-show="k1aaf19cfcc"><a class="time-chip" href="/comedy-atlas/event/panik-sur-la-hotline-107958/" aria-label="Sat, Mar 20 · 18:30 – view &amp; tickets"><time datetime="2027-03-20T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Mar 21</span><span class="event-day-times"><div class="event-card" id="event-107996" data-atlas-row data-atlas-ends="2027-03-21T14:30:00Z" data-atlas-show="k1aaf19cfcc"><a class="time-chip" href="/comedy-atlas/event/panik-sur-la-hotline-107996/" aria-label="Sun, Mar 21 · 15:30 – view &amp; tickets"><time datetime="2027-03-21T15:30:00+01:00">15:30</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-107909" data-atlas-row data-atlas-ends="2027-03-18T20:00:00Z" data-atlas-show="k47a7e5a63f">
   <div class="event-card-inner">
@@ -1231,45 +705,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/mon-brel-prefere-107909/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-107911" data-atlas-row data-atlas-ends="2027-03-19T17:30:00Z" data-atlas-show="k1aaf19cfcc">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PANIK SUR LA HOTLINE</div>
-        <div class="event-time"><time datetime="2027-03-19T18:30:00+01:00">Fri, Mar 19 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/panik-sur-la-hotline-107911/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-105963" data-atlas-row data-atlas-ends="2027-03-20T15:00:00Z" data-atlas-show="kbcc5ede50a">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO CA VA DEUX BONJOUR LES DEGATS</div>
-        <div class="event-time"><time datetime="2027-03-20T16:00:00+01:00">Sat, Mar 20 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-105963/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-107958" data-atlas-row data-atlas-ends="2027-03-20T17:30:00Z" data-atlas-show="k1aaf19cfcc">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PANIK SUR LA HOTLINE</div>
-        <div class="event-time"><time datetime="2027-03-20T18:30:00+01:00">Sat, Mar 20 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/panik-sur-la-hotline-107958/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1286,31 +721,32 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-107996" data-atlas-row data-atlas-ends="2027-03-21T14:30:00Z" data-atlas-show="k1aaf19cfcc">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PANIK SUR LA HOTLINE</div>
-        <div class="event-time"><time datetime="2027-03-21T15:30:00+01:00">Sun, Mar 21 · 15:30</time></div>
-      </div>
+      <div class="event-title">SHERLOCK HOLMES ET L&#x27;AFFAIRE DU DIAMANT</div>
       <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/panik-sur-la-hotline-107996/">View &amp; tickets →</a>
+      <div class="event-cadence">11 dates, through Sun, Apr 4</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-108015" data-atlas-row data-atlas-ends="2027-03-23T19:30:00Z" data-atlas-show="kd458529e9b"><time datetime="2027-03-23T20:30:00+01:00">Tue, Mar 23 · 20:30</time><a class="ticket-link" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-108015" data-atlas-row data-atlas-ends="2027-03-23T19:30:00Z" data-atlas-show="kd458529e9b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SHERLOCK HOLMES ET L&#x27;AFFAIRE DU DIAMANT</div>
-        <div class="event-time"><time datetime="2027-03-23T20:30:00+01:00">Tue, Mar 23 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>10 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Mar 24</span><span class="event-day-times"><div class="event-card" id="event-108038" data-atlas-row data-atlas-ends="2027-03-24T19:30:00Z" data-atlas-show="kd458529e9b"><a class="time-chip" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant-108038/" aria-label="Wed, Mar 24 · 20:30 – view &amp; tickets"><time datetime="2027-03-24T20:30:00+01:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Mar 25</span><span class="event-day-times"><div class="event-card" id="event-108045" data-atlas-row data-atlas-ends="2027-03-25T17:30:00Z" data-atlas-show="kd458529e9b"><a class="time-chip" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant-108045/" aria-label="Thu, Mar 25 · 18:30 – view &amp; tickets"><time datetime="2027-03-25T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Mar 26</span><span class="event-day-times"><div class="event-card" id="event-108073" data-atlas-row data-atlas-ends="2027-03-26T17:30:00Z" data-atlas-show="kd458529e9b"><a class="time-chip" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant-108073/" aria-label="Fri, Mar 26 · 18:30 – view &amp; tickets"><time datetime="2027-03-26T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 27</span><span class="event-day-times"><div class="event-card" id="event-108106" data-atlas-row data-atlas-ends="2027-03-27T17:30:00Z" data-atlas-show="kd458529e9b"><a class="time-chip" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant-108106/" aria-label="Sat, Mar 27 · 18:30 – view &amp; tickets"><time datetime="2027-03-27T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Mar 28</span><span class="event-day-times"><div class="event-card" id="event-108144" data-atlas-row data-atlas-ends="2027-03-28T13:30:00Z" data-atlas-show="kd458529e9b"><a class="time-chip" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant-108144/" aria-label="Sun, Mar 28 · 15:30 – view &amp; tickets"><time datetime="2027-03-28T15:30:00+02:00">15:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Mar 30</span><span class="event-day-times"><div class="event-card" id="event-108164" data-atlas-row data-atlas-ends="2027-03-30T18:30:00Z" data-atlas-show="kd458529e9b"><a class="time-chip" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant-108164/" aria-label="Tue, Mar 30 · 20:30 – view &amp; tickets"><time datetime="2027-03-30T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Mar 31</span><span class="event-day-times"><div class="event-card" id="event-108181" data-atlas-row data-atlas-ends="2027-03-31T18:30:00Z" data-atlas-show="kd458529e9b"><a class="time-chip" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant-108181/" aria-label="Wed, Mar 31 · 20:30 – view &amp; tickets"><time datetime="2027-03-31T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Apr 1</span><span class="event-day-times"><div class="event-card" id="event-108191" data-atlas-row data-atlas-ends="2027-04-01T16:30:00Z" data-atlas-show="kd458529e9b"><a class="time-chip" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant-108191/" aria-label="Thu, Apr 1 · 18:30 – view &amp; tickets"><time datetime="2027-04-01T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 3</span><span class="event-day-times"><div class="event-card" id="event-108261" data-atlas-row data-atlas-ends="2027-04-03T16:30:00Z" data-atlas-show="kd458529e9b"><a class="time-chip" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant-108261/" aria-label="Sat, Apr 3 · 18:30 – view &amp; tickets"><time datetime="2027-04-03T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Apr 4</span><span class="event-day-times"><div class="event-card" id="event-108305" data-atlas-row data-atlas-ends="2027-04-04T13:30:00Z" data-atlas-show="kd458529e9b"><a class="time-chip" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant-108305/" aria-label="Sun, Apr 4 · 15:30 – view &amp; tickets"><time datetime="2027-04-04T15:30:00+02:00">15:30</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-108022" data-atlas-row data-atlas-ends="2027-03-23T19:30:00Z" data-atlas-show="k54b67c78c8">
   <div class="event-card-inner">
@@ -1322,32 +758,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>CENTRE DES EXPOSITIONS - LE FORUM</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/un-chateau-de-cartes-108022/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108038" data-atlas-row data-atlas-ends="2027-03-24T19:30:00Z" data-atlas-show="kd458529e9b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SHERLOCK HOLMES ET L&#x27;AFFAIRE DU DIAMANT</div>
-        <div class="event-time"><time datetime="2027-03-24T20:30:00+01:00">Wed, Mar 24 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant-108038/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108045" data-atlas-row data-atlas-ends="2027-03-25T17:30:00Z" data-atlas-show="kd458529e9b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SHERLOCK HOLMES ET L&#x27;AFFAIRE DU DIAMANT</div>
-        <div class="event-time"><time datetime="2027-03-25T18:30:00+01:00">Thu, Mar 25 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant-108045/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1364,19 +774,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108073" data-atlas-row data-atlas-ends="2027-03-26T17:30:00Z" data-atlas-show="kd458529e9b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SHERLOCK HOLMES ET L&#x27;AFFAIRE DU DIAMANT</div>
-        <div class="event-time"><time datetime="2027-03-26T18:30:00+01:00">Fri, Mar 26 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant-108073/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-108100" data-atlas-row data-atlas-ends="2027-03-26T20:00:00Z" data-atlas-show="k8539ed0e1e">
   <div class="event-card-inner">
     
@@ -1387,84 +784,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/romuald-maufras-108100/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-106189" data-atlas-row data-atlas-ends="2027-03-27T15:00:00Z" data-atlas-show="kbcc5ede50a">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO CA VA DEUX BONJOUR LES DEGATS</div>
-        <div class="event-time"><time datetime="2027-03-27T16:00:00+01:00">Sat, Mar 27 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-ca-va-deux-bonjour-les-degats-106189/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108106" data-atlas-row data-atlas-ends="2027-03-27T17:30:00Z" data-atlas-show="kd458529e9b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SHERLOCK HOLMES ET L&#x27;AFFAIRE DU DIAMANT</div>
-        <div class="event-time"><time datetime="2027-03-27T18:30:00+01:00">Sat, Mar 27 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant-108106/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108144" data-atlas-row data-atlas-ends="2027-03-28T13:30:00Z" data-atlas-show="kd458529e9b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SHERLOCK HOLMES ET L&#x27;AFFAIRE DU DIAMANT</div>
-        <div class="event-time"><time datetime="2027-03-28T15:30:00+02:00">Sun, Mar 28 · 15:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant-108144/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108164" data-atlas-row data-atlas-ends="2027-03-30T18:30:00Z" data-atlas-show="kd458529e9b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SHERLOCK HOLMES ET L&#x27;AFFAIRE DU DIAMANT</div>
-        <div class="event-time"><time datetime="2027-03-30T20:30:00+02:00">Tue, Mar 30 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant-108164/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108181" data-atlas-row data-atlas-ends="2027-03-31T18:30:00Z" data-atlas-show="kd458529e9b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SHERLOCK HOLMES ET L&#x27;AFFAIRE DU DIAMANT</div>
-        <div class="event-time"><time datetime="2027-03-31T20:30:00+02:00">Wed, Mar 31 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant-108181/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108191" data-atlas-row data-atlas-ends="2027-04-01T16:30:00Z" data-atlas-show="kd458529e9b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SHERLOCK HOLMES ET L&#x27;AFFAIRE DU DIAMANT</div>
-        <div class="event-time"><time datetime="2027-04-01T18:30:00+02:00">Thu, Apr 1 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant-108191/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1481,96 +800,33 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108261" data-atlas-row data-atlas-ends="2027-04-03T16:30:00Z" data-atlas-show="kd458529e9b">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SHERLOCK HOLMES ET L&#x27;AFFAIRE DU DIAMANT</div>
-        <div class="event-time"><time datetime="2027-04-03T18:30:00+02:00">Sat, Apr 3 · 18:30</time></div>
-      </div>
+      <div class="event-title">SEX ARNAQUE ET TARTIFLETTE</div>
       <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant-108261/">View &amp; tickets →</a>
+      <div class="event-cadence">12 dates, through Sun, Apr 18</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-108329" data-atlas-row data-atlas-ends="2027-04-06T18:30:00Z" data-atlas-show="k3028a10b18"><time datetime="2027-04-06T20:30:00+02:00">Tue, Apr 6 · 20:30</time><a class="ticket-link" href="/comedy-atlas/event/sex-arnaque-et-tartiflette/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-108305" data-atlas-row data-atlas-ends="2027-04-04T13:30:00Z" data-atlas-show="kd458529e9b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SHERLOCK HOLMES ET L&#x27;AFFAIRE DU DIAMANT</div>
-        <div class="event-time"><time datetime="2027-04-04T15:30:00+02:00">Sun, Apr 4 · 15:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sherlock-holmes-et-l-affaire-du-diamant-108305/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>11 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Apr 7</span><span class="event-day-times"><div class="event-card" id="event-108338" data-atlas-row data-atlas-ends="2027-04-07T16:30:00Z" data-atlas-show="k3028a10b18"><a class="time-chip" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108338/" aria-label="Wed, Apr 7 · 18:30 – view &amp; tickets"><time datetime="2027-04-07T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Apr 8</span><span class="event-day-times"><div class="event-card" id="event-108351" data-atlas-row data-atlas-ends="2027-04-08T16:30:00Z" data-atlas-show="k3028a10b18"><a class="time-chip" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108351/" aria-label="Thu, Apr 8 · 18:30 – view &amp; tickets"><time datetime="2027-04-08T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 9</span><span class="event-day-times"><div class="event-card" id="event-108378" data-atlas-row data-atlas-ends="2027-04-09T16:30:00Z" data-atlas-show="k3028a10b18"><a class="time-chip" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108378/" aria-label="Fri, Apr 9 · 18:30 – view &amp; tickets"><time datetime="2027-04-09T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 10</span><span class="event-day-times"><div class="event-card" id="event-108412" data-atlas-row data-atlas-ends="2027-04-10T16:30:00Z" data-atlas-show="k3028a10b18"><a class="time-chip" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108412/" aria-label="Sat, Apr 10 · 18:30 – view &amp; tickets"><time datetime="2027-04-10T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Apr 11</span><span class="event-day-times"><div class="event-card" id="event-108443" data-atlas-row data-atlas-ends="2027-04-11T13:30:00Z" data-atlas-show="k3028a10b18"><a class="time-chip" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108443/" aria-label="Sun, Apr 11 · 15:30 – view &amp; tickets"><time datetime="2027-04-11T15:30:00+02:00">15:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Apr 13</span><span class="event-day-times"><div class="event-card" id="event-108470" data-atlas-row data-atlas-ends="2027-04-13T18:30:00Z" data-atlas-show="k3028a10b18"><a class="time-chip" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108470/" aria-label="Tue, Apr 13 · 20:30 – view &amp; tickets"><time datetime="2027-04-13T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Apr 14</span><span class="event-day-times"><div class="event-card" id="event-108473" data-atlas-row data-atlas-ends="2027-04-14T16:30:00Z" data-atlas-show="k3028a10b18"><a class="time-chip" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108473/" aria-label="Wed, Apr 14 · 18:30 – view &amp; tickets"><time datetime="2027-04-14T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Apr 15</span><span class="event-day-times"><div class="event-card" id="event-108500" data-atlas-row data-atlas-ends="2027-04-15T18:30:00Z" data-atlas-show="k3028a10b18"><a class="time-chip" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108500/" aria-label="Thu, Apr 15 · 20:30 – view &amp; tickets"><time datetime="2027-04-15T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 16</span><span class="event-day-times"><div class="event-card" id="event-108511" data-atlas-row data-atlas-ends="2027-04-16T16:30:00Z" data-atlas-show="k3028a10b18"><a class="time-chip" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108511/" aria-label="Fri, Apr 16 · 18:30 – view &amp; tickets"><time datetime="2027-04-16T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 17</span><span class="event-day-times"><div class="event-card" id="event-108536" data-atlas-row data-atlas-ends="2027-04-17T16:30:00Z" data-atlas-show="k3028a10b18"><a class="time-chip" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108536/" aria-label="Sat, Apr 17 · 18:30 – view &amp; tickets"><time datetime="2027-04-17T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Apr 18</span><span class="event-day-times"><div class="event-card" id="event-108564" data-atlas-row data-atlas-ends="2027-04-18T13:30:00Z" data-atlas-show="k3028a10b18"><a class="time-chip" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108564/" aria-label="Sun, Apr 18 · 15:30 – view &amp; tickets"><time datetime="2027-04-18T15:30:00+02:00">15:30</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-108329" data-atlas-row data-atlas-ends="2027-04-06T18:30:00Z" data-atlas-show="k3028a10b18">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SEX ARNAQUE ET TARTIFLETTE</div>
-        <div class="event-time"><time datetime="2027-04-06T20:30:00+02:00">Tue, Apr 6 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sex-arnaque-et-tartiflette/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108338" data-atlas-row data-atlas-ends="2027-04-07T16:30:00Z" data-atlas-show="k3028a10b18">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SEX ARNAQUE ET TARTIFLETTE</div>
-        <div class="event-time"><time datetime="2027-04-07T18:30:00+02:00">Wed, Apr 7 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108338/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108351" data-atlas-row data-atlas-ends="2027-04-08T16:30:00Z" data-atlas-show="k3028a10b18">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SEX ARNAQUE ET TARTIFLETTE</div>
-        <div class="event-time"><time datetime="2027-04-08T18:30:00+02:00">Thu, Apr 8 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108351/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108378" data-atlas-row data-atlas-ends="2027-04-09T16:30:00Z" data-atlas-show="k3028a10b18">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SEX ARNAQUE ET TARTIFLETTE</div>
-        <div class="event-time"><time datetime="2027-04-09T18:30:00+02:00">Fri, Apr 9 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108378/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108412" data-atlas-row data-atlas-ends="2027-04-10T16:30:00Z" data-atlas-show="k3028a10b18">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SEX ARNAQUE ET TARTIFLETTE</div>
-        <div class="event-time"><time datetime="2027-04-10T18:30:00+02:00">Sat, Apr 10 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108412/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-108422" data-atlas-row data-atlas-ends="2027-04-10T18:00:00Z" data-atlas-show="kce2d1cb7af">
   <div class="event-card-inner">
@@ -1585,122 +841,33 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108443" data-atlas-row data-atlas-ends="2027-04-11T13:30:00Z" data-atlas-show="k3028a10b18">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SEX ARNAQUE ET TARTIFLETTE</div>
-        <div class="event-time"><time datetime="2027-04-11T15:30:00+02:00">Sun, Apr 11 · 15:30</time></div>
-      </div>
+      <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
       <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108443/">View &amp; tickets →</a>
+      <div class="event-cadence">12 dates, through Sun, May 2</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-108582" data-atlas-row data-atlas-ends="2027-04-20T18:30:00Z" data-atlas-show="k8eae080196"><time datetime="2027-04-20T20:30:00+02:00">Tue, Apr 20 · 20:30</time><a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108582/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-108470" data-atlas-row data-atlas-ends="2027-04-13T18:30:00Z" data-atlas-show="k3028a10b18">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SEX ARNAQUE ET TARTIFLETTE</div>
-        <div class="event-time"><time datetime="2027-04-13T20:30:00+02:00">Tue, Apr 13 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108470/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>11 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Apr 21</span><span class="event-day-times"><div class="event-card" id="event-108585" data-atlas-row data-atlas-ends="2027-04-21T16:30:00Z" data-atlas-show="k8eae080196"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108585/" aria-label="Wed, Apr 21 · 18:30 – view &amp; tickets"><time datetime="2027-04-21T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Apr 22</span><span class="event-day-times"><div class="event-card" id="event-108611" data-atlas-row data-atlas-ends="2027-04-22T18:30:00Z" data-atlas-show="k8eae080196"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108611/" aria-label="Thu, Apr 22 · 20:30 – view &amp; tickets"><time datetime="2027-04-22T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 23</span><span class="event-day-times"><div class="event-card" id="event-108621" data-atlas-row data-atlas-ends="2027-04-23T16:30:00Z" data-atlas-show="k8eae080196"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108621/" aria-label="Fri, Apr 23 · 18:30 – view &amp; tickets"><time datetime="2027-04-23T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 24</span><span class="event-day-times"><div class="event-card" id="event-108647" data-atlas-row data-atlas-ends="2027-04-24T16:30:00Z" data-atlas-show="k8eae080196"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108647/" aria-label="Sat, Apr 24 · 18:30 – view &amp; tickets"><time datetime="2027-04-24T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Apr 25</span><span class="event-day-times"><div class="event-card" id="event-108676" data-atlas-row data-atlas-ends="2027-04-25T15:00:00Z" data-atlas-show="k8eae080196"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108676/" aria-label="Sun, Apr 25 · 17:00 – view &amp; tickets"><time datetime="2027-04-25T17:00:00+02:00">17:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Apr 27</span><span class="event-day-times"><div class="event-card" id="event-108696" data-atlas-row data-atlas-ends="2027-04-27T18:30:00Z" data-atlas-show="k8eae080196"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108696/" aria-label="Tue, Apr 27 · 20:30 – view &amp; tickets"><time datetime="2027-04-27T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Apr 28</span><span class="event-day-times"><div class="event-card" id="event-108710" data-atlas-row data-atlas-ends="2027-04-28T18:30:00Z" data-atlas-show="k8eae080196"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108710/" aria-label="Wed, Apr 28 · 20:30 – view &amp; tickets"><time datetime="2027-04-28T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Apr 29</span><span class="event-day-times"><div class="event-card" id="event-108739" data-atlas-row data-atlas-ends="2027-04-29T18:30:00Z" data-atlas-show="k8eae080196"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108739/" aria-label="Thu, Apr 29 · 20:30 – view &amp; tickets"><time datetime="2027-04-29T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 30</span><span class="event-day-times"><div class="event-card" id="event-108750" data-atlas-row data-atlas-ends="2027-04-30T16:30:00Z" data-atlas-show="k8eae080196"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108750/" aria-label="Fri, Apr 30 · 18:30 – view &amp; tickets"><time datetime="2027-04-30T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 1</span><span class="event-day-times"><div class="event-card" id="event-108782" data-atlas-row data-atlas-ends="2027-05-01T16:30:00Z" data-atlas-show="k8eae080196"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108782/" aria-label="Sat, May 1 · 18:30 – view &amp; tickets"><time datetime="2027-05-01T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, May 2</span><span class="event-day-times"><div class="event-card" id="event-108793" data-atlas-row data-atlas-ends="2027-05-02T13:30:00Z" data-atlas-show="k8eae080196"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-108793/" aria-label="Sun, May 2 · 15:30 – view &amp; tickets"><time datetime="2027-05-02T15:30:00+02:00">15:30</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-108473" data-atlas-row data-atlas-ends="2027-04-14T16:30:00Z" data-atlas-show="k3028a10b18">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SEX ARNAQUE ET TARTIFLETTE</div>
-        <div class="event-time"><time datetime="2027-04-14T18:30:00+02:00">Wed, Apr 14 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108473/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108500" data-atlas-row data-atlas-ends="2027-04-15T18:30:00Z" data-atlas-show="k3028a10b18">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SEX ARNAQUE ET TARTIFLETTE</div>
-        <div class="event-time"><time datetime="2027-04-15T20:30:00+02:00">Thu, Apr 15 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108500/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108511" data-atlas-row data-atlas-ends="2027-04-16T16:30:00Z" data-atlas-show="k3028a10b18">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SEX ARNAQUE ET TARTIFLETTE</div>
-        <div class="event-time"><time datetime="2027-04-16T18:30:00+02:00">Fri, Apr 16 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108511/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108536" data-atlas-row data-atlas-ends="2027-04-17T16:30:00Z" data-atlas-show="k3028a10b18">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SEX ARNAQUE ET TARTIFLETTE</div>
-        <div class="event-time"><time datetime="2027-04-17T18:30:00+02:00">Sat, Apr 17 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108536/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108564" data-atlas-row data-atlas-ends="2027-04-18T13:30:00Z" data-atlas-show="k3028a10b18">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SEX ARNAQUE ET TARTIFLETTE</div>
-        <div class="event-time"><time datetime="2027-04-18T15:30:00+02:00">Sun, Apr 18 · 15:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sex-arnaque-et-tartiflette-108564/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108582" data-atlas-row data-atlas-ends="2027-04-20T18:30:00Z" data-atlas-show="k8eae080196">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-20T20:30:00+02:00">Tue, Apr 20 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108582/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108585" data-atlas-row data-atlas-ends="2027-04-21T16:30:00Z" data-atlas-show="k8eae080196">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-21T18:30:00+02:00">Wed, Apr 21 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108585/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-108601" data-atlas-row data-atlas-ends="2027-04-21T19:00:00Z" data-atlas-show="kb1881e0d4f">
   <div class="event-card-inner">
@@ -1712,32 +879,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/tom-boudet-108601/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108611" data-atlas-row data-atlas-ends="2027-04-22T18:30:00Z" data-atlas-show="k8eae080196">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-22T20:30:00+02:00">Thu, Apr 22 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108611/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108621" data-atlas-row data-atlas-ends="2027-04-23T16:30:00Z" data-atlas-show="k8eae080196">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-23T18:30:00+02:00">Fri, Apr 23 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108621/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1754,148 +895,27 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108647" data-atlas-row data-atlas-ends="2027-04-24T16:30:00Z" data-atlas-show="k8eae080196">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-24T18:30:00+02:00">Sat, Apr 24 · 18:30</time></div>
-      </div>
+      <div class="event-title">LES 5 SENS DE BONHOMME DE COULEURS</div>
       <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108647/">View &amp; tickets →</a>
+      <div class="event-cadence">6 dates, through Sat, May 1</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-108687" data-atlas-row data-atlas-ends="2027-04-26T08:30:00Z" data-atlas-show="k222321319d"><time datetime="2027-04-26T10:30:00+02:00">Mon, Apr 26 · 10:30</time><a class="ticket-link" href="/comedy-atlas/event/les-5-sens-de-bonhomme-de-couleurs/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-108676" data-atlas-row data-atlas-ends="2027-04-25T15:00:00Z" data-atlas-show="k8eae080196">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-25T17:00:00+02:00">Sun, Apr 25 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108676/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>5 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Apr 27</span><span class="event-day-times"><div class="event-card" id="event-108690" data-atlas-row data-atlas-ends="2027-04-27T08:30:00Z" data-atlas-show="k222321319d"><a class="time-chip" href="/comedy-atlas/event/les-5-sens-de-bonhomme-de-couleurs-108690/" aria-label="Tue, Apr 27 · 10:30 – view &amp; tickets"><time datetime="2027-04-27T10:30:00+02:00">10:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Apr 28</span><span class="event-day-times"><div class="event-card" id="event-108700" data-atlas-row data-atlas-ends="2027-04-28T08:30:00Z" data-atlas-show="k222321319d"><a class="time-chip" href="/comedy-atlas/event/les-5-sens-de-bonhomme-de-couleurs-108700/" aria-label="Wed, Apr 28 · 10:30 – view &amp; tickets"><time datetime="2027-04-28T10:30:00+02:00">10:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Apr 29</span><span class="event-day-times"><div class="event-card" id="event-108720" data-atlas-row data-atlas-ends="2027-04-29T08:30:00Z" data-atlas-show="k222321319d"><a class="time-chip" href="/comedy-atlas/event/les-5-sens-de-bonhomme-de-couleurs-108720/" aria-label="Thu, Apr 29 · 10:30 – view &amp; tickets"><time datetime="2027-04-29T10:30:00+02:00">10:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 30</span><span class="event-day-times"><div class="event-card" id="event-108749" data-atlas-row data-atlas-ends="2027-04-30T08:30:00Z" data-atlas-show="k222321319d"><a class="time-chip" href="/comedy-atlas/event/les-5-sens-de-bonhomme-de-couleurs-108749/" aria-label="Fri, Apr 30 · 10:30 – view &amp; tickets"><time datetime="2027-04-30T10:30:00+02:00">10:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 1</span><span class="event-day-times"><div class="event-card" id="event-108781" data-atlas-row data-atlas-ends="2027-05-01T08:30:00Z" data-atlas-show="k222321319d"><a class="time-chip" href="/comedy-atlas/event/les-5-sens-de-bonhomme-de-couleurs-108781/" aria-label="Sat, May 1 · 10:30 – view &amp; tickets"><time datetime="2027-05-01T10:30:00+02:00">10:30</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-108687" data-atlas-row data-atlas-ends="2027-04-26T08:30:00Z" data-atlas-show="k222321319d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES 5 SENS DE BONHOMME DE COULEURS</div>
-        <div class="event-time"><time datetime="2027-04-26T10:30:00+02:00">Mon, Apr 26 · 10:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-5-sens-de-bonhomme-de-couleurs/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108690" data-atlas-row data-atlas-ends="2027-04-27T08:30:00Z" data-atlas-show="k222321319d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES 5 SENS DE BONHOMME DE COULEURS</div>
-        <div class="event-time"><time datetime="2027-04-27T10:30:00+02:00">Tue, Apr 27 · 10:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-5-sens-de-bonhomme-de-couleurs-108690/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108696" data-atlas-row data-atlas-ends="2027-04-27T18:30:00Z" data-atlas-show="k8eae080196">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-27T20:30:00+02:00">Tue, Apr 27 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108696/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108700" data-atlas-row data-atlas-ends="2027-04-28T08:30:00Z" data-atlas-show="k222321319d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES 5 SENS DE BONHOMME DE COULEURS</div>
-        <div class="event-time"><time datetime="2027-04-28T10:30:00+02:00">Wed, Apr 28 · 10:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-5-sens-de-bonhomme-de-couleurs-108700/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108710" data-atlas-row data-atlas-ends="2027-04-28T18:30:00Z" data-atlas-show="k8eae080196">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-28T20:30:00+02:00">Wed, Apr 28 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108710/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108720" data-atlas-row data-atlas-ends="2027-04-29T08:30:00Z" data-atlas-show="k222321319d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES 5 SENS DE BONHOMME DE COULEURS</div>
-        <div class="event-time"><time datetime="2027-04-29T10:30:00+02:00">Thu, Apr 29 · 10:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-5-sens-de-bonhomme-de-couleurs-108720/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108739" data-atlas-row data-atlas-ends="2027-04-29T18:30:00Z" data-atlas-show="k8eae080196">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-29T20:30:00+02:00">Thu, Apr 29 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108739/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108749" data-atlas-row data-atlas-ends="2027-04-30T08:30:00Z" data-atlas-show="k222321319d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES 5 SENS DE BONHOMME DE COULEURS</div>
-        <div class="event-time"><time datetime="2027-04-30T10:30:00+02:00">Fri, Apr 30 · 10:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-5-sens-de-bonhomme-de-couleurs-108749/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108750" data-atlas-row data-atlas-ends="2027-04-30T16:30:00Z" data-atlas-show="k8eae080196">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-04-30T18:30:00+02:00">Fri, Apr 30 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108750/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-108773" data-atlas-row data-atlas-ends="2027-04-30T19:00:00Z" data-atlas-show="k1cb04e7604">
   <div class="event-card-inner">
@@ -1910,96 +930,26 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108781" data-atlas-row data-atlas-ends="2027-05-01T08:30:00Z" data-atlas-show="k222321319d">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES 5 SENS DE BONHOMME DE COULEURS</div>
-        <div class="event-time"><time datetime="2027-05-01T10:30:00+02:00">Sat, May 1 · 10:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-5-sens-de-bonhomme-de-couleurs-108781/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108782" data-atlas-row data-atlas-ends="2027-05-01T16:30:00Z" data-atlas-show="k8eae080196">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-05-01T18:30:00+02:00">Sat, May 1 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108782/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108793" data-atlas-row data-atlas-ends="2027-05-02T13:30:00Z" data-atlas-show="k8eae080196">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-05-02T15:30:00+02:00">Sun, May 2 · 15:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-108793/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109943" data-atlas-row data-atlas-ends="2027-05-18T18:30:00Z" data-atlas-show="k29b062c1eb">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">COMMENT DRAGUER APRES 50 ANS</div>
-        <div class="event-time"><time datetime="2027-05-18T20:30:00+02:00">Tue, May 18 · 20:30</time></div>
-      </div>
+      <div class="event-title">COMMENT DRAGUER APRES 50 ANS</div>
       <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comment-draguer-apres-50-ans-109943/">View &amp; tickets →</a>
+      <div class="event-cadence">5 dates, through Sat, May 22</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-109943" data-atlas-row data-atlas-ends="2027-05-18T18:30:00Z" data-atlas-show="k29b062c1eb"><time datetime="2027-05-18T20:30:00+02:00">Tue, May 18 · 20:30</time><a class="ticket-link" href="/comedy-atlas/event/comment-draguer-apres-50-ans-109943/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-109952" data-atlas-row data-atlas-ends="2027-05-19T18:30:00Z" data-atlas-show="k29b062c1eb">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">COMMENT DRAGUER APRES 50 ANS</div>
-        <div class="event-time"><time datetime="2027-05-19T20:30:00+02:00">Wed, May 19 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comment-draguer-apres-50-ans-109952/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>4 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, May 19</span><span class="event-day-times"><div class="event-card" id="event-109952" data-atlas-row data-atlas-ends="2027-05-19T18:30:00Z" data-atlas-show="k29b062c1eb"><a class="time-chip" href="/comedy-atlas/event/comment-draguer-apres-50-ans-109952/" aria-label="Wed, May 19 · 20:30 – view &amp; tickets"><time datetime="2027-05-19T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, May 20</span><span class="event-day-times"><div class="event-card" id="event-109969" data-atlas-row data-atlas-ends="2027-05-20T18:30:00Z" data-atlas-show="k29b062c1eb"><a class="time-chip" href="/comedy-atlas/event/comment-draguer-apres-50-ans-109969/" aria-label="Thu, May 20 · 20:30 – view &amp; tickets"><time datetime="2027-05-20T20:30:00+02:00">20:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, May 21</span><span class="event-day-times"><div class="event-card" id="event-109975" data-atlas-row data-atlas-ends="2027-05-21T16:30:00Z" data-atlas-show="k29b062c1eb"><a class="time-chip" href="/comedy-atlas/event/comment-draguer-apres-50-ans-109975/" aria-label="Fri, May 21 · 18:30 – view &amp; tickets"><time datetime="2027-05-21T18:30:00+02:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 22</span><span class="event-day-times"><div class="event-card" id="event-109996" data-atlas-row data-atlas-ends="2027-05-22T16:30:00Z" data-atlas-show="k29b062c1eb"><a class="time-chip" href="/comedy-atlas/event/comment-draguer-apres-50-ans-109996/" aria-label="Sat, May 22 · 18:30 – view &amp; tickets"><time datetime="2027-05-22T18:30:00+02:00">18:30</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-109969" data-atlas-row data-atlas-ends="2027-05-20T18:30:00Z" data-atlas-show="k29b062c1eb">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">COMMENT DRAGUER APRES 50 ANS</div>
-        <div class="event-time"><time datetime="2027-05-20T20:30:00+02:00">Thu, May 20 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comment-draguer-apres-50-ans-109969/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109975" data-atlas-row data-atlas-ends="2027-05-21T16:30:00Z" data-atlas-show="k29b062c1eb">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">COMMENT DRAGUER APRES 50 ANS</div>
-        <div class="event-time"><time datetime="2027-05-21T18:30:00+02:00">Fri, May 21 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comment-draguer-apres-50-ans-109975/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-109988" data-atlas-row data-atlas-ends="2027-05-21T18:30:00Z" data-atlas-show="kc5d1d80f00">
   <div class="event-card-inner">
@@ -2011,19 +961,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>CENTRE DES EXPOSITIONS - LE FORUM</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/la-presse-est-unanime/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109996" data-atlas-row data-atlas-ends="2027-05-22T16:30:00Z" data-atlas-show="k29b062c1eb">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">COMMENT DRAGUER APRES 50 ANS</div>
-        <div class="event-time"><time datetime="2027-05-22T18:30:00+02:00">Sat, May 22 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Le Mans</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comment-draguer-apres-50-ans-109996/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -2218,6 +1155,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

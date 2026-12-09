@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -194,18 +219,34 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 
 <section id="atlas-city-venues"><h2 class="section-heading">Comedy venues in Appleton</h2><ul><li><a href="/comedy-atlas/venue/skyline-comedy-club/">Skyline Comedy Club</a> <span class="place-meta">49 upcoming shows</span></li></ul></section><section id="atlas-city-nights"><h2 class="section-heading">Regular nights in Appleton</h2><ul><li>Open Mic Night at Skyline Comedy Club <span class="place-meta">13 upcoming dates, every Wednesday; next Wed 9 Dec</span></li></ul></section>
 <h2 class="section-heading">Upcoming shows</h2>
-<div class="event-card" id="event-34453" data-atlas-row data-atlas-ends="2026-12-10T01:00:00Z" data-atlas-show="k5f7ab03b71">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2026-12-09T19:00:00-06:00">Wed, Dec 9 · 19:00</time></div>
-      </div>
+      <div class="event-title">Open Mic Night</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-34453/">View &amp; tickets →</a>
+      <div class="event-cadence">13 dates, through Wed, Mar 31</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-34453" data-atlas-row data-atlas-ends="2026-12-10T01:00:00Z" data-atlas-show="k5f7ab03b71"><time datetime="2026-12-09T19:00:00-06:00">Wed, Dec 9 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/open-mic-night-34453/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>12 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Dec 16</span><span class="event-day-times"><div class="event-card" id="event-34454" data-atlas-row data-atlas-ends="2026-12-17T01:00:00Z" data-atlas-show="k5f7ab03b71"><a class="time-chip" href="/comedy-atlas/event/open-mic-night-34454/" aria-label="Wed, Dec 16 · 19:00 – view &amp; tickets"><time datetime="2026-12-16T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Dec 23</span><span class="event-day-times"><div class="event-card" id="event-34455" data-atlas-row data-atlas-ends="2026-12-24T01:00:00Z" data-atlas-show="k5f7ab03b71"><a class="time-chip" href="/comedy-atlas/event/open-mic-night-34455/" aria-label="Wed, Dec 23 · 19:00 – view &amp; tickets"><time datetime="2026-12-23T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Dec 30</span><span class="event-day-times"><div class="event-card" id="event-34456" data-atlas-row data-atlas-ends="2026-12-31T01:00:00Z" data-atlas-show="k5f7ab03b71"><a class="time-chip" href="/comedy-atlas/event/open-mic-night-34456/" aria-label="Wed, Dec 30 · 19:00 – view &amp; tickets"><time datetime="2026-12-30T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jan 6</span><span class="event-day-times"><div class="event-card" id="event-91486" data-atlas-row data-atlas-ends="2027-01-07T01:00:00Z" data-atlas-show="k5f7ab03b71"><a class="time-chip" href="/comedy-atlas/event/open-mic-night-91486/" aria-label="Wed, Jan 6 · 19:00 – view &amp; tickets"><time datetime="2027-01-06T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jan 13</span><span class="event-day-times"><div class="event-card" id="event-91487" data-atlas-row data-atlas-ends="2027-01-14T01:00:00Z" data-atlas-show="k5f7ab03b71"><a class="time-chip" href="/comedy-atlas/event/open-mic-night-91487/" aria-label="Wed, Jan 13 · 19:00 – view &amp; tickets"><time datetime="2027-01-13T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jan 20</span><span class="event-day-times"><div class="event-card" id="event-91488" data-atlas-row data-atlas-ends="2027-01-21T01:00:00Z" data-atlas-show="k5f7ab03b71"><a class="time-chip" href="/comedy-atlas/event/open-mic-night-91488/" aria-label="Wed, Jan 20 · 19:00 – view &amp; tickets"><time datetime="2027-01-20T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jan 27</span><span class="event-day-times"><div class="event-card" id="event-91489" data-atlas-row data-atlas-ends="2027-01-28T01:00:00Z" data-atlas-show="k5f7ab03b71"><a class="time-chip" href="/comedy-atlas/event/open-mic-night-91489/" aria-label="Wed, Jan 27 · 19:00 – view &amp; tickets"><time datetime="2027-01-27T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Feb 10</span><span class="event-day-times"><div class="event-card" id="event-91490" data-atlas-row data-atlas-ends="2027-02-11T01:00:00Z" data-atlas-show="k5f7ab03b71"><a class="time-chip" href="/comedy-atlas/event/open-mic-night-91490/" aria-label="Wed, Feb 10 · 19:00 – view &amp; tickets"><time datetime="2027-02-10T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Feb 17</span><span class="event-day-times"><div class="event-card" id="event-91491" data-atlas-row data-atlas-ends="2027-02-18T01:00:00Z" data-atlas-show="k5f7ab03b71"><a class="time-chip" href="/comedy-atlas/event/open-mic-night-91491/" aria-label="Wed, Feb 17 · 19:00 – view &amp; tickets"><time datetime="2027-02-17T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Mar 17</span><span class="event-day-times"><div class="event-card" id="event-91492" data-atlas-row data-atlas-ends="2027-03-18T00:00:00Z" data-atlas-show="k5f7ab03b71"><a class="time-chip" href="/comedy-atlas/event/open-mic-night-91492/" aria-label="Wed, Mar 17 · 19:00 – view &amp; tickets"><time datetime="2027-03-17T19:00:00-05:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Mar 24</span><span class="event-day-times"><div class="event-card" id="event-91493" data-atlas-row data-atlas-ends="2027-03-25T00:00:00Z" data-atlas-show="k5f7ab03b71"><a class="time-chip" href="/comedy-atlas/event/open-mic-night-91493/" aria-label="Wed, Mar 24 · 19:00 – view &amp; tickets"><time datetime="2027-03-24T19:00:00-05:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Mar 31</span><span class="event-day-times"><div class="event-card" id="event-91494" data-atlas-row data-atlas-ends="2027-04-01T00:00:00Z" data-atlas-show="k5f7ab03b71"><a class="time-chip" href="/comedy-atlas/event/open-mic-night-91494/" aria-label="Wed, Mar 31 · 19:00 – view &amp; tickets"><time datetime="2027-03-31T19:00:00-05:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-22626" data-atlas-row data-atlas-ends="2026-12-11T01:00:00Z" data-atlas-show="dr-brady-smith-5289">
   <div class="event-card-inner">
@@ -220,96 +261,43 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-22628" data-atlas-row data-atlas-ends="2026-12-12T01:00:00Z" data-atlas-show="chris-d-elia-5290">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chris D&#x27;Elia</div>
-        <div class="event-time"><time datetime="2026-12-11T19:00:00-06:00">Fri, Dec 11 · 19:00</time></div>
-      </div>
+      <div class="event-title">Chris D&#x27;Elia</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chris-d-elia-22628/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, Dec 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22628" data-atlas-row data-atlas-ends="2026-12-12T01:00:00Z" data-atlas-show="chris-d-elia-5290"><time datetime="2026-12-11T19:00:00-06:00">Fri, Dec 11 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/chris-d-elia-22628/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/chris-d-elia-5290/">About this show →</a>
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Dec 12</span><span class="event-day-times"><div class="event-card" id="event-22630" data-atlas-row data-atlas-ends="2026-12-13T00:00:00Z" data-atlas-show="chris-d-elia-5290"><a class="time-chip" href="/comedy-atlas/event/chris-d-elia-22630/" aria-label="Sat, Dec 12 · 18:00 – view &amp; tickets"><time datetime="2026-12-12T18:00:00-06:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Dec 13</span><span class="event-day-times"><div class="event-card" id="event-22632" data-atlas-row data-atlas-ends="2026-12-14T00:00:00Z" data-atlas-show="chris-d-elia-5290"><a class="time-chip" href="/comedy-atlas/event/chris-d-elia-22632/" aria-label="Sun, Dec 13 · 18:00 – view &amp; tickets"><time datetime="2026-12-13T18:00:00-06:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-22630" data-atlas-row data-atlas-ends="2026-12-13T00:00:00Z" data-atlas-show="chris-d-elia-5290">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chris D&#x27;Elia</div>
-        <div class="event-time"><time datetime="2026-12-12T18:00:00-06:00">Sat, Dec 12 · 18:00</time></div>
-      </div>
+      <div class="event-title">Chris Kattan</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chris-d-elia-22630/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Dec 19</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-31783" data-atlas-row data-atlas-ends="2026-12-18T01:00:00Z" data-atlas-show="k29e8812f01"><time datetime="2026-12-17T19:00:00-06:00">Thu, Dec 17 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/chris-kattan/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-22632" data-atlas-row data-atlas-ends="2026-12-14T00:00:00Z" data-atlas-show="chris-d-elia-5290">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chris D&#x27;Elia</div>
-        <div class="event-time"><time datetime="2026-12-13T18:00:00-06:00">Sun, Dec 13 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chris-d-elia-22632/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Dec 18</span><span class="event-day-times"><div class="event-card" id="event-31784" data-atlas-row data-atlas-ends="2026-12-19T01:00:00Z" data-atlas-show="k29e8812f01"><a class="time-chip" href="/comedy-atlas/event/chris-kattan-31784/" aria-label="Fri, Dec 18 · 19:00 – view &amp; tickets"><time datetime="2026-12-18T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Dec 19</span><span class="event-day-times"><div class="event-card" id="event-31786" data-atlas-row data-atlas-ends="2026-12-20T00:00:00Z" data-atlas-show="k29e8812f01"><a class="time-chip" href="/comedy-atlas/event/chris-kattan-31786/" aria-label="Sat, Dec 19 · 18:00 – view &amp; tickets"><time datetime="2026-12-19T18:00:00-06:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-34454" data-atlas-row data-atlas-ends="2026-12-17T01:00:00Z" data-atlas-show="k5f7ab03b71">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2026-12-16T19:00:00-06:00">Wed, Dec 16 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-34454/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-31783" data-atlas-row data-atlas-ends="2026-12-18T01:00:00Z" data-atlas-show="k29e8812f01">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chris Kattan</div>
-        <div class="event-time"><time datetime="2026-12-17T19:00:00-06:00">Thu, Dec 17 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chris-kattan/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-31784" data-atlas-row data-atlas-ends="2026-12-19T01:00:00Z" data-atlas-show="k29e8812f01">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chris Kattan</div>
-        <div class="event-time"><time datetime="2026-12-18T19:00:00-06:00">Fri, Dec 18 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chris-kattan-31784/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-31786" data-atlas-row data-atlas-ends="2026-12-20T00:00:00Z" data-atlas-show="k29e8812f01">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chris Kattan</div>
-        <div class="event-time"><time datetime="2026-12-19T18:00:00-06:00">Sat, Dec 19 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chris-kattan-31786/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-85869" data-atlas-row data-atlas-ends="2026-12-20T20:00:00Z" data-atlas-show="k62afe7036a">
   <div class="event-card-inner">
@@ -324,44 +312,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-34455" data-atlas-row data-atlas-ends="2026-12-24T01:00:00Z" data-atlas-show="k5f7ab03b71">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2026-12-23T19:00:00-06:00">Wed, Dec 23 · 19:00</time></div>
-      </div>
+      <div class="event-title">Closed for Christmas</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-34455/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Fri, Dec 25</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-66256" data-atlas-row data-atlas-ends="2026-12-25T00:00:00Z" data-atlas-show="k2d68d93cab"><time datetime="2026-12-24T18:00:00-06:00">Thu, Dec 24 · 18:00</time><a class="ticket-link" href="/comedy-atlas/event/closed-for-christmas-66256/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-66256" data-atlas-row data-atlas-ends="2026-12-25T00:00:00Z" data-atlas-show="k2d68d93cab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Closed for Christmas</div>
-        <div class="event-time"><time datetime="2026-12-24T18:00:00-06:00">Thu, Dec 24 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/closed-for-christmas-66256/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Dec 25</span><span class="event-day-times"><div class="event-card" id="event-66257" data-atlas-row data-atlas-ends="2026-12-26T00:00:00Z" data-atlas-show="k2d68d93cab"><a class="time-chip" href="/comedy-atlas/event/closed-for-christmas-66257/" aria-label="Fri, Dec 25 · 18:00 – view &amp; tickets"><time datetime="2026-12-25T18:00:00-06:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-66257" data-atlas-row data-atlas-ends="2026-12-26T00:00:00Z" data-atlas-show="k2d68d93cab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Closed for Christmas</div>
-        <div class="event-time"><time datetime="2026-12-25T18:00:00-06:00">Fri, Dec 25 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/closed-for-christmas-66257/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-90711" data-atlas-row data-atlas-ends="2026-12-27T00:00:00Z" data-atlas-show="k9357a33f76">
   <div class="event-card-inner">
@@ -376,109 +343,43 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-34456" data-atlas-row data-atlas-ends="2026-12-31T01:00:00Z" data-atlas-show="k5f7ab03b71">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2026-12-30T19:00:00-06:00">Wed, Dec 30 · 19:00</time></div>
-      </div>
+      <div class="event-title">Ryan Niemiller</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-34456/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Jan 2</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-114015" data-atlas-row data-atlas-ends="2027-01-01T01:30:00Z" data-atlas-show="kc8c5009f31"><time datetime="2026-12-31T19:30:00-06:00">Thu, Dec 31 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/ryan-niemiller/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jan 1</span><span class="event-day-times"><div class="event-card" id="event-114016" data-atlas-row data-atlas-ends="2027-01-02T01:00:00Z" data-atlas-show="kc8c5009f31"><a class="time-chip" href="/comedy-atlas/event/ryan-niemiller-114016/" aria-label="Fri, Jan 1 · 19:00 – view &amp; tickets"><time datetime="2027-01-01T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 2</span><span class="event-day-times"><div class="event-card" id="event-114017" data-atlas-row data-atlas-ends="2027-01-03T00:00:00Z" data-atlas-show="kc8c5009f31"><a class="time-chip" href="/comedy-atlas/event/ryan-niemiller-114017/" aria-label="Sat, Jan 2 · 18:00 – view &amp; tickets"><time datetime="2027-01-02T18:00:00-06:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-114015" data-atlas-row data-atlas-ends="2027-01-01T01:30:00Z" data-atlas-show="kc8c5009f31">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ryan Niemiller</div>
-        <div class="event-time"><time datetime="2026-12-31T19:30:00-06:00">Thu, Dec 31 · 19:30</time></div>
-      </div>
+      <div class="event-title">Ian Bagg</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ryan-niemiller/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Jan 9</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-85472" data-atlas-row data-atlas-ends="2027-01-08T01:00:00Z" data-atlas-show="k1330121e55"><time datetime="2027-01-07T19:00:00-06:00">Thu, Jan 7 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/ian-bagg-85472/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-114016" data-atlas-row data-atlas-ends="2027-01-02T01:00:00Z" data-atlas-show="kc8c5009f31">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ryan Niemiller</div>
-        <div class="event-time"><time datetime="2027-01-01T19:00:00-06:00">Fri, Jan 1 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ryan-niemiller-114016/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jan 8</span><span class="event-day-times"><div class="event-card" id="event-32074" data-atlas-row data-atlas-ends="2027-01-09T01:00:00Z" data-atlas-show="k1330121e55"><a class="time-chip" href="/comedy-atlas/event/ian-bagg-32074/" aria-label="Fri, Jan 8 · 19:00 – view &amp; tickets"><time datetime="2027-01-08T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 9</span><span class="event-day-times"><div class="event-card" id="event-32076" data-atlas-row data-atlas-ends="2027-01-10T00:00:00Z" data-atlas-show="k1330121e55"><a class="time-chip" href="/comedy-atlas/event/ian-bagg-32076/" aria-label="Sat, Jan 9 · 18:00 – view &amp; tickets"><time datetime="2027-01-09T18:00:00-06:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-114017" data-atlas-row data-atlas-ends="2027-01-03T00:00:00Z" data-atlas-show="kc8c5009f31">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ryan Niemiller</div>
-        <div class="event-time"><time datetime="2027-01-02T18:00:00-06:00">Sat, Jan 2 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ryan-niemiller-114017/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-91486" data-atlas-row data-atlas-ends="2027-01-07T01:00:00Z" data-atlas-show="k5f7ab03b71">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2027-01-06T19:00:00-06:00">Wed, Jan 6 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-91486/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-85472" data-atlas-row data-atlas-ends="2027-01-08T01:00:00Z" data-atlas-show="k1330121e55">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ian Bagg</div>
-        <div class="event-time"><time datetime="2027-01-07T19:00:00-06:00">Thu, Jan 7 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ian-bagg-85472/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-32074" data-atlas-row data-atlas-ends="2027-01-09T01:00:00Z" data-atlas-show="k1330121e55">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ian Bagg</div>
-        <div class="event-time"><time datetime="2027-01-08T19:00:00-06:00">Fri, Jan 8 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ian-bagg-32074/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-32076" data-atlas-row data-atlas-ends="2027-01-10T00:00:00Z" data-atlas-show="k1330121e55">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ian Bagg</div>
-        <div class="event-time"><time datetime="2027-01-09T18:00:00-06:00">Sat, Jan 9 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ian-bagg-32076/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-74982" data-atlas-row data-atlas-ends="2027-01-10T21:00:00Z" data-atlas-show="k621ad32cfd">
   <div class="event-card-inner">
@@ -506,57 +407,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-91487" data-atlas-row data-atlas-ends="2027-01-14T01:00:00Z" data-atlas-show="k5f7ab03b71">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2027-01-13T19:00:00-06:00">Wed, Jan 13 · 19:00</time></div>
-      </div>
+      <div class="event-title">David Koechner</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-91487/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Jan 16</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-31788" data-atlas-row data-atlas-ends="2027-01-15T01:00:00Z" data-atlas-show="k17d00f0f63"><time datetime="2027-01-14T19:00:00-06:00">Thu, Jan 14 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/david-koechner-31788/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-31788" data-atlas-row data-atlas-ends="2027-01-15T01:00:00Z" data-atlas-show="k17d00f0f63">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">David Koechner</div>
-        <div class="event-time"><time datetime="2027-01-14T19:00:00-06:00">Thu, Jan 14 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/david-koechner-31788/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jan 15</span><span class="event-day-times"><div class="event-card" id="event-31789" data-atlas-row data-atlas-ends="2027-01-16T01:00:00Z" data-atlas-show="k17d00f0f63"><a class="time-chip" href="/comedy-atlas/event/david-koechner-31789/" aria-label="Fri, Jan 15 · 19:00 – view &amp; tickets"><time datetime="2027-01-15T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 16</span><span class="event-day-times"><div class="event-card" id="event-31791" data-atlas-row data-atlas-ends="2027-01-17T00:00:00Z" data-atlas-show="k17d00f0f63"><a class="time-chip" href="/comedy-atlas/event/david-koechner-31791/" aria-label="Sat, Jan 16 · 18:00 – view &amp; tickets"><time datetime="2027-01-16T18:00:00-06:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-31789" data-atlas-row data-atlas-ends="2027-01-16T01:00:00Z" data-atlas-show="k17d00f0f63">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">David Koechner</div>
-        <div class="event-time"><time datetime="2027-01-15T19:00:00-06:00">Fri, Jan 15 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/david-koechner-31789/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-31791" data-atlas-row data-atlas-ends="2027-01-17T00:00:00Z" data-atlas-show="k17d00f0f63">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">David Koechner</div>
-        <div class="event-time"><time datetime="2027-01-16T18:00:00-06:00">Sat, Jan 16 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/david-koechner-31791/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-82440" data-atlas-row data-atlas-ends="2027-01-20T01:00:00Z" data-atlas-show="k837f9d0d0c">
   <div class="event-card-inner">
@@ -571,109 +439,43 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-91488" data-atlas-row data-atlas-ends="2027-01-21T01:00:00Z" data-atlas-show="k5f7ab03b71">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2027-01-20T19:00:00-06:00">Wed, Jan 20 · 19:00</time></div>
-      </div>
+      <div class="event-title">Pete Lee</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-91488/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Jan 23</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-81631" data-atlas-row data-atlas-ends="2027-01-22T01:30:00Z" data-atlas-show="k77193b9ae2"><time datetime="2027-01-21T19:30:00-06:00">Thu, Jan 21 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/pete-lee-81631/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jan 22</span><span class="event-day-times"><div class="event-card" id="event-81632" data-atlas-row data-atlas-ends="2027-01-23T01:00:00Z" data-atlas-show="k77193b9ae2"><a class="time-chip" href="/comedy-atlas/event/pete-lee-81632/" aria-label="Fri, Jan 22 · 19:00 – view &amp; tickets"><time datetime="2027-01-22T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 23</span><span class="event-day-times"><div class="event-card" id="event-81633" data-atlas-row data-atlas-ends="2027-01-24T00:00:00Z" data-atlas-show="k77193b9ae2"><a class="time-chip" href="/comedy-atlas/event/pete-lee-81633/" aria-label="Sat, Jan 23 · 18:00 – view &amp; tickets"><time datetime="2027-01-23T18:00:00-06:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-81631" data-atlas-row data-atlas-ends="2027-01-22T01:30:00Z" data-atlas-show="k77193b9ae2">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Pete Lee</div>
-        <div class="event-time"><time datetime="2027-01-21T19:30:00-06:00">Thu, Jan 21 · 19:30</time></div>
-      </div>
+      <div class="event-title">Chad Daniels</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/pete-lee-81631/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Jan 30</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-37984" data-atlas-row data-atlas-ends="2027-01-29T01:00:00Z" data-atlas-show="ke1838715df"><time datetime="2027-01-28T19:00:00-06:00">Thu, Jan 28 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/chad-daniels-37984/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-81632" data-atlas-row data-atlas-ends="2027-01-23T01:00:00Z" data-atlas-show="k77193b9ae2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Pete Lee</div>
-        <div class="event-time"><time datetime="2027-01-22T19:00:00-06:00">Fri, Jan 22 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/pete-lee-81632/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jan 29</span><span class="event-day-times"><div class="event-card" id="event-37985" data-atlas-row data-atlas-ends="2027-01-30T01:00:00Z" data-atlas-show="ke1838715df"><a class="time-chip" href="/comedy-atlas/event/chad-daniels-37985/" aria-label="Fri, Jan 29 · 19:00 – view &amp; tickets"><time datetime="2027-01-29T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 30</span><span class="event-day-times"><div class="event-card" id="event-37986" data-atlas-row data-atlas-ends="2027-01-31T00:00:00Z" data-atlas-show="ke1838715df"><a class="time-chip" href="/comedy-atlas/event/chad-daniels-37986/" aria-label="Sat, Jan 30 · 18:00 – view &amp; tickets"><time datetime="2027-01-30T18:00:00-06:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-81633" data-atlas-row data-atlas-ends="2027-01-24T00:00:00Z" data-atlas-show="k77193b9ae2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Pete Lee</div>
-        <div class="event-time"><time datetime="2027-01-23T18:00:00-06:00">Sat, Jan 23 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/pete-lee-81633/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-91489" data-atlas-row data-atlas-ends="2027-01-28T01:00:00Z" data-atlas-show="k5f7ab03b71">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2027-01-27T19:00:00-06:00">Wed, Jan 27 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-91489/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37984" data-atlas-row data-atlas-ends="2027-01-29T01:00:00Z" data-atlas-show="ke1838715df">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chad Daniels</div>
-        <div class="event-time"><time datetime="2027-01-28T19:00:00-06:00">Thu, Jan 28 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chad-daniels-37984/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37985" data-atlas-row data-atlas-ends="2027-01-30T01:00:00Z" data-atlas-show="ke1838715df">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chad Daniels</div>
-        <div class="event-time"><time datetime="2027-01-29T19:00:00-06:00">Fri, Jan 29 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chad-daniels-37985/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37986" data-atlas-row data-atlas-ends="2027-01-31T00:00:00Z" data-atlas-show="ke1838715df">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chad Daniels</div>
-        <div class="event-time"><time datetime="2027-01-30T18:00:00-06:00">Sat, Jan 30 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chad-daniels-37986/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-78646" data-atlas-row data-atlas-ends="2027-02-04T01:00:00Z" data-atlas-show="kef3fb2e7ac">
   <div class="event-card-inner">
@@ -701,18 +503,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-22633" data-atlas-row data-atlas-ends="2027-02-06T00:00:00Z" data-atlas-show="greg-warren">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Greg Warren</div>
-        <div class="event-time"><time datetime="2027-02-05T18:00:00-06:00">Fri, Feb 5 · 18:00</time></div>
-      </div>
+      <div class="event-title">Greg Warren</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/greg-warren/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Feb 6</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22633" data-atlas-row data-atlas-ends="2027-02-06T00:00:00Z" data-atlas-show="greg-warren"><time datetime="2027-02-05T18:00:00-06:00">Fri, Feb 5 · 18:00</time><a class="ticket-link" href="/comedy-atlas/event/greg-warren/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/greg-warren/">About this show →</a>
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 6</span><span class="event-day-times"><div class="event-card" id="event-22635" data-atlas-row data-atlas-ends="2027-02-07T00:00:00Z" data-atlas-show="greg-warren"><a class="time-chip" href="/comedy-atlas/event/greg-warren-22635/" aria-label="Sat, Feb 6 · 18:00 – view &amp; tickets"><time datetime="2027-02-06T18:00:00-06:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-82441" data-atlas-row data-atlas-ends="2027-02-06T21:00:00Z" data-atlas-show="keb66ea6cc2">
   <div class="event-card-inner">
@@ -724,32 +531,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/heroes-off-duty-presents-scrubs-badges-live-82441/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22635" data-atlas-row data-atlas-ends="2027-02-07T00:00:00Z" data-atlas-show="greg-warren">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Greg Warren</div>
-        <div class="event-time"><time datetime="2027-02-06T18:00:00-06:00">Sat, Feb 6 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/greg-warren-22635/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-91490" data-atlas-row data-atlas-ends="2027-02-11T01:00:00Z" data-atlas-show="k5f7ab03b71">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2027-02-10T19:00:00-06:00">Wed, Feb 10 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-91490/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -766,44 +547,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-81634" data-atlas-row data-atlas-ends="2027-02-13T01:00:00Z" data-atlas-show="ka3e8098ba6">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Andy Woodhull</div>
-        <div class="event-time"><time datetime="2027-02-12T19:00:00-06:00">Fri, Feb 12 · 19:00</time></div>
-      </div>
+      <div class="event-title">Andy Woodhull</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/andy-woodhull-81634/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Feb 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-81634" data-atlas-row data-atlas-ends="2027-02-13T01:00:00Z" data-atlas-show="ka3e8098ba6"><time datetime="2027-02-12T19:00:00-06:00">Fri, Feb 12 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/andy-woodhull-81634/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-81635" data-atlas-row data-atlas-ends="2027-02-14T01:00:00Z" data-atlas-show="ka3e8098ba6">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Andy Woodhull</div>
-        <div class="event-time"><time datetime="2027-02-13T19:00:00-06:00">Sat, Feb 13 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/andy-woodhull-81635/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 13</span><span class="event-day-times"><div class="event-card" id="event-81635" data-atlas-row data-atlas-ends="2027-02-14T01:00:00Z" data-atlas-show="ka3e8098ba6"><a class="time-chip" href="/comedy-atlas/event/andy-woodhull-81635/" aria-label="Sat, Feb 13 · 19:00 – view &amp; tickets"><time datetime="2027-02-13T19:00:00-06:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-91491" data-atlas-row data-atlas-ends="2027-02-18T01:00:00Z" data-atlas-show="k5f7ab03b71">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2027-02-17T19:00:00-06:00">Wed, Feb 17 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-91491/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-85473" data-atlas-row data-atlas-ends="2027-02-23T01:00:00Z" data-atlas-show="k24b13b2fe3">
   <div class="event-card-inner">
@@ -844,31 +604,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-22638" data-atlas-row data-atlas-ends="2027-02-27T01:00:00Z" data-atlas-show="rosebud-baker-5293">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Rosebud Baker</div>
-        <div class="event-time"><time datetime="2027-02-26T19:00:00-06:00">Fri, Feb 26 · 19:00</time></div>
-      </div>
+      <div class="event-title">Rosebud Baker</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/rosebud-baker-22638/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Feb 27</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22638" data-atlas-row data-atlas-ends="2027-02-27T01:00:00Z" data-atlas-show="rosebud-baker-5293"><time datetime="2027-02-26T19:00:00-06:00">Fri, Feb 26 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/rosebud-baker-22638/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/rosebud-baker-5293/">About this show →</a>
     </div>
   </div>
-</div>
-<div class="event-card" id="event-22640" data-atlas-row data-atlas-ends="2027-02-28T00:00:00Z" data-atlas-show="rosebud-baker-5293">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Rosebud Baker</div>
-        <div class="event-time"><time datetime="2027-02-27T18:00:00-06:00">Sat, Feb 27 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/rosebud-baker-22640/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 27</span><span class="event-day-times"><div class="event-card" id="event-22640" data-atlas-row data-atlas-ends="2027-02-28T00:00:00Z" data-atlas-show="rosebud-baker-5293"><a class="time-chip" href="/comedy-atlas/event/rosebud-baker-22640/" aria-label="Sat, Feb 27 · 18:00 – view &amp; tickets"><time datetime="2027-02-27T18:00:00-06:00">18:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-32242" data-atlas-row data-atlas-ends="2027-03-01T00:00:00Z" data-atlas-show="kfe7aaefe91">
   <div class="event-card-inner">
@@ -896,44 +648,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-22642" data-atlas-row data-atlas-ends="2027-03-05T01:00:00Z" data-atlas-show="tim-meadows-5294">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Tim Meadows</div>
-        <div class="event-time"><time datetime="2027-03-04T19:00:00-06:00">Thu, Mar 4 · 19:00</time></div>
-      </div>
+      <div class="event-title">Tim Meadows</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tim-meadows-22642/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Mar 6</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22642" data-atlas-row data-atlas-ends="2027-03-05T01:00:00Z" data-atlas-show="tim-meadows-5294"><time datetime="2027-03-04T19:00:00-06:00">Thu, Mar 4 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/tim-meadows-22642/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/tim-meadows-5294/">About this show →</a>
     </div>
   </div>
-</div>
-<div class="event-card" id="event-22643" data-atlas-row data-atlas-ends="2027-03-06T01:00:00Z" data-atlas-show="tim-meadows-5294">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Tim Meadows</div>
-        <div class="event-time"><time datetime="2027-03-05T19:00:00-06:00">Fri, Mar 5 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tim-meadows-22643/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Mar 5</span><span class="event-day-times"><div class="event-card" id="event-22643" data-atlas-row data-atlas-ends="2027-03-06T01:00:00Z" data-atlas-show="tim-meadows-5294"><a class="time-chip" href="/comedy-atlas/event/tim-meadows-22643/" aria-label="Fri, Mar 5 · 19:00 – view &amp; tickets"><time datetime="2027-03-05T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 6</span><span class="event-day-times"><div class="event-card" id="event-22645" data-atlas-row data-atlas-ends="2027-03-07T00:00:00Z" data-atlas-show="tim-meadows-5294"><a class="time-chip" href="/comedy-atlas/event/tim-meadows-22645/" aria-label="Sat, Mar 6 · 18:00 – view &amp; tickets"><time datetime="2027-03-06T18:00:00-06:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-22645" data-atlas-row data-atlas-ends="2027-03-07T00:00:00Z" data-atlas-show="tim-meadows-5294">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Tim Meadows</div>
-        <div class="event-time"><time datetime="2027-03-06T18:00:00-06:00">Sat, Mar 6 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tim-meadows-22645/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-82486" data-atlas-row data-atlas-ends="2027-03-11T01:00:00Z" data-atlas-show="kcdaa7b69ba">
   <div class="event-card-inner">
@@ -948,96 +680,43 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-22647" data-atlas-row data-atlas-ends="2027-03-12T01:00:00Z" data-atlas-show="wes-barker">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Wes Barker</div>
-        <div class="event-time"><time datetime="2027-03-11T19:00:00-06:00">Thu, Mar 11 · 19:00</time></div>
-      </div>
+      <div class="event-title">Wes Barker</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/wes-barker/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Mar 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22647" data-atlas-row data-atlas-ends="2027-03-12T01:00:00Z" data-atlas-show="wes-barker"><time datetime="2027-03-11T19:00:00-06:00">Thu, Mar 11 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/wes-barker/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/wes-barker/">About this show →</a>
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Mar 12</span><span class="event-day-times"><div class="event-card" id="event-22648" data-atlas-row data-atlas-ends="2027-03-13T01:00:00Z" data-atlas-show="wes-barker"><a class="time-chip" href="/comedy-atlas/event/wes-barker-22648/" aria-label="Fri, Mar 12 · 19:00 – view &amp; tickets"><time datetime="2027-03-12T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 13</span><span class="event-day-times"><div class="event-card" id="event-22650" data-atlas-row data-atlas-ends="2027-03-14T00:00:00Z" data-atlas-show="wes-barker"><a class="time-chip" href="/comedy-atlas/event/wes-barker-22650/" aria-label="Sat, Mar 13 · 18:00 – view &amp; tickets"><time datetime="2027-03-13T18:00:00-06:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-114755" data-atlas-row data-atlas-ends="2027-03-12T01:00:00Z" data-atlas-show="kc4ce239135">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Dan Soder</div>
-        <div class="event-time"><time datetime="2027-03-11T19:00:00-06:00">Thu, Mar 11 · 19:00</time></div>
-      </div>
+      <div class="event-title">Dan Soder</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/dan-soder-114755/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Mar 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-114755" data-atlas-row data-atlas-ends="2027-03-12T01:00:00Z" data-atlas-show="kc4ce239135"><time datetime="2027-03-11T19:00:00-06:00">Thu, Mar 11 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/dan-soder-114755/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-22648" data-atlas-row data-atlas-ends="2027-03-13T01:00:00Z" data-atlas-show="wes-barker">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Wes Barker</div>
-        <div class="event-time"><time datetime="2027-03-12T19:00:00-06:00">Fri, Mar 12 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/wes-barker-22648/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Mar 12</span><span class="event-day-times"><div class="event-card" id="event-114756" data-atlas-row data-atlas-ends="2027-03-13T01:00:00Z" data-atlas-show="kc4ce239135"><a class="time-chip" href="/comedy-atlas/event/dan-soder-114756/" aria-label="Fri, Mar 12 · 19:00 – view &amp; tickets"><time datetime="2027-03-12T19:00:00-06:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 13</span><span class="event-day-times"><div class="event-card" id="event-114757" data-atlas-row data-atlas-ends="2027-03-14T00:00:00Z" data-atlas-show="kc4ce239135"><a class="time-chip" href="/comedy-atlas/event/dan-soder-114757/" aria-label="Sat, Mar 13 · 18:00 – view &amp; tickets"><time datetime="2027-03-13T18:00:00-06:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-114756" data-atlas-row data-atlas-ends="2027-03-13T01:00:00Z" data-atlas-show="kc4ce239135">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Dan Soder</div>
-        <div class="event-time"><time datetime="2027-03-12T19:00:00-06:00">Fri, Mar 12 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/dan-soder-114756/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22650" data-atlas-row data-atlas-ends="2027-03-14T00:00:00Z" data-atlas-show="wes-barker">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Wes Barker</div>
-        <div class="event-time"><time datetime="2027-03-13T18:00:00-06:00">Sat, Mar 13 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/wes-barker-22650/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114757" data-atlas-row data-atlas-ends="2027-03-14T00:00:00Z" data-atlas-show="kc4ce239135">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Dan Soder</div>
-        <div class="event-time"><time datetime="2027-03-13T18:00:00-06:00">Sat, Mar 13 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/dan-soder-114757/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-91492" data-atlas-row data-atlas-ends="2027-03-18T00:00:00Z" data-atlas-show="k5f7ab03b71">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2027-03-17T19:00:00-05:00">Wed, Mar 17 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-91492/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-82487" data-atlas-row data-atlas-ends="2027-03-19T00:00:00Z" data-atlas-show="ka8487227b2">
   <div class="event-card-inner">
@@ -1052,18 +731,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-67348" data-atlas-row data-atlas-ends="2027-03-20T00:00:00Z" data-atlas-show="k690da6c772">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chris Higgins</div>
-        <div class="event-time"><time datetime="2027-03-19T19:00:00-05:00">Fri, Mar 19 · 19:00</time></div>
-      </div>
+      <div class="event-title">Chris Higgins</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chris-higgins-67348/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Mar 20</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-67348" data-atlas-row data-atlas-ends="2027-03-20T00:00:00Z" data-atlas-show="k690da6c772"><time datetime="2027-03-19T19:00:00-05:00">Fri, Mar 19 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/chris-higgins-67348/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Mar 20</span><span class="event-day-times"><div class="event-card" id="event-67349" data-atlas-row data-atlas-ends="2027-03-21T01:45:00Z" data-atlas-show="k690da6c772"><a class="time-chip" href="/comedy-atlas/event/chris-higgins-67349/" aria-label="Sat, Mar 20 · 20:45 – view &amp; tickets"><time datetime="2027-03-20T20:45:00-05:00">20:45</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-87161" data-atlas-row data-atlas-ends="2027-03-20T19:00:00Z" data-atlas-show="k71ca782639">
   <div class="event-card-inner">
@@ -1075,19 +759,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/the-day-players-87161/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-67349" data-atlas-row data-atlas-ends="2027-03-21T01:45:00Z" data-atlas-show="k690da6c772">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chris Higgins</div>
-        <div class="event-time"><time datetime="2027-03-20T20:45:00-05:00">Sat, Mar 20 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chris-higgins-67349/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1104,19 +775,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-91493" data-atlas-row data-atlas-ends="2027-03-25T00:00:00Z" data-atlas-show="k5f7ab03b71">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2027-03-24T19:00:00-05:00">Wed, Mar 24 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-91493/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-31793" data-atlas-row data-atlas-ends="2027-03-26T00:00:00Z" data-atlas-show="k9a8873ba74">
   <div class="event-card-inner">
     
@@ -1130,31 +788,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-81636" data-atlas-row data-atlas-ends="2027-03-27T00:00:00Z" data-atlas-show="keecc35a484">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Bobcat Goldthwait</div>
-        <div class="event-time"><time datetime="2027-03-26T19:00:00-05:00">Fri, Mar 26 · 19:00</time></div>
-      </div>
+      <div class="event-title">Bobcat Goldthwait</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bobcat-goldthwait/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Mar 27</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-81636" data-atlas-row data-atlas-ends="2027-03-27T00:00:00Z" data-atlas-show="keecc35a484"><time datetime="2027-03-26T19:00:00-05:00">Fri, Mar 26 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/bobcat-goldthwait/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-81637" data-atlas-row data-atlas-ends="2027-03-28T01:45:00Z" data-atlas-show="keecc35a484">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Bobcat Goldthwait</div>
-        <div class="event-time"><time datetime="2027-03-27T20:45:00-05:00">Sat, Mar 27 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bobcat-goldthwait-81637/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Mar 27</span><span class="event-day-times"><div class="event-card" id="event-81637" data-atlas-row data-atlas-ends="2027-03-28T01:45:00Z" data-atlas-show="keecc35a484"><a class="time-chip" href="/comedy-atlas/event/bobcat-goldthwait-81637/" aria-label="Sat, Mar 27 · 20:45 – view &amp; tickets"><time datetime="2027-03-27T20:45:00-05:00">20:45</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-85870" data-atlas-row data-atlas-ends="2027-03-28T23:00:00Z" data-atlas-show="ke77e95c234">
   <div class="event-card-inner">
@@ -1169,31 +819,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-91494" data-atlas-row data-atlas-ends="2027-04-01T00:00:00Z" data-atlas-show="k5f7ab03b71">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Open Mic Night</div>
-        <div class="event-time"><time datetime="2027-03-31T19:00:00-05:00">Wed, Mar 31 · 19:00</time></div>
-      </div>
+      <div class="event-title">Gabriel Rutledge</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/open-mic-night-91494/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Apr 3</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22652" data-atlas-row data-atlas-ends="2027-04-02T00:00:00Z" data-atlas-show="gabriel-rutledge-5296"><time datetime="2027-04-01T19:00:00-05:00">Thu, Apr 1 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/gabriel-rutledge-22652/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/gabriel-rutledge-5296/">About this show →</a>
     </div>
   </div>
-</div>
-<div class="event-card" id="event-22652" data-atlas-row data-atlas-ends="2027-04-02T00:00:00Z" data-atlas-show="gabriel-rutledge-5296">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Gabriel Rutledge</div>
-        <div class="event-time"><time datetime="2027-04-01T19:00:00-05:00">Thu, Apr 1 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/gabriel-rutledge-22652/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Apr 2</span><span class="event-day-times"><div class="event-card" id="event-22653" data-atlas-row data-atlas-ends="2027-04-03T00:00:00Z" data-atlas-show="gabriel-rutledge-5296"><a class="time-chip" href="/comedy-atlas/event/gabriel-rutledge-22653/" aria-label="Fri, Apr 2 · 19:00 – view &amp; tickets"><time datetime="2027-04-02T19:00:00-05:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 3</span><span class="event-day-times"><div class="event-card" id="event-22655" data-atlas-row data-atlas-ends="2027-04-03T23:00:00Z" data-atlas-show="gabriel-rutledge-5296"><a class="time-chip" href="/comedy-atlas/event/gabriel-rutledge-22655/" aria-label="Sat, Apr 3 · 18:00 – view &amp; tickets"><time datetime="2027-04-03T18:00:00-05:00">18:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-85871" data-atlas-row data-atlas-ends="2027-04-02T00:00:00Z" data-atlas-show="kdbb50b4026">
   <div class="event-card-inner">
@@ -1208,57 +851,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-22653" data-atlas-row data-atlas-ends="2027-04-03T00:00:00Z" data-atlas-show="gabriel-rutledge-5296">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Gabriel Rutledge</div>
-        <div class="event-time"><time datetime="2027-04-02T19:00:00-05:00">Fri, Apr 2 · 19:00</time></div>
-      </div>
+      <div class="event-title">Ashley Gavin</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/gabriel-rutledge-22653/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Apr 10</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-32243" data-atlas-row data-atlas-ends="2027-04-10T00:00:00Z" data-atlas-show="kfa18d8af7c"><time datetime="2027-04-09T19:00:00-05:00">Fri, Apr 9 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/ashley-gavin-32243/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-22655" data-atlas-row data-atlas-ends="2027-04-03T23:00:00Z" data-atlas-show="gabriel-rutledge-5296">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Gabriel Rutledge</div>
-        <div class="event-time"><time datetime="2027-04-03T18:00:00-05:00">Sat, Apr 3 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/gabriel-rutledge-22655/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Apr 10</span><span class="event-day-times"><div class="event-card" id="event-32245" data-atlas-row data-atlas-ends="2027-04-11T00:00:00Z" data-atlas-show="kfa18d8af7c"><a class="time-chip" href="/comedy-atlas/event/ashley-gavin-32245/" aria-label="Sat, Apr 10 · 19:00 – view &amp; tickets"><time datetime="2027-04-10T19:00:00-05:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-32243" data-atlas-row data-atlas-ends="2027-04-10T00:00:00Z" data-atlas-show="kfa18d8af7c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ashley Gavin</div>
-        <div class="event-time"><time datetime="2027-04-09T19:00:00-05:00">Fri, Apr 9 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ashley-gavin-32243/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-32245" data-atlas-row data-atlas-ends="2027-04-11T00:00:00Z" data-atlas-show="kfa18d8af7c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ashley Gavin</div>
-        <div class="event-time"><time datetime="2027-04-10T19:00:00-05:00">Sat, Apr 10 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ashley-gavin-32245/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-22657" data-atlas-row data-atlas-ends="2027-04-15T00:00:00Z" data-atlas-show="steve-hofstetter-5297">
   <div class="event-card-inner">
@@ -1273,44 +882,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-66258" data-atlas-row data-atlas-ends="2027-04-23T00:00:00Z" data-atlas-show="ka467bd49d0">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Rachel Scanlon</div>
-        <div class="event-time"><time datetime="2027-04-22T19:00:00-05:00">Thu, Apr 22 · 19:00</time></div>
-      </div>
+      <div class="event-title">Rachel Scanlon</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/rachel-scanlon/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Apr 24</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-66258" data-atlas-row data-atlas-ends="2027-04-23T00:00:00Z" data-atlas-show="ka467bd49d0"><time datetime="2027-04-22T19:00:00-05:00">Thu, Apr 22 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/rachel-scanlon/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-66259" data-atlas-row data-atlas-ends="2027-04-24T00:00:00Z" data-atlas-show="ka467bd49d0">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Rachel Scanlon</div>
-        <div class="event-time"><time datetime="2027-04-23T19:00:00-05:00">Fri, Apr 23 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/rachel-scanlon-66259/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Apr 23</span><span class="event-day-times"><div class="event-card" id="event-66259" data-atlas-row data-atlas-ends="2027-04-24T00:00:00Z" data-atlas-show="ka467bd49d0"><a class="time-chip" href="/comedy-atlas/event/rachel-scanlon-66259/" aria-label="Fri, Apr 23 · 19:00 – view &amp; tickets"><time datetime="2027-04-23T19:00:00-05:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 24</span><span class="event-day-times"><div class="event-card" id="event-66260" data-atlas-row data-atlas-ends="2027-04-25T01:45:00Z" data-atlas-show="ka467bd49d0"><a class="time-chip" href="/comedy-atlas/event/rachel-scanlon-66260/" aria-label="Sat, Apr 24 · 20:45 – view &amp; tickets"><time datetime="2027-04-24T20:45:00-05:00">20:45</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-66260" data-atlas-row data-atlas-ends="2027-04-25T01:45:00Z" data-atlas-show="ka467bd49d0">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Rachel Scanlon</div>
-        <div class="event-time"><time datetime="2027-04-24T20:45:00-05:00">Sat, Apr 24 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/rachel-scanlon-66260/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-87162" data-atlas-row data-atlas-ends="2027-05-01T00:00:00Z" data-atlas-show="kaf22068789">
   <div class="event-card-inner">
@@ -1325,122 +914,62 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-36646" data-atlas-row data-atlas-ends="2027-05-01T21:00:00Z" data-atlas-show="k1a2fa048f3">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Anjelah Johnson-Reyes: The Greatest Hits (And New Bits)</div>
-        <div class="event-time"><time datetime="2027-05-01T16:00:00-05:00">Sat, May 1 · 16:00</time></div>
-      </div>
+      <div class="event-title">Anjelah Johnson-Reyes: The Greatest Hits (And New Bits)</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/anjelah-johnson-reyes-the-greatest-hits-and-new-bits/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, May 2</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-36646" data-atlas-row data-atlas-ends="2027-05-01T21:00:00Z" data-atlas-show="k1a2fa048f3"><time datetime="2027-05-01T16:00:00-05:00">Sat, May 1 · 16:00</time><a class="ticket-link" href="/comedy-atlas/event/anjelah-johnson-reyes-the-greatest-hits-and-new-bits/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, May 1</span><span class="event-day-times"><div class="event-card" id="event-36647" data-atlas-row data-atlas-ends="2027-05-02T00:00:00Z" data-atlas-show="k1a2fa048f3"><a class="time-chip" href="/comedy-atlas/event/anjelah-johnson-reyes-the-greatest-hits-and-new-bits-36647/" aria-label="Sat, May 1 · 19:00 – view &amp; tickets"><time datetime="2027-05-01T19:00:00-05:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, May 2</span><span class="event-day-times"><div class="event-card" id="event-36648" data-atlas-row data-atlas-ends="2027-05-03T00:00:00Z" data-atlas-show="k1a2fa048f3"><a class="time-chip" href="/comedy-atlas/event/anjelah-johnson-reyes-the-greatest-hits-and-new-bits-36648/" aria-label="Sun, May 2 · 19:00 – view &amp; tickets"><time datetime="2027-05-02T19:00:00-05:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-36647" data-atlas-row data-atlas-ends="2027-05-02T00:00:00Z" data-atlas-show="k1a2fa048f3">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Anjelah Johnson-Reyes: The Greatest Hits (And New Bits)</div>
-        <div class="event-time"><time datetime="2027-05-01T19:00:00-05:00">Sat, May 1 · 19:00</time></div>
-      </div>
+      <div class="event-title">Chris Porter</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/anjelah-johnson-reyes-the-greatest-hits-and-new-bits-36647/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, May 8</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-30562" data-atlas-row data-atlas-ends="2027-05-07T00:00:00Z" data-atlas-show="k6684d0f078"><time datetime="2027-05-06T19:00:00-05:00">Thu, May 6 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/chris-porter-30562/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, May 7</span><span class="event-day-times"><div class="event-card" id="event-30563" data-atlas-row data-atlas-ends="2027-05-08T00:00:00Z" data-atlas-show="k6684d0f078"><a class="time-chip" href="/comedy-atlas/event/chris-porter-30563/" aria-label="Fri, May 7 · 19:00 – view &amp; tickets"><time datetime="2027-05-07T19:00:00-05:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 8</span><span class="event-day-times"><div class="event-card" id="event-30565" data-atlas-row data-atlas-ends="2027-05-08T23:00:00Z" data-atlas-show="k6684d0f078"><a class="time-chip" href="/comedy-atlas/event/chris-porter-30565/" aria-label="Sat, May 8 · 18:00 – view &amp; tickets"><time datetime="2027-05-08T18:00:00-05:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-36648" data-atlas-row data-atlas-ends="2027-05-03T00:00:00Z" data-atlas-show="k1a2fa048f3">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Anjelah Johnson-Reyes: The Greatest Hits (And New Bits)</div>
-        <div class="event-time"><time datetime="2027-05-02T19:00:00-05:00">Sun, May 2 · 19:00</time></div>
-      </div>
+      <div class="event-title">Kristin Key</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/anjelah-johnson-reyes-the-greatest-hits-and-new-bits-36648/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, May 15</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-120643" data-atlas-row data-atlas-ends="2027-05-14T00:00:00Z" data-atlas-show="k88bb09ce50"><time datetime="2027-05-13T19:00:00-05:00">Thu, May 13 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/kristin-key-120643/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-30562" data-atlas-row data-atlas-ends="2027-05-07T00:00:00Z" data-atlas-show="k6684d0f078">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chris Porter</div>
-        <div class="event-time"><time datetime="2027-05-06T19:00:00-05:00">Thu, May 6 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chris-porter-30562/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, May 14</span><span class="event-day-times"><div class="event-card" id="event-120644" data-atlas-row data-atlas-ends="2027-05-15T00:00:00Z" data-atlas-show="k88bb09ce50"><a class="time-chip" href="/comedy-atlas/event/kristin-key-120644/" aria-label="Fri, May 14 · 19:00 – view &amp; tickets"><time datetime="2027-05-14T19:00:00-05:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 15</span><span class="event-day-times"><div class="event-card" id="event-120645" data-atlas-row data-atlas-ends="2027-05-16T01:45:00Z" data-atlas-show="k88bb09ce50"><a class="time-chip" href="/comedy-atlas/event/kristin-key-120645/" aria-label="Sat, May 15 · 20:45 – view &amp; tickets"><time datetime="2027-05-15T20:45:00-05:00">20:45</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-30563" data-atlas-row data-atlas-ends="2027-05-08T00:00:00Z" data-atlas-show="k6684d0f078">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chris Porter</div>
-        <div class="event-time"><time datetime="2027-05-07T19:00:00-05:00">Fri, May 7 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chris-porter-30563/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-30565" data-atlas-row data-atlas-ends="2027-05-08T23:00:00Z" data-atlas-show="k6684d0f078">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chris Porter</div>
-        <div class="event-time"><time datetime="2027-05-08T18:00:00-05:00">Sat, May 8 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chris-porter-30565/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-120643" data-atlas-row data-atlas-ends="2027-05-14T00:00:00Z" data-atlas-show="k88bb09ce50">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Kristin Key</div>
-        <div class="event-time"><time datetime="2027-05-13T19:00:00-05:00">Thu, May 13 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/kristin-key-120643/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-120644" data-atlas-row data-atlas-ends="2027-05-15T00:00:00Z" data-atlas-show="k88bb09ce50">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Kristin Key</div>
-        <div class="event-time"><time datetime="2027-05-14T19:00:00-05:00">Fri, May 14 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/kristin-key-120644/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-120645" data-atlas-row data-atlas-ends="2027-05-16T01:45:00Z" data-atlas-show="k88bb09ce50">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Kristin Key</div>
-        <div class="event-time"><time datetime="2027-05-15T20:45:00-05:00">Sat, May 15 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/kristin-key-120645/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-31796" data-atlas-row data-atlas-ends="2027-06-10T00:00:00Z" data-atlas-show="k7627d72ed1">
   <div class="event-card-inner">
@@ -1455,44 +984,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-63859" data-atlas-row data-atlas-ends="2027-06-11T00:00:00Z" data-atlas-show="k966132d01f">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Damon Darling</div>
-        <div class="event-time"><time datetime="2027-06-10T19:00:00-05:00">Thu, Jun 10 · 19:00</time></div>
-      </div>
+      <div class="event-title">Damon Darling</div>
       <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/damon-darling-63859/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Jun 12</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-63859" data-atlas-row data-atlas-ends="2027-06-11T00:00:00Z" data-atlas-show="k966132d01f"><time datetime="2027-06-10T19:00:00-05:00">Thu, Jun 10 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/damon-darling-63859/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-63860" data-atlas-row data-atlas-ends="2027-06-12T00:00:00Z" data-atlas-show="k966132d01f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Damon Darling</div>
-        <div class="event-time"><time datetime="2027-06-11T19:00:00-05:00">Fri, Jun 11 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/damon-darling-63860/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jun 11</span><span class="event-day-times"><div class="event-card" id="event-63860" data-atlas-row data-atlas-ends="2027-06-12T00:00:00Z" data-atlas-show="k966132d01f"><a class="time-chip" href="/comedy-atlas/event/damon-darling-63860/" aria-label="Fri, Jun 11 · 19:00 – view &amp; tickets"><time datetime="2027-06-11T19:00:00-05:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jun 12</span><span class="event-day-times"><div class="event-card" id="event-63861" data-atlas-row data-atlas-ends="2027-06-13T01:45:00Z" data-atlas-show="k966132d01f"><a class="time-chip" href="/comedy-atlas/event/damon-darling-63861/" aria-label="Sat, Jun 12 · 20:45 – view &amp; tickets"><time datetime="2027-06-12T20:45:00-05:00">20:45</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-63861" data-atlas-row data-atlas-ends="2027-06-13T01:45:00Z" data-atlas-show="k966132d01f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Damon Darling</div>
-        <div class="event-time"><time datetime="2027-06-12T20:45:00-05:00">Sat, Jun 12 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Skyline Comedy Club</span><span class="sep">·</span><span>Skyline Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/damon-darling-63861/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <section id="atlas-city-comics"><h2 class="section-heading">Comedians recently on a Appleton bill</h2><div class="chip-row"><a class="chip" href="/comedy-atlas/comic/ron-funches/">Ron Funches</a><a class="chip" href="/comedy-atlas/comic/tim-meadows/">Tim Meadows</a><a class="chip" href="/comedy-atlas/comic/chad-daniels/">Chad Daniels</a><a class="chip" href="/comedy-atlas/comic/pete-lee/">Pete Lee</a><a class="chip" href="/comedy-atlas/comic/david-koechner/">David Koechner</a><a class="chip" href="/comedy-atlas/comic/ian-bagg/">Ian Bagg</a><a class="chip" href="/comedy-atlas/comic/chris-d-elia/">Chris D&#x27;Elia</a><a class="chip" href="/comedy-atlas/comic/akaash-singh/">Akaash Singh</a><a class="chip" href="/comedy-atlas/comic/ron-taylor/">Ron Taylor</a><a class="chip" href="/comedy-atlas/comic/russell-peters/">Russell Peters</a><a class="chip" href="/comedy-atlas/comic/dave-smith/">Dave Smith</a><a class="chip" href="/comedy-atlas/comic/bobcat-goldthwait/">Bobcat Goldthwait</a><a class="chip" href="/comedy-atlas/comic/rosebud-baker/">Rosebud Baker</a><a class="chip" href="/comedy-atlas/comic/greg-warren/">Greg Warren</a><a class="chip" href="/comedy-atlas/comic/jeff-dye/">Jeff Dye</a><a class="chip" href="/comedy-atlas/comic/steve-hofstetter/">Steve Hofstetter</a><a class="chip" href="/comedy-atlas/comic/kevin-james/">Kevin James</a><a class="chip" href="/comedy-atlas/comic/cliff-cash/">Cliff Cash</a><a class="chip" href="/comedy-atlas/comic/andrew-dismukes/">Andrew Dismukes</a></div></section><section id="atlas-city-nearby"><h2 class="section-heading">Nearby comedy cities</h2><ul><li><a href="/comedy-atlas/city/oshkosh/">Comedy in Oshkosh</a> <span class="place-meta">2 upcoming shows · about 30 km away</span></li><li><a href="/comedy-atlas/city/bowler/">Comedy in Bowler</a> <span class="place-meta">1 upcoming show · about 89 km away</span></li><li><a href="/comedy-atlas/city/brookfield/">Comedy in Brookfield</a> <span class="place-meta">22 upcoming shows · about 138 km away</span></li><li><a href="/comedy-atlas/city/milwaukee/">Comedy in Milwaukee</a> <span class="place-meta">7 upcoming shows · about 142 km away</span></li><li><a href="/comedy-atlas/city/madison/">Comedy in Madison</a> <span class="place-meta">14 upcoming shows · about 154 km away</span></li></ul></section>
 <p style="margin-top:20px"><a href="/comedy-atlas/search/?q=Appleton&amp;type=event" class="back-link">Search Appleton shows →</a></p>
@@ -1529,6 +1038,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

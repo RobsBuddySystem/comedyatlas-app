@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -246,18 +271,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-94099" data-atlas-row data-atlas-ends="2026-12-15T19:00:00Z" data-atlas-show="kdb966a1db4">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">COMMENT DEVENIR UN BON GRENOBLOIS</div>
-        <div class="event-time"><time datetime="2026-12-15T20:00:00+01:00">Tue, Dec 15 · 20:00</time></div>
-      </div>
+      <div class="event-title">COMMENT DEVENIR UN BON GRENOBLOIS</div>
       <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comment-devenir-un-bon-grenoblois/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Tue, Jan 26</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-94099" data-atlas-row data-atlas-ends="2026-12-15T19:00:00Z" data-atlas-show="kdb966a1db4"><time datetime="2026-12-15T20:00:00+01:00">Tue, Dec 15 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/comment-devenir-un-bon-grenoblois/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Jan 26</span><span class="event-day-times"><div class="event-card" id="event-95787" data-atlas-row data-atlas-ends="2027-01-26T19:00:00Z" data-atlas-show="kdb966a1db4"><a class="time-chip" href="/comedy-atlas/event/comment-devenir-un-bon-grenoblois-95787/" aria-label="Tue, Jan 26 · 20:00 – view &amp; tickets"><time datetime="2027-01-26T20:00:00+01:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-118929" data-atlas-row data-atlas-ends="2026-12-15T19:00:00Z" data-atlas-show="k0d6a5db2f8">
   <div class="event-card-inner">
@@ -272,18 +302,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-94134" data-atlas-row data-atlas-ends="2026-12-16T19:00:00Z" data-atlas-show="k8a602d0537">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE NARVALO</div>
-        <div class="event-time"><time datetime="2026-12-16T20:00:00+01:00">Wed, Dec 16 · 20:00</time></div>
-      </div>
+      <div class="event-title">LE NARVALO</div>
       <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-narvalo/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Wed, Jan 27</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-94134" data-atlas-row data-atlas-ends="2026-12-16T19:00:00Z" data-atlas-show="k8a602d0537"><time datetime="2026-12-16T20:00:00+01:00">Wed, Dec 16 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/le-narvalo/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Jan 27</span><span class="event-day-times"><div class="event-card" id="event-95808" data-atlas-row data-atlas-ends="2027-01-27T19:00:00Z" data-atlas-show="k8a602d0537"><a class="time-chip" href="/comedy-atlas/event/le-narvalo-95808/" aria-label="Wed, Jan 27 · 20:00 – view &amp; tickets"><time datetime="2027-01-27T20:00:00+01:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-94205" data-atlas-row data-atlas-ends="2026-12-17T20:00:00Z" data-atlas-show="k37fa6135f7">
   <div class="event-card-inner">
@@ -324,18 +359,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-94306" data-atlas-row data-atlas-ends="2026-12-19T16:00:00Z" data-atlas-show="kcffee499ac">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ADO D&#x27;HIER ET D&#x27;AUJOURD&#x27;HUI</div>
-        <div class="event-time"><time datetime="2026-12-19T17:00:00+01:00">Sat, Dec 19 · 17:00</time></div>
-      </div>
+      <div class="event-title">ADO D&#x27;HIER ET D&#x27;AUJOURD&#x27;HUI</div>
       <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ado-d-hier-et-d-aujourd-hui/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Tue, Feb 2</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-94306" data-atlas-row data-atlas-ends="2026-12-19T16:00:00Z" data-atlas-show="kcffee499ac"><time datetime="2026-12-19T17:00:00+01:00">Sat, Dec 19 · 17:00</time><a class="ticket-link" href="/comedy-atlas/event/ado-d-hier-et-d-aujourd-hui/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Feb 2</span><span class="event-day-times"><div class="event-card" id="event-96007" data-atlas-row data-atlas-ends="2027-02-02T19:00:00Z" data-atlas-show="kcffee499ac"><a class="time-chip" href="/comedy-atlas/event/ado-d-hier-et-d-aujourd-hui-96007/" aria-label="Tue, Feb 2 · 20:00 – view &amp; tickets"><time datetime="2027-02-02T20:00:00+01:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-94424" data-atlas-row data-atlas-ends="2026-12-20T18:30:00Z" data-atlas-show="kd3566547cd">
   <div class="event-card-inner">
@@ -363,44 +403,44 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-94448" data-atlas-row data-atlas-ends="2026-12-21T19:00:00Z" data-atlas-show="k8bcf7273fa">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2026-12-21T20:00:00+01:00">Mon, Dec 21 · 20:00</time></div>
-      </div>
+      <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
       <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-94448/">View &amp; tickets →</a>
+      <div class="event-cadence">5 dates, through Sun, Jan 17</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-94448" data-atlas-row data-atlas-ends="2026-12-21T19:00:00Z" data-atlas-show="k8bcf7273fa"><time datetime="2026-12-21T20:00:00+01:00">Mon, Dec 21 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-94448/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>4 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Jan 14</span><span class="event-day-times"><div class="event-card" id="event-95347" data-atlas-row data-atlas-ends="2027-01-14T20:00:00Z" data-atlas-show="k8bcf7273fa"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-95347/" aria-label="Thu, Jan 14 · 21:00 – view &amp; tickets"><time datetime="2027-01-14T21:00:00+01:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jan 15</span><span class="event-day-times"><div class="event-card" id="event-95359" data-atlas-row data-atlas-ends="2027-01-15T17:30:00Z" data-atlas-show="k8bcf7273fa"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-95359/" aria-label="Fri, Jan 15 · 18:30 – view &amp; tickets"><time datetime="2027-01-15T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 16</span><span class="event-day-times"><div class="event-card" id="event-95442" data-atlas-row data-atlas-ends="2027-01-16T17:30:00Z" data-atlas-show="k8bcf7273fa"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-95442/" aria-label="Sat, Jan 16 · 18:30 – view &amp; tickets"><time datetime="2027-01-16T18:30:00+01:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jan 17</span><span class="event-day-times"><div class="event-card" id="event-95491" data-atlas-row data-atlas-ends="2027-01-17T16:00:00Z" data-atlas-show="k8bcf7273fa"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-95491/" aria-label="Sun, Jan 17 · 17:00 – view &amp; tickets"><time datetime="2027-01-17T17:00:00+01:00">17:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-94612" data-atlas-row data-atlas-ends="2026-12-26T18:00:00Z" data-atlas-show="k6ffc5189bc">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES FOURBERIES DU SAPIN</div>
-        <div class="event-time"><time datetime="2026-12-26T19:00:00+01:00">Sat, Dec 26 · 19:00</time></div>
-      </div>
+      <div class="event-title">LES FOURBERIES DU SAPIN</div>
       <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-fourberies-du-sapin/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, Dec 27</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-94612" data-atlas-row data-atlas-ends="2026-12-26T18:00:00Z" data-atlas-show="k6ffc5189bc"><time datetime="2026-12-26T19:00:00+01:00">Sat, Dec 26 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/les-fourberies-du-sapin/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-94668" data-atlas-row data-atlas-ends="2026-12-27T16:00:00Z" data-atlas-show="k6ffc5189bc">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES FOURBERIES DU SAPIN</div>
-        <div class="event-time"><time datetime="2026-12-27T17:00:00+01:00">Sun, Dec 27 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-fourberies-du-sapin-94668/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Dec 27</span><span class="event-day-times"><div class="event-card" id="event-94668" data-atlas-row data-atlas-ends="2026-12-27T16:00:00Z" data-atlas-show="k6ffc5189bc"><a class="time-chip" href="/comedy-atlas/event/les-fourberies-du-sapin-94668/" aria-label="Sun, Dec 27 · 17:00 – view &amp; tickets"><time datetime="2026-12-27T17:00:00+01:00">17:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-94724" data-atlas-row data-atlas-ends="2026-12-28T19:00:00Z" data-atlas-show="k73b5aa75bb">
   <div class="event-card-inner">
@@ -428,18 +468,25 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-95095" data-atlas-row data-atlas-ends="2027-01-07T20:00:00Z" data-atlas-show="k11543fee6b">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LIBEREE DIVORCEE</div>
-        <div class="event-time"><time datetime="2027-01-07T21:00:00+01:00">Thu, Jan 7 · 21:00</time></div>
-      </div>
+      <div class="event-title">LIBEREE DIVORCEE</div>
       <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/liberee-divorcee-95095/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sun, Jan 10</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-95095" data-atlas-row data-atlas-ends="2027-01-07T20:00:00Z" data-atlas-show="k11543fee6b"><time datetime="2027-01-07T21:00:00+01:00">Thu, Jan 7 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/liberee-divorcee-95095/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jan 8</span><span class="event-day-times"><div class="event-card" id="event-95139" data-atlas-row data-atlas-ends="2027-01-08T20:00:00Z" data-atlas-show="k11543fee6b"><a class="time-chip" href="/comedy-atlas/event/liberee-divorcee-95139/" aria-label="Fri, Jan 8 · 21:00 – view &amp; tickets"><time datetime="2027-01-08T21:00:00+01:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 9</span><span class="event-day-times"><div class="event-card" id="event-95185" data-atlas-row data-atlas-ends="2027-01-09T18:00:00Z" data-atlas-show="k11543fee6b"><a class="time-chip" href="/comedy-atlas/event/liberee-divorcee-95185/" aria-label="Sat, Jan 9 · 19:00 – view &amp; tickets"><time datetime="2027-01-09T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jan 10</span><span class="event-day-times"><div class="event-card" id="event-95231" data-atlas-row data-atlas-ends="2027-01-10T16:00:00Z" data-atlas-show="k11543fee6b"><a class="time-chip" href="/comedy-atlas/event/liberee-divorcee-95231/" aria-label="Sun, Jan 10 · 17:00 – view &amp; tickets"><time datetime="2027-01-10T17:00:00+01:00">17:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-95117" data-atlas-row data-atlas-ends="2027-01-08T18:00:00Z" data-atlas-show="k32311447e8">
   <div class="event-card-inner">
@@ -451,45 +498,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Comédie de Grenoble</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/jenna-segura-jenna-segura-dans-sortie-de-secours/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95139" data-atlas-row data-atlas-ends="2027-01-08T20:00:00Z" data-atlas-show="k11543fee6b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LIBEREE DIVORCEE</div>
-        <div class="event-time"><time datetime="2027-01-08T21:00:00+01:00">Fri, Jan 8 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/liberee-divorcee-95139/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95185" data-atlas-row data-atlas-ends="2027-01-09T18:00:00Z" data-atlas-show="k11543fee6b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LIBEREE DIVORCEE</div>
-        <div class="event-time"><time datetime="2027-01-09T19:00:00+01:00">Sat, Jan 9 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/liberee-divorcee-95185/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95231" data-atlas-row data-atlas-ends="2027-01-10T16:00:00Z" data-atlas-show="k11543fee6b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LIBEREE DIVORCEE</div>
-        <div class="event-time"><time datetime="2027-01-10T17:00:00+01:00">Sun, Jan 10 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/liberee-divorcee-95231/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -545,32 +553,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-95347" data-atlas-row data-atlas-ends="2027-01-14T20:00:00Z" data-atlas-show="k8bcf7273fa">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-01-14T21:00:00+01:00">Thu, Jan 14 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-95347/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95359" data-atlas-row data-atlas-ends="2027-01-15T17:30:00Z" data-atlas-show="k8bcf7273fa">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-01-15T18:30:00+01:00">Fri, Jan 15 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-95359/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-95422" data-atlas-row data-atlas-ends="2027-01-16T15:30:00Z" data-atlas-show="k784e1f8fd5">
   <div class="event-card-inner">
     
@@ -581,19 +563,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Comédie de Grenoble</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/toc-toc-95422/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95442" data-atlas-row data-atlas-ends="2027-01-16T17:30:00Z" data-atlas-show="k8bcf7273fa">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-01-16T18:30:00+01:00">Sat, Jan 16 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-95442/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -610,19 +579,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-95491" data-atlas-row data-atlas-ends="2027-01-17T16:00:00Z" data-atlas-show="k8bcf7273fa">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-01-17T17:00:00+01:00">Sun, Jan 17 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-95491/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-95568" data-atlas-row data-atlas-ends="2027-01-20T19:00:00Z" data-atlas-show="k600ba21b0c">
   <div class="event-card-inner">
     
@@ -636,18 +592,25 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-95604" data-atlas-row data-atlas-ends="2027-01-21T20:00:00Z" data-atlas-show="kd8726d03d0">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN COUPLE PRESQUE PARFAIT</div>
-        <div class="event-time"><time datetime="2027-01-21T21:00:00+01:00">Thu, Jan 21 · 21:00</time></div>
-      </div>
+      <div class="event-title">UN COUPLE PRESQUE PARFAIT</div>
       <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-couple-presque-parfait/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sun, Jan 24</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-95604" data-atlas-row data-atlas-ends="2027-01-21T20:00:00Z" data-atlas-show="kd8726d03d0"><time datetime="2027-01-21T21:00:00+01:00">Thu, Jan 21 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/un-couple-presque-parfait/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jan 22</span><span class="event-day-times"><div class="event-card" id="event-95653" data-atlas-row data-atlas-ends="2027-01-22T20:00:00Z" data-atlas-show="kd8726d03d0"><a class="time-chip" href="/comedy-atlas/event/un-couple-presque-parfait-95653/" aria-label="Fri, Jan 22 · 21:00 – view &amp; tickets"><time datetime="2027-01-22T21:00:00+01:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 23</span><span class="event-day-times"><div class="event-card" id="event-95695" data-atlas-row data-atlas-ends="2027-01-23T18:00:00Z" data-atlas-show="kd8726d03d0"><a class="time-chip" href="/comedy-atlas/event/un-couple-presque-parfait-95695/" aria-label="Sat, Jan 23 · 19:00 – view &amp; tickets"><time datetime="2027-01-23T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jan 24</span><span class="event-day-times"><div class="event-card" id="event-95742" data-atlas-row data-atlas-ends="2027-01-24T16:00:00Z" data-atlas-show="kd8726d03d0"><a class="time-chip" href="/comedy-atlas/event/un-couple-presque-parfait-95742/" aria-label="Sun, Jan 24 · 17:00 – view &amp; tickets"><time datetime="2027-01-24T17:00:00+01:00">17:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-95612" data-atlas-row data-atlas-ends="2027-01-22T18:00:00Z" data-atlas-show="k7de5063962">
   <div class="event-card-inner">
@@ -659,19 +622,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Comédie de Grenoble</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/maxime-penet-dans-c-etait-mieux-avant/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95653" data-atlas-row data-atlas-ends="2027-01-22T20:00:00Z" data-atlas-show="kd8726d03d0">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN COUPLE PRESQUE PARFAIT</div>
-        <div class="event-time"><time datetime="2027-01-22T21:00:00+01:00">Fri, Jan 22 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-couple-presque-parfait-95653/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -688,58 +638,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-95695" data-atlas-row data-atlas-ends="2027-01-23T18:00:00Z" data-atlas-show="kd8726d03d0">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN COUPLE PRESQUE PARFAIT</div>
-        <div class="event-time"><time datetime="2027-01-23T19:00:00+01:00">Sat, Jan 23 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-couple-presque-parfait-95695/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95742" data-atlas-row data-atlas-ends="2027-01-24T16:00:00Z" data-atlas-show="kd8726d03d0">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN COUPLE PRESQUE PARFAIT</div>
-        <div class="event-time"><time datetime="2027-01-24T17:00:00+01:00">Sun, Jan 24 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-couple-presque-parfait-95742/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95787" data-atlas-row data-atlas-ends="2027-01-26T19:00:00Z" data-atlas-show="kdb966a1db4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">COMMENT DEVENIR UN BON GRENOBLOIS</div>
-        <div class="event-time"><time datetime="2027-01-26T20:00:00+01:00">Tue, Jan 26 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comment-devenir-un-bon-grenoblois-95787/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95808" data-atlas-row data-atlas-ends="2027-01-27T19:00:00Z" data-atlas-show="k8a602d0537">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE NARVALO</div>
-        <div class="event-time"><time datetime="2027-01-27T20:00:00+01:00">Wed, Jan 27 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-narvalo-95808/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-98554" data-atlas-row data-atlas-ends="2027-01-28T19:00:00Z" data-atlas-show="k0c4311415a">
   <div class="event-card-inner">
     
@@ -753,18 +651,25 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-95841" data-atlas-row data-atlas-ends="2027-01-28T20:00:00Z" data-atlas-show="k271a663d31">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE CONNARD PARFAIT N&#x27;EXISTE PAS</div>
-        <div class="event-time"><time datetime="2027-01-28T21:00:00+01:00">Thu, Jan 28 · 21:00</time></div>
-      </div>
+      <div class="event-title">LE CONNARD PARFAIT N&#x27;EXISTE PAS</div>
       <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-connard-parfait-n-existe-pas-95841/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sun, Jan 31</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-95841" data-atlas-row data-atlas-ends="2027-01-28T20:00:00Z" data-atlas-show="k271a663d31"><time datetime="2027-01-28T21:00:00+01:00">Thu, Jan 28 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/le-connard-parfait-n-existe-pas-95841/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jan 29</span><span class="event-day-times"><div class="event-card" id="event-95878" data-atlas-row data-atlas-ends="2027-01-29T20:00:00Z" data-atlas-show="k271a663d31"><a class="time-chip" href="/comedy-atlas/event/le-connard-parfait-n-existe-pas-95878/" aria-label="Fri, Jan 29 · 21:00 – view &amp; tickets"><time datetime="2027-01-29T21:00:00+01:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 30</span><span class="event-day-times"><div class="event-card" id="event-95920" data-atlas-row data-atlas-ends="2027-01-30T18:00:00Z" data-atlas-show="k271a663d31"><a class="time-chip" href="/comedy-atlas/event/le-connard-parfait-n-existe-pas-95920/" aria-label="Sat, Jan 30 · 19:00 – view &amp; tickets"><time datetime="2027-01-30T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jan 31</span><span class="event-day-times"><div class="event-card" id="event-95971" data-atlas-row data-atlas-ends="2027-01-31T16:00:00Z" data-atlas-show="k271a663d31"><a class="time-chip" href="/comedy-atlas/event/le-connard-parfait-n-existe-pas-95971/" aria-label="Sun, Jan 31 · 17:00 – view &amp; tickets"><time datetime="2027-01-31T17:00:00+01:00">17:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-95858" data-atlas-row data-atlas-ends="2027-01-29T18:00:00Z" data-atlas-show="ke96a39701e">
   <div class="event-card-inner">
@@ -779,45 +684,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-95878" data-atlas-row data-atlas-ends="2027-01-29T20:00:00Z" data-atlas-show="k271a663d31">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE CONNARD PARFAIT N&#x27;EXISTE PAS</div>
-        <div class="event-time"><time datetime="2027-01-29T21:00:00+01:00">Fri, Jan 29 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-connard-parfait-n-existe-pas-95878/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95920" data-atlas-row data-atlas-ends="2027-01-30T18:00:00Z" data-atlas-show="k271a663d31">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE CONNARD PARFAIT N&#x27;EXISTE PAS</div>
-        <div class="event-time"><time datetime="2027-01-30T19:00:00+01:00">Sat, Jan 30 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-connard-parfait-n-existe-pas-95920/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95971" data-atlas-row data-atlas-ends="2027-01-31T16:00:00Z" data-atlas-show="k271a663d31">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE CONNARD PARFAIT N&#x27;EXISTE PAS</div>
-        <div class="event-time"><time datetime="2027-01-31T17:00:00+01:00">Sun, Jan 31 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-connard-parfait-n-existe-pas-95971/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-95986" data-atlas-row data-atlas-ends="2027-01-31T18:00:00Z" data-atlas-show="k23d8eb85dc">
   <div class="event-card-inner">
     
@@ -828,19 +694,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Comédie de Grenoble</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/iorana-iorana-dans-faut-que-jte-raconte/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-96007" data-atlas-row data-atlas-ends="2027-02-02T19:00:00Z" data-atlas-show="kcffee499ac">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ADO D&#x27;HIER ET D&#x27;AUJOURD&#x27;HUI</div>
-        <div class="event-time"><time datetime="2027-02-02T20:00:00+01:00">Tue, Feb 2 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ado-d-hier-et-d-aujourd-hui-96007/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -935,109 +788,62 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-107311" data-atlas-row data-atlas-ends="2027-02-16T19:00:00Z" data-atlas-show="k6936ad8c11">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LENDEMAIN DE SOIREE</div>
-        <div class="event-time"><time datetime="2027-02-16T20:00:00+01:00">Tue, Feb 16 · 20:00</time></div>
-      </div>
+      <div class="event-title">LENDEMAIN DE SOIREE</div>
       <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/lendemain-de-soiree/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Wed, Apr 7</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-107311" data-atlas-row data-atlas-ends="2027-02-16T19:00:00Z" data-atlas-show="k6936ad8c11"><time datetime="2027-02-16T20:00:00+01:00">Tue, Feb 16 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/lendemain-de-soiree/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Apr 7</span><span class="event-day-times"><div class="event-card" id="event-108340" data-atlas-row data-atlas-ends="2027-04-07T18:00:00Z" data-atlas-show="k6936ad8c11"><a class="time-chip" href="/comedy-atlas/event/lendemain-de-soiree-108340/" aria-label="Wed, Apr 7 · 20:00 – view &amp; tickets"><time datetime="2027-04-07T20:00:00+02:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-107335" data-atlas-row data-atlas-ends="2027-02-18T17:00:00Z" data-atlas-show="kd1eaadb47a">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2027-02-18T18:00:00+01:00">Thu, Feb 18 · 18:00</time></div>
-      </div>
+      <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
       <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-107335/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Feb 20</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-107335" data-atlas-row data-atlas-ends="2027-02-18T17:00:00Z" data-atlas-show="kd1eaadb47a"><time datetime="2027-02-18T18:00:00+01:00">Thu, Feb 18 · 18:00</time><a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-107335/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Feb 19</span><span class="event-day-times"><div class="event-card" id="event-107363" data-atlas-row data-atlas-ends="2027-02-19T17:00:00Z" data-atlas-show="kd1eaadb47a"><a class="time-chip" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-107363/" aria-label="Fri, Feb 19 · 18:00 – view &amp; tickets"><time datetime="2027-02-19T18:00:00+01:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 20</span><span class="event-day-times"><div class="event-card" id="event-107396" data-atlas-row data-atlas-ends="2027-02-20T16:00:00Z" data-atlas-show="kd1eaadb47a"><a class="time-chip" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-107396/" aria-label="Sat, Feb 20 · 17:00 – view &amp; tickets"><time datetime="2027-02-20T17:00:00+01:00">17:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-107359" data-atlas-row data-atlas-ends="2027-02-18T20:00:00Z" data-atlas-show="kabe677d3ad">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES LANGAGES DE L&#x27;AMOUR</div>
-        <div class="event-time"><time datetime="2027-02-18T21:00:00+01:00">Thu, Feb 18 · 21:00</time></div>
-      </div>
+      <div class="event-title">LES LANGAGES DE L&#x27;AMOUR</div>
       <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-langages-de-l-amour-107359/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sun, Feb 21</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-107359" data-atlas-row data-atlas-ends="2027-02-18T20:00:00Z" data-atlas-show="kabe677d3ad"><time datetime="2027-02-18T21:00:00+01:00">Thu, Feb 18 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/les-langages-de-l-amour-107359/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-107363" data-atlas-row data-atlas-ends="2027-02-19T17:00:00Z" data-atlas-show="kd1eaadb47a">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2027-02-19T18:00:00+01:00">Fri, Feb 19 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-107363/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Feb 19</span><span class="event-day-times"><div class="event-card" id="event-107388" data-atlas-row data-atlas-ends="2027-02-19T20:00:00Z" data-atlas-show="kabe677d3ad"><a class="time-chip" href="/comedy-atlas/event/les-langages-de-l-amour-107388/" aria-label="Fri, Feb 19 · 21:00 – view &amp; tickets"><time datetime="2027-02-19T21:00:00+01:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 20</span><span class="event-day-times"><div class="event-card" id="event-107402" data-atlas-row data-atlas-ends="2027-02-20T18:00:00Z" data-atlas-show="kabe677d3ad"><a class="time-chip" href="/comedy-atlas/event/les-langages-de-l-amour-107402/" aria-label="Sat, Feb 20 · 19:00 – view &amp; tickets"><time datetime="2027-02-20T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Feb 21</span><span class="event-day-times"><div class="event-card" id="event-107431" data-atlas-row data-atlas-ends="2027-02-21T16:00:00Z" data-atlas-show="kabe677d3ad"><a class="time-chip" href="/comedy-atlas/event/les-langages-de-l-amour-107431/" aria-label="Sun, Feb 21 · 17:00 – view &amp; tickets"><time datetime="2027-02-21T17:00:00+01:00">17:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-107388" data-atlas-row data-atlas-ends="2027-02-19T20:00:00Z" data-atlas-show="kabe677d3ad">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES LANGAGES DE L&#x27;AMOUR</div>
-        <div class="event-time"><time datetime="2027-02-19T21:00:00+01:00">Fri, Feb 19 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-langages-de-l-amour-107388/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-107396" data-atlas-row data-atlas-ends="2027-02-20T16:00:00Z" data-atlas-show="kd1eaadb47a">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2027-02-20T17:00:00+01:00">Sat, Feb 20 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-107396/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-107402" data-atlas-row data-atlas-ends="2027-02-20T18:00:00Z" data-atlas-show="kabe677d3ad">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES LANGAGES DE L&#x27;AMOUR</div>
-        <div class="event-time"><time datetime="2027-02-20T19:00:00+01:00">Sat, Feb 20 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-langages-de-l-amour-107402/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-107431" data-atlas-row data-atlas-ends="2027-02-21T16:00:00Z" data-atlas-show="kabe677d3ad">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES LANGAGES DE L&#x27;AMOUR</div>
-        <div class="event-time"><time datetime="2027-02-21T17:00:00+01:00">Sun, Feb 21 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-langages-de-l-amour-107431/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-107482" data-atlas-row data-atlas-ends="2027-02-25T20:00:00Z" data-atlas-show="k89de064bf7">
   <div class="event-card-inner">
@@ -1078,18 +884,25 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-107600" data-atlas-row data-atlas-ends="2027-03-04T20:00:00Z" data-atlas-show="k3d99bdad38">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">L&#x27;ART DU MENSONGE</div>
-        <div class="event-time"><time datetime="2027-03-04T21:00:00+01:00">Thu, Mar 4 · 21:00</time></div>
-      </div>
+      <div class="event-title">L&#x27;ART DU MENSONGE</div>
       <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/l-art-du-mensonge/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sun, Mar 7</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-107600" data-atlas-row data-atlas-ends="2027-03-04T20:00:00Z" data-atlas-show="k3d99bdad38"><time datetime="2027-03-04T21:00:00+01:00">Thu, Mar 4 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/l-art-du-mensonge/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Mar 5</span><span class="event-day-times"><div class="event-card" id="event-107630" data-atlas-row data-atlas-ends="2027-03-05T20:00:00Z" data-atlas-show="k3d99bdad38"><a class="time-chip" href="/comedy-atlas/event/l-art-du-mensonge-107630/" aria-label="Fri, Mar 5 · 21:00 – view &amp; tickets"><time datetime="2027-03-05T21:00:00+01:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 6</span><span class="event-day-times"><div class="event-card" id="event-107642" data-atlas-row data-atlas-ends="2027-03-06T18:00:00Z" data-atlas-show="k3d99bdad38"><a class="time-chip" href="/comedy-atlas/event/l-art-du-mensonge-107642/" aria-label="Sat, Mar 6 · 19:00 – view &amp; tickets"><time datetime="2027-03-06T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Mar 7</span><span class="event-day-times"><div class="event-card" id="event-107681" data-atlas-row data-atlas-ends="2027-03-07T16:00:00Z" data-atlas-show="k3d99bdad38"><a class="time-chip" href="/comedy-atlas/event/l-art-du-mensonge-107681/" aria-label="Sun, Mar 7 · 17:00 – view &amp; tickets"><time datetime="2027-03-07T17:00:00+01:00">17:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-107605" data-atlas-row data-atlas-ends="2027-03-05T18:00:00Z" data-atlas-show="k83b0cdc5c6">
   <div class="event-card-inner">
@@ -1101,45 +914,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/julie-conti-dans-nuance/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-107630" data-atlas-row data-atlas-ends="2027-03-05T20:00:00Z" data-atlas-show="k3d99bdad38">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">L&#x27;ART DU MENSONGE</div>
-        <div class="event-time"><time datetime="2027-03-05T21:00:00+01:00">Fri, Mar 5 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/l-art-du-mensonge-107630/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-107642" data-atlas-row data-atlas-ends="2027-03-06T18:00:00Z" data-atlas-show="k3d99bdad38">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">L&#x27;ART DU MENSONGE</div>
-        <div class="event-time"><time datetime="2027-03-06T19:00:00+01:00">Sat, Mar 6 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/l-art-du-mensonge-107642/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-107681" data-atlas-row data-atlas-ends="2027-03-07T16:00:00Z" data-atlas-show="k3d99bdad38">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">L&#x27;ART DU MENSONGE</div>
-        <div class="event-time"><time datetime="2027-03-07T17:00:00+01:00">Sun, Mar 7 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/l-art-du-mensonge-107681/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1169,18 +943,25 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-107748" data-atlas-row data-atlas-ends="2027-03-11T20:00:00Z" data-atlas-show="k7ab1c4490f">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE CON-VOYEUR</div>
-        <div class="event-time"><time datetime="2027-03-11T21:00:00+01:00">Thu, Mar 11 · 21:00</time></div>
-      </div>
+      <div class="event-title">LE CON-VOYEUR</div>
       <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-con-voyeur/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sun, Mar 14</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-107748" data-atlas-row data-atlas-ends="2027-03-11T20:00:00Z" data-atlas-show="k7ab1c4490f"><time datetime="2027-03-11T21:00:00+01:00">Thu, Mar 11 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/le-con-voyeur/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Mar 12</span><span class="event-day-times"><div class="event-card" id="event-107786" data-atlas-row data-atlas-ends="2027-03-12T20:00:00Z" data-atlas-show="k7ab1c4490f"><a class="time-chip" href="/comedy-atlas/event/le-con-voyeur-107786/" aria-label="Fri, Mar 12 · 21:00 – view &amp; tickets"><time datetime="2027-03-12T21:00:00+01:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 13</span><span class="event-day-times"><div class="event-card" id="event-107796" data-atlas-row data-atlas-ends="2027-03-13T18:00:00Z" data-atlas-show="k7ab1c4490f"><a class="time-chip" href="/comedy-atlas/event/le-con-voyeur-107796/" aria-label="Sat, Mar 13 · 19:00 – view &amp; tickets"><time datetime="2027-03-13T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Mar 14</span><span class="event-day-times"><div class="event-card" id="event-107833" data-atlas-row data-atlas-ends="2027-03-14T16:00:00Z" data-atlas-show="k7ab1c4490f"><a class="time-chip" href="/comedy-atlas/event/le-con-voyeur-107833/" aria-label="Sun, Mar 14 · 17:00 – view &amp; tickets"><time datetime="2027-03-14T17:00:00+01:00">17:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-107750" data-atlas-row data-atlas-ends="2027-03-12T18:00:00Z" data-atlas-show="k45f74c5c51">
   <div class="event-card-inner">
@@ -1205,45 +986,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>L&#x27;AUDITORIUM - ALPEXPO GRENOBLE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/blandine-lehout-107754/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-107786" data-atlas-row data-atlas-ends="2027-03-12T20:00:00Z" data-atlas-show="k7ab1c4490f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE CON-VOYEUR</div>
-        <div class="event-time"><time datetime="2027-03-12T21:00:00+01:00">Fri, Mar 12 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-con-voyeur-107786/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-107796" data-atlas-row data-atlas-ends="2027-03-13T18:00:00Z" data-atlas-show="k7ab1c4490f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE CON-VOYEUR</div>
-        <div class="event-time"><time datetime="2027-03-13T19:00:00+01:00">Sat, Mar 13 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-con-voyeur-107796/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-107833" data-atlas-row data-atlas-ends="2027-03-14T16:00:00Z" data-atlas-show="k7ab1c4490f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE CON-VOYEUR</div>
-        <div class="event-time"><time datetime="2027-03-14T17:00:00+01:00">Sun, Mar 14 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-con-voyeur-107833/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1312,18 +1054,26 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108070" data-atlas-row data-atlas-ends="2027-03-25T20:00:00Z" data-atlas-show="k7df81710e1">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHARGE MENTALE SAUVE QUI PEUT</div>
-        <div class="event-time"><time datetime="2027-03-25T21:00:00+01:00">Thu, Mar 25 · 21:00</time></div>
-      </div>
+      <div class="event-title">CHARGE MENTALE SAUVE QUI PEUT</div>
       <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/charge-mentale-sauve-qui-peut-108070/">View &amp; tickets →</a>
+      <div class="event-cadence">5 dates, through Tue, Apr 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-108070" data-atlas-row data-atlas-ends="2027-03-25T20:00:00Z" data-atlas-show="k7df81710e1"><time datetime="2027-03-25T21:00:00+01:00">Thu, Mar 25 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/charge-mentale-sauve-qui-peut-108070/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>4 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Mar 26</span><span class="event-day-times"><div class="event-card" id="event-108101" data-atlas-row data-atlas-ends="2027-03-26T20:00:00Z" data-atlas-show="k7df81710e1"><a class="time-chip" href="/comedy-atlas/event/charge-mentale-sauve-qui-peut-108101/" aria-label="Fri, Mar 26 · 21:00 – view &amp; tickets"><time datetime="2027-03-26T21:00:00+01:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 27</span><span class="event-day-times"><div class="event-card" id="event-108110" data-atlas-row data-atlas-ends="2027-03-27T18:00:00Z" data-atlas-show="k7df81710e1"><a class="time-chip" href="/comedy-atlas/event/charge-mentale-sauve-qui-peut-108110/" aria-label="Sat, Mar 27 · 19:00 – view &amp; tickets"><time datetime="2027-03-27T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Mar 28</span><span class="event-day-times"><div class="event-card" id="event-108147" data-atlas-row data-atlas-ends="2027-03-28T15:00:00Z" data-atlas-show="k7df81710e1"><a class="time-chip" href="/comedy-atlas/event/charge-mentale-sauve-qui-peut-108147/" aria-label="Sun, Mar 28 · 17:00 – view &amp; tickets"><time datetime="2027-03-28T17:00:00+02:00">17:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Apr 13</span><span class="event-day-times"><div class="event-card" id="event-108468" data-atlas-row data-atlas-ends="2027-04-13T18:00:00Z" data-atlas-show="k7df81710e1"><a class="time-chip" href="/comedy-atlas/event/charge-mentale-sauve-qui-peut-108468/" aria-label="Tue, Apr 13 · 20:00 – view &amp; tickets"><time datetime="2027-04-13T20:00:00+02:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-108082" data-atlas-row data-atlas-ends="2027-03-26T19:00:00Z" data-atlas-show="k509c11784d">
   <div class="event-card-inner">
@@ -1338,44 +1088,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108101" data-atlas-row data-atlas-ends="2027-03-26T20:00:00Z" data-atlas-show="k7df81710e1">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHARGE MENTALE SAUVE QUI PEUT</div>
-        <div class="event-time"><time datetime="2027-03-26T21:00:00+01:00">Fri, Mar 26 · 21:00</time></div>
-      </div>
+      <div class="event-title">CHARLESTON FATAL</div>
       <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/charge-mentale-sauve-qui-peut-108101/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, Mar 28</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-108103" data-atlas-row data-atlas-ends="2027-03-27T16:00:00Z" data-atlas-show="k0080f76b9f"><time datetime="2027-03-27T17:00:00+01:00">Sat, Mar 27 · 17:00</time><a class="ticket-link" href="/comedy-atlas/event/charleston-fatal/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-108103" data-atlas-row data-atlas-ends="2027-03-27T16:00:00Z" data-atlas-show="k0080f76b9f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHARLESTON FATAL</div>
-        <div class="event-time"><time datetime="2027-03-27T17:00:00+01:00">Sat, Mar 27 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/charleston-fatal/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Mar 28</span><span class="event-day-times"><div class="event-card" id="event-108146" data-atlas-row data-atlas-ends="2027-03-28T15:00:00Z" data-atlas-show="k0080f76b9f"><a class="time-chip" href="/comedy-atlas/event/charleston-fatal-108146/" aria-label="Sun, Mar 28 · 17:00 – view &amp; tickets"><time datetime="2027-03-28T17:00:00+02:00">17:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-108110" data-atlas-row data-atlas-ends="2027-03-27T18:00:00Z" data-atlas-show="k7df81710e1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHARGE MENTALE SAUVE QUI PEUT</div>
-        <div class="event-time"><time datetime="2027-03-27T19:00:00+01:00">Sat, Mar 27 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/charge-mentale-sauve-qui-peut-108110/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-108139" data-atlas-row data-atlas-ends="2027-03-27T20:00:00Z" data-atlas-show="k131b48bcd5">
   <div class="event-card-inner">
@@ -1387,32 +1116,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/romain-oliviero-dans-ailleurs-108139/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108146" data-atlas-row data-atlas-ends="2027-03-28T15:00:00Z" data-atlas-show="k0080f76b9f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHARLESTON FATAL</div>
-        <div class="event-time"><time datetime="2027-03-28T17:00:00+02:00">Sun, Mar 28 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/charleston-fatal-108146/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108147" data-atlas-row data-atlas-ends="2027-03-28T15:00:00Z" data-atlas-show="k7df81710e1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHARGE MENTALE SAUVE QUI PEUT</div>
-        <div class="event-time"><time datetime="2027-03-28T17:00:00+02:00">Sun, Mar 28 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/charge-mentale-sauve-qui-peut-108147/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1442,44 +1145,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108248" data-atlas-row data-atlas-ends="2027-04-02T19:00:00Z" data-atlas-show="kfaeec18db7">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MORTELLEMENT CON</div>
-        <div class="event-time"><time datetime="2027-04-02T21:00:00+02:00">Fri, Apr 2 · 21:00</time></div>
-      </div>
+      <div class="event-title">MORTELLEMENT CON</div>
       <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/mortellement-con/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, Apr 4</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-108248" data-atlas-row data-atlas-ends="2027-04-02T19:00:00Z" data-atlas-show="kfaeec18db7"><time datetime="2027-04-02T21:00:00+02:00">Fri, Apr 2 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/mortellement-con/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-108265" data-atlas-row data-atlas-ends="2027-04-03T17:00:00Z" data-atlas-show="kfaeec18db7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MORTELLEMENT CON</div>
-        <div class="event-time"><time datetime="2027-04-03T19:00:00+02:00">Sat, Apr 3 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/mortellement-con-108265/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Apr 3</span><span class="event-day-times"><div class="event-card" id="event-108265" data-atlas-row data-atlas-ends="2027-04-03T17:00:00Z" data-atlas-show="kfaeec18db7"><a class="time-chip" href="/comedy-atlas/event/mortellement-con-108265/" aria-label="Sat, Apr 3 · 19:00 – view &amp; tickets"><time datetime="2027-04-03T19:00:00+02:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Apr 4</span><span class="event-day-times"><div class="event-card" id="event-108310" data-atlas-row data-atlas-ends="2027-04-04T15:00:00Z" data-atlas-show="kfaeec18db7"><a class="time-chip" href="/comedy-atlas/event/mortellement-con-108310/" aria-label="Sun, Apr 4 · 17:00 – view &amp; tickets"><time datetime="2027-04-04T17:00:00+02:00">17:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-108310" data-atlas-row data-atlas-ends="2027-04-04T15:00:00Z" data-atlas-show="kfaeec18db7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MORTELLEMENT CON</div>
-        <div class="event-time"><time datetime="2027-04-04T17:00:00+02:00">Sun, Apr 4 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/mortellement-con-108310/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-108318" data-atlas-row data-atlas-ends="2027-04-04T16:00:00Z" data-atlas-show="k38d4137d13">
   <div class="event-card-inner">
@@ -1507,19 +1190,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108340" data-atlas-row data-atlas-ends="2027-04-07T18:00:00Z" data-atlas-show="k6936ad8c11">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LENDEMAIN DE SOIREE</div>
-        <div class="event-time"><time datetime="2027-04-07T20:00:00+02:00">Wed, Apr 7 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/lendemain-de-soiree-108340/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-108362" data-atlas-row data-atlas-ends="2027-04-08T18:00:00Z" data-atlas-show="k46d8e7f7ed">
   <div class="event-card-inner">
     
@@ -1533,70 +1203,25 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108375" data-atlas-row data-atlas-ends="2027-04-08T19:00:00Z" data-atlas-show="k1e5f8800e1">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CECI N&#x27;EST PAS UNE COMEDIE ROMANTIQUE</div>
-        <div class="event-time"><time datetime="2027-04-08T21:00:00+02:00">Thu, Apr 8 · 21:00</time></div>
-      </div>
+      <div class="event-title">CECI N&#x27;EST PAS UNE COMEDIE ROMANTIQUE</div>
       <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ceci-n-est-pas-une-comedie-romantique/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sun, Apr 11</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-108375" data-atlas-row data-atlas-ends="2027-04-08T19:00:00Z" data-atlas-show="k1e5f8800e1"><time datetime="2027-04-08T21:00:00+02:00">Thu, Apr 8 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/ceci-n-est-pas-une-comedie-romantique/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-108407" data-atlas-row data-atlas-ends="2027-04-09T19:00:00Z" data-atlas-show="k1e5f8800e1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CECI N&#x27;EST PAS UNE COMEDIE ROMANTIQUE</div>
-        <div class="event-time"><time datetime="2027-04-09T21:00:00+02:00">Fri, Apr 9 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ceci-n-est-pas-une-comedie-romantique-108407/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Apr 9</span><span class="event-day-times"><div class="event-card" id="event-108407" data-atlas-row data-atlas-ends="2027-04-09T19:00:00Z" data-atlas-show="k1e5f8800e1"><a class="time-chip" href="/comedy-atlas/event/ceci-n-est-pas-une-comedie-romantique-108407/" aria-label="Fri, Apr 9 · 21:00 – view &amp; tickets"><time datetime="2027-04-09T21:00:00+02:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 10</span><span class="event-day-times"><div class="event-card" id="event-108418" data-atlas-row data-atlas-ends="2027-04-10T17:00:00Z" data-atlas-show="k1e5f8800e1"><a class="time-chip" href="/comedy-atlas/event/ceci-n-est-pas-une-comedie-romantique-108418/" aria-label="Sat, Apr 10 · 19:00 – view &amp; tickets"><time datetime="2027-04-10T19:00:00+02:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Apr 11</span><span class="event-day-times"><div class="event-card" id="event-108449" data-atlas-row data-atlas-ends="2027-04-11T15:00:00Z" data-atlas-show="k1e5f8800e1"><a class="time-chip" href="/comedy-atlas/event/ceci-n-est-pas-une-comedie-romantique-108449/" aria-label="Sun, Apr 11 · 17:00 – view &amp; tickets"><time datetime="2027-04-11T17:00:00+02:00">17:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-108418" data-atlas-row data-atlas-ends="2027-04-10T17:00:00Z" data-atlas-show="k1e5f8800e1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CECI N&#x27;EST PAS UNE COMEDIE ROMANTIQUE</div>
-        <div class="event-time"><time datetime="2027-04-10T19:00:00+02:00">Sat, Apr 10 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ceci-n-est-pas-une-comedie-romantique-108418/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108449" data-atlas-row data-atlas-ends="2027-04-11T15:00:00Z" data-atlas-show="k1e5f8800e1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CECI N&#x27;EST PAS UNE COMEDIE ROMANTIQUE</div>
-        <div class="event-time"><time datetime="2027-04-11T17:00:00+02:00">Sun, Apr 11 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ceci-n-est-pas-une-comedie-romantique-108449/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108468" data-atlas-row data-atlas-ends="2027-04-13T18:00:00Z" data-atlas-show="k7df81710e1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CHARGE MENTALE SAUVE QUI PEUT</div>
-        <div class="event-time"><time datetime="2027-04-13T20:00:00+02:00">Tue, Apr 13 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/charge-mentale-sauve-qui-peut-108468/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-108483" data-atlas-row data-atlas-ends="2027-04-14T18:00:00Z" data-atlas-show="k8c4cc7f32b">
   <div class="event-card-inner">
@@ -1624,44 +1249,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108574" data-atlas-row data-atlas-ends="2027-04-19T16:00:00Z" data-atlas-show="k80c99081a3">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES ADOLESCHIANTS</div>
-        <div class="event-time"><time datetime="2027-04-19T18:00:00+02:00">Mon, Apr 19 · 18:00</time></div>
-      </div>
+      <div class="event-title">LES ADOLESCHIANTS</div>
       <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-adoleschiants-108574/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Wed, Apr 21</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-108574" data-atlas-row data-atlas-ends="2027-04-19T16:00:00Z" data-atlas-show="k80c99081a3"><time datetime="2027-04-19T18:00:00+02:00">Mon, Apr 19 · 18:00</time><a class="ticket-link" href="/comedy-atlas/event/les-adoleschiants-108574/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-108575" data-atlas-row data-atlas-ends="2027-04-20T16:00:00Z" data-atlas-show="k80c99081a3">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES ADOLESCHIANTS</div>
-        <div class="event-time"><time datetime="2027-04-20T18:00:00+02:00">Tue, Apr 20 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-adoleschiants-108575/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Apr 20</span><span class="event-day-times"><div class="event-card" id="event-108575" data-atlas-row data-atlas-ends="2027-04-20T16:00:00Z" data-atlas-show="k80c99081a3"><a class="time-chip" href="/comedy-atlas/event/les-adoleschiants-108575/" aria-label="Tue, Apr 20 · 18:00 – view &amp; tickets"><time datetime="2027-04-20T18:00:00+02:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Apr 21</span><span class="event-day-times"><div class="event-card" id="event-108584" data-atlas-row data-atlas-ends="2027-04-21T16:00:00Z" data-atlas-show="k80c99081a3"><a class="time-chip" href="/comedy-atlas/event/les-adoleschiants-108584/" aria-label="Wed, Apr 21 · 18:00 – view &amp; tickets"><time datetime="2027-04-21T18:00:00+02:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-108584" data-atlas-row data-atlas-ends="2027-04-21T16:00:00Z" data-atlas-show="k80c99081a3">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES ADOLESCHIANTS</div>
-        <div class="event-time"><time datetime="2027-04-21T18:00:00+02:00">Wed, Apr 21 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-adoleschiants-108584/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-108685" data-atlas-row data-atlas-ends="2027-04-25T17:00:00Z" data-atlas-show="k21e8d4b5af">
   <div class="event-card-inner">
@@ -1689,18 +1294,25 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108707" data-atlas-row data-atlas-ends="2027-04-28T18:00:00Z" data-atlas-show="k925d641418">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE DINER DE CONS</div>
-        <div class="event-time"><time datetime="2027-04-28T20:00:00+02:00">Wed, Apr 28 · 20:00</time></div>
-      </div>
+      <div class="event-title">LE DINER DE CONS</div>
       <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-diner-de-cons-108707/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sun, May 2</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-108707" data-atlas-row data-atlas-ends="2027-04-28T18:00:00Z" data-atlas-show="k925d641418"><time datetime="2027-04-28T20:00:00+02:00">Wed, Apr 28 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/le-diner-de-cons-108707/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Apr 29</span><span class="event-day-times"><div class="event-card" id="event-108748" data-atlas-row data-atlas-ends="2027-04-29T19:00:00Z" data-atlas-show="k925d641418"><a class="time-chip" href="/comedy-atlas/event/le-diner-de-cons-108748/" aria-label="Thu, Apr 29 · 21:00 – view &amp; tickets"><time datetime="2027-04-29T21:00:00+02:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 30</span><span class="event-day-times"><div class="event-card" id="event-108776" data-atlas-row data-atlas-ends="2027-04-30T19:00:00Z" data-atlas-show="k925d641418"><a class="time-chip" href="/comedy-atlas/event/le-diner-de-cons-108776/" aria-label="Fri, Apr 30 · 21:00 – view &amp; tickets"><time datetime="2027-04-30T21:00:00+02:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, May 2</span><span class="event-day-times"><div class="event-card" id="event-108795" data-atlas-row data-atlas-ends="2027-05-02T15:00:00Z" data-atlas-show="k925d641418"><a class="time-chip" href="/comedy-atlas/event/le-diner-de-cons-108795/" aria-label="Sun, May 2 · 17:00 – view &amp; tickets"><time datetime="2027-05-02T17:00:00+02:00">17:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-108715" data-atlas-row data-atlas-ends="2027-04-28T18:30:00Z" data-atlas-show="ke6b95178c6">
   <div class="event-card-inner">
@@ -1728,19 +1340,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108748" data-atlas-row data-atlas-ends="2027-04-29T19:00:00Z" data-atlas-show="k925d641418">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE DINER DE CONS</div>
-        <div class="event-time"><time datetime="2027-04-29T21:00:00+02:00">Thu, Apr 29 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-diner-de-cons-108748/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-108761" data-atlas-row data-atlas-ends="2027-04-30T18:00:00Z" data-atlas-show="k1bbbc587ca">
   <div class="event-card-inner">
     
@@ -1751,19 +1350,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>L&#x27;AUDITORIUM - ALPEXPO GRENOBLE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/chantal-ladesou-108761/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108776" data-atlas-row data-atlas-ends="2027-04-30T19:00:00Z" data-atlas-show="k925d641418">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE DINER DE CONS</div>
-        <div class="event-time"><time datetime="2027-04-30T21:00:00+02:00">Fri, Apr 30 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-diner-de-cons-108776/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1780,19 +1366,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108795" data-atlas-row data-atlas-ends="2027-05-02T15:00:00Z" data-atlas-show="k925d641418">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE DINER DE CONS</div>
-        <div class="event-time"><time datetime="2027-05-02T17:00:00+02:00">Sun, May 2 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-diner-de-cons-108795/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-108800" data-atlas-row data-atlas-ends="2027-05-04T18:00:00Z" data-atlas-show="kd2985e5ed5">
   <div class="event-card-inner">
     
@@ -1806,96 +1379,44 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108821" data-atlas-row data-atlas-ends="2027-05-06T19:00:00Z" data-atlas-show="k7bdcfbf36e">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">J VEUX UN MEC BORDEL</div>
-        <div class="event-time"><time datetime="2027-05-06T21:00:00+02:00">Thu, May 6 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/j-veux-un-mec-bordel/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108831" data-atlas-row data-atlas-ends="2027-05-07T19:00:00Z" data-atlas-show="k7bdcfbf36e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">J VEUX UN MEC BORDEL</div>
-        <div class="event-time"><time datetime="2027-05-07T21:00:00+02:00">Fri, May 7 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/j-veux-un-mec-bordel-108831/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108839" data-atlas-row data-atlas-ends="2027-05-08T17:00:00Z" data-atlas-show="k7bdcfbf36e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">J VEUX UN MEC BORDEL</div>
-        <div class="event-time"><time datetime="2027-05-08T19:00:00+02:00">Sat, May 8 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/j-veux-un-mec-bordel-108839/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109004" data-atlas-row data-atlas-ends="2027-05-09T15:00:00Z" data-atlas-show="k7bdcfbf36e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">J VEUX UN MEC BORDEL</div>
-        <div class="event-time"><time datetime="2027-05-09T17:00:00+02:00">Sun, May 9 · 17:00</time></div>
-      </div>
+      <div class="event-title">J VEUX UN MEC BORDEL</div>
       <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/j-veux-un-mec-bordel-109004/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sun, May 9</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-108821" data-atlas-row data-atlas-ends="2027-05-06T19:00:00Z" data-atlas-show="k7bdcfbf36e"><time datetime="2027-05-06T21:00:00+02:00">Thu, May 6 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/j-veux-un-mec-bordel/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, May 7</span><span class="event-day-times"><div class="event-card" id="event-108831" data-atlas-row data-atlas-ends="2027-05-07T19:00:00Z" data-atlas-show="k7bdcfbf36e"><a class="time-chip" href="/comedy-atlas/event/j-veux-un-mec-bordel-108831/" aria-label="Fri, May 7 · 21:00 – view &amp; tickets"><time datetime="2027-05-07T21:00:00+02:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 8</span><span class="event-day-times"><div class="event-card" id="event-108839" data-atlas-row data-atlas-ends="2027-05-08T17:00:00Z" data-atlas-show="k7bdcfbf36e"><a class="time-chip" href="/comedy-atlas/event/j-veux-un-mec-bordel-108839/" aria-label="Sat, May 8 · 19:00 – view &amp; tickets"><time datetime="2027-05-08T19:00:00+02:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, May 9</span><span class="event-day-times"><div class="event-card" id="event-109004" data-atlas-row data-atlas-ends="2027-05-09T15:00:00Z" data-atlas-show="k7bdcfbf36e"><a class="time-chip" href="/comedy-atlas/event/j-veux-un-mec-bordel-109004/" aria-label="Sun, May 9 · 17:00 – view &amp; tickets"><time datetime="2027-05-09T17:00:00+02:00">17:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-109923" data-atlas-row data-atlas-ends="2027-05-14T19:00:00Z" data-atlas-show="k75f3f51df8">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Y A T&#x27;IL UN FLIC POUR SAUVER - Y A T IL UN FLIC POUR SAUVER LA LITTERAT</div>
-        <div class="event-time"><time datetime="2027-05-14T21:00:00+02:00">Fri, May 14 · 21:00</time></div>
-      </div>
+      <div class="event-title">Y A T&#x27;IL UN FLIC POUR SAUVER - Y A T IL UN FLIC POUR SAUVER LA LITTERAT</div>
       <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/y-a-t-il-un-flic-pour-sauver-y-a-t-il-un-flic-pour-sauver-la-litterat/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, May 16</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-109923" data-atlas-row data-atlas-ends="2027-05-14T19:00:00Z" data-atlas-show="k75f3f51df8"><time datetime="2027-05-14T21:00:00+02:00">Fri, May 14 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/y-a-t-il-un-flic-pour-sauver-y-a-t-il-un-flic-pour-sauver-la-litterat/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-109927" data-atlas-row data-atlas-ends="2027-05-15T17:00:00Z" data-atlas-show="k75f3f51df8">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Y A T&#x27;IL UN FLIC POUR SAUVER - Y A T IL UN FLIC POUR SAUVER LA LITTERAT</div>
-        <div class="event-time"><time datetime="2027-05-15T19:00:00+02:00">Sat, May 15 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/y-a-t-il-un-flic-pour-sauver-y-a-t-il-un-flic-pour-sauver-la-litterat-109927/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, May 15</span><span class="event-day-times"><div class="event-card" id="event-109927" data-atlas-row data-atlas-ends="2027-05-15T17:00:00Z" data-atlas-show="k75f3f51df8"><a class="time-chip" href="/comedy-atlas/event/y-a-t-il-un-flic-pour-sauver-y-a-t-il-un-flic-pour-sauver-la-litterat-109927/" aria-label="Sat, May 15 · 19:00 – view &amp; tickets"><time datetime="2027-05-15T19:00:00+02:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, May 16</span><span class="event-day-times"><div class="event-card" id="event-109937" data-atlas-row data-atlas-ends="2027-05-16T15:00:00Z" data-atlas-show="k75f3f51df8"><a class="time-chip" href="/comedy-atlas/event/y-a-t-il-un-flic-pour-sauver-y-a-t-il-un-flic-pour-sauver-la-litterat-109937/" aria-label="Sun, May 16 · 17:00 – view &amp; tickets"><time datetime="2027-05-16T17:00:00+02:00">17:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-109937" data-atlas-row data-atlas-ends="2027-05-16T15:00:00Z" data-atlas-show="k75f3f51df8">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Y A T&#x27;IL UN FLIC POUR SAUVER - Y A T IL UN FLIC POUR SAUVER LA LITTERAT</div>
-        <div class="event-time"><time datetime="2027-05-16T17:00:00+02:00">Sun, May 16 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/y-a-t-il-un-flic-pour-sauver-y-a-t-il-un-flic-pour-sauver-la-litterat-109937/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-109959" data-atlas-row data-atlas-ends="2027-05-20T18:00:00Z" data-atlas-show="k22a97e6dad">
   <div class="event-card-inner">
@@ -1910,96 +1431,44 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-110050" data-atlas-row data-atlas-ends="2027-05-27T19:00:00Z" data-atlas-show="k690c5faecf">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">VACANCES FORCEES</div>
-        <div class="event-time"><time datetime="2027-05-27T21:00:00+02:00">Thu, May 27 · 21:00</time></div>
-      </div>
+      <div class="event-title">VACANCES FORCEES</div>
       <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/vacances-forcees/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sun, May 30</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-110050" data-atlas-row data-atlas-ends="2027-05-27T19:00:00Z" data-atlas-show="k690c5faecf"><time datetime="2027-05-27T21:00:00+02:00">Thu, May 27 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/vacances-forcees/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, May 28</span><span class="event-day-times"><div class="event-card" id="event-110072" data-atlas-row data-atlas-ends="2027-05-28T19:00:00Z" data-atlas-show="k690c5faecf"><a class="time-chip" href="/comedy-atlas/event/vacances-forcees-110072/" aria-label="Fri, May 28 · 21:00 – view &amp; tickets"><time datetime="2027-05-28T21:00:00+02:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 29</span><span class="event-day-times"><div class="event-card" id="event-110078" data-atlas-row data-atlas-ends="2027-05-29T17:00:00Z" data-atlas-show="k690c5faecf"><a class="time-chip" href="/comedy-atlas/event/vacances-forcees-110078/" aria-label="Sat, May 29 · 19:00 – view &amp; tickets"><time datetime="2027-05-29T19:00:00+02:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, May 30</span><span class="event-day-times"><div class="event-card" id="event-110104" data-atlas-row data-atlas-ends="2027-05-30T15:00:00Z" data-atlas-show="k690c5faecf"><a class="time-chip" href="/comedy-atlas/event/vacances-forcees-110104/" aria-label="Sun, May 30 · 17:00 – view &amp; tickets"><time datetime="2027-05-30T17:00:00+02:00">17:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-110072" data-atlas-row data-atlas-ends="2027-05-28T19:00:00Z" data-atlas-show="k690c5faecf">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">VACANCES FORCEES</div>
-        <div class="event-time"><time datetime="2027-05-28T21:00:00+02:00">Fri, May 28 · 21:00</time></div>
-      </div>
+      <div class="event-title">LA CROISIERE C&#x27;EST COULE</div>
       <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/vacances-forcees-110072/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Jun 12</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-110186" data-atlas-row data-atlas-ends="2027-06-10T19:00:00Z" data-atlas-show="k9ae71f6bd5"><time datetime="2027-06-10T21:00:00+02:00">Thu, Jun 10 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/la-croisiere-c-est-coule/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-110078" data-atlas-row data-atlas-ends="2027-05-29T17:00:00Z" data-atlas-show="k690c5faecf">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">VACANCES FORCEES</div>
-        <div class="event-time"><time datetime="2027-05-29T19:00:00+02:00">Sat, May 29 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/vacances-forcees-110078/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jun 11</span><span class="event-day-times"><div class="event-card" id="event-110197" data-atlas-row data-atlas-ends="2027-06-11T19:00:00Z" data-atlas-show="k9ae71f6bd5"><a class="time-chip" href="/comedy-atlas/event/la-croisiere-c-est-coule-110197/" aria-label="Fri, Jun 11 · 21:00 – view &amp; tickets"><time datetime="2027-06-11T21:00:00+02:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jun 12</span><span class="event-day-times"><div class="event-card" id="event-110201" data-atlas-row data-atlas-ends="2027-06-12T17:00:00Z" data-atlas-show="k9ae71f6bd5"><a class="time-chip" href="/comedy-atlas/event/la-croisiere-c-est-coule-110201/" aria-label="Sat, Jun 12 · 19:00 – view &amp; tickets"><time datetime="2027-06-12T19:00:00+02:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-110104" data-atlas-row data-atlas-ends="2027-05-30T15:00:00Z" data-atlas-show="k690c5faecf">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">VACANCES FORCEES</div>
-        <div class="event-time"><time datetime="2027-05-30T17:00:00+02:00">Sun, May 30 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/vacances-forcees-110104/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110186" data-atlas-row data-atlas-ends="2027-06-10T19:00:00Z" data-atlas-show="k9ae71f6bd5">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA CROISIERE C&#x27;EST COULE</div>
-        <div class="event-time"><time datetime="2027-06-10T21:00:00+02:00">Thu, Jun 10 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-croisiere-c-est-coule/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110197" data-atlas-row data-atlas-ends="2027-06-11T19:00:00Z" data-atlas-show="k9ae71f6bd5">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA CROISIERE C&#x27;EST COULE</div>
-        <div class="event-time"><time datetime="2027-06-11T21:00:00+02:00">Fri, Jun 11 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-croisiere-c-est-coule-110197/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-110201" data-atlas-row data-atlas-ends="2027-06-12T17:00:00Z" data-atlas-show="k9ae71f6bd5">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA CROISIERE C&#x27;EST COULE</div>
-        <div class="event-time"><time datetime="2027-06-12T19:00:00+02:00">Sat, Jun 12 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-croisiere-c-est-coule-110201/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-110203" data-atlas-row data-atlas-ends="2027-06-12T18:00:00Z" data-atlas-show="kc257a7ff8b">
   <div class="event-card-inner">
@@ -2014,44 +1483,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-110229" data-atlas-row data-atlas-ends="2027-06-17T19:00:00Z" data-atlas-show="k0360aaa6d1">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">A UN POIL DE T&#x27;AIMER ENCORE</div>
-        <div class="event-time"><time datetime="2027-06-17T21:00:00+02:00">Thu, Jun 17 · 21:00</time></div>
-      </div>
+      <div class="event-title">A UN POIL DE T&#x27;AIMER ENCORE</div>
       <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/a-un-poil-de-t-aimer-encore/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Jun 19</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-110229" data-atlas-row data-atlas-ends="2027-06-17T19:00:00Z" data-atlas-show="k0360aaa6d1"><time datetime="2027-06-17T21:00:00+02:00">Thu, Jun 17 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/a-un-poil-de-t-aimer-encore/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-110240" data-atlas-row data-atlas-ends="2027-06-18T19:00:00Z" data-atlas-show="k0360aaa6d1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">A UN POIL DE T&#x27;AIMER ENCORE</div>
-        <div class="event-time"><time datetime="2027-06-18T21:00:00+02:00">Fri, Jun 18 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/a-un-poil-de-t-aimer-encore-110240/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jun 18</span><span class="event-day-times"><div class="event-card" id="event-110240" data-atlas-row data-atlas-ends="2027-06-18T19:00:00Z" data-atlas-show="k0360aaa6d1"><a class="time-chip" href="/comedy-atlas/event/a-un-poil-de-t-aimer-encore-110240/" aria-label="Fri, Jun 18 · 21:00 – view &amp; tickets"><time datetime="2027-06-18T21:00:00+02:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jun 19</span><span class="event-day-times"><div class="event-card" id="event-110243" data-atlas-row data-atlas-ends="2027-06-19T17:00:00Z" data-atlas-show="k0360aaa6d1"><a class="time-chip" href="/comedy-atlas/event/a-un-poil-de-t-aimer-encore-110243/" aria-label="Sat, Jun 19 · 19:00 – view &amp; tickets"><time datetime="2027-06-19T19:00:00+02:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-110243" data-atlas-row data-atlas-ends="2027-06-19T17:00:00Z" data-atlas-show="k0360aaa6d1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">A UN POIL DE T&#x27;AIMER ENCORE</div>
-        <div class="event-time"><time datetime="2027-06-19T19:00:00+02:00">Sat, Jun 19 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Grenoble</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/a-un-poil-de-t-aimer-encore-110243/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-110367" data-atlas-row data-atlas-ends="2027-10-03T15:00:00Z" data-atlas-show="kf1cbea6d36">
   <div class="event-card-inner">
@@ -2283,6 +1732,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

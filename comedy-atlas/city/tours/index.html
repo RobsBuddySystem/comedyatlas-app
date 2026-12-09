@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -220,18 +245,30 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-93919" data-atlas-row data-atlas-ends="2026-12-12T15:00:00Z" data-atlas-show="k83e01e7b4f">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2026-12-12T16:00:00+01:00">Sat, Dec 12 · 16:00</time></div>
-      </div>
+      <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
       <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie/">View &amp; tickets →</a>
+      <div class="event-cadence">9 dates, through Mon, Jan 11</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-93919" data-atlas-row data-atlas-ends="2026-12-12T15:00:00Z" data-atlas-show="k83e01e7b4f"><time datetime="2026-12-12T16:00:00+01:00">Sat, Dec 12 · 16:00</time><a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>8 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Dec 13</span><span class="event-day-times"><div class="event-card" id="event-94021" data-atlas-row data-atlas-ends="2026-12-13T14:30:00Z" data-atlas-show="k83e01e7b4f"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-94021/" aria-label="Sun, Dec 13 · 15:30 – view &amp; tickets"><time datetime="2026-12-13T15:30:00+01:00">15:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Dec 21</span><span class="event-day-times"><div class="event-card" id="event-94453" data-atlas-row data-atlas-ends="2026-12-21T20:00:00Z" data-atlas-show="k83e01e7b4f"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-94453/" aria-label="Mon, Dec 21 · 21:00 – view &amp; tickets"><time datetime="2026-12-21T21:00:00+01:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Dec 22</span><span class="event-day-times"><div class="event-card" id="event-94487" data-atlas-row data-atlas-ends="2026-12-22T20:00:00Z" data-atlas-show="k83e01e7b4f"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-94487/" aria-label="Tue, Dec 22 · 21:00 – view &amp; tickets"><time datetime="2026-12-22T21:00:00+01:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Dec 23</span><span class="event-day-times"><div class="event-card" id="event-94533" data-atlas-row data-atlas-ends="2026-12-23T20:00:00Z" data-atlas-show="k83e01e7b4f"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-94533/" aria-label="Wed, Dec 23 · 21:00 – view &amp; tickets"><time datetime="2026-12-23T21:00:00+01:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Dec 26</span><span class="event-day-times"><div class="event-card" id="event-94640" data-atlas-row data-atlas-ends="2026-12-26T20:00:00Z" data-atlas-show="k83e01e7b4f"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-94640/" aria-label="Sat, Dec 26 · 21:00 – view &amp; tickets"><time datetime="2026-12-26T21:00:00+01:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 2</span><span class="event-day-times"><div class="event-card" id="event-94944" data-atlas-row data-atlas-ends="2027-01-02T17:00:00Z" data-atlas-show="k83e01e7b4f"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-94944/" aria-label="Sat, Jan 2 · 18:00 – view &amp; tickets"><time datetime="2027-01-02T18:00:00+01:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jan 3</span><span class="event-day-times"><div class="event-card" id="event-94999" data-atlas-row data-atlas-ends="2027-01-03T17:00:00Z" data-atlas-show="k83e01e7b4f"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-94999/" aria-label="Sun, Jan 3 · 18:00 – view &amp; tickets"><time datetime="2027-01-03T18:00:00+01:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Jan 11</span><span class="event-day-times"><div class="event-card" id="event-95264" data-atlas-row data-atlas-ends="2027-01-11T19:45:00Z" data-atlas-show="k83e01e7b4f"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-95264/" aria-label="Mon, Jan 11 · 20:45 – view &amp; tickets"><time datetime="2027-01-11T20:45:00+01:00">20:45</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-93985" data-atlas-row data-atlas-ends="2026-12-12T19:00:00Z" data-atlas-show="ke0534b1c8d">
   <div class="event-card-inner">
@@ -243,19 +280,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Palais des congrès - Salle Ronsard</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/thomas-marty-93985/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94021" data-atlas-row data-atlas-ends="2026-12-13T14:30:00Z" data-atlas-show="k83e01e7b4f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2026-12-13T15:30:00+01:00">Sun, Dec 13 · 15:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-94021/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -285,18 +309,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-94298" data-atlas-row data-atlas-ends="2026-12-19T15:00:00Z" data-atlas-show="k5d24cd8d04">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNE SEMAINE... PAS PLUS !</div>
-        <div class="event-time"><time datetime="2026-12-19T16:00:00+01:00">Sat, Dec 19 · 16:00</time></div>
-      </div>
+      <div class="event-title">UNE SEMAINE... PAS PLUS !</div>
       <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/une-semaine-pas-plus-94298/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, Dec 20</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-94298" data-atlas-row data-atlas-ends="2026-12-19T15:00:00Z" data-atlas-show="k5d24cd8d04"><time datetime="2026-12-19T16:00:00+01:00">Sat, Dec 19 · 16:00</time><a class="ticket-link" href="/comedy-atlas/event/une-semaine-pas-plus-94298/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Dec 20</span><span class="event-day-times"><div class="event-card" id="event-94410" data-atlas-row data-atlas-ends="2026-12-20T17:00:00Z" data-atlas-show="k5d24cd8d04"><a class="time-chip" href="/comedy-atlas/event/une-semaine-pas-plus-94410/" aria-label="Sun, Dec 20 · 18:00 – view &amp; tickets"><time datetime="2026-12-20T18:00:00+01:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-94385" data-atlas-row data-atlas-ends="2026-12-20T15:00:00Z" data-atlas-show="k2632f2261a">
   <div class="event-card-inner">
@@ -311,213 +340,55 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-94386" data-atlas-row data-atlas-ends="2026-12-20T15:00:00Z" data-atlas-show="k312f0f3ac7">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOUS LE SAPIN...LES EMMERDES !!!</div>
-        <div class="event-time"><time datetime="2026-12-20T16:00:00+01:00">Sun, Dec 20 · 16:00</time></div>
-      </div>
+      <div class="event-title">SOUS LE SAPIN...LES EMMERDES !!!</div>
       <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-94386/">View &amp; tickets →</a>
+      <div class="event-cadence">12 dates, through Tue, Jan 5</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-94386" data-atlas-row data-atlas-ends="2026-12-20T15:00:00Z" data-atlas-show="k312f0f3ac7"><time datetime="2026-12-20T16:00:00+01:00">Sun, Dec 20 · 16:00</time><a class="ticket-link" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-94386/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>11 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Mon, Dec 21</span><span class="event-day-times"><div class="event-card" id="event-94436" data-atlas-row data-atlas-ends="2026-12-21T18:00:00Z" data-atlas-show="k312f0f3ac7"><a class="time-chip" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-94436/" aria-label="Mon, Dec 21 · 19:00 – view &amp; tickets"><time datetime="2026-12-21T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Dec 22</span><span class="event-day-times"><div class="event-card" id="event-94462" data-atlas-row data-atlas-ends="2026-12-22T18:00:00Z" data-atlas-show="k312f0f3ac7"><a class="time-chip" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-94462/" aria-label="Tue, Dec 22 · 19:00 – view &amp; tickets"><time datetime="2026-12-22T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Dec 23</span><span class="event-day-times"><div class="event-card" id="event-94507" data-atlas-row data-atlas-ends="2026-12-23T18:00:00Z" data-atlas-show="k312f0f3ac7"><a class="time-chip" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-94507/" aria-label="Wed, Dec 23 · 19:00 – view &amp; tickets"><time datetime="2026-12-23T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Dec 26</span><span class="event-day-times"><div class="event-card" id="event-94618" data-atlas-row data-atlas-ends="2026-12-26T18:00:00Z" data-atlas-show="k312f0f3ac7"><a class="time-chip" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-94618/" aria-label="Sat, Dec 26 · 19:00 – view &amp; tickets"><time datetime="2026-12-26T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Dec 28</span><span class="event-day-times"><div class="event-card" id="event-94706" data-atlas-row data-atlas-ends="2026-12-28T16:30:00Z" data-atlas-show="k312f0f3ac7"><a class="time-chip" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-94706/" aria-label="Mon, Dec 28 · 17:30 – view &amp; tickets"><time datetime="2026-12-28T17:30:00+01:00">17:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Dec 29</span><span class="event-day-times"><div class="event-card" id="event-94739" data-atlas-row data-atlas-ends="2026-12-29T16:30:00Z" data-atlas-show="k312f0f3ac7"><a class="time-chip" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-94739/" aria-label="Tue, Dec 29 · 17:30 – view &amp; tickets"><time datetime="2026-12-29T17:30:00+01:00">17:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Dec 30</span><span class="event-day-times"><div class="event-card" id="event-94785" data-atlas-row data-atlas-ends="2026-12-30T16:30:00Z" data-atlas-show="k312f0f3ac7"><a class="time-chip" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-94785/" aria-label="Wed, Dec 30 · 17:30 – view &amp; tickets"><time datetime="2026-12-30T17:30:00+01:00">17:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 2</span><span class="event-day-times"><div class="event-card" id="event-94925" data-atlas-row data-atlas-ends="2027-01-02T15:00:00Z" data-atlas-show="k312f0f3ac7"><a class="time-chip" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-94925/" aria-label="Sat, Jan 2 · 16:00 – view &amp; tickets"><time datetime="2027-01-02T16:00:00+01:00">16:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jan 3</span><span class="event-day-times"><div class="event-card" id="event-94987" data-atlas-row data-atlas-ends="2027-01-03T15:00:00Z" data-atlas-show="k312f0f3ac7"><a class="time-chip" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-94987/" aria-label="Sun, Jan 3 · 16:00 – view &amp; tickets"><time datetime="2027-01-03T16:00:00+01:00">16:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Jan 4</span><span class="event-day-times"><div class="event-card" id="event-95017" data-atlas-row data-atlas-ends="2027-01-04T19:45:00Z" data-atlas-show="k312f0f3ac7"><a class="time-chip" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-95017/" aria-label="Mon, Jan 4 · 20:45 – view &amp; tickets"><time datetime="2027-01-04T20:45:00+01:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Jan 5</span><span class="event-day-times"><div class="event-card" id="event-95032" data-atlas-row data-atlas-ends="2027-01-05T19:45:00Z" data-atlas-show="k312f0f3ac7"><a class="time-chip" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-95032/" aria-label="Tue, Jan 5 · 20:45 – view &amp; tickets"><time datetime="2027-01-05T20:45:00+01:00">20:45</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-94410" data-atlas-row data-atlas-ends="2026-12-20T17:00:00Z" data-atlas-show="k5d24cd8d04">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNE SEMAINE... PAS PLUS !</div>
-        <div class="event-time"><time datetime="2026-12-20T18:00:00+01:00">Sun, Dec 20 · 18:00</time></div>
-      </div>
+      <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
       <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/une-semaine-pas-plus-94410/">View &amp; tickets →</a>
+      <div class="event-cadence">6 dates, through Sat, Jan 30</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-94589" data-atlas-row data-atlas-ends="2026-12-26T15:30:00Z" data-atlas-show="k7403b1231d"><time datetime="2026-12-26T16:30:00+01:00">Sat, Dec 26 · 16:30</time><a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-94589/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-94436" data-atlas-row data-atlas-ends="2026-12-21T18:00:00Z" data-atlas-show="k312f0f3ac7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOUS LE SAPIN...LES EMMERDES !!!</div>
-        <div class="event-time"><time datetime="2026-12-21T19:00:00+01:00">Mon, Dec 21 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-94436/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>5 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Mon, Dec 28</span><span class="event-day-times"><div class="event-card" id="event-94705" data-atlas-row data-atlas-ends="2026-12-28T14:30:00Z" data-atlas-show="k7403b1231d"><a class="time-chip" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-94705/" aria-label="Mon, Dec 28 · 15:30 – view &amp; tickets"><time datetime="2026-12-28T15:30:00+01:00">15:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Dec 29</span><span class="event-day-times"><div class="event-card" id="event-94736" data-atlas-row data-atlas-ends="2026-12-29T14:30:00Z" data-atlas-show="k7403b1231d"><a class="time-chip" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-94736/" aria-label="Tue, Dec 29 · 15:30 – view &amp; tickets"><time datetime="2026-12-29T15:30:00+01:00">15:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 2</span><span class="event-day-times"><div class="event-card" id="event-94966" data-atlas-row data-atlas-ends="2027-01-02T19:45:00Z" data-atlas-show="k7403b1231d"><a class="time-chip" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-94966/" aria-label="Sat, Jan 2 · 20:45 – view &amp; tickets"><time datetime="2027-01-02T20:45:00+01:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 16</span><span class="event-day-times"><div class="event-card" id="event-95413" data-atlas-row data-atlas-ends="2027-01-16T13:45:00Z" data-atlas-show="k7403b1231d"><a class="time-chip" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-95413/" aria-label="Sat, Jan 16 · 14:45 – view &amp; tickets"><time datetime="2027-01-16T14:45:00+01:00">14:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 30</span><span class="event-day-times"><div class="event-card" id="event-95892" data-atlas-row data-atlas-ends="2027-01-30T13:15:00Z" data-atlas-show="k7403b1231d"><a class="time-chip" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-95892/" aria-label="Sat, Jan 30 · 14:15 – view &amp; tickets"><time datetime="2027-01-30T14:15:00+01:00">14:15</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-94453" data-atlas-row data-atlas-ends="2026-12-21T20:00:00Z" data-atlas-show="k83e01e7b4f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2026-12-21T21:00:00+01:00">Mon, Dec 21 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-94453/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94462" data-atlas-row data-atlas-ends="2026-12-22T18:00:00Z" data-atlas-show="k312f0f3ac7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOUS LE SAPIN...LES EMMERDES !!!</div>
-        <div class="event-time"><time datetime="2026-12-22T19:00:00+01:00">Tue, Dec 22 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-94462/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94487" data-atlas-row data-atlas-ends="2026-12-22T20:00:00Z" data-atlas-show="k83e01e7b4f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2026-12-22T21:00:00+01:00">Tue, Dec 22 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-94487/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94507" data-atlas-row data-atlas-ends="2026-12-23T18:00:00Z" data-atlas-show="k312f0f3ac7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOUS LE SAPIN...LES EMMERDES !!!</div>
-        <div class="event-time"><time datetime="2026-12-23T19:00:00+01:00">Wed, Dec 23 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-94507/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94533" data-atlas-row data-atlas-ends="2026-12-23T20:00:00Z" data-atlas-show="k83e01e7b4f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2026-12-23T21:00:00+01:00">Wed, Dec 23 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-94533/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94589" data-atlas-row data-atlas-ends="2026-12-26T15:30:00Z" data-atlas-show="k7403b1231d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2026-12-26T16:30:00+01:00">Sat, Dec 26 · 16:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-94589/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94618" data-atlas-row data-atlas-ends="2026-12-26T18:00:00Z" data-atlas-show="k312f0f3ac7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOUS LE SAPIN...LES EMMERDES !!!</div>
-        <div class="event-time"><time datetime="2026-12-26T19:00:00+01:00">Sat, Dec 26 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-94618/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94640" data-atlas-row data-atlas-ends="2026-12-26T20:00:00Z" data-atlas-show="k83e01e7b4f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2026-12-26T21:00:00+01:00">Sat, Dec 26 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-94640/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94705" data-atlas-row data-atlas-ends="2026-12-28T14:30:00Z" data-atlas-show="k7403b1231d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2026-12-28T15:30:00+01:00">Mon, Dec 28 · 15:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-94705/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94706" data-atlas-row data-atlas-ends="2026-12-28T16:30:00Z" data-atlas-show="k312f0f3ac7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOUS LE SAPIN...LES EMMERDES !!!</div>
-        <div class="event-time"><time datetime="2026-12-28T17:30:00+01:00">Mon, Dec 28 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-94706/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94736" data-atlas-row data-atlas-ends="2026-12-29T14:30:00Z" data-atlas-show="k7403b1231d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2026-12-29T15:30:00+01:00">Tue, Dec 29 · 15:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-94736/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94739" data-atlas-row data-atlas-ends="2026-12-29T16:30:00Z" data-atlas-show="k312f0f3ac7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOUS LE SAPIN...LES EMMERDES !!!</div>
-        <div class="event-time"><time datetime="2026-12-29T17:30:00+01:00">Tue, Dec 29 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-94739/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94785" data-atlas-row data-atlas-ends="2026-12-30T16:30:00Z" data-atlas-show="k312f0f3ac7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOUS LE SAPIN...LES EMMERDES !!!</div>
-        <div class="event-time"><time datetime="2026-12-30T17:30:00+01:00">Wed, Dec 30 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-94785/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-94837" data-atlas-row data-atlas-ends="2026-12-31T16:45:00Z" data-atlas-show="k44cbf7c840">
   <div class="event-card-inner">
@@ -529,97 +400,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Comédie de Tours</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-reveillon-3-la-therapie-de-la-connerie/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94925" data-atlas-row data-atlas-ends="2027-01-02T15:00:00Z" data-atlas-show="k312f0f3ac7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOUS LE SAPIN...LES EMMERDES !!!</div>
-        <div class="event-time"><time datetime="2027-01-02T16:00:00+01:00">Sat, Jan 2 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-94925/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94944" data-atlas-row data-atlas-ends="2027-01-02T17:00:00Z" data-atlas-show="k83e01e7b4f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-01-02T18:00:00+01:00">Sat, Jan 2 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-94944/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94966" data-atlas-row data-atlas-ends="2027-01-02T19:45:00Z" data-atlas-show="k7403b1231d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2027-01-02T20:45:00+01:00">Sat, Jan 2 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-94966/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94987" data-atlas-row data-atlas-ends="2027-01-03T15:00:00Z" data-atlas-show="k312f0f3ac7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOUS LE SAPIN...LES EMMERDES !!!</div>
-        <div class="event-time"><time datetime="2027-01-03T16:00:00+01:00">Sun, Jan 3 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-94987/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94999" data-atlas-row data-atlas-ends="2027-01-03T17:00:00Z" data-atlas-show="k83e01e7b4f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-01-03T18:00:00+01:00">Sun, Jan 3 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-94999/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95017" data-atlas-row data-atlas-ends="2027-01-04T19:45:00Z" data-atlas-show="k312f0f3ac7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOUS LE SAPIN...LES EMMERDES !!!</div>
-        <div class="event-time"><time datetime="2027-01-04T20:45:00+01:00">Mon, Jan 4 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-95017/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95032" data-atlas-row data-atlas-ends="2027-01-05T19:45:00Z" data-atlas-show="k312f0f3ac7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOUS LE SAPIN...LES EMMERDES !!!</div>
-        <div class="event-time"><time datetime="2027-01-05T20:45:00+01:00">Tue, Jan 5 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sous-le-sapin-les-emmerdes-95032/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -662,57 +442,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-95264" data-atlas-row data-atlas-ends="2027-01-11T19:45:00Z" data-atlas-show="k83e01e7b4f">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-01-11T20:45:00+01:00">Mon, Jan 11 · 20:45</time></div>
-      </div>
+      <div class="event-title">SOIREE ENTRE MEUFS</div>
       <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-95264/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Wed, Jan 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-95277" data-atlas-row data-atlas-ends="2027-01-12T19:00:00Z" data-atlas-show="k79e168583c"><time datetime="2027-01-12T20:00:00+01:00">Tue, Jan 12 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/soiree-entre-meufs-95277/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-95277" data-atlas-row data-atlas-ends="2027-01-12T19:00:00Z" data-atlas-show="k79e168583c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOIREE ENTRE MEUFS</div>
-        <div class="event-time"><time datetime="2027-01-12T20:00:00+01:00">Tue, Jan 12 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/soiree-entre-meufs-95277/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Jan 13</span><span class="event-day-times"><div class="event-card" id="event-95306" data-atlas-row data-atlas-ends="2027-01-13T19:00:00Z" data-atlas-show="k79e168583c"><a class="time-chip" href="/comedy-atlas/event/soiree-entre-meufs-95306/" aria-label="Wed, Jan 13 · 20:00 – view &amp; tickets"><time datetime="2027-01-13T20:00:00+01:00">20:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-95306" data-atlas-row data-atlas-ends="2027-01-13T19:00:00Z" data-atlas-show="k79e168583c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOIREE ENTRE MEUFS</div>
-        <div class="event-time"><time datetime="2027-01-13T20:00:00+01:00">Wed, Jan 13 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/soiree-entre-meufs-95306/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95413" data-atlas-row data-atlas-ends="2027-01-16T13:45:00Z" data-atlas-show="k7403b1231d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2027-01-16T14:45:00+01:00">Sat, Jan 16 · 14:45</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-95413/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-95459" data-atlas-row data-atlas-ends="2027-01-16T19:00:00Z" data-atlas-show="k21623bc754">
   <div class="event-card-inner">
@@ -740,18 +486,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-115743" data-atlas-row data-atlas-ends="2027-01-16T20:00:00Z" data-atlas-show="k759d51fe7c">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE BURLESK SHOW</div>
-        <div class="event-time"><time datetime="2027-01-16T21:00:00+01:00">Sat, Jan 16 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-burlesk-show/">View &amp; tickets →</a>
+      <div class="event-title">LE BURLESK SHOW</div>
+      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
+      <div class="event-cadence">2 dates, through Sat, Apr 17</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-115743" data-atlas-row data-atlas-ends="2027-01-16T20:00:00Z" data-atlas-show="k759d51fe7c"><time datetime="2027-01-16T21:00:00+01:00">Sat, Jan 16 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/le-burlesk-show/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Apr 17</span><span class="event-day-times"><div class="event-card" id="event-116720" data-atlas-row data-atlas-ends="2027-04-17T19:00:00Z" data-atlas-show="k759d51fe7c"><a class="time-chip" href="/comedy-atlas/event/le-burlesk-show-116720/" aria-label="Sat, Apr 17 · 21:00 – view &amp; tickets"><time datetime="2027-04-17T21:00:00+02:00">21:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-115749" data-atlas-row data-atlas-ends="2027-01-22T19:45:00Z" data-atlas-show="kf113ceff9e">
   <div class="event-card-inner">
@@ -805,18 +556,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-115762" data-atlas-row data-atlas-ends="2027-01-28T19:45:00Z" data-atlas-show="kd35dcd90a1">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JULIEN BING</div>
-        <div class="event-time"><time datetime="2027-01-28T20:45:00+01:00">Thu, Jan 28 · 20:45</time></div>
-      </div>
+      <div class="event-title">JULIEN BING</div>
       <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/julien-bing-115762/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Fri, Jan 29</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-115762" data-atlas-row data-atlas-ends="2027-01-28T19:45:00Z" data-atlas-show="kd35dcd90a1"><time datetime="2027-01-28T20:45:00+01:00">Thu, Jan 28 · 20:45</time><a class="ticket-link" href="/comedy-atlas/event/julien-bing-115762/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jan 29</span><span class="event-day-times"><div class="event-card" id="event-115764" data-atlas-row data-atlas-ends="2027-01-29T19:45:00Z" data-atlas-show="kd35dcd90a1"><a class="time-chip" href="/comedy-atlas/event/julien-bing-115764/" aria-label="Fri, Jan 29 · 20:45 – view &amp; tickets"><time datetime="2027-01-29T20:45:00+01:00">20:45</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-95873" data-atlas-row data-atlas-ends="2027-01-29T19:30:00Z" data-atlas-show="kd29e6ed7b2">
   <div class="event-card-inner">
@@ -828,32 +584,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Palais des congrès - Salle Ronsard</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/tom-baldetti/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-115764" data-atlas-row data-atlas-ends="2027-01-29T19:45:00Z" data-atlas-show="kd35dcd90a1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JULIEN BING</div>
-        <div class="event-time"><time datetime="2027-01-29T20:45:00+01:00">Fri, Jan 29 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/julien-bing-115764/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95892" data-atlas-row data-atlas-ends="2027-01-30T13:15:00Z" data-atlas-show="k7403b1231d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2027-01-30T14:15:00+01:00">Sat, Jan 30 · 14:15</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie de Tours</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-95892/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -935,18 +665,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-104565" data-atlas-row data-atlas-ends="2027-02-08T19:45:00Z" data-atlas-show="kf4e0f6e91f">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MARIES AU PREMIER RINGARD</div>
-        <div class="event-time"><time datetime="2027-02-08T20:45:00+01:00">Mon, Feb 8 · 20:45</time></div>
-      </div>
+      <div class="event-title">MARIES AU PREMIER RINGARD</div>
       <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-104565/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Wed, Jun 23</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-104565" data-atlas-row data-atlas-ends="2027-02-08T19:45:00Z" data-atlas-show="kf4e0f6e91f"><time datetime="2027-02-08T20:45:00+01:00">Mon, Feb 8 · 20:45</time><a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-104565/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Jun 17</span><span class="event-day-times"><div class="event-card" id="event-109512" data-atlas-row data-atlas-ends="2027-06-17T18:45:00Z" data-atlas-show="kf4e0f6e91f"><a class="time-chip" href="/comedy-atlas/event/maries-au-premier-ringard-109512/" aria-label="Thu, Jun 17 · 20:45 – view &amp; tickets"><time datetime="2027-06-17T20:45:00+02:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jun 23</span><span class="event-day-times"><div class="event-card" id="event-109572" data-atlas-row data-atlas-ends="2027-06-23T18:45:00Z" data-atlas-show="kf4e0f6e91f"><a class="time-chip" href="/comedy-atlas/event/maries-au-premier-ringard-109572/" aria-label="Wed, Jun 23 · 20:45 – view &amp; tickets"><time datetime="2027-06-23T20:45:00+02:00">20:45</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-107231" data-atlas-row data-atlas-ends="2027-02-12T19:00:00Z" data-atlas-show="k9ca09ba372">
   <div class="event-card-inner">
@@ -974,70 +710,87 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-104736" data-atlas-row data-atlas-ends="2027-02-13T13:45:00Z" data-atlas-show="k4da1ef7947">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2027-02-13T14:45:00+01:00">Sat, Feb 13 · 14:45</time></div>
-      </div>
+      <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
       <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-104736/">View &amp; tickets →</a>
+      <div class="event-cadence">13 dates, through Tue, Jun 22</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-104736" data-atlas-row data-atlas-ends="2027-02-13T13:45:00Z" data-atlas-show="k4da1ef7947"><time datetime="2027-02-13T14:45:00+01:00">Sat, Feb 13 · 14:45</time><a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-104736/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>12 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Feb 14</span><span class="event-day-times"><div class="event-card" id="event-104813" data-atlas-row data-atlas-ends="2027-02-14T14:00:00Z" data-atlas-show="k4da1ef7947"><a class="time-chip" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-104813/" aria-label="Sun, Feb 14 · 15:00 – view &amp; tickets"><time datetime="2027-02-14T15:00:00+01:00">15:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 27</span><span class="event-day-times"><div class="event-card" id="event-105269" data-atlas-row data-atlas-ends="2027-02-27T13:15:00Z" data-atlas-show="k4da1ef7947"><a class="time-chip" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-105269/" aria-label="Sat, Feb 27 · 14:15 – view &amp; tickets"><time datetime="2027-02-27T14:15:00+01:00">14:15</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Mar 1</span><span class="event-day-times"><div class="event-card" id="event-105377" data-atlas-row data-atlas-ends="2027-03-01T19:45:00Z" data-atlas-show="k4da1ef7947"><a class="time-chip" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-105377/" aria-label="Mon, Mar 1 · 20:45 – view &amp; tickets"><time datetime="2027-03-01T20:45:00+01:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 20</span><span class="event-day-times"><div class="event-card" id="event-105957" data-atlas-row data-atlas-ends="2027-03-20T13:45:00Z" data-atlas-show="k4da1ef7947"><a class="time-chip" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-105957/" aria-label="Sat, Mar 20 · 14:45 – view &amp; tickets"><time datetime="2027-03-20T14:45:00+01:00">14:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Apr 18</span><span class="event-day-times"><div class="event-card" id="event-106766" data-atlas-row data-atlas-ends="2027-04-18T12:45:00Z" data-atlas-show="k4da1ef7947"><a class="time-chip" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-106766/" aria-label="Sun, Apr 18 · 14:45 – view &amp; tickets"><time datetime="2027-04-18T14:45:00+02:00">14:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Apr 19</span><span class="event-day-times"><div class="event-card" id="event-106796" data-atlas-row data-atlas-ends="2027-04-19T18:45:00Z" data-atlas-show="k4da1ef7947"><a class="time-chip" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-106796/" aria-label="Mon, Apr 19 · 20:45 – view &amp; tickets"><time datetime="2027-04-19T20:45:00+02:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Apr 26</span><span class="event-day-times"><div class="event-card" id="event-106956" data-atlas-row data-atlas-ends="2027-04-26T18:45:00Z" data-atlas-show="k4da1ef7947"><a class="time-chip" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-106956/" aria-label="Mon, Apr 26 · 20:45 – view &amp; tickets"><time datetime="2027-04-26T20:45:00+02:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, May 17</span><span class="event-day-times"><div class="event-card" id="event-109132" data-atlas-row data-atlas-ends="2027-05-17T15:00:00Z" data-atlas-show="k4da1ef7947"><a class="time-chip" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-109132/" aria-label="Mon, May 17 · 17:00 – view &amp; tickets"><time datetime="2027-05-17T17:00:00+02:00">17:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 29</span><span class="event-day-times"><div class="event-card" id="event-109289" data-atlas-row data-atlas-ends="2027-05-29T14:00:00Z" data-atlas-show="k4da1ef7947"><a class="time-chip" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-109289/" aria-label="Sat, May 29 · 16:00 – view &amp; tickets"><time datetime="2027-05-29T16:00:00+02:00">16:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jun 13</span><span class="event-day-times"><div class="event-card" id="event-109467" data-atlas-row data-atlas-ends="2027-06-13T15:00:00Z" data-atlas-show="k4da1ef7947"><a class="time-chip" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-109467/" aria-label="Sun, Jun 13 · 17:00 – view &amp; tickets"><time datetime="2027-06-13T17:00:00+02:00">17:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jun 19</span><span class="event-day-times"><div class="event-card" id="event-109536" data-atlas-row data-atlas-ends="2027-06-19T15:30:00Z" data-atlas-show="k4da1ef7947"><a class="time-chip" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-109536/" aria-label="Sat, Jun 19 · 17:30 – view &amp; tickets"><time datetime="2027-06-19T17:30:00+02:00">17:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Jun 22</span><span class="event-day-times"><div class="event-card" id="event-109561" data-atlas-row data-atlas-ends="2027-06-22T18:45:00Z" data-atlas-show="k4da1ef7947"><a class="time-chip" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-109561/" aria-label="Tue, Jun 22 · 20:45 – view &amp; tickets"><time datetime="2027-06-22T20:45:00+02:00">20:45</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-104765" data-atlas-row data-atlas-ends="2027-02-13T16:30:00Z" data-atlas-show="kb230307aab">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNE SEMAINE... PAS PLUS !</div>
-        <div class="event-time"><time datetime="2027-02-13T17:30:00+01:00">Sat, Feb 13 · 17:30</time></div>
-      </div>
+      <div class="event-title">UNE SEMAINE... PAS PLUS !</div>
       <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/une-semaine-pas-plus-104765/">View &amp; tickets →</a>
+      <div class="event-cadence">17 dates, through Sun, Aug 29</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-104765" data-atlas-row data-atlas-ends="2027-02-13T16:30:00Z" data-atlas-show="kb230307aab"><time datetime="2027-02-13T17:30:00+01:00">Sat, Feb 13 · 17:30</time><a class="ticket-link" href="/comedy-atlas/event/une-semaine-pas-plus-104765/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>16 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Feb 14</span><span class="event-day-times"><div class="event-card" id="event-104836" data-atlas-row data-atlas-ends="2027-02-14T16:30:00Z" data-atlas-show="kb230307aab"><a class="time-chip" href="/comedy-atlas/event/une-semaine-pas-plus-104836/" aria-label="Sun, Feb 14 · 17:30 – view &amp; tickets"><time datetime="2027-02-14T17:30:00+01:00">17:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Feb 22</span><span class="event-day-times"><div class="event-card" id="event-105123" data-atlas-row data-atlas-ends="2027-02-22T19:45:00Z" data-atlas-show="kb230307aab"><a class="time-chip" href="/comedy-atlas/event/une-semaine-pas-plus-105123/" aria-label="Mon, Feb 22 · 20:45 – view &amp; tickets"><time datetime="2027-02-22T20:45:00+01:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 20</span><span class="event-day-times"><div class="event-card" id="event-105981" data-atlas-row data-atlas-ends="2027-03-20T16:30:00Z" data-atlas-show="kb230307aab"><a class="time-chip" href="/comedy-atlas/event/une-semaine-pas-plus-105981/" aria-label="Sat, Mar 20 · 17:30 – view &amp; tickets"><time datetime="2027-03-20T17:30:00+01:00">17:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 3</span><span class="event-day-times"><div class="event-card" id="event-106397" data-atlas-row data-atlas-ends="2027-04-03T15:30:00Z" data-atlas-show="kb230307aab"><a class="time-chip" href="/comedy-atlas/event/une-semaine-pas-plus-106397/" aria-label="Sat, Apr 3 · 17:30 – view &amp; tickets"><time datetime="2027-04-03T17:30:00+02:00">17:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, May 19</span><span class="event-day-times"><div class="event-card" id="event-109158" data-atlas-row data-atlas-ends="2027-05-19T18:45:00Z" data-atlas-show="kb230307aab"><a class="time-chip" href="/comedy-atlas/event/une-semaine-pas-plus-109158/" aria-label="Wed, May 19 · 20:45 – view &amp; tickets"><time datetime="2027-05-19T20:45:00+02:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, May 25</span><span class="event-day-times"><div class="event-card" id="event-109240" data-atlas-row data-atlas-ends="2027-05-25T18:45:00Z" data-atlas-show="kb230307aab"><a class="time-chip" href="/comedy-atlas/event/une-semaine-pas-plus-109240/" aria-label="Tue, May 25 · 20:45 – view &amp; tickets"><time datetime="2027-05-25T20:45:00+02:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jun 4</span><span class="event-day-times"><div class="event-card" id="event-109365" data-atlas-row data-atlas-ends="2027-06-04T18:45:00Z" data-atlas-show="kb230307aab"><a class="time-chip" href="/comedy-atlas/event/une-semaine-pas-plus-109365/" aria-label="Fri, Jun 4 · 20:45 – view &amp; tickets"><time datetime="2027-06-04T20:45:00+02:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jun 5</span><span class="event-day-times"><div class="event-card" id="event-109383" data-atlas-row data-atlas-ends="2027-06-05T18:45:00Z" data-atlas-show="kb230307aab"><a class="time-chip" href="/comedy-atlas/event/une-semaine-pas-plus-109383/" aria-label="Sat, Jun 5 · 20:45 – view &amp; tickets"><time datetime="2027-06-05T20:45:00+02:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jun 6</span><span class="event-day-times"><div class="event-card" id="event-109392" data-atlas-row data-atlas-ends="2027-06-06T15:30:00Z" data-atlas-show="kb230307aab"><a class="time-chip" href="/comedy-atlas/event/une-semaine-pas-plus-109392/" aria-label="Sun, Jun 6 · 17:30 – view &amp; tickets"><time datetime="2027-06-06T17:30:00+02:00">17:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jul 16</span><span class="event-day-times"><div class="event-card" id="event-109658" data-atlas-row data-atlas-ends="2027-07-16T18:45:00Z" data-atlas-show="kb230307aab"><a class="time-chip" href="/comedy-atlas/event/une-semaine-pas-plus-109658/" aria-label="Fri, Jul 16 · 20:45 – view &amp; tickets"><time datetime="2027-07-16T20:45:00+02:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jul 17</span><span class="event-day-times"><div class="event-card" id="event-109660" data-atlas-row data-atlas-ends="2027-07-17T18:45:00Z" data-atlas-show="kb230307aab"><a class="time-chip" href="/comedy-atlas/event/une-semaine-pas-plus-109660/" aria-label="Sat, Jul 17 · 20:45 – view &amp; tickets"><time datetime="2027-07-17T20:45:00+02:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jul 18</span><span class="event-day-times"><div class="event-card" id="event-109661" data-atlas-row data-atlas-ends="2027-07-18T16:00:00Z" data-atlas-show="kb230307aab"><a class="time-chip" href="/comedy-atlas/event/une-semaine-pas-plus-109661/" aria-label="Sun, Jul 18 · 18:00 – view &amp; tickets"><time datetime="2027-07-18T18:00:00+02:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Aug 26</span><span class="event-day-times"><div class="event-card" id="event-109697" data-atlas-row data-atlas-ends="2027-08-26T18:45:00Z" data-atlas-show="kb230307aab"><a class="time-chip" href="/comedy-atlas/event/une-semaine-pas-plus-109697/" aria-label="Thu, Aug 26 · 20:45 – view &amp; tickets"><time datetime="2027-08-26T20:45:00+02:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Aug 27</span><span class="event-day-times"><div class="event-card" id="event-109699" data-atlas-row data-atlas-ends="2027-08-27T18:45:00Z" data-atlas-show="kb230307aab"><a class="time-chip" href="/comedy-atlas/event/une-semaine-pas-plus-109699/" aria-label="Fri, Aug 27 · 20:45 – view &amp; tickets"><time datetime="2027-08-27T20:45:00+02:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Aug 28</span><span class="event-day-times"><div class="event-card" id="event-109702" data-atlas-row data-atlas-ends="2027-08-28T18:45:00Z" data-atlas-show="kb230307aab"><a class="time-chip" href="/comedy-atlas/event/une-semaine-pas-plus-109702/" aria-label="Sat, Aug 28 · 20:45 – view &amp; tickets"><time datetime="2027-08-28T20:45:00+02:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Aug 29</span><span class="event-day-times"><div class="event-card" id="event-109703" data-atlas-row data-atlas-ends="2027-08-29T14:00:00Z" data-atlas-show="kb230307aab"><a class="time-chip" href="/comedy-atlas/event/une-semaine-pas-plus-109703/" aria-label="Sun, Aug 29 · 16:00 – view &amp; tickets"><time datetime="2027-08-29T16:00:00+02:00">16:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-104813" data-atlas-row data-atlas-ends="2027-02-14T14:00:00Z" data-atlas-show="k4da1ef7947">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2027-02-14T15:00:00+01:00">Sun, Feb 14 · 15:00</time></div>
-      </div>
+      <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
       <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-104813/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sun, May 30</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-104867" data-atlas-row data-atlas-ends="2027-02-15T19:45:00Z" data-atlas-show="k52f861123e"><time datetime="2027-02-15T20:45:00+01:00">Mon, Feb 15 · 20:45</time><a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-104867/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-104836" data-atlas-row data-atlas-ends="2027-02-14T16:30:00Z" data-atlas-show="kb230307aab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNE SEMAINE... PAS PLUS !</div>
-        <div class="event-time"><time datetime="2027-02-14T17:30:00+01:00">Sun, Feb 14 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/une-semaine-pas-plus-104836/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Feb 25</span><span class="event-day-times"><div class="event-card" id="event-105206" data-atlas-row data-atlas-ends="2027-02-25T19:45:00Z" data-atlas-show="k52f861123e"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-105206/" aria-label="Thu, Feb 25 · 20:45 – view &amp; tickets"><time datetime="2027-02-25T20:45:00+01:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Feb 28</span><span class="event-day-times"><div class="event-card" id="event-105334" data-atlas-row data-atlas-ends="2027-02-28T14:00:00Z" data-atlas-show="k52f861123e"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-105334/" aria-label="Sun, Feb 28 · 15:00 – view &amp; tickets"><time datetime="2027-02-28T15:00:00+01:00">15:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, May 30</span><span class="event-day-times"><div class="event-card" id="event-109315" data-atlas-row data-atlas-ends="2027-05-30T16:00:00Z" data-atlas-show="k52f861123e"><a class="time-chip" href="/comedy-atlas/event/la-therapie-de-la-connerie-109315/" aria-label="Sun, May 30 · 18:00 – view &amp; tickets"><time datetime="2027-05-30T18:00:00+02:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-104867" data-atlas-row data-atlas-ends="2027-02-15T19:45:00Z" data-atlas-show="k52f861123e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-02-15T20:45:00+01:00">Mon, Feb 15 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-104867/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-107310" data-atlas-row data-atlas-ends="2027-02-16T19:00:00Z" data-atlas-show="kb7075b8cfc">
   <div class="event-card-inner">
@@ -1065,135 +818,33 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-105123" data-atlas-row data-atlas-ends="2027-02-22T19:45:00Z" data-atlas-show="kb230307aab">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNE SEMAINE... PAS PLUS !</div>
-        <div class="event-time"><time datetime="2027-02-22T20:45:00+01:00">Mon, Feb 22 · 20:45</time></div>
-      </div>
+      <div class="event-title">ON A ECHANGE NOS ADOS</div>
       <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/une-semaine-pas-plus-105123/">View &amp; tickets →</a>
+      <div class="event-cadence">12 dates, through Sat, Aug 28</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-105144" data-atlas-row data-atlas-ends="2027-02-23T19:45:00Z" data-atlas-show="k0076394ded"><time datetime="2027-02-23T20:45:00+01:00">Tue, Feb 23 · 20:45</time><a class="ticket-link" href="/comedy-atlas/event/on-a-echange-nos-ados-105144/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-105144" data-atlas-row data-atlas-ends="2027-02-23T19:45:00Z" data-atlas-show="k0076394ded">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ON A ECHANGE NOS ADOS</div>
-        <div class="event-time"><time datetime="2027-02-23T20:45:00+01:00">Tue, Feb 23 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/on-a-echange-nos-ados-105144/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>11 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Feb 24</span><span class="event-day-times"><div class="event-card" id="event-105170" data-atlas-row data-atlas-ends="2027-02-24T19:45:00Z" data-atlas-show="k0076394ded"><a class="time-chip" href="/comedy-atlas/event/on-a-echange-nos-ados-105170/" aria-label="Wed, Feb 24 · 20:45 – view &amp; tickets"><time datetime="2027-02-24T20:45:00+01:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Mar 2</span><span class="event-day-times"><div class="event-card" id="event-105395" data-atlas-row data-atlas-ends="2027-03-02T19:45:00Z" data-atlas-show="k0076394ded"><a class="time-chip" href="/comedy-atlas/event/on-a-echange-nos-ados-105395/" aria-label="Tue, Mar 2 · 20:45 – view &amp; tickets"><time datetime="2027-03-02T20:45:00+01:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Mar 4</span><span class="event-day-times"><div class="event-card" id="event-105454" data-atlas-row data-atlas-ends="2027-03-04T19:45:00Z" data-atlas-show="k0076394ded"><a class="time-chip" href="/comedy-atlas/event/on-a-echange-nos-ados-105454/" aria-label="Thu, Mar 4 · 20:45 – view &amp; tickets"><time datetime="2027-03-04T20:45:00+01:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Mar 7</span><span class="event-day-times"><div class="event-card" id="event-105576" data-atlas-row data-atlas-ends="2027-03-07T14:00:00Z" data-atlas-show="k0076394ded"><a class="time-chip" href="/comedy-atlas/event/on-a-echange-nos-ados-105576/" aria-label="Sun, Mar 7 · 15:00 – view &amp; tickets"><time datetime="2027-03-07T15:00:00+01:00">15:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Apr 25</span><span class="event-day-times"><div class="event-card" id="event-106931" data-atlas-row data-atlas-ends="2027-04-25T14:00:00Z" data-atlas-show="k0076394ded"><a class="time-chip" href="/comedy-atlas/event/on-a-echange-nos-ados-106931/" aria-label="Sun, Apr 25 · 16:00 – view &amp; tickets"><time datetime="2027-04-25T16:00:00+02:00">16:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, May 13</span><span class="event-day-times"><div class="event-card" id="event-109066" data-atlas-row data-atlas-ends="2027-05-13T18:45:00Z" data-atlas-show="k0076394ded"><a class="time-chip" href="/comedy-atlas/event/on-a-echange-nos-ados-109066/" aria-label="Thu, May 13 · 20:45 – view &amp; tickets"><time datetime="2027-05-13T20:45:00+02:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Jun 10</span><span class="event-day-times"><div class="event-card" id="event-109433" data-atlas-row data-atlas-ends="2027-06-10T18:45:00Z" data-atlas-show="k0076394ded"><a class="time-chip" href="/comedy-atlas/event/on-a-echange-nos-ados-109433/" aria-label="Thu, Jun 10 · 20:45 – view &amp; tickets"><time datetime="2027-06-10T20:45:00+02:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Jun 24</span><span class="event-day-times"><div class="event-card" id="event-109583" data-atlas-row data-atlas-ends="2027-06-24T18:45:00Z" data-atlas-show="k0076394ded"><a class="time-chip" href="/comedy-atlas/event/on-a-echange-nos-ados-109583/" aria-label="Thu, Jun 24 · 20:45 – view &amp; tickets"><time datetime="2027-06-24T20:45:00+02:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Aug 24</span><span class="event-day-times"><div class="event-card" id="event-109693" data-atlas-row data-atlas-ends="2027-08-24T18:45:00Z" data-atlas-show="k0076394ded"><a class="time-chip" href="/comedy-atlas/event/on-a-echange-nos-ados-109693/" aria-label="Tue, Aug 24 · 20:45 – view &amp; tickets"><time datetime="2027-08-24T20:45:00+02:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Aug 26</span><span class="event-day-times"><div class="event-card" id="event-109696" data-atlas-row data-atlas-ends="2027-08-26T18:45:00Z" data-atlas-show="k0076394ded"><a class="time-chip" href="/comedy-atlas/event/on-a-echange-nos-ados-109696/" aria-label="Thu, Aug 26 · 20:45 – view &amp; tickets"><time datetime="2027-08-26T20:45:00+02:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Aug 28</span><span class="event-day-times"><div class="event-card" id="event-109700" data-atlas-row data-atlas-ends="2027-08-28T15:30:00Z" data-atlas-show="k0076394ded"><a class="time-chip" href="/comedy-atlas/event/on-a-echange-nos-ados-109700/" aria-label="Sat, Aug 28 · 17:30 – view &amp; tickets"><time datetime="2027-08-28T17:30:00+02:00">17:30</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-105170" data-atlas-row data-atlas-ends="2027-02-24T19:45:00Z" data-atlas-show="k0076394ded">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ON A ECHANGE NOS ADOS</div>
-        <div class="event-time"><time datetime="2027-02-24T20:45:00+01:00">Wed, Feb 24 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/on-a-echange-nos-ados-105170/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-105206" data-atlas-row data-atlas-ends="2027-02-25T19:45:00Z" data-atlas-show="k52f861123e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-02-25T20:45:00+01:00">Thu, Feb 25 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-105206/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-105269" data-atlas-row data-atlas-ends="2027-02-27T13:15:00Z" data-atlas-show="k4da1ef7947">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2027-02-27T14:15:00+01:00">Sat, Feb 27 · 14:15</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-105269/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-105334" data-atlas-row data-atlas-ends="2027-02-28T14:00:00Z" data-atlas-show="k52f861123e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-02-28T15:00:00+01:00">Sun, Feb 28 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-105334/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-105377" data-atlas-row data-atlas-ends="2027-03-01T19:45:00Z" data-atlas-show="k4da1ef7947">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2027-03-01T20:45:00+01:00">Mon, Mar 1 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-105377/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-105395" data-atlas-row data-atlas-ends="2027-03-02T19:45:00Z" data-atlas-show="k0076394ded">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ON A ECHANGE NOS ADOS</div>
-        <div class="event-time"><time datetime="2027-03-02T20:45:00+01:00">Tue, Mar 2 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/on-a-echange-nos-ados-105395/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-105454" data-atlas-row data-atlas-ends="2027-03-04T19:45:00Z" data-atlas-show="k0076394ded">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ON A ECHANGE NOS ADOS</div>
-        <div class="event-time"><time datetime="2027-03-04T20:45:00+01:00">Thu, Mar 4 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/on-a-echange-nos-ados-105454/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-105576" data-atlas-row data-atlas-ends="2027-03-07T14:00:00Z" data-atlas-show="k0076394ded">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ON A ECHANGE NOS ADOS</div>
-        <div class="event-time"><time datetime="2027-03-07T15:00:00+01:00">Sun, Mar 7 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/on-a-echange-nos-ados-105576/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-107925" data-atlas-row data-atlas-ends="2027-03-19T19:00:00Z" data-atlas-show="kf15d97f5e0">
   <div class="event-card-inner">
@@ -1221,32 +872,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-105957" data-atlas-row data-atlas-ends="2027-03-20T13:45:00Z" data-atlas-show="k4da1ef7947">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2027-03-20T14:45:00+01:00">Sat, Mar 20 · 14:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-105957/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-105981" data-atlas-row data-atlas-ends="2027-03-20T16:30:00Z" data-atlas-show="kb230307aab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNE SEMAINE... PAS PLUS !</div>
-        <div class="event-time"><time datetime="2027-03-20T17:30:00+01:00">Sat, Mar 20 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/une-semaine-pas-plus-105981/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-107968" data-atlas-row data-atlas-ends="2027-03-20T19:00:00Z" data-atlas-show="k88088b86a9">
   <div class="event-card-inner">
     
@@ -1260,31 +885,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-116884" data-atlas-row data-atlas-ends="2027-03-23T19:45:00Z" data-atlas-show="kbd1d3f2f8c">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">TANIA DUTEL - TANIA DUTEL &#x27;Brouillage&#x27;</div>
-        <div class="event-time"><time datetime="2027-03-23T20:45:00+01:00">Tue, Mar 23 · 20:45</time></div>
-      </div>
+      <div class="event-title">TANIA DUTEL - TANIA DUTEL &#x27;Brouillage&#x27;</div>
       <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tania-dutel-tania-dutel-brouillage-116884/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Wed, Mar 24</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-116884" data-atlas-row data-atlas-ends="2027-03-23T19:45:00Z" data-atlas-show="kbd1d3f2f8c"><time datetime="2027-03-23T20:45:00+01:00">Tue, Mar 23 · 20:45</time><a class="ticket-link" href="/comedy-atlas/event/tania-dutel-tania-dutel-brouillage-116884/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-116886" data-atlas-row data-atlas-ends="2027-03-24T19:45:00Z" data-atlas-show="kbd1d3f2f8c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">TANIA DUTEL - TANIA DUTEL &#x27;Brouillage&#x27;</div>
-        <div class="event-time"><time datetime="2027-03-24T20:45:00+01:00">Wed, Mar 24 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tania-dutel-tania-dutel-brouillage-116886/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Mar 24</span><span class="event-day-times"><div class="event-card" id="event-116886" data-atlas-row data-atlas-ends="2027-03-24T19:45:00Z" data-atlas-show="kbd1d3f2f8c"><a class="time-chip" href="/comedy-atlas/event/tania-dutel-tania-dutel-brouillage-116886/" aria-label="Wed, Mar 24 · 20:45 – view &amp; tickets"><time datetime="2027-03-24T20:45:00+01:00">20:45</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-108126" data-atlas-row data-atlas-ends="2027-03-27T19:00:00Z" data-atlas-show="ke23fced61c">
   <div class="event-card-inner">
@@ -1309,19 +926,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>PALAIS DES CONGRES TOURS - RONSARD</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/la-bajon-108152/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-106397" data-atlas-row data-atlas-ends="2027-04-03T15:30:00Z" data-atlas-show="kb230307aab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNE SEMAINE... PAS PLUS !</div>
-        <div class="event-time"><time datetime="2027-04-03T17:30:00+02:00">Sat, Apr 3 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/une-semaine-pas-plus-106397/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1390,45 +994,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-116720" data-atlas-row data-atlas-ends="2027-04-17T19:00:00Z" data-atlas-show="k759d51fe7c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE BURLESK SHOW</div>
-        <div class="event-time"><time datetime="2027-04-17T21:00:00+02:00">Sat, Apr 17 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-burlesk-show-116720/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-106766" data-atlas-row data-atlas-ends="2027-04-18T12:45:00Z" data-atlas-show="k4da1ef7947">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2027-04-18T14:45:00+02:00">Sun, Apr 18 · 14:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-106766/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-106796" data-atlas-row data-atlas-ends="2027-04-19T18:45:00Z" data-atlas-show="k4da1ef7947">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2027-04-19T20:45:00+02:00">Mon, Apr 19 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-106796/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-108628" data-atlas-row data-atlas-ends="2027-04-23T18:00:00Z" data-atlas-show="kbce01d9083">
   <div class="event-card-inner">
     
@@ -1455,71 +1020,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-106931" data-atlas-row data-atlas-ends="2027-04-25T14:00:00Z" data-atlas-show="k0076394ded">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ON A ECHANGE NOS ADOS</div>
-        <div class="event-time"><time datetime="2027-04-25T16:00:00+02:00">Sun, Apr 25 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/on-a-echange-nos-ados-106931/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-106956" data-atlas-row data-atlas-ends="2027-04-26T18:45:00Z" data-atlas-show="k4da1ef7947">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2027-04-26T20:45:00+02:00">Mon, Apr 26 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-106956/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109066" data-atlas-row data-atlas-ends="2027-05-13T18:45:00Z" data-atlas-show="k0076394ded">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ON A ECHANGE NOS ADOS</div>
-        <div class="event-time"><time datetime="2027-05-13T20:45:00+02:00">Thu, May 13 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/on-a-echange-nos-ados-109066/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109132" data-atlas-row data-atlas-ends="2027-05-17T15:00:00Z" data-atlas-show="k4da1ef7947">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2027-05-17T17:00:00+02:00">Mon, May 17 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-109132/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109158" data-atlas-row data-atlas-ends="2027-05-19T18:45:00Z" data-atlas-show="kb230307aab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNE SEMAINE... PAS PLUS !</div>
-        <div class="event-time"><time datetime="2027-05-19T20:45:00+02:00">Wed, May 19 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/une-semaine-pas-plus-109158/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-109963" data-atlas-row data-atlas-ends="2027-05-20T18:00:00Z" data-atlas-show="k0ebc3ce67f">
   <div class="event-card-inner">
     
@@ -1530,32 +1030,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>PALAIS DES CONGRES TOURS - FRANCOIS 1ER</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/ilyes-djadel-109963/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109240" data-atlas-row data-atlas-ends="2027-05-25T18:45:00Z" data-atlas-show="kb230307aab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNE SEMAINE... PAS PLUS !</div>
-        <div class="event-time"><time datetime="2027-05-25T20:45:00+02:00">Tue, May 25 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/une-semaine-pas-plus-109240/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109289" data-atlas-row data-atlas-ends="2027-05-29T14:00:00Z" data-atlas-show="k4da1ef7947">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2027-05-29T16:00:00+02:00">Sat, May 29 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-109289/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1572,97 +1046,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-109315" data-atlas-row data-atlas-ends="2027-05-30T16:00:00Z" data-atlas-show="k52f861123e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA THERAPIE DE LA CONNERIE</div>
-        <div class="event-time"><time datetime="2027-05-30T18:00:00+02:00">Sun, May 30 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-therapie-de-la-connerie-109315/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109365" data-atlas-row data-atlas-ends="2027-06-04T18:45:00Z" data-atlas-show="kb230307aab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNE SEMAINE... PAS PLUS !</div>
-        <div class="event-time"><time datetime="2027-06-04T20:45:00+02:00">Fri, Jun 4 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/une-semaine-pas-plus-109365/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109383" data-atlas-row data-atlas-ends="2027-06-05T18:45:00Z" data-atlas-show="kb230307aab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNE SEMAINE... PAS PLUS !</div>
-        <div class="event-time"><time datetime="2027-06-05T20:45:00+02:00">Sat, Jun 5 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/une-semaine-pas-plus-109383/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109392" data-atlas-row data-atlas-ends="2027-06-06T15:30:00Z" data-atlas-show="kb230307aab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNE SEMAINE... PAS PLUS !</div>
-        <div class="event-time"><time datetime="2027-06-06T17:30:00+02:00">Sun, Jun 6 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/une-semaine-pas-plus-109392/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109433" data-atlas-row data-atlas-ends="2027-06-10T18:45:00Z" data-atlas-show="k0076394ded">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ON A ECHANGE NOS ADOS</div>
-        <div class="event-time"><time datetime="2027-06-10T20:45:00+02:00">Thu, Jun 10 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/on-a-echange-nos-ados-109433/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109467" data-atlas-row data-atlas-ends="2027-06-13T15:00:00Z" data-atlas-show="k4da1ef7947">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2027-06-13T17:00:00+02:00">Sun, Jun 13 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-109467/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109512" data-atlas-row data-atlas-ends="2027-06-17T18:45:00Z" data-atlas-show="kf4e0f6e91f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MARIES AU PREMIER RINGARD</div>
-        <div class="event-time"><time datetime="2027-06-17T20:45:00+02:00">Thu, Jun 17 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-109512/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-110233" data-atlas-row data-atlas-ends="2027-06-18T18:00:00Z" data-atlas-show="kd210a08386">
   <div class="event-card-inner">
     
@@ -1673,188 +1056,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>PALAIS DES CONGRES TOURS - FRANCOIS 1ER</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/pierre-emmanuel-barre-et-aymeric-lompret-pierre-emmanuel-barre-110233/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109536" data-atlas-row data-atlas-ends="2027-06-19T15:30:00Z" data-atlas-show="k4da1ef7947">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2027-06-19T17:30:00+02:00">Sat, Jun 19 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-109536/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109561" data-atlas-row data-atlas-ends="2027-06-22T18:45:00Z" data-atlas-show="k4da1ef7947">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UN ADO PEUT EN CACHER UN AUTRE</div>
-        <div class="event-time"><time datetime="2027-06-22T20:45:00+02:00">Tue, Jun 22 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/un-ado-peut-en-cacher-un-autre-109561/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109572" data-atlas-row data-atlas-ends="2027-06-23T18:45:00Z" data-atlas-show="kf4e0f6e91f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MARIES AU PREMIER RINGARD</div>
-        <div class="event-time"><time datetime="2027-06-23T20:45:00+02:00">Wed, Jun 23 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maries-au-premier-ringard-109572/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109583" data-atlas-row data-atlas-ends="2027-06-24T18:45:00Z" data-atlas-show="k0076394ded">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ON A ECHANGE NOS ADOS</div>
-        <div class="event-time"><time datetime="2027-06-24T20:45:00+02:00">Thu, Jun 24 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/on-a-echange-nos-ados-109583/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109658" data-atlas-row data-atlas-ends="2027-07-16T18:45:00Z" data-atlas-show="kb230307aab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNE SEMAINE... PAS PLUS !</div>
-        <div class="event-time"><time datetime="2027-07-16T20:45:00+02:00">Fri, Jul 16 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/une-semaine-pas-plus-109658/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109660" data-atlas-row data-atlas-ends="2027-07-17T18:45:00Z" data-atlas-show="kb230307aab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNE SEMAINE... PAS PLUS !</div>
-        <div class="event-time"><time datetime="2027-07-17T20:45:00+02:00">Sat, Jul 17 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/une-semaine-pas-plus-109660/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109661" data-atlas-row data-atlas-ends="2027-07-18T16:00:00Z" data-atlas-show="kb230307aab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNE SEMAINE... PAS PLUS !</div>
-        <div class="event-time"><time datetime="2027-07-18T18:00:00+02:00">Sun, Jul 18 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/une-semaine-pas-plus-109661/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109693" data-atlas-row data-atlas-ends="2027-08-24T18:45:00Z" data-atlas-show="k0076394ded">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ON A ECHANGE NOS ADOS</div>
-        <div class="event-time"><time datetime="2027-08-24T20:45:00+02:00">Tue, Aug 24 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/on-a-echange-nos-ados-109693/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109696" data-atlas-row data-atlas-ends="2027-08-26T18:45:00Z" data-atlas-show="k0076394ded">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ON A ECHANGE NOS ADOS</div>
-        <div class="event-time"><time datetime="2027-08-26T20:45:00+02:00">Thu, Aug 26 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/on-a-echange-nos-ados-109696/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109697" data-atlas-row data-atlas-ends="2027-08-26T18:45:00Z" data-atlas-show="kb230307aab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNE SEMAINE... PAS PLUS !</div>
-        <div class="event-time"><time datetime="2027-08-26T20:45:00+02:00">Thu, Aug 26 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/une-semaine-pas-plus-109697/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109699" data-atlas-row data-atlas-ends="2027-08-27T18:45:00Z" data-atlas-show="kb230307aab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNE SEMAINE... PAS PLUS !</div>
-        <div class="event-time"><time datetime="2027-08-27T20:45:00+02:00">Fri, Aug 27 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/une-semaine-pas-plus-109699/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109700" data-atlas-row data-atlas-ends="2027-08-28T15:30:00Z" data-atlas-show="k0076394ded">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ON A ECHANGE NOS ADOS</div>
-        <div class="event-time"><time datetime="2027-08-28T17:30:00+02:00">Sat, Aug 28 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/on-a-echange-nos-ados-109700/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109702" data-atlas-row data-atlas-ends="2027-08-28T18:45:00Z" data-atlas-show="kb230307aab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNE SEMAINE... PAS PLUS !</div>
-        <div class="event-time"><time datetime="2027-08-28T20:45:00+02:00">Sat, Aug 28 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/une-semaine-pas-plus-109702/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109703" data-atlas-row data-atlas-ends="2027-08-29T14:00:00Z" data-atlas-show="kb230307aab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">UNE SEMAINE... PAS PLUS !</div>
-        <div class="event-time"><time datetime="2027-08-29T16:00:00+02:00">Sun, Aug 29 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>THEATRE COMEDIE DE TOURS</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/une-semaine-pas-plus-109703/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -2049,6 +1250,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>
