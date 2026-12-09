@@ -220,12 +220,12 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     <div class="claim-lang-toggle" role="group" aria-label="Language / Langue" style="margin-bottom:8px;display:flex;gap:6px"><button type="button" class="claim-lang-opt" data-claim-lang-opt="en" aria-pressed="true">English</button><button type="button" class="claim-lang-opt" data-claim-lang-opt="fr" aria-pressed="false">Français</button></div>
     <strong id="claim-heading">Is this your page?</strong>
     <div class="field-row" id="claim-email-intro" style="margin-top:6px">
-      Enter the email associated with this comic and we'll send a one-click confirmation link. No cost, ever.
+      Enter the email associated with this comic. We check every claim by hand. Invited by us? Just sign in with Google using that email. No cost, ever.
     </div>
     <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap">
       <input type="email" id="claim-email" placeholder="you@example.com"
              aria-label="Email address to verify this claim">
-      <button type="button" id="claim-request-btn">Send confirmation link</button>
+      <button type="button" id="claim-request-btn">Claim this page</button>
     </div>
     <div class="field-row" id="claim-request-status" style="margin-top:6px" role="status" aria-live="polite"></div>
     <div class="field-row" style="margin-top:10px;font-size:13px;color:var(--muted)">Don&#x27;t have a page here yet? <a href="/comedy-atlas/login.html?role=comic&amp;lang=en" id="claim-no-account-link">Create a free account →</a> — for a comic who isn&#x27;t listed yet. Already see your name above? Use the email box instead, so you don&#x27;t end up with two pages.</div>
@@ -331,7 +331,7 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
   <div>COMEDY ATLAS — the world atlas of stand-up comedy, city by city.</div>
   <div class="footer-links"><a href="/comedy-atlas/privacy.html">Privacy</a> &middot; <a href="/comedy-atlas/terms.html">Terms</a> &middot; <a href="/comedy-atlas/data-deletion.html">Data deletion</a></div>
   <div class="footer-links"><a href="/comedy-atlas/about.html#support">Support us &#9829;</a></div>
-  <div class="footer-feedback-cta"><button type="button" onclick="if(window.AtlasFeedback)window.AtlasFeedback.open({subject:'suggestion'})" style="background:none;border:none;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer">Is something missing? Send us a message</button></div>
+  <div class="footer-feedback-cta"><button type="button" onclick="if(window.AtlasFeedback)window.AtlasFeedback.open({subject:'suggestion'})" style="background:none;border:none;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer">Something wrong or missing? Tell us</button></div>
 </footer>
 <script src="/comedy-atlas/atlas-feedback.js"></script>
 <script defer src="/comedy-atlas/atlas-track.js"></script>
@@ -458,26 +458,26 @@ window.atlasToast = window.atlasToast || function(msg){
   var LANG_STRINGS = {
     en: {
       heading: 'Is this your page?',
-      emailIntro: 'Enter the email associated with this ' + NOUN + ' and we’ll ' +
-                   'send a one-click confirmation link. No cost, ever.',
+      emailIntro: 'Enter the email associated with this ' + NOUN + '. We check every ' +
+                   'claim by hand. Invited by us? Just sign in with Google using that email. No cost, ever.',
       placeholder: 'you@example.com',
       aria: 'Email address to verify this claim',
-      sendBtn: 'Send confirmation link',
+      sendBtn: 'Claim this page',
       emailRequired: 'Enter an email address.',
-      sent: 'Check your email for a confirmation link.',
+      sent: 'Thanks, we've got your claim. We check claims by hand, usually within a day. If we invited you, just sign in with Google using this email and your page is yours.',
       failed: 'Could not send a link right now — try again later.',
       noAccountLead: 'Don’t have a page here yet?',
       noAccountLink: 'Create a free account →',
     },
     fr: {
       heading: 'C’est ta page ?',
-      emailIntro: 'Indique l’email associé à ' + NOUN_FR + ' et on t’envoie ' +
-                   'un lien de confirmation en un clic. Toujours gratuit.',
+      emailIntro: 'Indique l’email associé à ' + NOUN_FR + '. On vérifie chaque demande ' +
+                   'à la main. On t’a invité·e ? Connecte-toi avec Google avec cet email. Toujours gratuit.',
       placeholder: 'toi@exemple.com',
       aria: 'Adresse email pour vérifier cette revendication',
-      sendBtn: 'Envoyer le lien de confirmation',
+      sendBtn: 'Revendiquer cette page',
       emailRequired: 'Indique une adresse email.',
-      sent: 'Regarde tes emails pour le lien de confirmation.',
+      sent: 'Merci, on a bien reçu ta demande. On vérifie à la main, en général sous 24 h. Si on t'a invité·e, connecte-toi avec Google avec cet email et ta page est à toi.',
       failed: 'Impossible d’envoyer un lien pour le moment — réessaie plus tard.',
       noAccountLead: 'Tu n’as pas encore de page ici ?',
       noAccountLink: 'Créer un compte gratuit →',

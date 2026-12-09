@@ -32,6 +32,62 @@
   // trap, Escape closes it, a click outside closes it, aria-expanded is
   // kept in sync for screen readers.
   // -------------------------------------------------------------------
+  // Page language for the few strings this script owns. Pages are lang="en"
+  // unless a page opts into French with <html lang="fr">.
+  function pageLang() {
+    return String(document.documentElement.getAttribute("lang") || "en")
+      .slice(0, 2).toLowerCase() === "fr" ? "fr" : "en";
+  }
+
+  // 2026-12-07 (pro_booker tester): the header said "Log in" even when signed
+  // in. Same origin logic as AtlasAuth: the session cookie lives on the API
+  // host (same-site with whichever marketing host serves the page).
+  function apiOrigin() {
+    var h = location.hostname;
+    if (h === "atlas-api.pariscomedy.com" || h === "api.comedyatlas.app") return "";
+    if (h === "comedyatlas.app" || h === "www.comedyatlas.app") return "https://api.comedyatlas.app";
+    return "https://atlas-api.pariscomedy.com";
+  }
+  function getJSON(path) {
+    return fetch(apiOrigin() + path, { credentials: "include" }).then(function (r) {
+      if (!r.ok) throw new Error("status " + r.status);
+      return r.json();
+    });
+  }
+  // Resolves {href} of the signed-in person's home page, or rejects when
+  // signed out. A comic/booker is probed through /auth/me only when this
+  // browser holds the sign-in hint (an anonymous /auth/me is a console-logged
+  // 401 on every page); a fan is probed through /fan/me?quiet=1 (always 200).
+  function detectAccount() {
+    var hinted = false;
+    try { hinted = window.localStorage.getItem("atlas_session_hint") === "1"; } catch (_) { /* ignore */ }
+    var base = apiOrigin() + "/comedy-atlas/";
+    function fan() {
+      return getJSON("/fan/me?quiet=1").then(function (d) {
+        if (!d || !d.signed_in) throw new Error("signed out");
+        return { href: base + "itinerary.html" };
+      });
+    }
+    if (!hinted) return fan();
+    return getJSON("/auth/me").then(function (d) {
+      var role = d && d.role;
+      return { href: base + (role === "booker" ? "booker.html" : role === "fan" ? "itinerary.html" : "comic.html") };
+    }, fan);
+  }
+
+  var loginLinks = [];   // every Log in anchor (nav-row + quick link), relabelled when signed in
+  function markSignedIn() {
+    if (!loginLinks.length) return;
+    detectAccount().then(function (acct) {
+      var label = pageLang() === "fr" ? "Mon compte" : "My account";
+      loginLinks.forEach(function (a) {
+        a.textContent = label;
+        a.setAttribute("href", acct.href);
+        a.setAttribute("data-atlas-signed-in", "");
+      });
+    }, function () { /* signed out or API unreachable: keep "Log in" */ });
+  }
+
   function initHamburgerNav() {
     var navEls = document.querySelectorAll("nav");
     if (!navEls.length) return;
@@ -58,6 +114,7 @@
       "border-radius:8px;background:transparent;color:var(--text,inherit);cursor:pointer;" +
       "padding:0;font-size:18px;line-height:1;margin-left:auto;box-sizing:border-box}" +
       ".atlas-nav-toggle:hover{border-color:var(--purple,#7c3aed)}" +
+      ".atlas-nav-login{display:none}" +
       "@media(max-width:480px){" +
       ".atlas-nav-toggle{display:inline-flex}" +
       "nav .nav-links{display:none;flex-direction:column;align-items:flex-start;" +
@@ -65,6 +122,16 @@
       "border-bottom:1px solid var(--border,#1e2a3a);padding:10px 20px 14px;gap:12px;" +
       "z-index:99}" +
       "nav .nav-links.atlas-nav-open{display:flex}" +
+      // 2026-12-07: visible Log in / My account link beside the menu button
+      // (phones used to bury it as the LAST item inside the hamburger).
+      // Hidden above 480px, where the same link is already visible in the
+      // nav row. Compact so it never wraps the header at 390px.
+      ".atlas-nav-login{display:inline-flex;align-items:center;justify-content:center;" +
+      "min-height:44px;padding:0 10px;margin-left:auto;border:1px solid var(--border,#1e2a3a);" +
+      "border-radius:8px;color:var(--text,inherit);font-size:13px;font-weight:700;" +
+      "text-decoration:none;white-space:nowrap;box-sizing:border-box}" +
+      ".atlas-nav-login:hover{border-color:var(--purple,#7c3aed)}" +
+      ".atlas-nav-login + .atlas-nav-toggle{margin-left:8px}" +
       "}";
     document.head.appendChild(style);
 
@@ -80,6 +147,16 @@
       btn.setAttribute("aria-expanded", "false");
       btn.setAttribute("aria-controls", links.id);
       btn.innerHTML = "&#9776;"; // ☰
+      var loginLink = links.querySelector('a[href*="login.html"]');
+      if (loginLink) {
+        var quick = document.createElement("a");
+        quick.className = "atlas-nav-login";
+        quick.setAttribute("data-atlas-nav-login", "");
+        quick.href = loginLink.getAttribute("href");
+        quick.textContent = loginLink.textContent.trim() || "Log in";
+        nav.appendChild(quick);
+        loginLinks.push(quick, loginLink);
+      }
       nav.appendChild(btn);
 
       function setOpen(open) {
@@ -108,6 +185,7 @@
         a.addEventListener("click", function () { setOpen(false); });
       });
     });
+    markSignedIn();
   }
 
   if (document.readyState === "loading") {
@@ -155,6 +233,14 @@
     ".atlas-fb-row button{padding:9px 16px;border-radius:8px;border:none;font-weight:700;cursor:pointer}" +
     ".atlas-fb-send{background:#7c3aed;color:#fff}.atlas-fb-cancel{background:transparent;border:1px solid #8899aa;color:#8899aa}" +
     ".atlas-fb-msg{font-size:12.5px;margin-top:6px}" +
+    // Confirmation state: after a successful send the form is replaced by a
+    // clear thank-you (the modal used to just vanish 1.6 s later).
+    ".atlas-fb-card.atlas-fb-done textarea,.atlas-fb-card.atlas-fb-done input," +
+    ".atlas-fb-card.atlas-fb-done .atlas-fb-quickpicks,.atlas-fb-card.atlas-fb-done p," +
+    ".atlas-fb-card.atlas-fb-done .atlas-fb-send,.atlas-fb-card.atlas-fb-done .atlas-fb-cancel{display:none}" +
+    ".atlas-fb-card.atlas-fb-done .atlas-fb-msg{font-size:15px;font-weight:700;margin:6px 0 14px}" +
+    ".atlas-fb-close{display:none;background:#7c3aed;color:#fff}" +
+    ".atlas-fb-card.atlas-fb-done .atlas-fb-close{display:inline-block}" +
     // Roadmap #17: venue-correction quick-picks. Hidden by default; shown
     // only when the modal opens with a venueSlug (venue page, or an event
     // page whose venue block supplies one — see detectVenueContext()).
@@ -204,11 +290,38 @@
   // column -- FeedbackBody only has body/subject/email/page_ref (see
   // apps/atlas_api/main.py's /feedback) -- so "category" is carried in the
   // existing `subject` field rather than inventing a new one server-side.
+  // 2026-12-07 (naive_comic tester): the only entry point read "Is something
+  // missing?", so someone with a bug or a login problem saw no place to say
+  // so. Wording now covers problems too, EN + FR (page language = <html lang>).
+  var COPY = {
+    en: {
+      footer: "Something wrong or missing? Tell us",
+      heading: "Tell us what's wrong or missing",
+      body: "A bug, a login problem, a missing show, venue, comic or city? Tell us and we'll sort it out.",
+      placeholder: "A bug, a login problem, a missing show, venue, comic or city…",
+      thanks: "Thanks — we read every message.",
+      close: "Close"
+    },
+    fr: {
+      footer: "Un souci ou il manque quelque chose ? Dites-le-nous",
+      heading: "Dites-nous ce qui ne va pas ou ce qui manque",
+      body: "Un bug, un problème de connexion, un spectacle, un lieu, un humoriste ou une ville manquant ? Dites-le-nous, on s'en occupe.",
+      placeholder: "Un bug, un problème de connexion, un spectacle, lieu, humoriste ou ville manquant…",
+      thanks: "Merci — nous lisons chaque message.",
+      close: "Fermer"
+    }
+  };
+  function lang() {
+    return String(document.documentElement.getAttribute("lang") || "en")
+      .slice(0, 2).toLowerCase() === "fr" ? "fr" : "en";
+  }
+  function T() { return COPY[lang()]; }
+
   var SUBJECT_COPY = {
     suggestion: {
-      heading: "Tell us what's missing",
-      body: "Missing show, venue, comic, or city? Tell us and we'll add it.",
-      placeholder: "What's missing? Include the show/venue/comic name and city if you can."
+      get heading() { return T().heading; },
+      get body() { return T().body; },
+      get placeholder() { return T().placeholder; }
     },
     // ROADMAP_GAPS_2026-07-19.md item 11 (accessibility info fields):
     // discreet CTA on venue pages so real coverage can grow via the same
@@ -263,14 +376,17 @@
     var style = document.createElement("style"); style.textContent = css; document.head.appendChild(style);
     var btn = el('<button class="atlas-fb-btn" aria-label="Send feedback">💬<span class="atlas-fb-btn-label"> Feedback</span></button>');
     var modal = el('<div class="atlas-fb-modal"><div class="atlas-fb-card">' +
-      '<h3 id="atlas-fb-heading">Help us improve ATLAS</h3>' +
-      '<p id="atlas-fb-copy">Found a bug, missing show, or have an idea? Tell us — we read every note.</p>' +
+      '<h3 id="atlas-fb-heading"></h3>' +
+      '<p id="atlas-fb-copy"></p>' +
       '<div class="atlas-fb-quickpicks" id="atlas-fb-quickpicks"></div>' +
-      '<textarea id="atlas-fb-body" placeholder="What should we fix or add?"></textarea>' +
+      '<textarea id="atlas-fb-body" placeholder=""></textarea>' +
       '<input id="atlas-fb-email" type="email" placeholder="Your email (optional, so we can reply)">' +
       '<div class="atlas-fb-row"><button class="atlas-fb-cancel">Cancel</button>' +
-      '<button class="atlas-fb-send">Send</button></div>' +
-      '<div class="atlas-fb-msg" id="atlas-fb-msg"></div></div></div>');
+      '<button class="atlas-fb-send">Send</button>' +
+      '<button class="atlas-fb-close" type="button"></button></div>' +
+      '<div class="atlas-fb-msg" id="atlas-fb-msg" role="status" aria-live="polite"></div></div></div>');
+    var card = modal.querySelector(".atlas-fb-card");
+    var doneTimer = null;
     document.body.appendChild(btn); document.body.appendChild(modal);
 
     var currentSubject = null;
@@ -313,6 +429,9 @@
       if (typeof opts === "string" || opts == null) opts = { subject: opts || null };
       var venueSlug = opts.venueSlug || null;
       currentSubject = venueSlug ? ("venue-correction: " + venueSlug) : (opts.subject || null);
+      if (doneTimer) { clearTimeout(doneTimer); doneTimer = null; }
+      card.classList.remove("atlas-fb-done");
+      document.getElementById("atlas-fb-msg").textContent = "";
 
       if (venueSlug) {
         document.getElementById("atlas-fb-heading").textContent = "Report an issue with this venue";
@@ -321,23 +440,31 @@
         document.getElementById("atlas-fb-body").placeholder = "What's wrong with this venue's listing?";
         renderQuickPicks(opts.quickPicks || VENUE_QUICK_PICKS);
       } else {
-        var copy = (currentSubject && SUBJECT_COPY[currentSubject]) || null;
-        document.getElementById("atlas-fb-heading").textContent = copy ? copy.heading : "Help us improve ATLAS";
-        document.getElementById("atlas-fb-copy").textContent = copy ? copy.body :
-          "Found a bug, missing show, or have an idea? Tell us — we read every note.";
-        document.getElementById("atlas-fb-body").placeholder = copy ? copy.placeholder : "What should we fix or add?";
+        // The generic pill and the footer CTA share the same wording (bug,
+        // login problem, or missing data); only the venue-accessibility
+        // subject has its own copy.
+        var copy = (currentSubject && SUBJECT_COPY[currentSubject]) || T();
+        document.getElementById("atlas-fb-heading").textContent = copy.heading;
+        document.getElementById("atlas-fb-copy").textContent = copy.body;
+        document.getElementById("atlas-fb-body").placeholder = copy.placeholder;
         renderQuickPicks(null);
       }
       modal.style.display = "flex";
       document.getElementById("atlas-fb-body").focus();
     }
-    function close() { modal.style.display = "none"; btn.focus(); }
+    function close() {
+      if (doneTimer) { clearTimeout(doneTimer); doneTimer = null; }
+      modal.style.display = "none"; btn.focus();
+    }
     btn.addEventListener("click", function () {
       var venueSlug = detectVenueSlug();
       open(venueSlug ? { venueSlug: venueSlug } : null);
     });
     modal.addEventListener("click", function (e) { if (e.target === modal) close(); });
     modal.querySelector(".atlas-fb-cancel").addEventListener("click", close);
+    var closeBtn = modal.querySelector(".atlas-fb-close");
+    closeBtn.textContent = T().close;
+    closeBtn.addEventListener("click", close);
     // P1-2 (2026-08-02, WCAG 2.1 AA / 2.1.2 No Keyboard Trap): the modal
     // had click-outside-closes and a Cancel button, but no Escape-key
     // close -- found by a real keyboard-driven Playwright check (open via
@@ -381,11 +508,33 @@
         method: "POST", credentials: "include",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload)
-      }).then(function (r) { return r.json(); }).then(function (d) {
-        msg.textContent = d.message || "Thank you!"; msg.style.color = "#3fb950";
+      }).then(function (r) {
+        // Only a 2xx is a send. A 429/400 used to fall through to "Thank you!"
+        // (r.json() parsed the error body) -- surface the server's reason instead.
+        return r.json().catch(function () { return {}; }).then(function (d) {
+          if (!r.ok) {
+            var why = typeof d.detail === "string" ? d.detail : "";
+            throw new Error(why || "send failed");
+          }
+          return d;
+        });
+      }).then(function () {
+        msg.textContent = T().thanks; msg.style.color = "#3fb950";
         document.getElementById("atlas-fb-body").value = "";
-        setTimeout(close, 1600);
-      }).catch(function () { msg.textContent = "Could not send — try again."; msg.style.color = "#c41e3a"; });
+        card.classList.add("atlas-fb-done");
+        closeBtn.focus();
+        doneTimer = setTimeout(close, 6000);
+      }).catch(function (err) {
+        var why = err && err.message && err.message !== "send failed" && !/^Failed to fetch|NetworkError|Load failed/i.test(err.message) ? " (" + err.message + ")" : "";
+        msg.textContent = "Could not send — try again." + why; msg.style.color = "#c41e3a";
+      });
+    });
+
+    // Pages generated before 2026-12-07 have the old "Is something missing?"
+    // label baked into their footer; this script is on every page, so it
+    // refreshes the label (and the language) without regenerating anything.
+    Array.prototype.forEach.call(document.querySelectorAll(".footer-feedback-cta button"), function (b) {
+      b.textContent = T().footer;
     });
 
     openModalFn = open;
