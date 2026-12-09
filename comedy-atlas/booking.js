@@ -542,7 +542,7 @@
     }).join("");
     var n = S.note ? '<div class="msg ok">' + E(S.note.text) + (S.note.path ? ' <button type="button" class="bk-link" data-do="share" data-path="' + E(S.note.path) + '">Share link</button>' : "") + "</div>" : "";
     return '<div class="bk-cols"><div>' + n + dmHtml() + secs +
-      '<div class="bk-mfoot" style="border:none"><a class="bk-muted" href="https://confirmed.show" rel="noopener" target="_blank" title="Spots are set when you create a show — add more in confirmed">Add Spot…</a><button type="button" class="secondary" data-do="close">Close</button></div></div>' +
+      '<div class="bk-mfoot" style="border:none"><button type="button" class="bk-link" data-do="add-spot" title="Add one more empty act spot to this show">+ Add spot</button><button type="button" class="secondary" data-do="close">Close</button></div></div>' +
       '<div id="bk-right"></div></div>';
   }
   function targetLabel(s) {
@@ -805,6 +805,19 @@
   }
   function tabAct(p, url, then) { return p.then(function () { return A.get(showUrl() + url); }).then(function (r) { S.tabData[then] = r; $("bk-mbody").innerHTML = tabBody(byId(S.openId)); }).catch(function (e) { smsg(err(e)); }); }
 
+  /* Add spot: confirmed.show cannot add spots, so the server rebuilds the show under a NEW id
+     (old copy cancelled). Reload, then reopen the new id (spots tab stays). */
+  function addSpot() {
+    var s = byId(S.openId); if (!s || S.adding) return;
+    S.adding = true; smsg("Adding a spot…", true);
+    A.post(showUrl() + "/spots", { count: 1 }).then(function (r) {
+      S.openId = r.show_id; S.target = null; S.tabData = {};
+      history.replaceState(null, "", "#show/" + encodeURIComponent(r.show_id));
+      return reload();
+    }).then(function () { smsg("Spot added.", true); }).catch(function (e) { smsg(err(e)); })
+      .then(function () { S.adding = false; });
+  }
+
   function onModalClick(ev) {
     var om = modal.querySelector(".bk-menu"); if (om) om.remove();
     var t = ev.target.closest("[data-tab],[data-do]");
@@ -814,6 +827,7 @@
     if (d === "tag-del") ev.preventDefault();
     var h = {
       close: closeModal, history: function () { setTab("changes"); }, clock: function () { setTab("show"); },
+      "add-spot": addSpot,
       smenu: function () {
         var s = byId(S.openId), p = findSpot(s, sid), m = document.createElement("div");
         if (!p || (om && om.getAttribute("data-spot") === sid)) return;
@@ -943,7 +957,7 @@
     wire(); boot();
   }
   (A.meIfSession ? A.meIfSession() : A.me()).then(function (r) { if (!r) throw new Error("no session"); start(r); }).catch(function () {
-    $("bk-signedout").style.display = "block";
+    $("bk-signed-out").style.display = "block";
     setTimeout(function () { location.href = "/comedy-atlas/login.html?role=booker&next=/comedy-atlas/booking.html"; }, 1200);
   });
 })();
