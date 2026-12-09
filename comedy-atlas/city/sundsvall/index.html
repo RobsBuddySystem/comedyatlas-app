@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -194,57 +219,25 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 
 <section id="atlas-city-venues"><h2 class="section-heading">Comedy venues in Sundsvall</h2><ul><li>Spelplats Hyvleriet <span class="place-meta">1 upcoming show</span></li></ul></section>
 <h2 class="section-heading">Upcoming shows</h2>
-<div class="event-card" id="event-90956" data-atlas-row data-atlas-ends="2027-07-17T17:30:00Z" data-atlas-show="kcc3ff0c2c5">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Avdelning 44 – Vadå, kan man få sparken?</div>
-        <div class="event-time"><time datetime="2027-07-17T19:30:00+02:00">Sat, Jul 17 · 19:30</time></div>
-      </div>
+      <div class="event-title">Avdelning 44 – Vadå, kan man få sparken?</div>
       <div class="event-meta"><span>Spelplats Hyvleriet</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/avdelning-44-vada-kan-man-fa-sparken/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sun, Jul 25</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-90956" data-atlas-row data-atlas-ends="2027-07-17T17:30:00Z" data-atlas-show="kcc3ff0c2c5"><time datetime="2027-07-17T19:30:00+02:00">Sat, Jul 17 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/avdelning-44-vada-kan-man-fa-sparken/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-90957" data-atlas-row data-atlas-ends="2027-07-18T17:30:00Z" data-atlas-show="kcc3ff0c2c5">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Avdelning 44 – Vadå, kan man få sparken?</div>
-        <div class="event-time"><time datetime="2027-07-18T19:30:00+02:00">Sun, Jul 18 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Spelplats Hyvleriet</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/avdelning-44-vada-kan-man-fa-sparken-90957/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Jul 18</span><span class="event-day-times"><div class="event-card" id="event-90957" data-atlas-row data-atlas-ends="2027-07-18T17:30:00Z" data-atlas-show="kcc3ff0c2c5"><a class="time-chip" href="/comedy-atlas/event/avdelning-44-vada-kan-man-fa-sparken-90957/" aria-label="Sun, Jul 18 · 19:30 – view &amp; tickets"><time datetime="2027-07-18T19:30:00+02:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jul 24</span><span class="event-day-times"><div class="event-card" id="event-90958" data-atlas-row data-atlas-ends="2027-07-24T17:30:00Z" data-atlas-show="kcc3ff0c2c5"><a class="time-chip" href="/comedy-atlas/event/avdelning-44-vada-kan-man-fa-sparken-90958/" aria-label="Sat, Jul 24 · 19:30 – view &amp; tickets"><time datetime="2027-07-24T19:30:00+02:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jul 25</span><span class="event-day-times"><div class="event-card" id="event-90959" data-atlas-row data-atlas-ends="2027-07-25T17:30:00Z" data-atlas-show="kcc3ff0c2c5"><a class="time-chip" href="/comedy-atlas/event/avdelning-44-vada-kan-man-fa-sparken-90959/" aria-label="Sun, Jul 25 · 19:30 – view &amp; tickets"><time datetime="2027-07-25T19:30:00+02:00">19:30</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-90958" data-atlas-row data-atlas-ends="2027-07-24T17:30:00Z" data-atlas-show="kcc3ff0c2c5">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Avdelning 44 – Vadå, kan man få sparken?</div>
-        <div class="event-time"><time datetime="2027-07-24T19:30:00+02:00">Sat, Jul 24 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Spelplats Hyvleriet</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/avdelning-44-vada-kan-man-fa-sparken-90958/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-90959" data-atlas-row data-atlas-ends="2027-07-25T17:30:00Z" data-atlas-show="kcc3ff0c2c5">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Avdelning 44 – Vadå, kan man få sparken?</div>
-        <div class="event-time"><time datetime="2027-07-25T19:30:00+02:00">Sun, Jul 25 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Spelplats Hyvleriet</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/avdelning-44-vada-kan-man-fa-sparken-90959/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <section id="atlas-city-nearby"><h2 class="section-heading">Nearby comedy cities</h2><ul><li><a href="/comedy-atlas/city/soderhamn/">Comedy in Söderhamn</a> <span class="place-meta">1 upcoming show · about 114 km away</span></li><li><a href="/comedy-atlas/city/ostersund/">Comedy in Östersund</a> <span class="place-meta">1 upcoming show · about 169 km away</span></li><li><a href="/comedy-atlas/city/gavle/">Comedy in Gävle</a> <span class="place-meta">5 upcoming shows · about 183 km away</span></li><li><a href="/comedy-atlas/city/falun/">Comedy in Falun</a> <span class="place-meta">1 upcoming show · about 212 km away</span></li><li><a href="/comedy-atlas/city/umea/">Comedy in Umeå</a> <span class="place-meta">1 upcoming show · about 223 km away</span></li></ul></section>
 <p style="margin-top:20px"><a href="/comedy-atlas/search/?q=Sundsvall&amp;type=event" class="back-link">Search Sundsvall shows →</a></p>
@@ -281,6 +274,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

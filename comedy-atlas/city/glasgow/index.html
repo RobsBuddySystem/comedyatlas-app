@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -328,57 +353,46 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-30168" data-atlas-row data-atlas-ends="2026-12-26T19:30:00Z" data-atlas-show="kb5aaca5def">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy Drag Show</div>
-        <div class="event-time"><time datetime="2026-12-26T19:30:00+00:00">Sat, Dec 26 · 19:30</time></div>
-      </div>
+      <div class="event-title">Comedy Drag Show</div>
       <div class="event-meta"><span>Arta</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-drag-show-30168/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Fri, Jul 16</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-30168" data-atlas-row data-atlas-ends="2026-12-26T19:30:00Z" data-atlas-show="kb5aaca5def"><time datetime="2026-12-26T19:30:00+00:00">Sat, Dec 26 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/comedy-drag-show-30168/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Mar 13</span><span class="event-day-times"><div class="event-card" id="event-71230" data-atlas-row data-atlas-ends="2027-03-13T19:30:00Z" data-atlas-show="kb5aaca5def"><a class="time-chip" href="/comedy-atlas/event/comedy-drag-show-71230/" aria-label="Sat, Mar 13 · 19:30 – view &amp; tickets"><time datetime="2027-03-13T19:30:00+00:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jun 5</span><span class="event-day-times"><div class="event-card" id="event-71234" data-atlas-row data-atlas-ends="2027-06-05T18:30:00Z" data-atlas-show="kb5aaca5def"><a class="time-chip" href="/comedy-atlas/event/comedy-drag-show-71234/" aria-label="Sat, Jun 5 · 19:30 – view &amp; tickets"><time datetime="2027-06-05T19:30:00+01:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jul 16</span><span class="event-day-times"><div class="event-card" id="event-71235" data-atlas-row data-atlas-ends="2027-07-16T18:30:00Z" data-atlas-show="kb5aaca5def"><a class="time-chip" href="/comedy-atlas/event/comedy-drag-show-71235/" aria-label="Fri, Jul 16 · 19:30 – view &amp; tickets"><time datetime="2027-07-16T19:30:00+01:00">19:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-46919" data-atlas-row data-atlas-ends="2027-01-06T20:00:00Z" data-atlas-show="kcea5c06c59">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Romesh Ranganathan Will Change Your Life</div>
-        <div class="event-time"><time datetime="2027-01-06T20:00:00+00:00">Wed, Jan 6 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Kings Theatre Glasgow</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-46919/">View &amp; tickets →</a>
+      <div class="event-title">Romesh Ranganathan Will Change Your Life</div>
+      <div class="event-meta"><span>Kings Theatre Glasgow</span></div>
+      <div class="event-cadence">5 dates, through Sat, May 8</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-46919" data-atlas-row data-atlas-ends="2027-01-06T20:00:00Z" data-atlas-show="kcea5c06c59"><time datetime="2027-01-06T20:00:00+00:00">Wed, Jan 6 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-46919/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-46922" data-atlas-row data-atlas-ends="2027-01-07T20:00:00Z" data-atlas-show="kcea5c06c59">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Romesh Ranganathan Will Change Your Life</div>
-        <div class="event-time"><time datetime="2027-01-07T20:00:00+00:00">Thu, Jan 7 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Kings Theatre Glasgow</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-46922/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>4 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Jan 7</span><span class="event-day-times"><div class="event-card" id="event-46922" data-atlas-row data-atlas-ends="2027-01-07T20:00:00Z" data-atlas-show="kcea5c06c59"><a class="time-chip" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-46922/" aria-label="Thu, Jan 7 · 20:00 – view &amp; tickets"><time datetime="2027-01-07T20:00:00+00:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jan 8</span><span class="event-day-times"><div class="event-card" id="event-46928" data-atlas-row data-atlas-ends="2027-01-08T20:00:00Z" data-atlas-show="kcea5c06c59"><a class="time-chip" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-46928/" aria-label="Fri, Jan 8 · 20:00 – view &amp; tickets"><time datetime="2027-01-08T20:00:00+00:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, May 7</span><span class="event-day-times"><div class="event-card" id="event-86402" data-atlas-row data-atlas-ends="2027-05-07T19:00:00Z" data-atlas-show="kcea5c06c59"><a class="time-chip" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-86402/" aria-label="Fri, May 7 · 20:00 – view &amp; tickets"><time datetime="2027-05-07T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 8</span><span class="event-day-times"><div class="event-card" id="event-89439" data-atlas-row data-atlas-ends="2027-05-08T19:00:00Z" data-atlas-show="kcea5c06c59"><a class="time-chip" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-89439/" aria-label="Sat, May 8 · 20:00 – view &amp; tickets"><time datetime="2027-05-08T20:00:00+01:00">20:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-46928" data-atlas-row data-atlas-ends="2027-01-08T20:00:00Z" data-atlas-show="kcea5c06c59">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Romesh Ranganathan Will Change Your Life</div>
-        <div class="event-time"><time datetime="2027-01-08T20:00:00+00:00">Fri, Jan 8 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Kings Theatre Glasgow</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-46928/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-86433" data-atlas-row data-atlas-ends="2027-01-24T16:00:00Z" data-atlas-show="k3e35c330c8">
   <div class="event-card-inner">
@@ -393,31 +407,46 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-119504" data-atlas-row data-atlas-ends="2027-01-29T20:00:00Z" data-atlas-show="ke6e01cb1c0">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ross Leslie and Some Pals Comedy Show</div>
-        <div class="event-time"><time datetime="2027-01-29T20:00:00+00:00">Fri, Jan 29 · 20:00</time></div>
-      </div>
+      <div class="event-title">Ross Leslie and Some Pals Comedy Show</div>
       <div class="event-meta"><span>Gael &amp; Grain</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ross-leslie-and-some-pals-comedy-show/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Fri, May 28</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-119504" data-atlas-row data-atlas-ends="2027-01-29T20:00:00Z" data-atlas-show="ke6e01cb1c0"><time datetime="2027-01-29T20:00:00+00:00">Fri, Jan 29 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/ross-leslie-and-some-pals-comedy-show/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Feb 26</span><span class="event-day-times"><div class="event-card" id="event-119505" data-atlas-row data-atlas-ends="2027-02-26T20:00:00Z" data-atlas-show="ke6e01cb1c0"><a class="time-chip" href="/comedy-atlas/event/ross-leslie-and-some-pals-comedy-show-119505/" aria-label="Fri, Feb 26 · 20:00 – view &amp; tickets"><time datetime="2027-02-26T20:00:00+00:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 30</span><span class="event-day-times"><div class="event-card" id="event-119506" data-atlas-row data-atlas-ends="2027-04-30T19:00:00Z" data-atlas-show="ke6e01cb1c0"><a class="time-chip" href="/comedy-atlas/event/ross-leslie-and-some-pals-comedy-show-119506/" aria-label="Fri, Apr 30 · 20:00 – view &amp; tickets"><time datetime="2027-04-30T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, May 28</span><span class="event-day-times"><div class="event-card" id="event-119507" data-atlas-row data-atlas-ends="2027-05-28T19:00:00Z" data-atlas-show="ke6e01cb1c0"><a class="time-chip" href="/comedy-atlas/event/ross-leslie-and-some-pals-comedy-show-119507/" aria-label="Fri, May 28 · 20:00 – view &amp; tickets"><time datetime="2027-05-28T20:00:00+01:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-71227" data-atlas-row data-atlas-ends="2027-01-30T14:00:00Z" data-atlas-show="kbb8d1e0792">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy Drag Bingo</div>
-        <div class="event-time"><time datetime="2027-01-30T14:00:00+00:00">Sat, Jan 30 · 14:00</time></div>
-      </div>
+      <div class="event-title">Comedy Drag Bingo</div>
       <div class="event-meta"><span>Arta</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-drag-bingo-71227/">View &amp; tickets →</a>
+      <div class="event-cadence">5 dates, through Sat, May 29</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-71227" data-atlas-row data-atlas-ends="2027-01-30T14:00:00Z" data-atlas-show="kbb8d1e0792"><time datetime="2027-01-30T14:00:00+00:00">Sat, Jan 30 · 14:00</time><a class="ticket-link" href="/comedy-atlas/event/comedy-drag-bingo-71227/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>4 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 27</span><span class="event-day-times"><div class="event-card" id="event-71229" data-atlas-row data-atlas-ends="2027-02-27T14:00:00Z" data-atlas-show="kbb8d1e0792"><a class="time-chip" href="/comedy-atlas/event/comedy-drag-bingo-71229/" aria-label="Sat, Feb 27 · 14:00 – view &amp; tickets"><time datetime="2027-02-27T14:00:00+00:00">14:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 27</span><span class="event-day-times"><div class="event-card" id="event-71231" data-atlas-row data-atlas-ends="2027-03-27T14:00:00Z" data-atlas-show="kbb8d1e0792"><a class="time-chip" href="/comedy-atlas/event/comedy-drag-bingo-71231/" aria-label="Sat, Mar 27 · 14:00 – view &amp; tickets"><time datetime="2027-03-27T14:00:00+00:00">14:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 24</span><span class="event-day-times"><div class="event-card" id="event-71232" data-atlas-row data-atlas-ends="2027-04-24T13:00:00Z" data-atlas-show="kbb8d1e0792"><a class="time-chip" href="/comedy-atlas/event/comedy-drag-bingo-71232/" aria-label="Sat, Apr 24 · 14:00 – view &amp; tickets"><time datetime="2027-04-24T14:00:00+01:00">14:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 29</span><span class="event-day-times"><div class="event-card" id="event-71233" data-atlas-row data-atlas-ends="2027-05-29T12:00:00Z" data-atlas-show="kbb8d1e0792"><a class="time-chip" href="/comedy-atlas/event/comedy-drag-bingo-71233/" aria-label="Sat, May 29 · 13:00 – view &amp; tickets"><time datetime="2027-05-29T13:00:00+01:00">13:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-47077" data-atlas-row data-atlas-ends="2027-02-01T20:00:00Z" data-atlas-show="k37ba2b6d1a">
   <div class="event-card-inner">
@@ -445,18 +474,25 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-119563" data-atlas-row data-atlas-ends="2027-02-03T20:00:00Z" data-atlas-show="kc425fd7b25">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chunks</div>
-        <div class="event-time"><time datetime="2027-02-03T20:00:00+00:00">Wed, Feb 3 · 20:00</time></div>
-      </div>
+      <div class="event-title">Chunks</div>
       <div class="event-meta"><span>Gael And Grain</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chunks/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Wed, May 5</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-119563" data-atlas-row data-atlas-ends="2027-02-03T20:00:00Z" data-atlas-show="kc425fd7b25"><time datetime="2027-02-03T20:00:00+00:00">Wed, Feb 3 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/chunks/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Mar 3</span><span class="event-day-times"><div class="event-card" id="event-119564" data-atlas-row data-atlas-ends="2027-03-03T20:00:00Z" data-atlas-show="kc425fd7b25"><a class="time-chip" href="/comedy-atlas/event/chunks-119564/" aria-label="Wed, Mar 3 · 20:00 – view &amp; tickets"><time datetime="2027-03-03T20:00:00+00:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Apr 7</span><span class="event-day-times"><div class="event-card" id="event-119565" data-atlas-row data-atlas-ends="2027-04-07T19:00:00Z" data-atlas-show="kc425fd7b25"><a class="time-chip" href="/comedy-atlas/event/chunks-119565/" aria-label="Wed, Apr 7 · 20:00 – view &amp; tickets"><time datetime="2027-04-07T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, May 5</span><span class="event-day-times"><div class="event-card" id="event-119566" data-atlas-row data-atlas-ends="2027-05-05T19:00:00Z" data-atlas-show="kc425fd7b25"><a class="time-chip" href="/comedy-atlas/event/chunks-119566/" aria-label="Wed, May 5 · 20:00 – view &amp; tickets"><time datetime="2027-05-05T20:00:00+01:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-37584" data-atlas-row data-atlas-ends="2027-02-05T19:00:00Z" data-atlas-show="k489bad154a">
   <div class="event-card-inner">
@@ -627,32 +663,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-119505" data-atlas-row data-atlas-ends="2027-02-26T20:00:00Z" data-atlas-show="ke6e01cb1c0">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ross Leslie and Some Pals Comedy Show</div>
-        <div class="event-time"><time datetime="2027-02-26T20:00:00+00:00">Fri, Feb 26 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Gael &amp; Grain</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ross-leslie-and-some-pals-comedy-show-119505/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-71229" data-atlas-row data-atlas-ends="2027-02-27T14:00:00Z" data-atlas-show="kbb8d1e0792">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy Drag Bingo</div>
-        <div class="event-time"><time datetime="2027-02-27T14:00:00+00:00">Sat, Feb 27 · 14:00</time></div>
-      </div>
-      <div class="event-meta"><span>Arta</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-drag-bingo-71229/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-47373" data-atlas-row data-atlas-ends="2027-02-27T19:30:00Z" data-atlas-show="k859013d6b9">
   <div class="event-card-inner">
     
@@ -692,70 +702,41 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-119564" data-atlas-row data-atlas-ends="2027-03-03T20:00:00Z" data-atlas-show="kc425fd7b25">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chunks</div>
-        <div class="event-time"><time datetime="2027-03-03T20:00:00+00:00">Wed, Mar 3 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Gael And Grain</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chunks-119564/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-47430" data-atlas-row data-atlas-ends="2027-03-05T18:30:00Z" data-atlas-show="kb7d69ea54e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Paul Smith - Happy</div>
-        <div class="event-time"><time datetime="2027-03-05T18:30:00+00:00">Fri, Mar 5 · 18:30</time></div>
-      </div>
+      <div class="event-title">Paul Smith - Happy</div>
       <div class="event-meta"><span>OVO Hydro</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/paul-smith-happy-47430/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Mar 6</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-47430" data-atlas-row data-atlas-ends="2027-03-05T18:30:00Z" data-atlas-show="kb7d69ea54e"><time datetime="2027-03-05T18:30:00+00:00">Fri, Mar 5 · 18:30</time><a class="ticket-link" href="/comedy-atlas/event/paul-smith-happy-47430/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Mar 6</span><span class="event-day-times"><div class="event-card" id="event-47450" data-atlas-row data-atlas-ends="2027-03-06T18:30:00Z" data-atlas-show="kb7d69ea54e"><a class="time-chip" href="/comedy-atlas/event/paul-smith-happy-47450/" aria-label="Sat, Mar 6 · 18:30 – view &amp; tickets"><time datetime="2027-03-06T18:30:00+00:00">18:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-47431" data-atlas-row data-atlas-ends="2027-03-05T18:30:00Z" data-atlas-show="kf3913935c8">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Greg Davies - Full Fat Legend</div>
-        <div class="event-time"><time datetime="2027-03-05T18:30:00+00:00">Fri, Mar 5 · 18:30</time></div>
-      </div>
+      <div class="event-title">Greg Davies - Full Fat Legend</div>
       <div class="event-meta"><span>SEC Armadillo</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/greg-davies-full-fat-legend-47431/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Mar 6</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-47431" data-atlas-row data-atlas-ends="2027-03-05T18:30:00Z" data-atlas-show="kf3913935c8"><time datetime="2027-03-05T18:30:00+00:00">Fri, Mar 5 · 18:30</time><a class="ticket-link" href="/comedy-atlas/event/greg-davies-full-fat-legend-47431/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-47450" data-atlas-row data-atlas-ends="2027-03-06T18:30:00Z" data-atlas-show="kb7d69ea54e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Paul Smith - Happy</div>
-        <div class="event-time"><time datetime="2027-03-06T18:30:00+00:00">Sat, Mar 6 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>OVO Hydro</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/paul-smith-happy-47450/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Mar 6</span><span class="event-day-times"><div class="event-card" id="event-47451" data-atlas-row data-atlas-ends="2027-03-06T18:30:00Z" data-atlas-show="kf3913935c8"><a class="time-chip" href="/comedy-atlas/event/greg-davies-full-fat-legend-47451/" aria-label="Sat, Mar 6 · 18:30 – view &amp; tickets"><time datetime="2027-03-06T18:30:00+00:00">18:30</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-47451" data-atlas-row data-atlas-ends="2027-03-06T18:30:00Z" data-atlas-show="kf3913935c8">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Greg Davies - Full Fat Legend</div>
-        <div class="event-time"><time datetime="2027-03-06T18:30:00+00:00">Sat, Mar 6 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>SEC Armadillo</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/greg-davies-full-fat-legend-47451/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-92916" data-atlas-row data-atlas-ends="2027-03-09T19:00:00Z" data-atlas-show="k3508fc26c6">
   <div class="event-card-inner">
@@ -783,18 +764,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-120408" data-atlas-row data-atlas-ends="2027-03-12T14:45:00Z" data-atlas-show="kf9491b9e42">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Scotland&#x27;s Best Comics - Friday Afternoon Show</div>
-        <div class="event-time"><time datetime="2027-03-12T14:45:00+00:00">Fri, Mar 12 · 14:45</time></div>
-      </div>
+      <div class="event-title">Scotland&#x27;s Best Comics - Friday Afternoon Show</div>
       <div class="event-meta"><span>Gael And Grain</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/scotland-s-best-comics-friday-afternoon-show/">View &amp; tickets →</a>
+      <div class="event-cadence">Every Friday · 3 dates</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-120408" data-atlas-row data-atlas-ends="2027-03-12T14:45:00Z" data-atlas-show="kf9491b9e42"><time datetime="2027-03-12T14:45:00+00:00">Fri, Mar 12 · 14:45</time><a class="ticket-link" href="/comedy-atlas/event/scotland-s-best-comics-friday-afternoon-show/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Mar 19</span><span class="event-day-times"><div class="event-card" id="event-120409" data-atlas-row data-atlas-ends="2027-03-19T14:30:00Z" data-atlas-show="kf9491b9e42"><a class="time-chip" href="/comedy-atlas/event/scotland-s-best-comics-friday-afternoon-show-120409/" aria-label="Fri, Mar 19 · 14:30 – view &amp; tickets"><time datetime="2027-03-19T14:30:00+00:00">14:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Mar 26</span><span class="event-day-times"><div class="event-card" id="event-120410" data-atlas-row data-atlas-ends="2027-03-26T14:30:00Z" data-atlas-show="kf9491b9e42"><a class="time-chip" href="/comedy-atlas/event/scotland-s-best-comics-friday-afternoon-show-120410/" aria-label="Fri, Mar 26 · 14:30 – view &amp; tickets"><time datetime="2027-03-26T14:30:00+00:00">14:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-120942" data-atlas-row data-atlas-ends="2027-03-12T18:30:00Z" data-atlas-show="k9449512851">
   <div class="event-card-inner">
@@ -809,44 +796,60 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-120425" data-atlas-row data-atlas-ends="2027-03-12T20:45:00Z" data-atlas-show="kc11fd757fe">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Scotland&#x27;s Best Comics - Friday Night Show</div>
-        <div class="event-time"><time datetime="2027-03-12T20:45:00+00:00">Fri, Mar 12 · 20:45</time></div>
-      </div>
+      <div class="event-title">Scotland&#x27;s Best Comics - Friday Night Show</div>
       <div class="event-meta"><span>Gael And Grain</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/scotland-s-best-comics-friday-night-show/">View &amp; tickets →</a>
+      <div class="event-cadence">Every Friday · 3 dates</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-120425" data-atlas-row data-atlas-ends="2027-03-12T20:45:00Z" data-atlas-show="kc11fd757fe"><time datetime="2027-03-12T20:45:00+00:00">Fri, Mar 12 · 20:45</time><a class="ticket-link" href="/comedy-atlas/event/scotland-s-best-comics-friday-night-show/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Mar 19</span><span class="event-day-times"><div class="event-card" id="event-120427" data-atlas-row data-atlas-ends="2027-03-19T20:45:00Z" data-atlas-show="kc11fd757fe"><a class="time-chip" href="/comedy-atlas/event/scotland-s-best-comics-friday-night-show-120427/" aria-label="Fri, Mar 19 · 20:45 – view &amp; tickets"><time datetime="2027-03-19T20:45:00+00:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Mar 26</span><span class="event-day-times"><div class="event-card" id="event-120429" data-atlas-row data-atlas-ends="2027-03-26T20:45:00Z" data-atlas-show="kc11fd757fe"><a class="time-chip" href="/comedy-atlas/event/scotland-s-best-comics-friday-night-show-120429/" aria-label="Fri, Mar 26 · 20:45 – view &amp; tickets"><time datetime="2027-03-26T20:45:00+00:00">20:45</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-120439" data-atlas-row data-atlas-ends="2027-03-13T13:15:00Z" data-atlas-show="k6e85f5b10f">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Bring Yer Bairn Comedy: An Adults Comedy Show</div>
-        <div class="event-time"><time datetime="2027-03-13T13:15:00+00:00">Sat, Mar 13 · 13:15</time></div>
-      </div>
+      <div class="event-title">Bring Yer Bairn Comedy: An Adults Comedy Show</div>
       <div class="event-meta"><span>Th Social Hub Glasgow</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bring-yer-bairn-comedy-an-adults-comedy-show/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Mar 20</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-120439" data-atlas-row data-atlas-ends="2027-03-13T13:15:00Z" data-atlas-show="k6e85f5b10f"><time datetime="2027-03-13T13:15:00+00:00">Sat, Mar 13 · 13:15</time><a class="ticket-link" href="/comedy-atlas/event/bring-yer-bairn-comedy-an-adults-comedy-show/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Mar 20</span><span class="event-day-times"><div class="event-card" id="event-120441" data-atlas-row data-atlas-ends="2027-03-20T11:45:00Z" data-atlas-show="k6e85f5b10f"><a class="time-chip" href="/comedy-atlas/event/bring-yer-bairn-comedy-an-adults-comedy-show-120441/" aria-label="Sat, Mar 20 · 11:45 – view &amp; tickets"><time datetime="2027-03-20T11:45:00+00:00">11:45</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-120440" data-atlas-row data-atlas-ends="2027-03-13T14:45:00Z" data-atlas-show="kf8d9cc47fc">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Bring Yer (Big) Bairn Comedy: Adults Comedy for Adolescents</div>
-        <div class="event-time"><time datetime="2027-03-13T14:45:00+00:00">Sat, Mar 13 · 14:45</time></div>
-      </div>
+      <div class="event-title">Bring Yer (Big) Bairn Comedy: Adults Comedy for Adolescents</div>
       <div class="event-meta"><span>Th Social Hub Glasgow</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bring-yer-big-bairn-comedy-adults-comedy-for-adolescents/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Mar 27</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-120440" data-atlas-row data-atlas-ends="2027-03-13T14:45:00Z" data-atlas-show="kf8d9cc47fc"><time datetime="2027-03-13T14:45:00+00:00">Sat, Mar 13 · 14:45</time><a class="ticket-link" href="/comedy-atlas/event/bring-yer-big-bairn-comedy-adults-comedy-for-adolescents/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Mar 27</span><span class="event-day-times"><div class="event-card" id="event-120442" data-atlas-row data-atlas-ends="2027-03-27T11:45:00Z" data-atlas-show="kf8d9cc47fc"><a class="time-chip" href="/comedy-atlas/event/bring-yer-big-bairn-comedy-adults-comedy-for-adolescents-120442/" aria-label="Sat, Mar 27 · 11:45 – view &amp; tickets"><time datetime="2027-03-27T11:45:00+00:00">11:45</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-47526" data-atlas-row data-atlas-ends="2027-03-13T18:00:00Z" data-atlas-show="k6fa172b6ed">
   <div class="event-card-inner">
@@ -858,19 +861,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Venue TBA</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/chloe-petts-call-me-by-your-surname/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-71230" data-atlas-row data-atlas-ends="2027-03-13T19:30:00Z" data-atlas-show="kb5aaca5def">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy Drag Show</div>
-        <div class="event-time"><time datetime="2027-03-13T19:30:00+00:00">Sat, Mar 13 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Arta</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-drag-show-71230/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -900,18 +890,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-120426" data-atlas-row data-atlas-ends="2027-03-13T20:45:00Z" data-atlas-show="k391e18720e">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Scotland&#x27;s Best Comics - Saturday Night Show</div>
-        <div class="event-time"><time datetime="2027-03-13T20:45:00+00:00">Sat, Mar 13 · 20:45</time></div>
-      </div>
+      <div class="event-title">Scotland&#x27;s Best Comics - Saturday Night Show</div>
       <div class="event-meta"><span>Gael And Grain</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/scotland-s-best-comics-saturday-night-show/">View &amp; tickets →</a>
+      <div class="event-cadence">Every Saturday · 3 dates</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-120426" data-atlas-row data-atlas-ends="2027-03-13T20:45:00Z" data-atlas-show="k391e18720e"><time datetime="2027-03-13T20:45:00+00:00">Sat, Mar 13 · 20:45</time><a class="ticket-link" href="/comedy-atlas/event/scotland-s-best-comics-saturday-night-show/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Mar 20</span><span class="event-day-times"><div class="event-card" id="event-120428" data-atlas-row data-atlas-ends="2027-03-20T20:45:00Z" data-atlas-show="k391e18720e"><a class="time-chip" href="/comedy-atlas/event/scotland-s-best-comics-saturday-night-show-120428/" aria-label="Sat, Mar 20 · 20:45 – view &amp; tickets"><time datetime="2027-03-20T20:45:00+00:00">20:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 27</span><span class="event-day-times"><div class="event-card" id="event-120430" data-atlas-row data-atlas-ends="2027-03-27T20:45:00Z" data-atlas-show="k391e18720e"><a class="time-chip" href="/comedy-atlas/event/scotland-s-best-comics-saturday-night-show-120430/" aria-label="Sat, Mar 27 · 20:45 – view &amp; tickets"><time datetime="2027-03-27T20:45:00+00:00">20:45</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-59642" data-atlas-row data-atlas-ends="2027-03-14T19:00:00Z" data-atlas-show="ka1544eecb4">
   <div class="event-card-inner">
@@ -926,31 +922,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-47553" data-atlas-row data-atlas-ends="2027-03-16T19:30:00Z" data-atlas-show="k4061a83ff6">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Alan Carr: Have I Said Too Much?</div>
-        <div class="event-time"><time datetime="2027-03-16T19:30:00+00:00">Tue, Mar 16 · 19:30</time></div>
-      </div>
+      <div class="event-title">Alan Carr: Have I Said Too Much?</div>
       <div class="event-meta"><span>Kings Theatre Glasgow</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/alan-carr-have-i-said-too-much-47553/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Thu, Mar 18</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-47553" data-atlas-row data-atlas-ends="2027-03-16T19:30:00Z" data-atlas-show="k4061a83ff6"><time datetime="2027-03-16T19:30:00+00:00">Tue, Mar 16 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/alan-carr-have-i-said-too-much-47553/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-47559" data-atlas-row data-atlas-ends="2027-03-17T19:30:00Z" data-atlas-show="k4061a83ff6">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Alan Carr: Have I Said Too Much?</div>
-        <div class="event-time"><time datetime="2027-03-17T19:30:00+00:00">Wed, Mar 17 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Kings Theatre Glasgow</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/alan-carr-have-i-said-too-much-47559/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Mar 17</span><span class="event-day-times"><div class="event-card" id="event-47559" data-atlas-row data-atlas-ends="2027-03-17T19:30:00Z" data-atlas-show="k4061a83ff6"><a class="time-chip" href="/comedy-atlas/event/alan-carr-have-i-said-too-much-47559/" aria-label="Wed, Mar 17 · 19:30 – view &amp; tickets"><time datetime="2027-03-17T19:30:00+00:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Mar 18</span><span class="event-day-times"><div class="event-card" id="event-47568" data-atlas-row data-atlas-ends="2027-03-18T19:30:00Z" data-atlas-show="k4061a83ff6"><a class="time-chip" href="/comedy-atlas/event/alan-carr-have-i-said-too-much-47568/" aria-label="Thu, Mar 18 · 19:30 – view &amp; tickets"><time datetime="2027-03-18T19:30:00+00:00">19:30</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-47561" data-atlas-row data-atlas-ends="2027-03-17T19:45:00Z" data-atlas-show="k09d3afbc6b">
   <div class="event-card-inner">
@@ -965,18 +954,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-47564" data-atlas-row data-atlas-ends="2027-03-17T20:00:00Z" data-atlas-show="k96d95cd894">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Pierre Novellie: Okay, One More Then Bedtime</div>
-        <div class="event-time"><time datetime="2027-03-17T20:00:00+00:00">Wed, Mar 17 · 20:00</time></div>
-      </div>
+      <div class="event-title">Pierre Novellie: Okay, One More Then Bedtime</div>
       <div class="event-meta"><span>Venue TBA</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/pierre-novellie-okay-one-more-then-bedtime-47564/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Thu, Mar 18</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-47564" data-atlas-row data-atlas-ends="2027-03-17T20:00:00Z" data-atlas-show="k96d95cd894"><time datetime="2027-03-17T20:00:00+00:00">Wed, Mar 17 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/pierre-novellie-okay-one-more-then-bedtime-47564/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Mar 18</span><span class="event-day-times"><div class="event-card" id="event-47577" data-atlas-row data-atlas-ends="2027-03-18T20:00:00Z" data-atlas-show="k96d95cd894"><a class="time-chip" href="/comedy-atlas/event/pierre-novellie-okay-one-more-then-bedtime-47577/" aria-label="Thu, Mar 18 · 20:00 – view &amp; tickets"><time datetime="2027-03-18T20:00:00+00:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-47567" data-atlas-row data-atlas-ends="2027-03-18T19:30:00Z" data-atlas-show="k8fc192340c">
   <div class="event-card-inner">
@@ -991,57 +985,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-47568" data-atlas-row data-atlas-ends="2027-03-18T19:30:00Z" data-atlas-show="k4061a83ff6">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Alan Carr: Have I Said Too Much?</div>
-        <div class="event-time"><time datetime="2027-03-18T19:30:00+00:00">Thu, Mar 18 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Kings Theatre Glasgow</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/alan-carr-have-i-said-too-much-47568/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-47577" data-atlas-row data-atlas-ends="2027-03-18T20:00:00Z" data-atlas-show="k96d95cd894">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Pierre Novellie: Okay, One More Then Bedtime</div>
-        <div class="event-time"><time datetime="2027-03-18T20:00:00+00:00">Thu, Mar 18 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Venue TBA</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/pierre-novellie-okay-one-more-then-bedtime-47577/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-120409" data-atlas-row data-atlas-ends="2027-03-19T14:30:00Z" data-atlas-show="kf9491b9e42">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Scotland&#x27;s Best Comics - Friday Afternoon Show</div>
-        <div class="event-time"><time datetime="2027-03-19T14:30:00+00:00">Fri, Mar 19 · 14:30</time></div>
-      </div>
-      <div class="event-meta"><span>Gael And Grain</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/scotland-s-best-comics-friday-afternoon-show-120409/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-120947" data-atlas-row data-atlas-ends="2027-03-19T18:30:00Z" data-atlas-show="kf6d981b89d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Craig Hill: You&#x27;re Not Even Safe Up The Back!</div>
-        <div class="event-time"><time datetime="2027-03-19T18:30:00+00:00">Fri, Mar 19 · 18:30</time></div>
-      </div>
+      <div class="event-title">Craig Hill: You&#x27;re Not Even Safe Up The Back!</div>
       <div class="event-meta"><span>Oran Mor</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/craig-hill-you-re-not-even-safe-up-the-back-120947/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Mar 20</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-120947" data-atlas-row data-atlas-ends="2027-03-19T18:30:00Z" data-atlas-show="kf6d981b89d"><time datetime="2027-03-19T18:30:00+00:00">Fri, Mar 19 · 18:30</time><a class="ticket-link" href="/comedy-atlas/event/craig-hill-you-re-not-even-safe-up-the-back-120947/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Mar 20</span><span class="event-day-times"><div class="event-card" id="event-120948" data-atlas-row data-atlas-ends="2027-03-20T18:30:00Z" data-atlas-show="kf6d981b89d"><a class="time-chip" href="/comedy-atlas/event/craig-hill-you-re-not-even-safe-up-the-back-120948/" aria-label="Sat, Mar 20 · 18:30 – view &amp; tickets"><time datetime="2027-03-20T18:30:00+00:00">18:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-47580" data-atlas-row data-atlas-ends="2027-03-19T19:00:00Z" data-atlas-show="kc66b0437a2">
   <div class="event-card-inner">
@@ -1053,32 +1013,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>SEC Armadillo</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/daniel-sloss-bitter-47580/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-120427" data-atlas-row data-atlas-ends="2027-03-19T20:45:00Z" data-atlas-show="kc11fd757fe">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Scotland&#x27;s Best Comics - Friday Night Show</div>
-        <div class="event-time"><time datetime="2027-03-19T20:45:00+00:00">Fri, Mar 19 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Gael And Grain</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/scotland-s-best-comics-friday-night-show-120427/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-120441" data-atlas-row data-atlas-ends="2027-03-20T11:45:00Z" data-atlas-show="k6e85f5b10f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Bring Yer Bairn Comedy: An Adults Comedy Show</div>
-        <div class="event-time"><time datetime="2027-03-20T11:45:00+00:00">Sat, Mar 20 · 11:45</time></div>
-      </div>
-      <div class="event-meta"><span>Th Social Hub Glasgow</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bring-yer-bairn-comedy-an-adults-comedy-show-120441/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1095,44 +1029,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-47593" data-atlas-row data-atlas-ends="2027-03-20T15:00:00Z" data-atlas-show="k16f9c5d634">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Connor Burns - Flow</div>
-        <div class="event-time"><time datetime="2027-03-20T15:00:00+00:00">Sat, Mar 20 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>SEC Armadillo</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/connor-burns-flow-47593/">View &amp; tickets →</a>
+      <div class="event-title">Connor Burns - Flow</div>
+      <div class="event-meta"><span>SEC Armadillo</span></div>
+      <div class="event-cadence">2 dates, through Sun, Mar 21</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-47593" data-atlas-row data-atlas-ends="2027-03-20T15:00:00Z" data-atlas-show="k16f9c5d634"><time datetime="2027-03-20T15:00:00+00:00">Sat, Mar 20 · 15:00</time><a class="ticket-link" href="/comedy-atlas/event/connor-burns-flow-47593/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-120948" data-atlas-row data-atlas-ends="2027-03-20T18:30:00Z" data-atlas-show="kf6d981b89d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Craig Hill: You&#x27;re Not Even Safe Up The Back!</div>
-        <div class="event-time"><time datetime="2027-03-20T18:30:00+00:00">Sat, Mar 20 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Oran Mor</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/craig-hill-you-re-not-even-safe-up-the-back-120948/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Mar 21</span><span class="event-day-times"><div class="event-card" id="event-117715" data-atlas-row data-atlas-ends="2027-03-21T19:00:00Z" data-atlas-show="k16f9c5d634"><a class="time-chip" href="/comedy-atlas/event/connor-burns-flow-117715/" aria-label="Sun, Mar 21 · 19:00 – view &amp; tickets"><time datetime="2027-03-21T19:00:00+00:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-120428" data-atlas-row data-atlas-ends="2027-03-20T20:45:00Z" data-atlas-show="k391e18720e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Scotland&#x27;s Best Comics - Saturday Night Show</div>
-        <div class="event-time"><time datetime="2027-03-20T20:45:00+00:00">Sat, Mar 20 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Gael And Grain</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/scotland-s-best-comics-saturday-night-show-120428/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-120949" data-atlas-row data-atlas-ends="2027-03-21T15:00:00Z" data-atlas-show="k172d8245e8">
   <div class="event-card-inner">
@@ -1144,19 +1057,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Oran Mor</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/so-you-think-you-re-funny-glasgow-regional-showcase/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-117715" data-atlas-row data-atlas-ends="2027-03-21T19:00:00Z" data-atlas-show="k16f9c5d634">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Connor Burns - Flow</div>
-        <div class="event-time"><time datetime="2027-03-21T19:00:00+00:00">Sun, Mar 21 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>SEC Armadillo</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/connor-burns-flow-117715/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1186,19 +1086,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-120410" data-atlas-row data-atlas-ends="2027-03-26T14:30:00Z" data-atlas-show="kf9491b9e42">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Scotland&#x27;s Best Comics - Friday Afternoon Show</div>
-        <div class="event-time"><time datetime="2027-03-26T14:30:00+00:00">Fri, Mar 26 · 14:30</time></div>
-      </div>
-      <div class="event-meta"><span>Gael And Grain</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/scotland-s-best-comics-friday-afternoon-show-120410/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-75601" data-atlas-row data-atlas-ends="2027-03-26T19:00:00Z" data-atlas-show="kf57e13ca0b">
   <div class="event-card-inner">
     
@@ -1209,45 +1096,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Venue TBA</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/eric-rushton-could-well-be-in-75601/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-120429" data-atlas-row data-atlas-ends="2027-03-26T20:45:00Z" data-atlas-show="kc11fd757fe">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Scotland&#x27;s Best Comics - Friday Night Show</div>
-        <div class="event-time"><time datetime="2027-03-26T20:45:00+00:00">Fri, Mar 26 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Gael And Grain</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/scotland-s-best-comics-friday-night-show-120429/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-120442" data-atlas-row data-atlas-ends="2027-03-27T11:45:00Z" data-atlas-show="kf8d9cc47fc">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Bring Yer (Big) Bairn Comedy: Adults Comedy for Adolescents</div>
-        <div class="event-time"><time datetime="2027-03-27T11:45:00+00:00">Sat, Mar 27 · 11:45</time></div>
-      </div>
-      <div class="event-meta"><span>Th Social Hub Glasgow</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bring-yer-big-bairn-comedy-adults-comedy-for-adolescents-120442/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-71231" data-atlas-row data-atlas-ends="2027-03-27T14:00:00Z" data-atlas-show="kbb8d1e0792">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy Drag Bingo</div>
-        <div class="event-time"><time datetime="2027-03-27T14:00:00+00:00">Sat, Mar 27 · 14:00</time></div>
-      </div>
-      <div class="event-meta"><span>Arta</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-drag-bingo-71231/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1290,19 +1138,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-120430" data-atlas-row data-atlas-ends="2027-03-27T20:45:00Z" data-atlas-show="k391e18720e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Scotland&#x27;s Best Comics - Saturday Night Show</div>
-        <div class="event-time"><time datetime="2027-03-27T20:45:00+00:00">Sat, Mar 27 · 20:45</time></div>
-      </div>
-      <div class="event-meta"><span>Gael And Grain</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/scotland-s-best-comics-saturday-night-show-120430/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-92918" data-atlas-row data-atlas-ends="2027-03-28T17:30:00Z" data-atlas-show="k3287cd8781">
   <div class="event-card-inner">
     
@@ -1313,19 +1148,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>SEC Armadillo</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/jack-whitehall-bad-influence-92918/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-119565" data-atlas-row data-atlas-ends="2027-04-07T19:00:00Z" data-atlas-show="kc425fd7b25">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chunks</div>
-        <div class="event-time"><time datetime="2027-04-07T20:00:00+01:00">Wed, Apr 7 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Gael And Grain</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chunks-119565/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1407,19 +1229,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-71232" data-atlas-row data-atlas-ends="2027-04-24T13:00:00Z" data-atlas-show="kbb8d1e0792">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy Drag Bingo</div>
-        <div class="event-time"><time datetime="2027-04-24T14:00:00+01:00">Sat, Apr 24 · 14:00</time></div>
-      </div>
-      <div class="event-meta"><span>Arta</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-drag-bingo-71232/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-47858" data-atlas-row data-atlas-ends="2027-04-25T18:00:00Z" data-atlas-show="k03e61b3a51">
   <div class="event-card-inner">
     
@@ -1472,32 +1281,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-119506" data-atlas-row data-atlas-ends="2027-04-30T19:00:00Z" data-atlas-show="ke6e01cb1c0">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ross Leslie and Some Pals Comedy Show</div>
-        <div class="event-time"><time datetime="2027-04-30T20:00:00+01:00">Fri, Apr 30 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Gael &amp; Grain</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ross-leslie-and-some-pals-comedy-show-119506/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-119566" data-atlas-row data-atlas-ends="2027-05-05T19:00:00Z" data-atlas-show="kc425fd7b25">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chunks</div>
-        <div class="event-time"><time datetime="2027-05-05T20:00:00+01:00">Wed, May 5 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Gael And Grain</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chunks-119566/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-47940" data-atlas-row data-atlas-ends="2027-05-06T19:00:00Z" data-atlas-show="k7f3c943f5c">
   <div class="event-card-inner">
     
@@ -1521,32 +1304,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Pavilion Theatre Glasgow</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/iliza-shlesinger-free-nights-and-weekends-120957/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-86402" data-atlas-row data-atlas-ends="2027-05-07T19:00:00Z" data-atlas-show="kcea5c06c59">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Romesh Ranganathan Will Change Your Life</div>
-        <div class="event-time"><time datetime="2027-05-07T20:00:00+01:00">Fri, May 7 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Kings Theatre Glasgow</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-86402/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-89439" data-atlas-row data-atlas-ends="2027-05-08T19:00:00Z" data-atlas-show="kcea5c06c59">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Romesh Ranganathan Will Change Your Life</div>
-        <div class="event-time"><time datetime="2027-05-08T20:00:00+01:00">Sat, May 8 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Kings Theatre Glasgow</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-89439/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1576,18 +1333,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-67803" data-atlas-row data-atlas-ends="2027-05-15T17:30:00Z" data-atlas-show="kd5467da334">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jimmy Carr: Killing Jokes</div>
-        <div class="event-time"><time datetime="2027-05-15T18:30:00+01:00">Sat, May 15 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>SEC Armadillo</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jimmy-carr-killing-jokes-67803/">View &amp; tickets →</a>
+      <div class="event-title">Jimmy Carr: Killing Jokes</div>
+      <div class="event-meta"><span>SEC Armadillo</span></div>
+      <div class="event-cadence">2 dates, through Sat, Apr 8</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-67803" data-atlas-row data-atlas-ends="2027-05-15T17:30:00Z" data-atlas-show="kd5467da334"><time datetime="2027-05-15T18:30:00+01:00">Sat, May 15 · 18:30</time><a class="ticket-link" href="/comedy-atlas/event/jimmy-carr-killing-jokes-67803/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Apr 8</span><span class="event-day-times"><div class="event-card" id="event-70287" data-atlas-row data-atlas-ends="2028-04-08T17:30:00Z" data-atlas-show="kd5467da334"><a class="time-chip" href="/comedy-atlas/event/jimmy-carr-killing-jokes-70287/" aria-label="Sat, Apr 8 · 18:30 – view &amp; tickets"><time datetime="2028-04-08T18:30:00+01:00">18:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-48029" data-atlas-row data-atlas-ends="2027-05-16T15:00:00Z" data-atlas-show="k3624169d13">
   <div class="event-card-inner">
@@ -1628,44 +1390,41 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-70313" data-atlas-row data-atlas-ends="2027-05-17T17:30:00Z" data-atlas-show="k97a94e65d8">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ricky Gervais</div>
-        <div class="event-time"><time datetime="2027-05-17T18:30:00+01:00">Mon, May 17 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>SEC Armadillo</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ricky-gervais-70313/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-73935" data-atlas-row data-atlas-ends="2027-05-18T17:30:00Z" data-atlas-show="k97a94e65d8">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ricky Gervais</div>
-        <div class="event-time"><time datetime="2027-05-18T18:30:00+01:00">Tue, May 18 · 18:30</time></div>
-      </div>
+      <div class="event-title">Ricky Gervais</div>
       <div class="event-meta"><span>SEC Armadillo</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ricky-gervais-73935/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Tue, May 18</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-70313" data-atlas-row data-atlas-ends="2027-05-17T17:30:00Z" data-atlas-show="k97a94e65d8"><time datetime="2027-05-17T18:30:00+01:00">Mon, May 17 · 18:30</time><a class="ticket-link" href="/comedy-atlas/event/ricky-gervais-70313/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, May 18</span><span class="event-day-times"><div class="event-card" id="event-73935" data-atlas-row data-atlas-ends="2027-05-18T17:30:00Z" data-atlas-show="k97a94e65d8"><a class="time-chip" href="/comedy-atlas/event/ricky-gervais-73935/" aria-label="Tue, May 18 · 18:30 – view &amp; tickets"><time datetime="2027-05-18T18:30:00+01:00">18:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-48041" data-atlas-row data-atlas-ends="2027-05-19T18:30:00Z" data-atlas-show="k5549afadf8">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MC Hammersmith - Ice Ice Nepo Baby</div>
-        <div class="event-time"><time datetime="2027-05-19T19:30:00+01:00">Wed, May 19 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Pavilion Theatre Glasgow</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/mc-hammersmith-ice-ice-nepo-baby-48041/">View &amp; tickets →</a>
+      <div class="event-title">MC Hammersmith - Ice Ice Nepo Baby</div>
+      <div class="event-meta"><span>Pavilion Theatre Glasgow</span></div>
+      <div class="event-cadence">2 dates, through Thu, Mar 16</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-48041" data-atlas-row data-atlas-ends="2027-05-19T18:30:00Z" data-atlas-show="k5549afadf8"><time datetime="2027-05-19T19:30:00+01:00">Wed, May 19 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/mc-hammersmith-ice-ice-nepo-baby-48041/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Mar 16</span><span class="event-day-times"><div class="event-card" id="event-86409" data-atlas-row data-atlas-ends="2028-03-16T19:30:00Z" data-atlas-show="k5549afadf8"><a class="time-chip" href="/comedy-atlas/event/mc-hammersmith-ice-ice-nepo-baby-86409/" aria-label="Thu, Mar 16 · 19:30 – view &amp; tickets"><time datetime="2028-03-16T19:30:00+00:00">19:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-117759" data-atlas-row data-atlas-ends="2027-05-26T18:30:00Z" data-atlas-show="k57109346c4">
   <div class="event-card-inner">
@@ -1693,32 +1452,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-119507" data-atlas-row data-atlas-ends="2027-05-28T19:00:00Z" data-atlas-show="ke6e01cb1c0">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ross Leslie and Some Pals Comedy Show</div>
-        <div class="event-time"><time datetime="2027-05-28T20:00:00+01:00">Fri, May 28 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Gael &amp; Grain</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ross-leslie-and-some-pals-comedy-show-119507/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-71233" data-atlas-row data-atlas-ends="2027-05-29T12:00:00Z" data-atlas-show="kbb8d1e0792">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy Drag Bingo</div>
-        <div class="event-time"><time datetime="2027-05-29T13:00:00+01:00">Sat, May 29 · 13:00</time></div>
-      </div>
-      <div class="event-meta"><span>Arta</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-drag-bingo-71233/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-61672" data-atlas-row data-atlas-ends="2027-06-02T18:00:00Z" data-atlas-show="k29d86b17c8">
   <div class="event-card-inner">
     
@@ -1742,19 +1475,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Pavilion Theatre Glasgow</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/julian-clary-fully-dilated-48163/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-71234" data-atlas-row data-atlas-ends="2027-06-05T18:30:00Z" data-atlas-show="kb5aaca5def">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy Drag Show</div>
-        <div class="event-time"><time datetime="2027-06-05T19:30:00+01:00">Sat, Jun 5 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Arta</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-drag-show-71234/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1794,19 +1514,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>The Glee Club Glasgow</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/matt-forde-project-holy-moly-48239/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-71235" data-atlas-row data-atlas-ends="2027-07-16T18:30:00Z" data-atlas-show="kb5aaca5def">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy Drag Show</div>
-        <div class="event-time"><time datetime="2027-07-16T19:30:00+01:00">Fri, Jul 16 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Arta</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-drag-show-71235/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1927,19 +1634,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-86409" data-atlas-row data-atlas-ends="2028-03-16T19:30:00Z" data-atlas-show="k5549afadf8">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MC Hammersmith - Ice Ice Nepo Baby</div>
-        <div class="event-time"><time datetime="2028-03-16T19:30:00+00:00">Thu, Mar 16 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Pavilion Theatre Glasgow</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/mc-hammersmith-ice-ice-nepo-baby-86409/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-68062" data-atlas-row data-atlas-ends="2028-03-19T18:30:00Z" data-atlas-show="k510327fe6b">
   <div class="event-card-inner">
     
@@ -1950,19 +1644,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Oran Mor</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/josh-jones-confessions-of-a-leggy-blonde/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-70287" data-atlas-row data-atlas-ends="2028-04-08T17:30:00Z" data-atlas-show="kd5467da334">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jimmy Carr: Killing Jokes</div>
-        <div class="event-time"><time datetime="2028-04-08T18:30:00+01:00">Sat, Apr 8 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>SEC Armadillo</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jimmy-carr-killing-jokes-70287/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -2001,6 +1682,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

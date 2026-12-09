@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -207,18 +232,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-93953" data-atlas-row data-atlas-ends="2026-12-12T18:00:00Z" data-atlas-show="k43dd08803d">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE DINER DE CONS</div>
-        <div class="event-time"><time datetime="2026-12-12T19:00:00+01:00">Sat, Dec 12 · 19:00</time></div>
-      </div>
+      <div class="event-title">LE DINER DE CONS</div>
       <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-diner-de-cons-93953/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, May 8</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-93953" data-atlas-row data-atlas-ends="2026-12-12T18:00:00Z" data-atlas-show="k43dd08803d"><time datetime="2026-12-12T19:00:00+01:00">Sat, Dec 12 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/le-diner-de-cons-93953/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Dec 13</span><span class="event-day-times"><div class="event-card" id="event-94029" data-atlas-row data-atlas-ends="2026-12-13T16:00:00Z" data-atlas-show="k43dd08803d"><a class="time-chip" href="/comedy-atlas/event/le-diner-de-cons-94029/" aria-label="Sun, Dec 13 · 17:00 – view &amp; tickets"><time datetime="2026-12-13T17:00:00+01:00">17:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 8</span><span class="event-day-times"><div class="event-card" id="event-107160" data-atlas-row data-atlas-ends="2027-05-08T19:00:00Z" data-atlas-show="k43dd08803d"><a class="time-chip" href="/comedy-atlas/event/le-diner-de-cons-107160/" aria-label="Sat, May 8 · 21:00 – view &amp; tickets"><time datetime="2027-05-08T21:00:00+02:00">21:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-94017" data-atlas-row data-atlas-ends="2026-12-13T14:00:00Z" data-atlas-show="k0c87c82a4d">
   <div class="event-card-inner">
@@ -233,19 +264,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-94029" data-atlas-row data-atlas-ends="2026-12-13T16:00:00Z" data-atlas-show="k43dd08803d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE DINER DE CONS</div>
-        <div class="event-time"><time datetime="2026-12-13T17:00:00+01:00">Sun, Dec 13 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-diner-de-cons-94029/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-89979" data-atlas-row data-atlas-ends="2026-12-16T18:00:00Z" data-atlas-show="k2d6da32d8d">
   <div class="event-card-inner">
     
@@ -256,19 +274,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span><span class="sep">·</span><span>France comedy sessions</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/lea-crevon/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-94121" data-atlas-row data-atlas-ends="2026-12-16T18:00:00Z" data-atlas-show="k30bfd94fcb">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LEA CREVON</div>
-        <div class="event-time"><time datetime="2026-12-16T19:00:00+01:00">Wed, Dec 16 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/lea-crevon-94121/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -337,18 +342,28 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-94743" data-atlas-row data-atlas-ends="2026-12-29T18:00:00Z" data-atlas-show="k3d90965de8">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PARIS COMEDY CLUB</div>
-        <div class="event-time"><time datetime="2026-12-29T19:00:00+01:00">Tue, Dec 29 · 19:00</time></div>
-      </div>
+      <div class="event-title">PARIS COMEDY CLUB</div>
       <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/paris-comedy-club-94743/">View &amp; tickets →</a>
+      <div class="event-cadence">7 dates, through Tue, Jun 15</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-94743" data-atlas-row data-atlas-ends="2026-12-29T18:00:00Z" data-atlas-show="k3d90965de8"><time datetime="2026-12-29T19:00:00+01:00">Tue, Dec 29 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/paris-comedy-club-94743/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>6 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Jan 19</span><span class="event-day-times"><div class="event-card" id="event-95529" data-atlas-row data-atlas-ends="2027-01-19T18:00:00Z" data-atlas-show="k3d90965de8"><a class="time-chip" href="/comedy-atlas/event/paris-comedy-club-95529/" aria-label="Tue, Jan 19 · 19:00 – view &amp; tickets"><time datetime="2027-01-19T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Feb 16</span><span class="event-day-times"><div class="event-card" id="event-104871" data-atlas-row data-atlas-ends="2027-02-16T18:00:00Z" data-atlas-show="k3d90965de8"><a class="time-chip" href="/comedy-atlas/event/paris-comedy-club-104871/" aria-label="Tue, Feb 16 · 19:00 – view &amp; tickets"><time datetime="2027-02-16T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Mar 23</span><span class="event-day-times"><div class="event-card" id="event-106070" data-atlas-row data-atlas-ends="2027-03-23T20:00:00Z" data-atlas-show="k3d90965de8"><a class="time-chip" href="/comedy-atlas/event/paris-comedy-club-106070/" aria-label="Tue, Mar 23 · 21:00 – view &amp; tickets"><time datetime="2027-03-23T21:00:00+01:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Apr 20</span><span class="event-day-times"><div class="event-card" id="event-106808" data-atlas-row data-atlas-ends="2027-04-20T19:00:00Z" data-atlas-show="k3d90965de8"><a class="time-chip" href="/comedy-atlas/event/paris-comedy-club-106808/" aria-label="Tue, Apr 20 · 21:00 – view &amp; tickets"><time datetime="2027-04-20T21:00:00+02:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, May 25</span><span class="event-day-times"><div class="event-card" id="event-109241" data-atlas-row data-atlas-ends="2027-05-25T19:00:00Z" data-atlas-show="k3d90965de8"><a class="time-chip" href="/comedy-atlas/event/paris-comedy-club-109241/" aria-label="Tue, May 25 · 21:00 – view &amp; tickets"><time datetime="2027-05-25T21:00:00+02:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Jun 15</span><span class="event-day-times"><div class="event-card" id="event-109489" data-atlas-row data-atlas-ends="2027-06-15T19:00:00Z" data-atlas-show="k3d90965de8"><a class="time-chip" href="/comedy-atlas/event/paris-comedy-club-109489/" aria-label="Tue, Jun 15 · 21:00 – view &amp; tickets"><time datetime="2027-06-15T21:00:00+02:00">21:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-94792" data-atlas-row data-atlas-ends="2026-12-30T18:00:00Z" data-atlas-show="kb888decee7">
   <div class="event-card-inner">
@@ -376,31 +391,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-118948" data-atlas-row data-atlas-ends="2026-12-31T18:00:00Z" data-atlas-show="k088aff017c">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Et si la femme était l&#x27;avenir de l&#x27;homme ?</div>
-        <div class="event-time"><time datetime="2026-12-31T19:00:00+01:00">Thu, Dec 31 · 19:00</time></div>
-      </div>
+      <div class="event-title">Et si la femme était l&#x27;avenir de l&#x27;homme ?</div>
       <div class="event-meta"><span>Théâtre de l&#x27;Almendra</span><span class="sep">·</span><span>France comedy sessions</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/et-si-la-femme-etait-l-avenir-de-l-homme-118948/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Thu, Dec 31</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-118948" data-atlas-row data-atlas-ends="2026-12-31T18:00:00Z" data-atlas-show="k088aff017c"><time datetime="2026-12-31T19:00:00+01:00">Thu, Dec 31 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/et-si-la-femme-etait-l-avenir-de-l-homme-118948/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-118949" data-atlas-row data-atlas-ends="2026-12-31T20:30:00Z" data-atlas-show="k088aff017c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Et si la femme était l&#x27;avenir de l&#x27;homme ?</div>
-        <div class="event-time"><time datetime="2026-12-31T21:30:00+01:00">Thu, Dec 31 · 21:30</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre de l&#x27;Almendra</span><span class="sep">·</span><span>France comedy sessions</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/et-si-la-femme-etait-l-avenir-de-l-homme-118949/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Dec 31</span><span class="event-day-times"><div class="event-card" id="event-118949" data-atlas-row data-atlas-ends="2026-12-31T20:30:00Z" data-atlas-show="k088aff017c"><a class="time-chip" href="/comedy-atlas/event/et-si-la-femme-etait-l-avenir-de-l-homme-118949/" aria-label="Thu, Dec 31 · 21:30 – view &amp; tickets"><time datetime="2026-12-31T21:30:00+01:00">21:30</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-95061" data-atlas-row data-atlas-ends="2027-01-06T20:00:00Z" data-atlas-show="ke428bf1a5e">
   <div class="event-card-inner">
@@ -545,19 +552,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-95529" data-atlas-row data-atlas-ends="2027-01-19T18:00:00Z" data-atlas-show="k3d90965de8">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PARIS COMEDY CLUB</div>
-        <div class="event-time"><time datetime="2027-01-19T19:00:00+01:00">Tue, Jan 19 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/paris-comedy-club-95529/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-95554" data-atlas-row data-atlas-ends="2027-01-20T18:00:00Z" data-atlas-show="ke091b36446">
   <div class="event-card-inner">
     
@@ -597,31 +591,42 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-115751" data-atlas-row data-atlas-ends="2027-01-24T14:00:00Z" data-atlas-show="k87017c0e5a">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">GIL ALMA</div>
-        <div class="event-time"><time datetime="2027-01-24T15:00:00+01:00">Sun, Jan 24 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/gil-alma-115751/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-95796" data-atlas-row data-atlas-ends="2027-01-27T18:00:00Z" data-atlas-show="k846e93c5d6">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">NADEGE - PUZZLE</div>
-        <div class="event-time"><time datetime="2027-01-27T19:00:00+01:00">Wed, Jan 27 · 19:00</time></div>
-      </div>
+      <div class="event-title">GIL ALMA</div>
       <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/nadege-puzzle/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, Mar 21</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-115751" data-atlas-row data-atlas-ends="2027-01-24T14:00:00Z" data-atlas-show="k87017c0e5a"><time datetime="2027-01-24T15:00:00+01:00">Sun, Jan 24 · 15:00</time><a class="ticket-link" href="/comedy-atlas/event/gil-alma-115751/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Feb 21</span><span class="event-day-times"><div class="event-card" id="event-115837" data-atlas-row data-atlas-ends="2027-02-21T14:00:00Z" data-atlas-show="k87017c0e5a"><a class="time-chip" href="/comedy-atlas/event/gil-alma-115837/" aria-label="Sun, Feb 21 · 15:00 – view &amp; tickets"><time datetime="2027-02-21T15:00:00+01:00">15:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Mar 21</span><span class="event-day-times"><div class="event-card" id="event-116561" data-atlas-row data-atlas-ends="2027-03-21T14:00:00Z" data-atlas-show="k87017c0e5a"><a class="time-chip" href="/comedy-atlas/event/gil-alma-116561/" aria-label="Sun, Mar 21 · 15:00 – view &amp; tickets"><time datetime="2027-03-21T15:00:00+01:00">15:00</time></a></div></span></div>
+    </div>
+  </details>
+</div>
+<div class="event-group" data-atlas-group>
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-title">NADEGE - PUZZLE</div>
+      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
+      <div class="event-cadence">2 dates, through Thu, Jan 28</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-95796" data-atlas-row data-atlas-ends="2027-01-27T18:00:00Z" data-atlas-show="k846e93c5d6"><time datetime="2027-01-27T19:00:00+01:00">Wed, Jan 27 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/nadege-puzzle/">View &amp; tickets →</a></div></div>
+      
+    </div>
+  </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Jan 28</span><span class="event-day-times"><div class="event-card" id="event-95843" data-atlas-row data-atlas-ends="2027-01-28T20:00:00Z" data-atlas-show="k846e93c5d6"><a class="time-chip" href="/comedy-atlas/event/nadege-puzzle-95843/" aria-label="Thu, Jan 28 · 21:00 – view &amp; tickets"><time datetime="2027-01-28T21:00:00+01:00">21:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-95815" data-atlas-row data-atlas-ends="2027-01-27T20:00:00Z" data-atlas-show="k4bb4bcbb71">
   <div class="event-card-inner">
@@ -636,31 +641,26 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-95843" data-atlas-row data-atlas-ends="2027-01-28T20:00:00Z" data-atlas-show="k846e93c5d6">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">NADEGE - PUZZLE</div>
-        <div class="event-time"><time datetime="2027-01-28T21:00:00+01:00">Thu, Jan 28 · 21:00</time></div>
-      </div>
+      <div class="event-title">ELISABETH BUFFET</div>
       <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/nadege-puzzle-95843/">View &amp; tickets →</a>
+      <div class="event-cadence">5 dates, through Sun, Jun 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-95962" data-atlas-row data-atlas-ends="2027-01-31T14:00:00Z" data-atlas-show="kb86914c39f"><time datetime="2027-01-31T15:00:00+01:00">Sun, Jan 31 · 15:00</time><a class="ticket-link" href="/comedy-atlas/event/elisabeth-buffet-95962/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-95962" data-atlas-row data-atlas-ends="2027-01-31T14:00:00Z" data-atlas-show="kb86914c39f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ELISABETH BUFFET</div>
-        <div class="event-time"><time datetime="2027-01-31T15:00:00+01:00">Sun, Jan 31 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/elisabeth-buffet-95962/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>4 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Mar 2</span><span class="event-day-times"><div class="event-card" id="event-105397" data-atlas-row data-atlas-ends="2027-03-02T20:00:00Z" data-atlas-show="kb86914c39f"><a class="time-chip" href="/comedy-atlas/event/elisabeth-buffet-105397/" aria-label="Tue, Mar 2 · 21:00 – view &amp; tickets"><time datetime="2027-03-02T21:00:00+01:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Mar 3</span><span class="event-day-times"><div class="event-card" id="event-105422" data-atlas-row data-atlas-ends="2027-03-03T20:00:00Z" data-atlas-show="kb86914c39f"><a class="time-chip" href="/comedy-atlas/event/elisabeth-buffet-105422/" aria-label="Wed, Mar 3 · 21:00 – view &amp; tickets"><time datetime="2027-03-03T21:00:00+01:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jun 12</span><span class="event-day-times"><div class="event-card" id="event-109460" data-atlas-row data-atlas-ends="2027-06-12T17:00:00Z" data-atlas-show="kb86914c39f"><a class="time-chip" href="/comedy-atlas/event/elisabeth-buffet-109460/" aria-label="Sat, Jun 12 · 19:00 – view &amp; tickets"><time datetime="2027-06-12T19:00:00+02:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jun 13</span><span class="event-day-times"><div class="event-card" id="event-109468" data-atlas-row data-atlas-ends="2027-06-13T15:00:00Z" data-atlas-show="kb86914c39f"><a class="time-chip" href="/comedy-atlas/event/elisabeth-buffet-109468/" aria-label="Sun, Jun 13 · 17:00 – view &amp; tickets"><time datetime="2027-06-13T17:00:00+02:00">17:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-115772" data-atlas-row data-atlas-ends="2027-02-02T18:00:00Z" data-atlas-show="keea277d113">
   <div class="event-card-inner">
@@ -740,18 +740,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-107211" data-atlas-row data-atlas-ends="2027-02-11T18:00:00Z" data-atlas-show="kd071bafa58">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">COMMENT DRAGUER APRES 50 ANS</div>
-        <div class="event-time"><time datetime="2027-02-11T19:00:00+01:00">Thu, Feb 11 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comment-draguer-apres-50-ans-107211/">View &amp; tickets →</a>
+      <div class="event-title">COMMENT DRAGUER APRES 50 ANS</div>
+      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
+      <div class="event-cadence">3 dates, through Fri, May 14</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-107211" data-atlas-row data-atlas-ends="2027-02-11T18:00:00Z" data-atlas-show="kd071bafa58"><time datetime="2027-02-11T19:00:00+01:00">Thu, Feb 11 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/comment-draguer-apres-50-ans-107211/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, May 13</span><span class="event-day-times"><div class="event-card" id="event-120627" data-atlas-row data-atlas-ends="2027-05-13T19:00:00Z" data-atlas-show="kd071bafa58"><a class="time-chip" href="/comedy-atlas/event/comment-draguer-apres-50-ans-120627/" aria-label="Thu, May 13 · 21:00 – view &amp; tickets"><time datetime="2027-05-13T21:00:00+02:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, May 14</span><span class="event-day-times"><div class="event-card" id="event-120629" data-atlas-row data-atlas-ends="2027-05-14T19:00:00Z" data-atlas-show="kd071bafa58"><a class="time-chip" href="/comedy-atlas/event/comment-draguer-apres-50-ans-120629/" aria-label="Fri, May 14 · 21:00 – view &amp; tickets"><time datetime="2027-05-14T21:00:00+02:00">21:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-107230" data-atlas-row data-atlas-ends="2027-02-12T18:00:00Z" data-atlas-show="k6e8cb5b487">
   <div class="event-card-inner">
@@ -763,19 +769,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/guillaume-sentou-107230/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-104871" data-atlas-row data-atlas-ends="2027-02-16T18:00:00Z" data-atlas-show="k3d90965de8">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PARIS COMEDY CLUB</div>
-        <div class="event-time"><time datetime="2027-02-16T19:00:00+01:00">Tue, Feb 16 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/paris-comedy-club-104871/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -818,19 +811,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-115837" data-atlas-row data-atlas-ends="2027-02-21T14:00:00Z" data-atlas-show="k87017c0e5a">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">GIL ALMA</div>
-        <div class="event-time"><time datetime="2027-02-21T15:00:00+01:00">Sun, Feb 21 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/gil-alma-115837/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-107449" data-atlas-row data-atlas-ends="2027-02-23T20:00:00Z" data-atlas-show="kfe2221e4ab">
   <div class="event-card-inner">
     
@@ -857,96 +837,42 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-107555" data-atlas-row data-atlas-ends="2027-03-02T18:00:00Z" data-atlas-show="k2747a0d382">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES ADOLESCHIANTS</div>
-        <div class="event-time"><time datetime="2027-03-02T19:00:00+01:00">Tue, Mar 2 · 19:00</time></div>
-      </div>
+      <div class="event-title">LES ADOLESCHIANTS</div>
       <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-adoleschiants-107555/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Thu, Mar 4</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-107555" data-atlas-row data-atlas-ends="2027-03-02T18:00:00Z" data-atlas-show="k2747a0d382"><time datetime="2027-03-02T19:00:00+01:00">Tue, Mar 2 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/les-adoleschiants-107555/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Mar 3</span><span class="event-day-times"><div class="event-card" id="event-107565" data-atlas-row data-atlas-ends="2027-03-03T18:00:00Z" data-atlas-show="k2747a0d382"><a class="time-chip" href="/comedy-atlas/event/les-adoleschiants-107565/" aria-label="Wed, Mar 3 · 19:00 – view &amp; tickets"><time datetime="2027-03-03T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Mar 4</span><span class="event-day-times"><div class="event-card" id="event-107580" data-atlas-row data-atlas-ends="2027-03-04T18:00:00Z" data-atlas-show="k2747a0d382"><a class="time-chip" href="/comedy-atlas/event/les-adoleschiants-107580/" aria-label="Thu, Mar 4 · 19:00 – view &amp; tickets"><time datetime="2027-03-04T19:00:00+01:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-105397" data-atlas-row data-atlas-ends="2027-03-02T20:00:00Z" data-atlas-show="kb86914c39f">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ELISABETH BUFFET</div>
-        <div class="event-time"><time datetime="2027-03-02T21:00:00+01:00">Tue, Mar 2 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/elisabeth-buffet-105397/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-107564" data-atlas-row data-atlas-ends="2027-03-02T20:00:00Z" data-atlas-show="k29e273bb23">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">L&#x27;AMOUR CA VOUS EHPAD</div>
-        <div class="event-time"><time datetime="2027-03-02T21:00:00+01:00">Tue, Mar 2 · 21:00</time></div>
-      </div>
+      <div class="event-title">L&#x27;AMOUR CA VOUS EHPAD</div>
       <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/l-amour-ca-vous-ehpad/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Wed, Mar 3</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-107564" data-atlas-row data-atlas-ends="2027-03-02T20:00:00Z" data-atlas-show="k29e273bb23"><time datetime="2027-03-02T21:00:00+01:00">Tue, Mar 2 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/l-amour-ca-vous-ehpad/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-107565" data-atlas-row data-atlas-ends="2027-03-03T18:00:00Z" data-atlas-show="k2747a0d382">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES ADOLESCHIANTS</div>
-        <div class="event-time"><time datetime="2027-03-03T19:00:00+01:00">Wed, Mar 3 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-adoleschiants-107565/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Mar 3</span><span class="event-day-times"><div class="event-card" id="event-107577" data-atlas-row data-atlas-ends="2027-03-03T20:00:00Z" data-atlas-show="k29e273bb23"><a class="time-chip" href="/comedy-atlas/event/l-amour-ca-vous-ehpad-107577/" aria-label="Wed, Mar 3 · 21:00 – view &amp; tickets"><time datetime="2027-03-03T21:00:00+01:00">21:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-105422" data-atlas-row data-atlas-ends="2027-03-03T20:00:00Z" data-atlas-show="kb86914c39f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ELISABETH BUFFET</div>
-        <div class="event-time"><time datetime="2027-03-03T21:00:00+01:00">Wed, Mar 3 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/elisabeth-buffet-105422/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-107577" data-atlas-row data-atlas-ends="2027-03-03T20:00:00Z" data-atlas-show="k29e273bb23">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">L&#x27;AMOUR CA VOUS EHPAD</div>
-        <div class="event-time"><time datetime="2027-03-03T21:00:00+01:00">Wed, Mar 3 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/l-amour-ca-vous-ehpad-107577/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-107580" data-atlas-row data-atlas-ends="2027-03-04T18:00:00Z" data-atlas-show="k2747a0d382">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LES ADOLESCHIANTS</div>
-        <div class="event-time"><time datetime="2027-03-04T19:00:00+01:00">Thu, Mar 4 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/les-adoleschiants-107580/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-107636" data-atlas-row data-atlas-ends="2027-03-05T20:00:00Z" data-atlas-show="kc0021b5459">
   <div class="event-card-inner">
@@ -1117,32 +1043,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-116561" data-atlas-row data-atlas-ends="2027-03-21T14:00:00Z" data-atlas-show="k87017c0e5a">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">GIL ALMA</div>
-        <div class="event-time"><time datetime="2027-03-21T15:00:00+01:00">Sun, Mar 21 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/gil-alma-116561/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-106070" data-atlas-row data-atlas-ends="2027-03-23T20:00:00Z" data-atlas-show="k3d90965de8">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PARIS COMEDY CLUB</div>
-        <div class="event-time"><time datetime="2027-03-23T21:00:00+01:00">Tue, Mar 23 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/paris-comedy-club-106070/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-108025" data-atlas-row data-atlas-ends="2027-03-24T18:00:00Z" data-atlas-show="k3b8c8d3fbf">
   <div class="event-card-inner">
     
@@ -1221,18 +1121,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108170" data-atlas-row data-atlas-ends="2027-03-31T17:00:00Z" data-atlas-show="k85ae513f4a">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">DANIEL RABIER</div>
-        <div class="event-time"><time datetime="2027-03-31T19:00:00+02:00">Wed, Mar 31 · 19:00</time></div>
-      </div>
+      <div class="event-title">DANIEL RABIER</div>
       <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/daniel-rabier/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Thu, Apr 1</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-108170" data-atlas-row data-atlas-ends="2027-03-31T17:00:00Z" data-atlas-show="k85ae513f4a"><time datetime="2027-03-31T19:00:00+02:00">Wed, Mar 31 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/daniel-rabier/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Apr 1</span><span class="event-day-times"><div class="event-card" id="event-108193" data-atlas-row data-atlas-ends="2027-04-01T17:00:00Z" data-atlas-show="k85ae513f4a"><a class="time-chip" href="/comedy-atlas/event/daniel-rabier-108193/" aria-label="Thu, Apr 1 · 19:00 – view &amp; tickets"><time datetime="2027-04-01T19:00:00+02:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-108188" data-atlas-row data-atlas-ends="2027-03-31T19:00:00Z" data-atlas-show="k0de7fda40e">
   <div class="event-card-inner">
@@ -1247,44 +1152,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108193" data-atlas-row data-atlas-ends="2027-04-01T17:00:00Z" data-atlas-show="k85ae513f4a">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">DANIEL RABIER</div>
-        <div class="event-time"><time datetime="2027-04-01T19:00:00+02:00">Thu, Apr 1 · 19:00</time></div>
-      </div>
+      <div class="event-title">KINO - PANIC ATTACK</div>
       <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/daniel-rabier-108193/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Fri, Apr 2</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-108215" data-atlas-row data-atlas-ends="2027-04-01T19:00:00Z" data-atlas-show="ke4d8f81ab2"><time datetime="2027-04-01T21:00:00+02:00">Thu, Apr 1 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/kino-panic-attack/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-108215" data-atlas-row data-atlas-ends="2027-04-01T19:00:00Z" data-atlas-show="ke4d8f81ab2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">KINO - PANIC ATTACK</div>
-        <div class="event-time"><time datetime="2027-04-01T21:00:00+02:00">Thu, Apr 1 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/kino-panic-attack/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Apr 2</span><span class="event-day-times"><div class="event-card" id="event-108249" data-atlas-row data-atlas-ends="2027-04-02T19:00:00Z" data-atlas-show="ke4d8f81ab2"><a class="time-chip" href="/comedy-atlas/event/kino-panic-attack-108249/" aria-label="Fri, Apr 2 · 21:00 – view &amp; tickets"><time datetime="2027-04-02T21:00:00+02:00">21:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-108249" data-atlas-row data-atlas-ends="2027-04-02T19:00:00Z" data-atlas-show="ke4d8f81ab2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">KINO - PANIC ATTACK</div>
-        <div class="event-time"><time datetime="2027-04-02T21:00:00+02:00">Fri, Apr 2 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/kino-panic-attack-108249/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-108271" data-atlas-row data-atlas-ends="2027-04-03T17:00:00Z" data-atlas-show="k10d51c4fc9">
   <div class="event-card-inner">
@@ -1312,18 +1196,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108354" data-atlas-row data-atlas-ends="2027-04-08T17:00:00Z" data-atlas-show="ke5494266d0">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CE QUE LES HOMMES PENSENT DU COUPLE</div>
-        <div class="event-time"><time datetime="2027-04-08T19:00:00+02:00">Thu, Apr 8 · 19:00</time></div>
-      </div>
+      <div class="event-title">CE QUE LES HOMMES PENSENT DU COUPLE</div>
       <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ce-que-les-hommes-pensent-du-couple-108354/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Fri, Apr 9</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-108354" data-atlas-row data-atlas-ends="2027-04-08T17:00:00Z" data-atlas-show="ke5494266d0"><time datetime="2027-04-08T19:00:00+02:00">Thu, Apr 8 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/ce-que-les-hommes-pensent-du-couple-108354/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Apr 9</span><span class="event-day-times"><div class="event-card" id="event-108404" data-atlas-row data-atlas-ends="2027-04-09T19:00:00Z" data-atlas-show="ke5494266d0"><a class="time-chip" href="/comedy-atlas/event/ce-que-les-hommes-pensent-du-couple-108404/" aria-label="Fri, Apr 9 · 21:00 – view &amp; tickets"><time datetime="2027-04-09T21:00:00+02:00">21:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-108377" data-atlas-row data-atlas-ends="2027-04-08T19:00:00Z" data-atlas-show="k71e11bd4b2">
   <div class="event-card-inner">
@@ -1348,19 +1237,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/cedric-salaun-deja-dix-sept-heures/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108404" data-atlas-row data-atlas-ends="2027-04-09T19:00:00Z" data-atlas-show="ke5494266d0">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">CE QUE LES HOMMES PENSENT DU COUPLE</div>
-        <div class="event-time"><time datetime="2027-04-09T21:00:00+02:00">Fri, Apr 9 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ce-que-les-hommes-pensent-du-couple-108404/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1403,57 +1279,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-106808" data-atlas-row data-atlas-ends="2027-04-20T19:00:00Z" data-atlas-show="k3d90965de8">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PARIS COMEDY CLUB</div>
-        <div class="event-time"><time datetime="2027-04-20T21:00:00+02:00">Tue, Apr 20 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/paris-comedy-club-106808/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108587" data-atlas-row data-atlas-ends="2027-04-21T17:00:00Z" data-atlas-show="ke861cf1074">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">VENDREDI 13</div>
-        <div class="event-time"><time datetime="2027-04-21T19:00:00+02:00">Wed, Apr 21 · 19:00</time></div>
-      </div>
+      <div class="event-title">VENDREDI 13</div>
       <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/vendredi-13-108587/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Fri, Apr 23</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-108587" data-atlas-row data-atlas-ends="2027-04-21T17:00:00Z" data-atlas-show="ke861cf1074"><time datetime="2027-04-21T19:00:00+02:00">Wed, Apr 21 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/vendredi-13-108587/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-108619" data-atlas-row data-atlas-ends="2027-04-22T19:00:00Z" data-atlas-show="ke861cf1074">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">VENDREDI 13</div>
-        <div class="event-time"><time datetime="2027-04-22T21:00:00+02:00">Thu, Apr 22 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/vendredi-13-108619/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Apr 22</span><span class="event-day-times"><div class="event-card" id="event-108619" data-atlas-row data-atlas-ends="2027-04-22T19:00:00Z" data-atlas-show="ke861cf1074"><a class="time-chip" href="/comedy-atlas/event/vendredi-13-108619/" aria-label="Thu, Apr 22 · 21:00 – view &amp; tickets"><time datetime="2027-04-22T21:00:00+02:00">21:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 23</span><span class="event-day-times"><div class="event-card" id="event-108643" data-atlas-row data-atlas-ends="2027-04-23T19:00:00Z" data-atlas-show="ke861cf1074"><a class="time-chip" href="/comedy-atlas/event/vendredi-13-108643/" aria-label="Fri, Apr 23 · 21:00 – view &amp; tickets"><time datetime="2027-04-23T21:00:00+02:00">21:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-108643" data-atlas-row data-atlas-ends="2027-04-23T19:00:00Z" data-atlas-show="ke861cf1074">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">VENDREDI 13</div>
-        <div class="event-time"><time datetime="2027-04-23T21:00:00+02:00">Fri, Apr 23 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/vendredi-13-108643/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-120702" data-atlas-row data-atlas-ends="2027-04-27T17:00:00Z" data-atlas-show="keaa7bd34c8">
   <div class="event-card-inner">
@@ -1559,83 +1402,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-107158" data-atlas-row data-atlas-ends="2027-05-08T17:00:00Z" data-atlas-show="k3f64da2396">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">DE GAULLE EST DE RETOUR</div>
-        <div class="event-time"><time datetime="2027-05-08T19:00:00+02:00">Sat, May 8 · 19:00</time></div>
-      </div>
+      <div class="event-title">DE GAULLE EST DE RETOUR</div>
       <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/de-gaulle-est-de-retour-107158/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, May 9</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-107158" data-atlas-row data-atlas-ends="2027-05-08T17:00:00Z" data-atlas-show="k3f64da2396"><time datetime="2027-05-08T19:00:00+02:00">Sat, May 8 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/de-gaulle-est-de-retour-107158/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-107160" data-atlas-row data-atlas-ends="2027-05-08T19:00:00Z" data-atlas-show="k43dd08803d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LE DINER DE CONS</div>
-        <div class="event-time"><time datetime="2027-05-08T21:00:00+02:00">Sat, May 8 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/le-diner-de-cons-107160/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, May 9</span><span class="event-day-times"><div class="event-card" id="event-109008" data-atlas-row data-atlas-ends="2027-05-09T15:00:00Z" data-atlas-show="k3f64da2396"><a class="time-chip" href="/comedy-atlas/event/de-gaulle-est-de-retour-109008/" aria-label="Sun, May 9 · 17:00 – view &amp; tickets"><time datetime="2027-05-09T17:00:00+02:00">17:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-109008" data-atlas-row data-atlas-ends="2027-05-09T15:00:00Z" data-atlas-show="k3f64da2396">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">DE GAULLE EST DE RETOUR</div>
-        <div class="event-time"><time datetime="2027-05-09T17:00:00+02:00">Sun, May 9 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/de-gaulle-est-de-retour-109008/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-120627" data-atlas-row data-atlas-ends="2027-05-13T19:00:00Z" data-atlas-show="kd071bafa58">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">COMMENT DRAGUER APRES 50 ANS</div>
-        <div class="event-time"><time datetime="2027-05-13T21:00:00+02:00">Thu, May 13 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comment-draguer-apres-50-ans-120627/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-120629" data-atlas-row data-atlas-ends="2027-05-14T19:00:00Z" data-atlas-show="kd071bafa58">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">COMMENT DRAGUER APRES 50 ANS</div>
-        <div class="event-time"><time datetime="2027-05-14T21:00:00+02:00">Fri, May 14 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comment-draguer-apres-50-ans-120629/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109241" data-atlas-row data-atlas-ends="2027-05-25T19:00:00Z" data-atlas-show="k3d90965de8">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PARIS COMEDY CLUB</div>
-        <div class="event-time"><time datetime="2027-05-25T21:00:00+02:00">Tue, May 25 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/paris-comedy-club-109241/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-110105" data-atlas-row data-atlas-ends="2027-05-30T15:00:00Z" data-atlas-show="k35a969ca33">
   <div class="event-card-inner">
@@ -1660,45 +1443,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/marc-rouge-marc-rouge-revient-sur-site-110160/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109460" data-atlas-row data-atlas-ends="2027-06-12T17:00:00Z" data-atlas-show="kb86914c39f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ELISABETH BUFFET</div>
-        <div class="event-time"><time datetime="2027-06-12T19:00:00+02:00">Sat, Jun 12 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/elisabeth-buffet-109460/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109468" data-atlas-row data-atlas-ends="2027-06-13T15:00:00Z" data-atlas-show="kb86914c39f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">ELISABETH BUFFET</div>
-        <div class="event-time"><time datetime="2027-06-13T17:00:00+02:00">Sun, Jun 13 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/elisabeth-buffet-109468/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-109489" data-atlas-row data-atlas-ends="2027-06-15T19:00:00Z" data-atlas-show="k3d90965de8">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">PARIS COMEDY CLUB</div>
-        <div class="event-time"><time datetime="2027-06-15T21:00:00+02:00">Tue, Jun 15 · 21:00</time></div>
-      </div>
-      <div class="event-meta"><span>Théâtre à l&#x27;Ouest</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/paris-comedy-club-109489/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1737,6 +1481,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

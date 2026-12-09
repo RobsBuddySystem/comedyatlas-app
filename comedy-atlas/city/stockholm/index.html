@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -207,18 +232,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-80959" data-atlas-row data-atlas-ends="2026-12-11T19:00:00Z" data-atlas-show="k57da5732f7">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Tobbe Ström m.fl</div>
-        <div class="event-time"><time datetime="2026-12-11T20:00:00+01:00">Fri, Dec 11 · 20:00</time></div>
-      </div>
+      <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Tobbe Ström m.fl</div>
       <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-tobbe-strom-m-fl/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Dec 12</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-80959" data-atlas-row data-atlas-ends="2026-12-11T19:00:00Z" data-atlas-show="k57da5732f7"><time datetime="2026-12-11T20:00:00+01:00">Fri, Dec 11 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-tobbe-strom-m-fl/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Dec 12</span><span class="event-day-times"><div class="event-card" id="event-80964" data-atlas-row data-atlas-ends="2026-12-12T19:00:00Z" data-atlas-show="k57da5732f7"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-med-tobbe-strom-m-fl-80964/" aria-label="Sat, Dec 12 · 20:00 – view &amp; tickets"><time datetime="2026-12-12T20:00:00+01:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-80962" data-atlas-row data-atlas-ends="2026-12-12T19:00:00Z" data-atlas-show="kf65a4a3c1f">
   <div class="event-card-inner">
@@ -233,44 +263,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-80964" data-atlas-row data-atlas-ends="2026-12-12T19:00:00Z" data-atlas-show="k57da5732f7">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Tobbe Ström m.fl</div>
-        <div class="event-time"><time datetime="2026-12-12T20:00:00+01:00">Sat, Dec 12 · 20:00</time></div>
-      </div>
+      <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Viktor Engberg m.fl</div>
       <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-tobbe-strom-m-fl-80964/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Dec 19</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-80967" data-atlas-row data-atlas-ends="2026-12-18T19:00:00Z" data-atlas-show="k7b92090a82"><time datetime="2026-12-18T20:00:00+01:00">Fri, Dec 18 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-viktor-engberg-m-fl/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-80967" data-atlas-row data-atlas-ends="2026-12-18T19:00:00Z" data-atlas-show="k7b92090a82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Viktor Engberg m.fl</div>
-        <div class="event-time"><time datetime="2026-12-18T20:00:00+01:00">Fri, Dec 18 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-viktor-engberg-m-fl/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Dec 19</span><span class="event-day-times"><div class="event-card" id="event-80970" data-atlas-row data-atlas-ends="2026-12-19T19:00:00Z" data-atlas-show="k7b92090a82"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-med-viktor-engberg-m-fl-80970/" aria-label="Sat, Dec 19 · 20:00 – view &amp; tickets"><time datetime="2026-12-19T20:00:00+01:00">20:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-80970" data-atlas-row data-atlas-ends="2026-12-19T19:00:00Z" data-atlas-show="k7b92090a82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Viktor Engberg m.fl</div>
-        <div class="event-time"><time datetime="2026-12-19T20:00:00+01:00">Sat, Dec 19 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-viktor-engberg-m-fl-80970/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-80973" data-atlas-row data-atlas-ends="2026-12-28T18:30:00Z" data-atlas-show="k0da0c96cda">
   <div class="event-card-inner">
@@ -285,31 +294,61 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-80974" data-atlas-row data-atlas-ends="2027-01-08T19:00:00Z" data-atlas-show="k5b86a3d7b9">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-01-08T20:00:00+01:00">Fri, Jan 8 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend/">View &amp; tickets →</a>
+      <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
+      <div class="event-meta"><span>Clarion Hotel Sign</span></div>
+      <div class="event-cadence">22 dates, through Sat, May 29</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-80974" data-atlas-row data-atlas-ends="2027-01-08T19:00:00Z" data-atlas-show="k5b86a3d7b9"><time datetime="2027-01-08T20:00:00+01:00">Fri, Jan 8 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>21 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jan 29</span><span class="event-day-times"><div class="event-card" id="event-80991" data-atlas-row data-atlas-ends="2027-01-29T19:00:00Z" data-atlas-show="k5b86a3d7b9"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-80991/" aria-label="Fri, Jan 29 · 20:00 – view &amp; tickets"><time datetime="2027-01-29T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Feb 5</span><span class="event-day-times"><div class="event-card" id="event-80996" data-atlas-row data-atlas-ends="2027-02-05T19:00:00Z" data-atlas-show="k5b86a3d7b9"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-80996/" aria-label="Fri, Feb 5 · 20:00 – view &amp; tickets"><time datetime="2027-02-05T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 6</span><span class="event-day-times"><div class="event-card" id="event-80999" data-atlas-row data-atlas-ends="2027-02-06T19:00:00Z" data-atlas-show="k5b86a3d7b9"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-80999/" aria-label="Sat, Feb 6 · 20:00 – view &amp; tickets"><time datetime="2027-02-06T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Feb 12</span><span class="event-day-times"><div class="event-card" id="event-81005" data-atlas-row data-atlas-ends="2027-02-12T19:00:00Z" data-atlas-show="k5b86a3d7b9"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-81005/" aria-label="Fri, Feb 12 · 20:00 – view &amp; tickets"><time datetime="2027-02-12T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 27</span><span class="event-day-times"><div class="event-card" id="event-81015" data-atlas-row data-atlas-ends="2027-02-27T19:00:00Z" data-atlas-show="k5b86a3d7b9"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-81015/" aria-label="Sat, Feb 27 · 20:00 – view &amp; tickets"><time datetime="2027-02-27T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Mar 19</span><span class="event-day-times"><div class="event-card" id="event-81029" data-atlas-row data-atlas-ends="2027-03-19T19:00:00Z" data-atlas-show="k5b86a3d7b9"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-81029/" aria-label="Fri, Mar 19 · 20:00 – view &amp; tickets"><time datetime="2027-03-19T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 20</span><span class="event-day-times"><div class="event-card" id="event-81033" data-atlas-row data-atlas-ends="2027-03-20T19:00:00Z" data-atlas-show="k5b86a3d7b9"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-81033/" aria-label="Sat, Mar 20 · 20:00 – view &amp; tickets"><time datetime="2027-03-20T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Mar 26</span><span class="event-day-times"><div class="event-card" id="event-81034" data-atlas-row data-atlas-ends="2027-03-26T19:00:00Z" data-atlas-show="k5b86a3d7b9"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-81034/" aria-label="Fri, Mar 26 · 20:00 – view &amp; tickets"><time datetime="2027-03-26T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 27</span><span class="event-day-times"><div class="event-card" id="event-81035" data-atlas-row data-atlas-ends="2027-03-27T19:00:00Z" data-atlas-show="k5b86a3d7b9"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-81035/" aria-label="Sat, Mar 27 · 20:00 – view &amp; tickets"><time datetime="2027-03-27T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 23</span><span class="event-day-times"><div class="event-card" id="event-118056" data-atlas-row data-atlas-ends="2027-04-23T18:00:00Z" data-atlas-show="k5b86a3d7b9"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-118056/" aria-label="Fri, Apr 23 · 20:00 – view &amp; tickets"><time datetime="2027-04-23T20:00:00+02:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 24</span><span class="event-day-times"><div class="event-card" id="event-118057" data-atlas-row data-atlas-ends="2027-04-24T18:00:00Z" data-atlas-show="k5b86a3d7b9"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-118057/" aria-label="Sat, Apr 24 · 20:00 – view &amp; tickets"><time datetime="2027-04-24T20:00:00+02:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 30</span><span class="event-day-times"><div class="event-card" id="event-81064" data-atlas-row data-atlas-ends="2027-04-30T18:00:00Z" data-atlas-show="k5b86a3d7b9"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-81064/" aria-label="Fri, Apr 30 · 20:00 – view &amp; tickets"><time datetime="2027-04-30T20:00:00+02:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 1</span><span class="event-day-times"><div class="event-card" id="event-81065" data-atlas-row data-atlas-ends="2027-05-01T18:00:00Z" data-atlas-show="k5b86a3d7b9"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-81065/" aria-label="Sat, May 1 · 20:00 – view &amp; tickets"><time datetime="2027-05-01T20:00:00+02:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, May 7</span><span class="event-day-times"><div class="event-card" id="event-81066" data-atlas-row data-atlas-ends="2027-05-07T18:00:00Z" data-atlas-show="k5b86a3d7b9"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-81066/" aria-label="Fri, May 7 · 20:00 – view &amp; tickets"><time datetime="2027-05-07T20:00:00+02:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 8</span><span class="event-day-times"><div class="event-card" id="event-81067" data-atlas-row data-atlas-ends="2027-05-08T18:00:00Z" data-atlas-show="k5b86a3d7b9"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-81067/" aria-label="Sat, May 8 · 20:00 – view &amp; tickets"><time datetime="2027-05-08T20:00:00+02:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, May 14</span><span class="event-day-times"><div class="event-card" id="event-81070" data-atlas-row data-atlas-ends="2027-05-14T18:00:00Z" data-atlas-show="k5b86a3d7b9"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-81070/" aria-label="Fri, May 14 · 20:00 – view &amp; tickets"><time datetime="2027-05-14T20:00:00+02:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 15</span><span class="event-day-times"><div class="event-card" id="event-81071" data-atlas-row data-atlas-ends="2027-05-15T18:00:00Z" data-atlas-show="k5b86a3d7b9"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-81071/" aria-label="Sat, May 15 · 20:00 – view &amp; tickets"><time datetime="2027-05-15T20:00:00+02:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, May 21</span><span class="event-day-times"><div class="event-card" id="event-81072" data-atlas-row data-atlas-ends="2027-05-21T18:00:00Z" data-atlas-show="k5b86a3d7b9"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-81072/" aria-label="Fri, May 21 · 20:00 – view &amp; tickets"><time datetime="2027-05-21T20:00:00+02:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 22</span><span class="event-day-times"><div class="event-card" id="event-81073" data-atlas-row data-atlas-ends="2027-05-22T18:00:00Z" data-atlas-show="k5b86a3d7b9"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-81073/" aria-label="Sat, May 22 · 20:00 – view &amp; tickets"><time datetime="2027-05-22T20:00:00+02:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, May 28</span><span class="event-day-times"><div class="event-card" id="event-81076" data-atlas-row data-atlas-ends="2027-05-28T18:00:00Z" data-atlas-show="k5b86a3d7b9"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-81076/" aria-label="Fri, May 28 · 20:00 – view &amp; tickets"><time datetime="2027-05-28T20:00:00+02:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 29</span><span class="event-day-times"><div class="event-card" id="event-81078" data-atlas-row data-atlas-ends="2027-05-29T18:00:00Z" data-atlas-show="k5b86a3d7b9"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-81078/" aria-label="Sat, May 29 · 20:00 – view &amp; tickets"><time datetime="2027-05-29T20:00:00+02:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-80975" data-atlas-row data-atlas-ends="2027-01-09T19:00:00Z" data-atlas-show="k4cafb1a6ff">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Tobias Jacobsson m.fl</div>
-        <div class="event-time"><time datetime="2027-01-09T20:00:00+01:00">Sat, Jan 9 · 20:00</time></div>
-      </div>
+      <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Tobias Jacobsson m.fl</div>
       <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-tobias-jacobsson-m-fl/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Fri, Feb 26</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-80975" data-atlas-row data-atlas-ends="2027-01-09T19:00:00Z" data-atlas-show="k4cafb1a6ff"><time datetime="2027-01-09T20:00:00+01:00">Sat, Jan 9 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-tobias-jacobsson-m-fl/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Feb 26</span><span class="event-day-times"><div class="event-card" id="event-81013" data-atlas-row data-atlas-ends="2027-02-26T19:00:00Z" data-atlas-show="k4cafb1a6ff"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-med-tobias-jacobsson-m-fl-81013/" aria-label="Fri, Feb 26 · 20:00 – view &amp; tickets"><time datetime="2027-02-26T20:00:00+01:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-80976" data-atlas-row data-atlas-ends="2027-01-15T18:30:00Z" data-atlas-show="ke07515160b">
   <div class="event-card-inner">
@@ -324,83 +363,64 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-80977" data-atlas-row data-atlas-ends="2027-01-15T19:00:00Z" data-atlas-show="kfe4cb3e33c">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Elina Du Rietz m.fl</div>
-        <div class="event-time"><time datetime="2027-01-15T20:00:00+01:00">Fri, Jan 15 · 20:00</time></div>
-      </div>
+      <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Elina Du Rietz m.fl</div>
       <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-elina-du-rietz-m-fl-80977/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Apr 17</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-80977" data-atlas-row data-atlas-ends="2027-01-15T19:00:00Z" data-atlas-show="kfe4cb3e33c"><time datetime="2027-01-15T20:00:00+01:00">Fri, Jan 15 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-elina-du-rietz-m-fl-80977/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jan 16</span><span class="event-day-times"><div class="event-card" id="event-80979" data-atlas-row data-atlas-ends="2027-01-16T19:00:00Z" data-atlas-show="kfe4cb3e33c"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-med-elina-du-rietz-m-fl-80979/" aria-label="Sat, Jan 16 · 20:00 – view &amp; tickets"><time datetime="2027-01-16T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 17</span><span class="event-day-times"><div class="event-card" id="event-81055" data-atlas-row data-atlas-ends="2027-04-17T18:00:00Z" data-atlas-show="kfe4cb3e33c"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-med-elina-du-rietz-m-fl-81055/" aria-label="Sat, Apr 17 · 20:00 – view &amp; tickets"><time datetime="2027-04-17T20:00:00+02:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-80979" data-atlas-row data-atlas-ends="2027-01-16T19:00:00Z" data-atlas-show="kfe4cb3e33c">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Elina Du Rietz m.fl</div>
-        <div class="event-time"><time datetime="2027-01-16T20:00:00+01:00">Sat, Jan 16 · 20:00</time></div>
-      </div>
+      <div class="event-title">HippHipp Live!</div>
+      <div class="event-meta"><span>Cirkus</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
+      <div class="event-cadence">6 dates, through Sat, Jan 30</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-80980" data-atlas-row data-atlas-ends="2027-01-20T18:00:00Z" data-atlas-show="kfd3999ce15"><time datetime="2027-01-20T19:00:00+01:00">Wed, Jan 20 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/hipphipp-live-80980/">View &amp; tickets →</a></div></div>
+      
+    </div>
+  </div>
+  <details class="event-more">
+    <summary>5 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Jan 21</span><span class="event-day-times"><div class="event-card" id="event-80981" data-atlas-row data-atlas-ends="2027-01-21T18:00:00Z" data-atlas-show="kfd3999ce15"><a class="time-chip" href="/comedy-atlas/event/hipphipp-live-80981/" aria-label="Thu, Jan 21 · 19:00 – view &amp; tickets"><time datetime="2027-01-21T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jan 22</span><span class="event-day-times"><div class="event-card" id="event-80982" data-atlas-row data-atlas-ends="2027-01-22T16:00:00Z" data-atlas-show="kfd3999ce15"><a class="time-chip" href="/comedy-atlas/event/hipphipp-live-80982/" aria-label="Fri, Jan 22 · 17:00 – view &amp; tickets"><time datetime="2027-01-22T17:00:00+01:00">17:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 23</span><span class="event-day-times"><div class="event-card" id="event-80986" data-atlas-row data-atlas-ends="2027-01-23T15:00:00Z" data-atlas-show="kfd3999ce15"><a class="time-chip" href="/comedy-atlas/event/hipphipp-live-80986/" aria-label="Sat, Jan 23 · 16:00 – view &amp; tickets"><time datetime="2027-01-23T16:00:00+01:00">16:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jan 29</span><span class="event-day-times"><div class="event-card" id="event-80992" data-atlas-row data-atlas-ends="2027-01-29T19:00:00Z" data-atlas-show="kfd3999ce15"><a class="time-chip" href="/comedy-atlas/event/hipphipp-live-80992/" aria-label="Fri, Jan 29 · 20:00 – view &amp; tickets"><time datetime="2027-01-29T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 30</span><span class="event-day-times"><div class="event-card" id="event-80993" data-atlas-row data-atlas-ends="2027-01-30T18:30:00Z" data-atlas-show="kfd3999ce15"><a class="time-chip" href="/comedy-atlas/event/hipphipp-live-80993/" aria-label="Sat, Jan 30 · 19:30 – view &amp; tickets"><time datetime="2027-01-30T19:30:00+01:00">19:30</time></a></div></span></div>
+    </div>
+  </details>
+</div>
+<div class="event-group" data-atlas-group>
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Tobias Persson m.fl</div>
       <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-elina-du-rietz-m-fl-80979/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Jan 23</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-80984" data-atlas-row data-atlas-ends="2027-01-22T19:00:00Z" data-atlas-show="kb58876c901"><time datetime="2027-01-22T20:00:00+01:00">Fri, Jan 22 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-tobias-persson-m-fl/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-80980" data-atlas-row data-atlas-ends="2027-01-20T18:00:00Z" data-atlas-show="kfd3999ce15">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">HippHipp Live!</div>
-        <div class="event-time"><time datetime="2027-01-20T19:00:00+01:00">Wed, Jan 20 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Cirkus</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/hipphipp-live-80980/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jan 23</span><span class="event-day-times"><div class="event-card" id="event-80988" data-atlas-row data-atlas-ends="2027-01-23T19:00:00Z" data-atlas-show="kb58876c901"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-med-tobias-persson-m-fl-80988/" aria-label="Sat, Jan 23 · 20:00 – view &amp; tickets"><time datetime="2027-01-23T20:00:00+01:00">20:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-80981" data-atlas-row data-atlas-ends="2027-01-21T18:00:00Z" data-atlas-show="kfd3999ce15">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">HippHipp Live!</div>
-        <div class="event-time"><time datetime="2027-01-21T19:00:00+01:00">Thu, Jan 21 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Cirkus</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/hipphipp-live-80981/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-80982" data-atlas-row data-atlas-ends="2027-01-22T16:00:00Z" data-atlas-show="kfd3999ce15">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">HippHipp Live!</div>
-        <div class="event-time"><time datetime="2027-01-22T17:00:00+01:00">Fri, Jan 22 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Cirkus</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/hipphipp-live-80982/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-80984" data-atlas-row data-atlas-ends="2027-01-22T19:00:00Z" data-atlas-show="kb58876c901">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Tobias Persson m.fl</div>
-        <div class="event-time"><time datetime="2027-01-22T20:00:00+01:00">Fri, Jan 22 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-tobias-persson-m-fl/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-86267" data-atlas-row data-atlas-ends="2027-01-22T19:00:00Z" data-atlas-show="kaeec56aa37">
   <div class="event-card-inner">
@@ -415,161 +435,61 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-80986" data-atlas-row data-atlas-ends="2027-01-23T15:00:00Z" data-atlas-show="kfd3999ce15">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">HippHipp Live!</div>
-        <div class="event-time"><time datetime="2027-01-23T16:00:00+01:00">Sat, Jan 23 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>Cirkus</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/hipphipp-live-80986/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-80988" data-atlas-row data-atlas-ends="2027-01-23T19:00:00Z" data-atlas-show="kb58876c901">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Tobias Persson m.fl</div>
-        <div class="event-time"><time datetime="2027-01-23T20:00:00+01:00">Sat, Jan 23 · 20:00</time></div>
-      </div>
+      <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Simon Gärdenfors m.fl.</div>
       <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-tobias-persson-m-fl-80988/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Apr 10</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-80994" data-atlas-row data-atlas-ends="2027-01-30T19:00:00Z" data-atlas-show="kc55b45606d"><time datetime="2027-01-30T20:00:00+01:00">Sat, Jan 30 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-simon-gardenfors-m-fl/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Apr 9</span><span class="event-day-times"><div class="event-card" id="event-81042" data-atlas-row data-atlas-ends="2027-04-09T18:00:00Z" data-atlas-show="kc55b45606d"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-med-simon-gardenfors-m-fl-81042/" aria-label="Fri, Apr 9 · 20:00 – view &amp; tickets"><time datetime="2027-04-09T20:00:00+02:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 10</span><span class="event-day-times"><div class="event-card" id="event-81047" data-atlas-row data-atlas-ends="2027-04-10T18:00:00Z" data-atlas-show="kc55b45606d"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-med-simon-gardenfors-m-fl-81047/" aria-label="Sat, Apr 10 · 20:00 – view &amp; tickets"><time datetime="2027-04-10T20:00:00+02:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-80991" data-atlas-row data-atlas-ends="2027-01-29T19:00:00Z" data-atlas-show="k5b86a3d7b9">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-01-29T20:00:00+01:00">Fri, Jan 29 · 20:00</time></div>
-      </div>
+      <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Simon Garshasebi m.fl.</div>
       <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-80991/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Feb 6</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-86268" data-atlas-row data-atlas-ends="2027-02-05T19:00:00Z" data-atlas-show="kf3a66a5583"><time datetime="2027-02-05T20:00:00+01:00">Fri, Feb 5 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-simon-garshasebi-m-fl/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 6</span><span class="event-day-times"><div class="event-card" id="event-86269" data-atlas-row data-atlas-ends="2027-02-06T19:00:00Z" data-atlas-show="kf3a66a5583"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-med-simon-garshasebi-m-fl-86269/" aria-label="Sat, Feb 6 · 20:00 – view &amp; tickets"><time datetime="2027-02-06T20:00:00+01:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-80992" data-atlas-row data-atlas-ends="2027-01-29T19:00:00Z" data-atlas-show="kfd3999ce15">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">HippHipp Live!</div>
-        <div class="event-time"><time datetime="2027-01-29T20:00:00+01:00">Fri, Jan 29 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Cirkus</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/hipphipp-live-80992/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-80993" data-atlas-row data-atlas-ends="2027-01-30T18:30:00Z" data-atlas-show="kfd3999ce15">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">HippHipp Live!</div>
-        <div class="event-time"><time datetime="2027-01-30T19:30:00+01:00">Sat, Jan 30 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Cirkus</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/hipphipp-live-80993/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-80994" data-atlas-row data-atlas-ends="2027-01-30T19:00:00Z" data-atlas-show="kc55b45606d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Simon Gärdenfors m.fl.</div>
-        <div class="event-time"><time datetime="2027-01-30T20:00:00+01:00">Sat, Jan 30 · 20:00</time></div>
-      </div>
+      <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Elin Almén m.fl</div>
       <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-simon-gardenfors-m-fl/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Apr 3</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-81006" data-atlas-row data-atlas-ends="2027-02-13T19:00:00Z" data-atlas-show="kada56db717"><time datetime="2027-02-13T20:00:00+01:00">Sat, Feb 13 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-elin-almen-m-fl-81006/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-80996" data-atlas-row data-atlas-ends="2027-02-05T19:00:00Z" data-atlas-show="k5b86a3d7b9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-02-05T20:00:00+01:00">Fri, Feb 5 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-80996/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Apr 2</span><span class="event-day-times"><div class="event-card" id="event-81036" data-atlas-row data-atlas-ends="2027-04-02T18:00:00Z" data-atlas-show="kada56db717"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-med-elin-almen-m-fl-81036/" aria-label="Fri, Apr 2 · 20:00 – view &amp; tickets"><time datetime="2027-04-02T20:00:00+02:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 3</span><span class="event-day-times"><div class="event-card" id="event-81037" data-atlas-row data-atlas-ends="2027-04-03T18:00:00Z" data-atlas-show="kada56db717"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-med-elin-almen-m-fl-81037/" aria-label="Sat, Apr 3 · 20:00 – view &amp; tickets"><time datetime="2027-04-03T20:00:00+02:00">20:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-86268" data-atlas-row data-atlas-ends="2027-02-05T19:00:00Z" data-atlas-show="kf3a66a5583">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Simon Garshasebi m.fl.</div>
-        <div class="event-time"><time datetime="2027-02-05T20:00:00+01:00">Fri, Feb 5 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-simon-garshasebi-m-fl/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-80999" data-atlas-row data-atlas-ends="2027-02-06T19:00:00Z" data-atlas-show="k5b86a3d7b9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-02-06T20:00:00+01:00">Sat, Feb 6 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-80999/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-86269" data-atlas-row data-atlas-ends="2027-02-06T19:00:00Z" data-atlas-show="kf3a66a5583">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Simon Garshasebi m.fl.</div>
-        <div class="event-time"><time datetime="2027-02-06T20:00:00+01:00">Sat, Feb 6 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-simon-garshasebi-m-fl-86269/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81005" data-atlas-row data-atlas-ends="2027-02-12T19:00:00Z" data-atlas-show="k5b86a3d7b9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-02-12T20:00:00+01:00">Fri, Feb 12 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-81005/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81006" data-atlas-row data-atlas-ends="2027-02-13T19:00:00Z" data-atlas-show="kada56db717">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Elin Almén m.fl</div>
-        <div class="event-time"><time datetime="2027-02-13T20:00:00+01:00">Sat, Feb 13 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-elin-almen-m-fl-81006/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-81008" data-atlas-row data-atlas-ends="2027-02-14T19:00:00Z" data-atlas-show="k94a3273c58">
   <div class="event-card-inner">
@@ -584,83 +504,41 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-81011" data-atlas-row data-atlas-ends="2027-02-19T19:00:00Z" data-atlas-show="kcaeecbda65">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Jonathan Rollins (US)</div>
-        <div class="event-time"><time datetime="2027-02-19T20:00:00+01:00">Fri, Feb 19 · 20:00</time></div>
-      </div>
+      <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Jonathan Rollins (US)</div>
       <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-jonathan-rollins-us/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Feb 20</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-81011" data-atlas-row data-atlas-ends="2027-02-19T19:00:00Z" data-atlas-show="kcaeecbda65"><time datetime="2027-02-19T20:00:00+01:00">Fri, Feb 19 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-jonathan-rollins-us/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 20</span><span class="event-day-times"><div class="event-card" id="event-81012" data-atlas-row data-atlas-ends="2027-02-20T19:00:00Z" data-atlas-show="kcaeecbda65"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-med-jonathan-rollins-us-81012/" aria-label="Sat, Feb 20 · 20:00 – view &amp; tickets"><time datetime="2027-02-20T20:00:00+01:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-81012" data-atlas-row data-atlas-ends="2027-02-20T19:00:00Z" data-atlas-show="kcaeecbda65">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Jonathan Rollins (US)</div>
-        <div class="event-time"><time datetime="2027-02-20T20:00:00+01:00">Sat, Feb 20 · 20:00</time></div>
-      </div>
+      <div class="event-title">MAFFIA COMEDY SUPERWEEKEND Ann Westin m.fl</div>
       <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-jonathan-rollins-us-81012/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Mar 6</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-81020" data-atlas-row data-atlas-ends="2027-03-05T19:00:00Z" data-atlas-show="kdfd3b71e37"><time datetime="2027-03-05T20:00:00+01:00">Fri, Mar 5 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-ann-westin-m-fl/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-81013" data-atlas-row data-atlas-ends="2027-02-26T19:00:00Z" data-atlas-show="k4cafb1a6ff">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Tobias Jacobsson m.fl</div>
-        <div class="event-time"><time datetime="2027-02-26T20:00:00+01:00">Fri, Feb 26 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-tobias-jacobsson-m-fl-81013/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Mar 6</span><span class="event-day-times"><div class="event-card" id="event-81021" data-atlas-row data-atlas-ends="2027-03-06T19:00:00Z" data-atlas-show="kdfd3b71e37"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-ann-westin-m-fl-81021/" aria-label="Sat, Mar 6 · 20:00 – view &amp; tickets"><time datetime="2027-03-06T20:00:00+01:00">20:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-81015" data-atlas-row data-atlas-ends="2027-02-27T19:00:00Z" data-atlas-show="k5b86a3d7b9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-02-27T20:00:00+01:00">Sat, Feb 27 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-81015/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81020" data-atlas-row data-atlas-ends="2027-03-05T19:00:00Z" data-atlas-show="kdfd3b71e37">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND Ann Westin m.fl</div>
-        <div class="event-time"><time datetime="2027-03-05T20:00:00+01:00">Fri, Mar 5 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-ann-westin-m-fl/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81021" data-atlas-row data-atlas-ends="2027-03-06T19:00:00Z" data-atlas-show="kdfd3b71e37">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND Ann Westin m.fl</div>
-        <div class="event-time"><time datetime="2027-03-06T20:00:00+01:00">Sat, Mar 6 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-ann-westin-m-fl-81021/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-43438" data-atlas-row data-atlas-ends="2027-03-12T18:00:00Z" data-atlas-show="k8e63f9a53e">
   <div class="event-card-inner">
@@ -675,57 +553,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-81023" data-atlas-row data-atlas-ends="2027-03-12T19:00:00Z" data-atlas-show="ke4366328c1">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Lasse Karlsson m.fl</div>
-        <div class="event-time"><time datetime="2027-03-12T20:00:00+01:00">Fri, Mar 12 · 20:00</time></div>
-      </div>
+      <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Lasse Karlsson m.fl</div>
       <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-lasse-karlsson-m-fl/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Mar 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-81023" data-atlas-row data-atlas-ends="2027-03-12T19:00:00Z" data-atlas-show="ke4366328c1"><time datetime="2027-03-12T20:00:00+01:00">Fri, Mar 12 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-lasse-karlsson-m-fl/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-81024" data-atlas-row data-atlas-ends="2027-03-13T19:00:00Z" data-atlas-show="ke4366328c1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Lasse Karlsson m.fl</div>
-        <div class="event-time"><time datetime="2027-03-13T20:00:00+01:00">Sat, Mar 13 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-lasse-karlsson-m-fl-81024/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Mar 13</span><span class="event-day-times"><div class="event-card" id="event-81024" data-atlas-row data-atlas-ends="2027-03-13T19:00:00Z" data-atlas-show="ke4366328c1"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-med-lasse-karlsson-m-fl-81024/" aria-label="Sat, Mar 13 · 20:00 – view &amp; tickets"><time datetime="2027-03-13T20:00:00+01:00">20:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-81029" data-atlas-row data-atlas-ends="2027-03-19T19:00:00Z" data-atlas-show="k5b86a3d7b9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-03-19T20:00:00+01:00">Fri, Mar 19 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-81029/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81033" data-atlas-row data-atlas-ends="2027-03-20T19:00:00Z" data-atlas-show="k5b86a3d7b9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-03-20T20:00:00+01:00">Sat, Mar 20 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-81033/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-90955" data-atlas-row data-atlas-ends="2027-03-23T18:30:00Z" data-atlas-show="kd7eb9e9822">
   <div class="event-card-inner">
@@ -740,135 +584,44 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-81034" data-atlas-row data-atlas-ends="2027-03-26T19:00:00Z" data-atlas-show="k5b86a3d7b9">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-03-26T20:00:00+01:00">Fri, Mar 26 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-81034/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118054" data-atlas-row data-atlas-ends="2027-03-26T19:00:00Z" data-atlas-show="k7e2e14e258">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Diyari Mahmoud</div>
-        <div class="event-time"><time datetime="2027-03-26T20:00:00+01:00">Fri, Mar 26 · 20:00</time></div>
-      </div>
+      <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Diyari Mahmoud</div>
       <div class="event-meta"><span>Clarion Hotel Sign</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-diyari-mahmoud-118054/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Apr 24</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-118054" data-atlas-row data-atlas-ends="2027-03-26T19:00:00Z" data-atlas-show="k7e2e14e258"><time datetime="2027-03-26T20:00:00+01:00">Fri, Mar 26 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-diyari-mahmoud-118054/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Mar 27</span><span class="event-day-times"><div class="event-card" id="event-118055" data-atlas-row data-atlas-ends="2027-03-27T19:00:00Z" data-atlas-show="k7e2e14e258"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-med-diyari-mahmoud-118055/" aria-label="Sat, Mar 27 · 20:00 – view &amp; tickets"><time datetime="2027-03-27T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 24</span><span class="event-day-times"><div class="event-card" id="event-81062" data-atlas-row data-atlas-ends="2027-04-24T18:00:00Z" data-atlas-show="k7e2e14e258"><a class="time-chip" href="/comedy-atlas/event/maffia-comedy-superweekend-med-diyari-mahmoud/" aria-label="Sat, Apr 24 · 20:00 – view &amp; tickets"><time datetime="2027-04-24T20:00:00+02:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-81035" data-atlas-row data-atlas-ends="2027-03-27T19:00:00Z" data-atlas-show="k5b86a3d7b9">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-03-27T20:00:00+01:00">Sat, Mar 27 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-81035/">View &amp; tickets →</a>
+      <div class="event-title">Fullt Özz!</div>
+      <div class="event-meta"><span>Rival</span></div>
+      <div class="event-cadence">4 dates, through Thu, Apr 29</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-81049" data-atlas-row data-atlas-ends="2027-04-13T17:30:00Z" data-atlas-show="k7360aa18b7"><time datetime="2027-04-13T19:30:00+02:00">Tue, Apr 13 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/fullt-ozz-81049/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-118055" data-atlas-row data-atlas-ends="2027-03-27T19:00:00Z" data-atlas-show="k7e2e14e258">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Diyari Mahmoud</div>
-        <div class="event-time"><time datetime="2027-03-27T20:00:00+01:00">Sat, Mar 27 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-diyari-mahmoud-118055/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Apr 14</span><span class="event-day-times"><div class="event-card" id="event-81050" data-atlas-row data-atlas-ends="2027-04-14T17:30:00Z" data-atlas-show="k7360aa18b7"><a class="time-chip" href="/comedy-atlas/event/fullt-ozz-81050/" aria-label="Wed, Apr 14 · 19:30 – view &amp; tickets"><time datetime="2027-04-14T19:30:00+02:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Apr 28</span><span class="event-day-times"><div class="event-card" id="event-118058" data-atlas-row data-atlas-ends="2027-04-28T17:30:00Z" data-atlas-show="k7360aa18b7"><a class="time-chip" href="/comedy-atlas/event/fullt-ozz-118058/" aria-label="Wed, Apr 28 · 19:30 – view &amp; tickets"><time datetime="2027-04-28T19:30:00+02:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Apr 29</span><span class="event-day-times"><div class="event-card" id="event-118059" data-atlas-row data-atlas-ends="2027-04-29T17:30:00Z" data-atlas-show="k7360aa18b7"><a class="time-chip" href="/comedy-atlas/event/fullt-ozz-118059/" aria-label="Thu, Apr 29 · 19:30 – view &amp; tickets"><time datetime="2027-04-29T19:30:00+02:00">19:30</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-81036" data-atlas-row data-atlas-ends="2027-04-02T18:00:00Z" data-atlas-show="kada56db717">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Elin Almén m.fl</div>
-        <div class="event-time"><time datetime="2027-04-02T20:00:00+02:00">Fri, Apr 2 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-elin-almen-m-fl-81036/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81037" data-atlas-row data-atlas-ends="2027-04-03T18:00:00Z" data-atlas-show="kada56db717">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Elin Almén m.fl</div>
-        <div class="event-time"><time datetime="2027-04-03T20:00:00+02:00">Sat, Apr 3 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-elin-almen-m-fl-81037/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81042" data-atlas-row data-atlas-ends="2027-04-09T18:00:00Z" data-atlas-show="kc55b45606d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Simon Gärdenfors m.fl.</div>
-        <div class="event-time"><time datetime="2027-04-09T20:00:00+02:00">Fri, Apr 9 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-simon-gardenfors-m-fl-81042/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81047" data-atlas-row data-atlas-ends="2027-04-10T18:00:00Z" data-atlas-show="kc55b45606d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Simon Gärdenfors m.fl.</div>
-        <div class="event-time"><time datetime="2027-04-10T20:00:00+02:00">Sat, Apr 10 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-simon-gardenfors-m-fl-81047/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81049" data-atlas-row data-atlas-ends="2027-04-13T17:30:00Z" data-atlas-show="k7360aa18b7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Fullt Özz!</div>
-        <div class="event-time"><time datetime="2027-04-13T19:30:00+02:00">Tue, Apr 13 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Rival</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/fullt-ozz-81049/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81050" data-atlas-row data-atlas-ends="2027-04-14T17:30:00Z" data-atlas-show="k7360aa18b7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Fullt Özz!</div>
-        <div class="event-time"><time datetime="2027-04-14T19:30:00+02:00">Wed, Apr 14 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Rival</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/fullt-ozz-81050/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-81052" data-atlas-row data-atlas-ends="2027-04-16T18:00:00Z" data-atlas-show="keb5dffec0d">
   <div class="event-card-inner">
@@ -883,44 +636,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-81055" data-atlas-row data-atlas-ends="2027-04-17T18:00:00Z" data-atlas-show="kfe4cb3e33c">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Elina Du Rietz m.fl</div>
-        <div class="event-time"><time datetime="2027-04-17T20:00:00+02:00">Sat, Apr 17 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-elina-du-rietz-m-fl-81055/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-83450" data-atlas-row data-atlas-ends="2027-04-21T18:30:00Z" data-atlas-show="k848a4b72d8">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">the biggest Problem in the world • Victor Patrascan in Stockholm</div>
-        <div class="event-time"><time datetime="2027-04-21T19:00:00+02:00">Wed, Apr 21 · 19:00</time></div>
-      </div>
+      <div class="event-title">the biggest Problem in the world • Victor Patrascan in Stockholm</div>
       <div class="event-meta"><span>Teater Giljotin AB</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-biggest-problem-in-the-world-victor-patrascan-in-stockholm-83450/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Thu, Apr 22</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-83450" data-atlas-row data-atlas-ends="2027-04-21T18:30:00Z" data-atlas-show="k848a4b72d8"><time datetime="2027-04-21T19:00:00+02:00">Wed, Apr 21 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/the-biggest-problem-in-the-world-victor-patrascan-in-stockholm-83450/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-83453" data-atlas-row data-atlas-ends="2027-04-22T18:30:00Z" data-atlas-show="k848a4b72d8">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">the biggest Problem in the world • Victor Patrascan in Stockholm</div>
-        <div class="event-time"><time datetime="2027-04-22T19:00:00+02:00">Thu, Apr 22 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Teater Giljotin AB</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-biggest-problem-in-the-world-victor-patrascan-in-stockholm-83453/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Apr 22</span><span class="event-day-times"><div class="event-card" id="event-83453" data-atlas-row data-atlas-ends="2027-04-22T18:30:00Z" data-atlas-show="k848a4b72d8"><a class="time-chip" href="/comedy-atlas/event/the-biggest-problem-in-the-world-victor-patrascan-in-stockholm-83453/" aria-label="Thu, Apr 22 · 19:00 – view &amp; tickets"><time datetime="2027-04-22T19:00:00+02:00">19:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-81057" data-atlas-row data-atlas-ends="2027-04-23T17:00:00Z" data-atlas-show="k8ba0e80b33">
   <div class="event-card-inner">
@@ -948,19 +680,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-118056" data-atlas-row data-atlas-ends="2027-04-23T18:00:00Z" data-atlas-show="k5b86a3d7b9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-04-23T20:00:00+02:00">Fri, Apr 23 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-118056/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-76722" data-atlas-row data-atlas-ends="2027-04-24T18:00:00Z" data-atlas-show="kbf032cc87f">
   <div class="event-card-inner">
     
@@ -971,71 +690,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Bacchi Syre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/kathryn-leroux-nu-ar-jag-svensk-76722/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81062" data-atlas-row data-atlas-ends="2027-04-24T18:00:00Z" data-atlas-show="k7e2e14e258">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND med Diyari Mahmoud</div>
-        <div class="event-time"><time datetime="2027-04-24T20:00:00+02:00">Sat, Apr 24 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-med-diyari-mahmoud/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118057" data-atlas-row data-atlas-ends="2027-04-24T18:00:00Z" data-atlas-show="k5b86a3d7b9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-04-24T20:00:00+02:00">Sat, Apr 24 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-118057/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118058" data-atlas-row data-atlas-ends="2027-04-28T17:30:00Z" data-atlas-show="k7360aa18b7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Fullt Özz!</div>
-        <div class="event-time"><time datetime="2027-04-28T19:30:00+02:00">Wed, Apr 28 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Rival</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/fullt-ozz-118058/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118059" data-atlas-row data-atlas-ends="2027-04-29T17:30:00Z" data-atlas-show="k7360aa18b7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Fullt Özz!</div>
-        <div class="event-time"><time datetime="2027-04-29T19:30:00+02:00">Thu, Apr 29 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Rival</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/fullt-ozz-118059/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81064" data-atlas-row data-atlas-ends="2027-04-30T18:00:00Z" data-atlas-show="k5b86a3d7b9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-04-30T20:00:00+02:00">Fri, Apr 30 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-81064/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1052,45 +706,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-81065" data-atlas-row data-atlas-ends="2027-05-01T18:00:00Z" data-atlas-show="k5b86a3d7b9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-05-01T20:00:00+02:00">Sat, May 1 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-81065/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81066" data-atlas-row data-atlas-ends="2027-05-07T18:00:00Z" data-atlas-show="k5b86a3d7b9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-05-07T20:00:00+02:00">Fri, May 7 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-81066/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81067" data-atlas-row data-atlas-ends="2027-05-08T18:00:00Z" data-atlas-show="k5b86a3d7b9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-05-08T20:00:00+02:00">Sat, May 8 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-81067/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-81068" data-atlas-row data-atlas-ends="2027-05-14T17:00:00Z" data-atlas-show="k156b5c9c52">
   <div class="event-card-inner">
     
@@ -1101,58 +716,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Cirkus</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/fredrik-andersson-too-soon-81068/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81070" data-atlas-row data-atlas-ends="2027-05-14T18:00:00Z" data-atlas-show="k5b86a3d7b9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-05-14T20:00:00+02:00">Fri, May 14 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-81070/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81071" data-atlas-row data-atlas-ends="2027-05-15T18:00:00Z" data-atlas-show="k5b86a3d7b9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-05-15T20:00:00+02:00">Sat, May 15 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-81071/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81072" data-atlas-row data-atlas-ends="2027-05-21T18:00:00Z" data-atlas-show="k5b86a3d7b9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-05-21T20:00:00+02:00">Fri, May 21 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-81072/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81073" data-atlas-row data-atlas-ends="2027-05-22T18:00:00Z" data-atlas-show="k5b86a3d7b9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-05-22T20:00:00+02:00">Sat, May 22 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-81073/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1169,19 +732,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-81076" data-atlas-row data-atlas-ends="2027-05-28T18:00:00Z" data-atlas-show="k5b86a3d7b9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-05-28T20:00:00+02:00">Fri, May 28 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-81076/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-81077" data-atlas-row data-atlas-ends="2027-05-29T17:00:00Z" data-atlas-show="kf055a14119">
   <div class="event-card-inner">
     
@@ -1195,135 +745,30 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-81078" data-atlas-row data-atlas-ends="2027-05-29T18:00:00Z" data-atlas-show="k5b86a3d7b9">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MAFFIA COMEDY SUPERWEEKEND</div>
-        <div class="event-time"><time datetime="2027-05-29T20:00:00+02:00">Sat, May 29 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Clarion Hotel Sign</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/maffia-comedy-superweekend-81078/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81079" data-atlas-row data-atlas-ends="2027-07-03T18:00:00Z" data-atlas-show="k4556d1cfd4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Killinggänget - I manegen med Glenn Killing</div>
-        <div class="event-time"><time datetime="2027-07-03T20:00:00+02:00">Sat, Jul 3 · 20:00</time></div>
-      </div>
+      <div class="event-title">Killinggänget - I manegen med Glenn Killing</div>
       <div class="event-meta"><span>Avicii Arena</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/killingganget-i-manegen-med-glenn-killing/">View &amp; tickets →</a>
+      <div class="event-cadence">9 dates, through Sat, Jul 17</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-81079" data-atlas-row data-atlas-ends="2027-07-03T18:00:00Z" data-atlas-show="k4556d1cfd4"><time datetime="2027-07-03T20:00:00+02:00">Sat, Jul 3 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/killingganget-i-manegen-med-glenn-killing/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-81080" data-atlas-row data-atlas-ends="2027-07-04T13:00:00Z" data-atlas-show="k4556d1cfd4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Killinggänget - I manegen med Glenn Killing</div>
-        <div class="event-time"><time datetime="2027-07-04T15:00:00+02:00">Sun, Jul 4 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>Avicii Arena</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/killingganget-i-manegen-med-glenn-killing-81080/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>8 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Jul 4</span><span class="event-day-times"><div class="event-card" id="event-81080" data-atlas-row data-atlas-ends="2027-07-04T13:00:00Z" data-atlas-show="k4556d1cfd4"><a class="time-chip" href="/comedy-atlas/event/killingganget-i-manegen-med-glenn-killing-81080/" aria-label="Sun, Jul 4 · 15:00 – view &amp; tickets"><time datetime="2027-07-04T15:00:00+02:00">15:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Jul 8</span><span class="event-day-times"><div class="event-card" id="event-81082" data-atlas-row data-atlas-ends="2027-07-08T17:00:00Z" data-atlas-show="k4556d1cfd4"><a class="time-chip" href="/comedy-atlas/event/killingganget-i-manegen-med-glenn-killing-81082/" aria-label="Thu, Jul 8 · 19:00 – view &amp; tickets"><time datetime="2027-07-08T19:00:00+02:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jul 9</span><span class="event-day-times"><div class="event-card" id="event-81083" data-atlas-row data-atlas-ends="2027-07-09T18:00:00Z" data-atlas-show="k4556d1cfd4"><a class="time-chip" href="/comedy-atlas/event/killingganget-i-manegen-med-glenn-killing-81083/" aria-label="Fri, Jul 9 · 20:00 – view &amp; tickets"><time datetime="2027-07-09T20:00:00+02:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jul 10</span><span class="event-day-times"><div class="event-card" id="event-81084" data-atlas-row data-atlas-ends="2027-07-10T13:00:00Z" data-atlas-show="k4556d1cfd4"><a class="time-chip" href="/comedy-atlas/event/killingganget-i-manegen-med-glenn-killing-81084/" aria-label="Sat, Jul 10 · 15:00 – view &amp; tickets"><time datetime="2027-07-10T15:00:00+02:00">15:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jul 11</span><span class="event-day-times"><div class="event-card" id="event-81086" data-atlas-row data-atlas-ends="2027-07-11T17:00:00Z" data-atlas-show="k4556d1cfd4"><a class="time-chip" href="/comedy-atlas/event/killingganget-i-manegen-med-glenn-killing-81086/" aria-label="Sun, Jul 11 · 19:00 – view &amp; tickets"><time datetime="2027-07-11T19:00:00+02:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Jul 15</span><span class="event-day-times"><div class="event-card" id="event-81087" data-atlas-row data-atlas-ends="2027-07-15T17:00:00Z" data-atlas-show="k4556d1cfd4"><a class="time-chip" href="/comedy-atlas/event/killingganget-i-manegen-med-glenn-killing-81087/" aria-label="Thu, Jul 15 · 19:00 – view &amp; tickets"><time datetime="2027-07-15T19:00:00+02:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jul 16</span><span class="event-day-times"><div class="event-card" id="event-81088" data-atlas-row data-atlas-ends="2027-07-16T18:00:00Z" data-atlas-show="k4556d1cfd4"><a class="time-chip" href="/comedy-atlas/event/killingganget-i-manegen-med-glenn-killing-81088/" aria-label="Fri, Jul 16 · 20:00 – view &amp; tickets"><time datetime="2027-07-16T20:00:00+02:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jul 17</span><span class="event-day-times"><div class="event-card" id="event-81089" data-atlas-row data-atlas-ends="2027-07-17T18:00:00Z" data-atlas-show="k4556d1cfd4"><a class="time-chip" href="/comedy-atlas/event/killingganget-i-manegen-med-glenn-killing-81089/" aria-label="Sat, Jul 17 · 20:00 – view &amp; tickets"><time datetime="2027-07-17T20:00:00+02:00">20:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-81082" data-atlas-row data-atlas-ends="2027-07-08T17:00:00Z" data-atlas-show="k4556d1cfd4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Killinggänget - I manegen med Glenn Killing</div>
-        <div class="event-time"><time datetime="2027-07-08T19:00:00+02:00">Thu, Jul 8 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Avicii Arena</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/killingganget-i-manegen-med-glenn-killing-81082/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81083" data-atlas-row data-atlas-ends="2027-07-09T18:00:00Z" data-atlas-show="k4556d1cfd4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Killinggänget - I manegen med Glenn Killing</div>
-        <div class="event-time"><time datetime="2027-07-09T20:00:00+02:00">Fri, Jul 9 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Avicii Arena</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/killingganget-i-manegen-med-glenn-killing-81083/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81084" data-atlas-row data-atlas-ends="2027-07-10T13:00:00Z" data-atlas-show="k4556d1cfd4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Killinggänget - I manegen med Glenn Killing</div>
-        <div class="event-time"><time datetime="2027-07-10T15:00:00+02:00">Sat, Jul 10 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>Avicii Arena</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/killingganget-i-manegen-med-glenn-killing-81084/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81086" data-atlas-row data-atlas-ends="2027-07-11T17:00:00Z" data-atlas-show="k4556d1cfd4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Killinggänget - I manegen med Glenn Killing</div>
-        <div class="event-time"><time datetime="2027-07-11T19:00:00+02:00">Sun, Jul 11 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Avicii Arena</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/killingganget-i-manegen-med-glenn-killing-81086/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81087" data-atlas-row data-atlas-ends="2027-07-15T17:00:00Z" data-atlas-show="k4556d1cfd4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Killinggänget - I manegen med Glenn Killing</div>
-        <div class="event-time"><time datetime="2027-07-15T19:00:00+02:00">Thu, Jul 15 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Avicii Arena</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/killingganget-i-manegen-med-glenn-killing-81087/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81088" data-atlas-row data-atlas-ends="2027-07-16T18:00:00Z" data-atlas-show="k4556d1cfd4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Killinggänget - I manegen med Glenn Killing</div>
-        <div class="event-time"><time datetime="2027-07-16T20:00:00+02:00">Fri, Jul 16 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Avicii Arena</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/killingganget-i-manegen-med-glenn-killing-81088/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-81089" data-atlas-row data-atlas-ends="2027-07-17T18:00:00Z" data-atlas-show="k4556d1cfd4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Killinggänget - I manegen med Glenn Killing</div>
-        <div class="event-time"><time datetime="2027-07-17T20:00:00+02:00">Sat, Jul 17 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Avicii Arena</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/killingganget-i-manegen-med-glenn-killing-81089/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-81091" data-atlas-row data-atlas-ends="2027-11-03T18:30:00Z" data-atlas-show="kbf73078aee">
   <div class="event-card-inner">
@@ -1373,6 +818,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -220,31 +245,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-63687" data-atlas-row data-atlas-ends="2026-12-26T22:30:00Z" data-atlas-show="kbf76d41263">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Bob Marley Comedian</div>
-        <div class="event-time"><time datetime="2026-12-26T17:30:00-05:00">Sat, Dec 26 · 17:30</time></div>
-      </div>
+      <div class="event-title">Bob Marley Comedian</div>
       <div class="event-meta"><span>The Wilbur</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bob-marley-comedian-63687/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Dec 26</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-63687" data-atlas-row data-atlas-ends="2026-12-26T22:30:00Z" data-atlas-show="kbf76d41263"><time datetime="2026-12-26T17:30:00-05:00">Sat, Dec 26 · 17:30</time><a class="ticket-link" href="/comedy-atlas/event/bob-marley-comedian-63687/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-52750" data-atlas-row data-atlas-ends="2026-12-27T01:00:00Z" data-atlas-show="kbf76d41263">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Bob Marley Comedian</div>
-        <div class="event-time"><time datetime="2026-12-26T20:00:00-05:00">Sat, Dec 26 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>The Wilbur</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bob-marley-comedian-52750/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Dec 26</span><span class="event-day-times"><div class="event-card" id="event-52750" data-atlas-row data-atlas-ends="2026-12-27T01:00:00Z" data-atlas-show="kbf76d41263"><a class="time-chip" href="/comedy-atlas/event/bob-marley-comedian-52750/" aria-label="Sat, Dec 26 · 20:00 – view &amp; tickets"><time datetime="2026-12-26T20:00:00-05:00">20:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-52793" data-atlas-row data-atlas-ends="2026-12-28T00:00:00Z" data-atlas-show="k24b4c75718">
   <div class="event-card-inner">
@@ -259,18 +276,33 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-119510" data-atlas-row data-atlas-ends="2027-01-09T00:30:00Z" data-atlas-show="kb08e7e5fb4">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Late Nite Catechism: Til Death Do Us Part</div>
-        <div class="event-time"><time datetime="2027-01-08T19:30:00-05:00">Fri, Jan 8 · 19:30</time></div>
-      </div>
+      <div class="event-title">Late Nite Catechism: Til Death Do Us Part</div>
       <div class="event-meta"><span>Charles Playhouse Theater 2</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119510/">View &amp; tickets →</a>
+      <div class="event-cadence">12 dates, through Sat, Feb 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-119510" data-atlas-row data-atlas-ends="2027-01-09T00:30:00Z" data-atlas-show="kb08e7e5fb4"><time datetime="2027-01-08T19:30:00-05:00">Fri, Jan 8 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119510/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>11 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jan 9</span><span class="event-day-times"><div class="event-card" id="event-119511" data-atlas-row data-atlas-ends="2027-01-10T00:30:00Z" data-atlas-show="kb08e7e5fb4"><a class="time-chip" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119511/" aria-label="Sat, Jan 9 · 19:30 – view &amp; tickets"><time datetime="2027-01-09T19:30:00-05:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jan 15</span><span class="event-day-times"><div class="event-card" id="event-119514" data-atlas-row data-atlas-ends="2027-01-16T00:30:00Z" data-atlas-show="kb08e7e5fb4"><a class="time-chip" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119514/" aria-label="Fri, Jan 15 · 19:30 – view &amp; tickets"><time datetime="2027-01-15T19:30:00-05:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 16</span><span class="event-day-times"><div class="event-card" id="event-119515" data-atlas-row data-atlas-ends="2027-01-17T00:30:00Z" data-atlas-show="kb08e7e5fb4"><a class="time-chip" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119515/" aria-label="Sat, Jan 16 · 19:30 – view &amp; tickets"><time datetime="2027-01-16T19:30:00-05:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jan 22</span><span class="event-day-times"><div class="event-card" id="event-119517" data-atlas-row data-atlas-ends="2027-01-23T00:30:00Z" data-atlas-show="kb08e7e5fb4"><a class="time-chip" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119517/" aria-label="Fri, Jan 22 · 19:30 – view &amp; tickets"><time datetime="2027-01-22T19:30:00-05:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 23</span><span class="event-day-times"><div class="event-card" id="event-119518" data-atlas-row data-atlas-ends="2027-01-24T00:30:00Z" data-atlas-show="kb08e7e5fb4"><a class="time-chip" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119518/" aria-label="Sat, Jan 23 · 19:30 – view &amp; tickets"><time datetime="2027-01-23T19:30:00-05:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jan 29</span><span class="event-day-times"><div class="event-card" id="event-119520" data-atlas-row data-atlas-ends="2027-01-30T00:30:00Z" data-atlas-show="kb08e7e5fb4"><a class="time-chip" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119520/" aria-label="Fri, Jan 29 · 19:30 – view &amp; tickets"><time datetime="2027-01-29T19:30:00-05:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 30</span><span class="event-day-times"><div class="event-card" id="event-119522" data-atlas-row data-atlas-ends="2027-01-31T00:30:00Z" data-atlas-show="kb08e7e5fb4"><a class="time-chip" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119522/" aria-label="Sat, Jan 30 · 19:30 – view &amp; tickets"><time datetime="2027-01-30T19:30:00-05:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Feb 5</span><span class="event-day-times"><div class="event-card" id="event-119524" data-atlas-row data-atlas-ends="2027-02-06T00:30:00Z" data-atlas-show="kb08e7e5fb4"><a class="time-chip" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119524/" aria-label="Fri, Feb 5 · 19:30 – view &amp; tickets"><time datetime="2027-02-05T19:30:00-05:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 6</span><span class="event-day-times"><div class="event-card" id="event-119526" data-atlas-row data-atlas-ends="2027-02-07T00:30:00Z" data-atlas-show="kb08e7e5fb4"><a class="time-chip" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119526/" aria-label="Sat, Feb 6 · 19:30 – view &amp; tickets"><time datetime="2027-02-06T19:30:00-05:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Feb 12</span><span class="event-day-times"><div class="event-card" id="event-119528" data-atlas-row data-atlas-ends="2027-02-13T00:30:00Z" data-atlas-show="kb08e7e5fb4"><a class="time-chip" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119528/" aria-label="Fri, Feb 12 · 19:30 – view &amp; tickets"><time datetime="2027-02-12T19:30:00-05:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 13</span><span class="event-day-times"><div class="event-card" id="event-119529" data-atlas-row data-atlas-ends="2027-02-14T00:30:00Z" data-atlas-show="kb08e7e5fb4"><a class="time-chip" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119529/" aria-label="Sat, Feb 13 · 19:30 – view &amp; tickets"><time datetime="2027-02-13T19:30:00-05:00">19:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-53022" data-atlas-row data-atlas-ends="2027-01-10T00:00:00Z" data-atlas-show="k1abcbf6a09">
   <div class="event-card-inner">
@@ -285,83 +317,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-119511" data-atlas-row data-atlas-ends="2027-01-10T00:30:00Z" data-atlas-show="kb08e7e5fb4">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Late Nite Catechism: Til Death Do Us Part</div>
-        <div class="event-time"><time datetime="2027-01-09T19:30:00-05:00">Sat, Jan 9 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Charles Playhouse Theater 2</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119511/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-119513" data-atlas-row data-atlas-ends="2027-01-15T00:30:00Z" data-atlas-show="k201f4f37ec">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Anthony Jeselnik: Wrath of Man</div>
-        <div class="event-time"><time datetime="2027-01-14T19:30:00-05:00">Thu, Jan 14 · 19:30</time></div>
-      </div>
+      <div class="event-title">Anthony Jeselnik: Wrath of Man</div>
       <div class="event-meta"><span>The Wilbur</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/anthony-jeselnik-wrath-of-man-119513/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Jan 16</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-119513" data-atlas-row data-atlas-ends="2027-01-15T00:30:00Z" data-atlas-show="k201f4f37ec"><time datetime="2027-01-14T19:30:00-05:00">Thu, Jan 14 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/anthony-jeselnik-wrath-of-man-119513/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-69850" data-atlas-row data-atlas-ends="2027-01-16T00:30:00Z" data-atlas-show="k201f4f37ec">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Anthony Jeselnik: Wrath of Man</div>
-        <div class="event-time"><time datetime="2027-01-15T19:30:00-05:00">Fri, Jan 15 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Wilbur</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/anthony-jeselnik-wrath-of-man-69850/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jan 15</span><span class="event-day-times"><div class="event-card" id="event-69850" data-atlas-row data-atlas-ends="2027-01-16T00:30:00Z" data-atlas-show="k201f4f37ec"><a class="time-chip" href="/comedy-atlas/event/anthony-jeselnik-wrath-of-man-69850/" aria-label="Fri, Jan 15 · 19:30 – view &amp; tickets"><time datetime="2027-01-15T19:30:00-05:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 16</span><span class="event-day-times"><div class="event-card" id="event-66602" data-atlas-row data-atlas-ends="2027-01-17T00:00:00Z" data-atlas-show="k201f4f37ec"><a class="time-chip" href="/comedy-atlas/event/anthony-jeselnik-wrath-of-man-66602/" aria-label="Sat, Jan 16 · 19:00 – view &amp; tickets"><time datetime="2027-01-16T19:00:00-05:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-119514" data-atlas-row data-atlas-ends="2027-01-16T00:30:00Z" data-atlas-show="kb08e7e5fb4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Late Nite Catechism: Til Death Do Us Part</div>
-        <div class="event-time"><time datetime="2027-01-15T19:30:00-05:00">Fri, Jan 15 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Charles Playhouse Theater 2</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119514/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-66602" data-atlas-row data-atlas-ends="2027-01-17T00:00:00Z" data-atlas-show="k201f4f37ec">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Anthony Jeselnik: Wrath of Man</div>
-        <div class="event-time"><time datetime="2027-01-16T19:00:00-05:00">Sat, Jan 16 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>The Wilbur</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/anthony-jeselnik-wrath-of-man-66602/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-119515" data-atlas-row data-atlas-ends="2027-01-17T00:30:00Z" data-atlas-show="kb08e7e5fb4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Late Nite Catechism: Til Death Do Us Part</div>
-        <div class="event-time"><time datetime="2027-01-16T19:30:00-05:00">Sat, Jan 16 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Charles Playhouse Theater 2</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119515/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-53179" data-atlas-row data-atlas-ends="2027-01-23T00:30:00Z" data-atlas-show="k0f0ec96bf3">
   <div class="event-card-inner">
@@ -373,19 +346,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>The Wilbur</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/aaron-chen-technology-53179/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-119517" data-atlas-row data-atlas-ends="2027-01-23T00:30:00Z" data-atlas-show="kb08e7e5fb4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Late Nite Catechism: Til Death Do Us Part</div>
-        <div class="event-time"><time datetime="2027-01-22T19:30:00-05:00">Fri, Jan 22 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Charles Playhouse Theater 2</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119517/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -402,19 +362,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-119518" data-atlas-row data-atlas-ends="2027-01-24T00:30:00Z" data-atlas-show="kb08e7e5fb4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Late Nite Catechism: Til Death Do Us Part</div>
-        <div class="event-time"><time datetime="2027-01-23T19:30:00-05:00">Sat, Jan 23 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Charles Playhouse Theater 2</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119518/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-71578" data-atlas-row data-atlas-ends="2027-01-30T00:30:00Z" data-atlas-show="ka6c62c9b68">
   <div class="event-card-inner">
     
@@ -428,44 +375,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-119520" data-atlas-row data-atlas-ends="2027-01-30T00:30:00Z" data-atlas-show="kb08e7e5fb4">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Late Nite Catechism: Til Death Do Us Part</div>
-        <div class="event-time"><time datetime="2027-01-29T19:30:00-05:00">Fri, Jan 29 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Charles Playhouse Theater 2</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119520/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-53339" data-atlas-row data-atlas-ends="2027-01-31T00:00:00Z" data-atlas-show="k555e233423">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Des Bishop: Grey Area Tour</div>
-        <div class="event-time"><time datetime="2027-01-30T19:00:00-05:00">Sat, Jan 30 · 19:00</time></div>
-      </div>
+      <div class="event-title">Des Bishop: Grey Area Tour</div>
       <div class="event-meta"><span>The Wilbur</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/des-bishop-grey-area-tour-53339/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Mar 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-53339" data-atlas-row data-atlas-ends="2027-01-31T00:00:00Z" data-atlas-show="k555e233423"><time datetime="2027-01-30T19:00:00-05:00">Sat, Jan 30 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/des-bishop-grey-area-tour-53339/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-119522" data-atlas-row data-atlas-ends="2027-01-31T00:30:00Z" data-atlas-show="kb08e7e5fb4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Late Nite Catechism: Til Death Do Us Part</div>
-        <div class="event-time"><time datetime="2027-01-30T19:30:00-05:00">Sat, Jan 30 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Charles Playhouse Theater 2</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119522/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Mar 13</span><span class="event-day-times"><div class="event-card" id="event-53840" data-atlas-row data-atlas-ends="2027-03-13T21:00:00Z" data-atlas-show="k555e233423"><a class="time-chip" href="/comedy-atlas/event/des-bishop-grey-area-tour-53840/" aria-label="Sat, Mar 13 · 16:00 – view &amp; tickets"><time datetime="2027-03-13T16:00:00-05:00">16:00</time></a></div><div class="event-card" id="event-53843" data-atlas-row data-atlas-ends="2027-03-14T00:00:00Z" data-atlas-show="k555e233423"><a class="time-chip" href="/comedy-atlas/event/des-bishop-grey-area-tour-53843/" aria-label="Sat, Mar 13 · 19:00 – view &amp; tickets"><time datetime="2027-03-13T19:00:00-05:00">19:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-75201" data-atlas-row data-atlas-ends="2027-02-06T00:30:00Z" data-atlas-show="ka86eca6308">
   <div class="event-card-inner">
@@ -480,19 +406,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-119524" data-atlas-row data-atlas-ends="2027-02-06T00:30:00Z" data-atlas-show="kb08e7e5fb4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Late Nite Catechism: Til Death Do Us Part</div>
-        <div class="event-time"><time datetime="2027-02-05T19:30:00-05:00">Fri, Feb 5 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Charles Playhouse Theater 2</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119524/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-115145" data-atlas-row data-atlas-ends="2027-02-07T00:00:00Z" data-atlas-show="k5e3d59daaf">
   <div class="event-card-inner">
     
@@ -503,19 +416,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>The Wilbur</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/marcus-d-wiley-115145/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-119526" data-atlas-row data-atlas-ends="2027-02-07T00:30:00Z" data-atlas-show="kb08e7e5fb4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Late Nite Catechism: Til Death Do Us Part</div>
-        <div class="event-time"><time datetime="2027-02-06T19:30:00-05:00">Sat, Feb 6 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Charles Playhouse Theater 2</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119526/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -558,19 +458,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-119528" data-atlas-row data-atlas-ends="2027-02-13T00:30:00Z" data-atlas-show="kb08e7e5fb4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Late Nite Catechism: Til Death Do Us Part</div>
-        <div class="event-time"><time datetime="2027-02-12T19:30:00-05:00">Fri, Feb 12 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Charles Playhouse Theater 2</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119528/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-119560" data-atlas-row data-atlas-ends="2027-02-13T00:30:00Z" data-atlas-show="kf06a0b7619">
   <div class="event-card-inner">
     
@@ -594,19 +481,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>The Wilbur</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/anthony-rodia-insanely-funny-tour-53525/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-119529" data-atlas-row data-atlas-ends="2027-02-14T00:30:00Z" data-atlas-show="kb08e7e5fb4">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Late Nite Catechism: Til Death Do Us Part</div>
-        <div class="event-time"><time datetime="2027-02-13T19:30:00-05:00">Sat, Feb 13 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Charles Playhouse Theater 2</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/late-nite-catechism-til-death-do-us-part-119529/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -662,57 +536,41 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-66631" data-atlas-row data-atlas-ends="2027-02-25T00:30:00Z" data-atlas-show="k053f59ea91">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Deric Cahill</div>
-        <div class="event-time"><time datetime="2027-02-24T19:30:00-05:00">Wed, Feb 24 · 19:30</time></div>
-      </div>
+      <div class="event-title">Deric Cahill</div>
       <div class="event-meta"><span>The Wilbur</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/deric-cahill-66631/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Thu, Feb 25</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-66631" data-atlas-row data-atlas-ends="2027-02-25T00:30:00Z" data-atlas-show="k053f59ea91"><time datetime="2027-02-24T19:30:00-05:00">Wed, Feb 24 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/deric-cahill-66631/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Feb 25</span><span class="event-day-times"><div class="event-card" id="event-59914" data-atlas-row data-atlas-ends="2027-02-26T00:30:00Z" data-atlas-show="k053f59ea91"><a class="time-chip" href="/comedy-atlas/event/deric-cahill-59914/" aria-label="Thu, Feb 25 · 19:30 – view &amp; tickets"><time datetime="2027-02-25T19:30:00-05:00">19:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-59914" data-atlas-row data-atlas-ends="2027-02-26T00:30:00Z" data-atlas-show="k053f59ea91">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Deric Cahill</div>
-        <div class="event-time"><time datetime="2027-02-25T19:30:00-05:00">Thu, Feb 25 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Wilbur</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/deric-cahill-59914/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-53665" data-atlas-row data-atlas-ends="2027-02-27T00:30:00Z" data-atlas-show="kcb71d92aff">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Brian Regan</div>
-        <div class="event-time"><time datetime="2027-02-26T19:30:00-05:00">Fri, Feb 26 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Wilbur</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/brian-regan-53665/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-75121" data-atlas-row data-atlas-ends="2027-02-28T00:00:00Z" data-atlas-show="kcb71d92aff">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Brian Regan</div>
-        <div class="event-time"><time datetime="2027-02-27T19:00:00-05:00">Sat, Feb 27 · 19:00</time></div>
-      </div>
+      <div class="event-title">Brian Regan</div>
       <div class="event-meta"><span>The Wilbur</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/brian-regan-75121/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Feb 27</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-53665" data-atlas-row data-atlas-ends="2027-02-27T00:30:00Z" data-atlas-show="kcb71d92aff"><time datetime="2027-02-26T19:30:00-05:00">Fri, Feb 26 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/brian-regan-53665/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 27</span><span class="event-day-times"><div class="event-card" id="event-75121" data-atlas-row data-atlas-ends="2027-02-28T00:00:00Z" data-atlas-show="kcb71d92aff"><a class="time-chip" href="/comedy-atlas/event/brian-regan-75121/" aria-label="Sat, Feb 27 · 19:00 – view &amp; tickets"><time datetime="2027-02-27T19:00:00-05:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-66869" data-atlas-row data-atlas-ends="2027-03-06T00:30:00Z" data-atlas-show="k4661d2670d">
   <div class="event-card-inner">
@@ -779,44 +637,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-53840" data-atlas-row data-atlas-ends="2027-03-13T21:00:00Z" data-atlas-show="k555e233423">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Des Bishop: Grey Area Tour</div>
-        <div class="event-time"><time datetime="2027-03-13T16:00:00-05:00">Sat, Mar 13 · 16:00</time></div>
-      </div>
-      <div class="event-meta"><span>The Wilbur</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/des-bishop-grey-area-tour-53840/">View &amp; tickets →</a>
+      <div class="event-title">Pete Holmes: We&#x27;re Having Fun</div>
+      <div class="event-meta"><span>The Wilbur</span></div>
+      <div class="event-cadence">2 dates, through Sun, Mar 21</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-53877" data-atlas-row data-atlas-ends="2027-03-19T23:30:00Z" data-atlas-show="k78fd1618b8"><time datetime="2027-03-19T19:30:00-04:00">Fri, Mar 19 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/pete-holmes-we-re-having-fun/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-53843" data-atlas-row data-atlas-ends="2027-03-14T00:00:00Z" data-atlas-show="k555e233423">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Des Bishop: Grey Area Tour</div>
-        <div class="event-time"><time datetime="2027-03-13T19:00:00-05:00">Sat, Mar 13 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>The Wilbur</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/des-bishop-grey-area-tour-53843/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Mar 21</span><span class="event-day-times"><div class="event-card" id="event-86816" data-atlas-row data-atlas-ends="2027-03-21T23:00:00Z" data-atlas-show="k78fd1618b8"><a class="time-chip" href="/comedy-atlas/event/pete-holmes-we-re-having-fun-86816/" aria-label="Sun, Mar 21 · 19:00 – view &amp; tickets"><time datetime="2027-03-21T19:00:00-04:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-53877" data-atlas-row data-atlas-ends="2027-03-19T23:30:00Z" data-atlas-show="k78fd1618b8">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Pete Holmes: We&#x27;re Having Fun</div>
-        <div class="event-time"><time datetime="2027-03-19T19:30:00-04:00">Fri, Mar 19 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Wilbur</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/pete-holmes-we-re-having-fun/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-53878" data-atlas-row data-atlas-ends="2027-03-19T23:30:00Z" data-atlas-show="ka2a40d71af">
   <div class="event-card-inner">
@@ -857,19 +694,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-86816" data-atlas-row data-atlas-ends="2027-03-21T23:00:00Z" data-atlas-show="k78fd1618b8">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Pete Holmes: We&#x27;re Having Fun</div>
-        <div class="event-time"><time datetime="2027-03-21T19:00:00-04:00">Sun, Mar 21 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>The Wilbur</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/pete-holmes-we-re-having-fun-86816/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-53939" data-atlas-row data-atlas-ends="2027-03-26T23:30:00Z" data-atlas-show="kdff34ab5b2">
   <div class="event-card-inner">
     
@@ -883,31 +707,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-66654" data-atlas-row data-atlas-ends="2027-03-31T23:30:00Z" data-atlas-show="k3c85f62cf2">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jimmy O. Yang Has No Friends Tour</div>
-        <div class="event-time"><time datetime="2027-03-31T19:30:00-04:00">Wed, Mar 31 · 19:30</time></div>
-      </div>
+      <div class="event-title">Jimmy O. Yang Has No Friends Tour</div>
       <div class="event-meta"><span>The Wilbur</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jimmy-o-yang-has-no-friends-tour-66654/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Thu, Apr 1</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-66654" data-atlas-row data-atlas-ends="2027-03-31T23:30:00Z" data-atlas-show="k3c85f62cf2"><time datetime="2027-03-31T19:30:00-04:00">Wed, Mar 31 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/jimmy-o-yang-has-no-friends-tour-66654/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-64322" data-atlas-row data-atlas-ends="2027-04-01T23:30:00Z" data-atlas-show="k3c85f62cf2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jimmy O. Yang Has No Friends Tour</div>
-        <div class="event-time"><time datetime="2027-04-01T19:30:00-04:00">Thu, Apr 1 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Wilbur</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jimmy-o-yang-has-no-friends-tour-64322/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Apr 1</span><span class="event-day-times"><div class="event-card" id="event-64322" data-atlas-row data-atlas-ends="2027-04-01T23:30:00Z" data-atlas-show="k3c85f62cf2"><a class="time-chip" href="/comedy-atlas/event/jimmy-o-yang-has-no-friends-tour-64322/" aria-label="Thu, Apr 1 · 19:30 – view &amp; tickets"><time datetime="2027-04-01T19:30:00-04:00">19:30</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-115214" data-atlas-row data-atlas-ends="2027-04-02T23:00:00Z" data-atlas-show="k354fae66c3">
   <div class="event-card-inner">
@@ -935,31 +751,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-54011" data-atlas-row data-atlas-ends="2027-04-09T23:30:00Z" data-atlas-show="k9f5350743b">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Usama Siddiquee</div>
-        <div class="event-time"><time datetime="2027-04-09T19:30:00-04:00">Fri, Apr 9 · 19:30</time></div>
-      </div>
+      <div class="event-title">Usama Siddiquee</div>
       <div class="event-meta"><span>The Wilbur</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/usama-siddiquee-54011/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Apr 10</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-54011" data-atlas-row data-atlas-ends="2027-04-09T23:30:00Z" data-atlas-show="k9f5350743b"><time datetime="2027-04-09T19:30:00-04:00">Fri, Apr 9 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/usama-siddiquee-54011/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-54037" data-atlas-row data-atlas-ends="2027-04-10T23:00:00Z" data-atlas-show="k9f5350743b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Usama Siddiquee</div>
-        <div class="event-time"><time datetime="2027-04-10T19:00:00-04:00">Sat, Apr 10 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>The Wilbur</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/usama-siddiquee-54037/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Apr 10</span><span class="event-day-times"><div class="event-card" id="event-54037" data-atlas-row data-atlas-ends="2027-04-10T23:00:00Z" data-atlas-show="k9f5350743b"><a class="time-chip" href="/comedy-atlas/event/usama-siddiquee-54037/" aria-label="Sat, Apr 10 · 19:00 – view &amp; tickets"><time datetime="2027-04-10T19:00:00-04:00">19:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-54077" data-atlas-row data-atlas-ends="2027-04-16T23:30:00Z" data-atlas-show="kef5c1cabfb">
   <div class="event-card-inner">
@@ -1052,31 +860,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-64862" data-atlas-row data-atlas-ends="2027-05-14T23:00:00Z" data-atlas-show="k578c36073e">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JOSH JOHNSON&#x27;S COMEDY BAND CAMP</div>
-        <div class="event-time"><time datetime="2027-05-14T19:00:00-04:00">Fri, May 14 · 19:00</time></div>
-      </div>
+      <div class="event-title">JOSH JOHNSON&#x27;S COMEDY BAND CAMP</div>
       <div class="event-meta"><span>Boch Center Wang Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/josh-johnson-s-comedy-band-camp-64862/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, May 15</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-64862" data-atlas-row data-atlas-ends="2027-05-14T23:00:00Z" data-atlas-show="k578c36073e"><time datetime="2027-05-14T19:00:00-04:00">Fri, May 14 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/josh-johnson-s-comedy-band-camp-64862/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-64866" data-atlas-row data-atlas-ends="2027-05-16T00:30:00Z" data-atlas-show="k578c36073e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">JOSH JOHNSON&#x27;S COMEDY BAND CAMP</div>
-        <div class="event-time"><time datetime="2027-05-15T20:30:00-04:00">Sat, May 15 · 20:30</time></div>
-      </div>
-      <div class="event-meta"><span>Boch Center Wang Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/josh-johnson-s-comedy-band-camp-64866/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, May 15</span><span class="event-day-times"><div class="event-card" id="event-64866" data-atlas-row data-atlas-ends="2027-05-16T00:30:00Z" data-atlas-show="k578c36073e"><a class="time-chip" href="/comedy-atlas/event/josh-johnson-s-comedy-band-camp-64866/" aria-label="Sat, May 15 · 20:30 – view &amp; tickets"><time datetime="2027-05-15T20:30:00-04:00">20:30</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-115243" data-atlas-row data-atlas-ends="2027-05-21T23:30:00Z" data-atlas-show="kafdac0a2c7">
   <div class="event-card-inner">
@@ -1104,31 +904,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-67158" data-atlas-row data-atlas-ends="2027-06-18T23:00:00Z" data-atlas-show="k8b43cc8fba">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jimmy Carr: Killing Jokes</div>
-        <div class="event-time"><time datetime="2027-06-18T19:00:00-04:00">Fri, Jun 18 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Boch Center Wang Theatre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jimmy-carr-killing-jokes-67158/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-71570" data-atlas-row data-atlas-ends="2027-06-20T23:00:00Z" data-atlas-show="k8b43cc8fba">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jimmy Carr: Killing Jokes</div>
-        <div class="event-time"><time datetime="2027-06-20T19:00:00-04:00">Sun, Jun 20 · 19:00</time></div>
-      </div>
+      <div class="event-title">Jimmy Carr: Killing Jokes</div>
       <div class="event-meta"><span>Boch Center Wang Theatre</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jimmy-carr-killing-jokes-71570/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, Jun 20</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-67158" data-atlas-row data-atlas-ends="2027-06-18T23:00:00Z" data-atlas-show="k8b43cc8fba"><time datetime="2027-06-18T19:00:00-04:00">Fri, Jun 18 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/jimmy-carr-killing-jokes-67158/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Jun 20</span><span class="event-day-times"><div class="event-card" id="event-71570" data-atlas-row data-atlas-ends="2027-06-20T23:00:00Z" data-atlas-show="k8b43cc8fba"><a class="time-chip" href="/comedy-atlas/event/jimmy-carr-killing-jokes-71570/" aria-label="Sun, Jun 20 · 19:00 – view &amp; tickets"><time datetime="2027-06-20T19:00:00-04:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-82218" data-atlas-row data-atlas-ends="2027-08-21T23:00:00Z" data-atlas-show="kbf6ec62028">
   <div class="event-card-inner">
@@ -1191,6 +983,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

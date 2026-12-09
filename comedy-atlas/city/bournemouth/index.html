@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -194,44 +219,80 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 
 <section id="atlas-city-venues"><h2 class="section-heading">Comedy venues in Bournemouth</h2><ul><li>Bournemouth International Centre <span class="place-meta">7 upcoming shows</span></li><li>Bournemouth Pavilion <span class="place-meta">6 upcoming shows</span></li><li>Hotel Celebrity <span class="place-meta">4 upcoming shows</span></li><li>Canvas <span class="place-meta">1 upcoming show</span></li><li>Chaplins Cellar Bar <span class="place-meta">1 upcoming show</span></li><li>Helch Market <span class="place-meta">1 upcoming show</span></li><li>Rubyz Cabaret <span class="place-meta">1 upcoming show</span></li><li>The Fishermans Haunt <span class="place-meta">1 upcoming show</span></li><li>The Snug <span class="place-meta">1 upcoming show</span></li></ul></section><section id="atlas-city-nights"><h2 class="section-heading">Regular nights in Bournemouth</h2><ul><li>Jaggers Comedy Club - Saturday Stand Up in Bournemouth at Canvas <span class="place-meta">27 upcoming dates, every Saturday; next Sat 20 Feb</span></li><li>Laughing Bellys Comedy At The Snug at The Snug <span class="place-meta">16 upcoming dates, every Wednesday; next Wed 9 Dec</span></li><li>MEN Girls at Rubyz Cabaret | Bournemouth Drag Show at Hotel Celebrity <span class="place-meta">11 upcoming dates, every Saturday; next Sat 12 Jun</span></li><li>Gimme Gimme Gimme at Rubyz Cabaret | Bournemouth Drag Show at Hotel Celebrity <span class="place-meta">10 upcoming dates, every Saturday; next Sat 23 Jan</span></li><li>Little Orphan Fannie at Rubyz Cabaret | Bournemouth Drag Show at Hotel Celebrity <span class="place-meta">10 upcoming dates, every Saturday; next Sat 3 Apr</span></li><li>Comedy At Caplins Bar at Chaplins Cellar Bar <span class="place-meta">9 upcoming dates, every Monday; next Mon 21 Dec</span></li><li>Comedy At The Fishermans Haunt at The Fishermans Haunt <span class="place-meta">9 upcoming dates, every Friday; next Fri 11 Dec</span></li><li>Laugh Out Loud Comedy Club - Bournemouth at Bournemouth Pavilion <span class="place-meta">5 upcoming dates, mostly Fridays; next Fri 18 Dec</span></li></ul></section>
 <h2 class="section-heading">Upcoming shows</h2>
-<div class="event-card" id="event-58726" data-atlas-row data-atlas-ends="2026-12-09T19:30:00Z" data-atlas-show="k6428fc152f">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laughing Bellys Comedy At The Snug</div>
-        <div class="event-time"><time datetime="2026-12-09T19:30:00+00:00">Wed, Dec 9 · 19:30</time></div>
-      </div>
+      <div class="event-title">Laughing Bellys Comedy At The Snug</div>
       <div class="event-meta"><span>The Snug</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-58726/">View &amp; tickets →</a>
+      <div class="event-cadence">16 dates, through Wed, Aug 11</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-58726" data-atlas-row data-atlas-ends="2026-12-09T19:30:00Z" data-atlas-show="k6428fc152f"><time datetime="2026-12-09T19:30:00+00:00">Wed, Dec 9 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-58726/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>15 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Jan 13</span><span class="event-day-times"><div class="event-card" id="event-88336" data-atlas-row data-atlas-ends="2027-01-13T19:30:00Z" data-atlas-show="k6428fc152f"><a class="time-chip" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88336/" aria-label="Wed, Jan 13 · 19:30 – view &amp; tickets"><time datetime="2027-01-13T19:30:00+00:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jan 27</span><span class="event-day-times"><div class="event-card" id="event-88338" data-atlas-row data-atlas-ends="2027-01-27T19:30:00Z" data-atlas-show="k6428fc152f"><a class="time-chip" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88338/" aria-label="Wed, Jan 27 · 19:30 – view &amp; tickets"><time datetime="2027-01-27T19:30:00+00:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Feb 10</span><span class="event-day-times"><div class="event-card" id="event-88340" data-atlas-row data-atlas-ends="2027-02-10T19:30:00Z" data-atlas-show="k6428fc152f"><a class="time-chip" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88340/" aria-label="Wed, Feb 10 · 19:30 – view &amp; tickets"><time datetime="2027-02-10T19:30:00+00:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Feb 24</span><span class="event-day-times"><div class="event-card" id="event-88342" data-atlas-row data-atlas-ends="2027-02-24T19:30:00Z" data-atlas-show="k6428fc152f"><a class="time-chip" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88342/" aria-label="Wed, Feb 24 · 19:30 – view &amp; tickets"><time datetime="2027-02-24T19:30:00+00:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Mar 10</span><span class="event-day-times"><div class="event-card" id="event-88344" data-atlas-row data-atlas-ends="2027-03-10T19:30:00Z" data-atlas-show="k6428fc152f"><a class="time-chip" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88344/" aria-label="Wed, Mar 10 · 19:30 – view &amp; tickets"><time datetime="2027-03-10T19:30:00+00:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Mar 24</span><span class="event-day-times"><div class="event-card" id="event-88346" data-atlas-row data-atlas-ends="2027-03-24T19:30:00Z" data-atlas-show="k6428fc152f"><a class="time-chip" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88346/" aria-label="Wed, Mar 24 · 19:30 – view &amp; tickets"><time datetime="2027-03-24T19:30:00+00:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Apr 14</span><span class="event-day-times"><div class="event-card" id="event-88348" data-atlas-row data-atlas-ends="2027-04-14T18:30:00Z" data-atlas-show="k6428fc152f"><a class="time-chip" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88348/" aria-label="Wed, Apr 14 · 19:30 – view &amp; tickets"><time datetime="2027-04-14T19:30:00+01:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Apr 28</span><span class="event-day-times"><div class="event-card" id="event-88350" data-atlas-row data-atlas-ends="2027-04-28T18:30:00Z" data-atlas-show="k6428fc152f"><a class="time-chip" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88350/" aria-label="Wed, Apr 28 · 19:30 – view &amp; tickets"><time datetime="2027-04-28T19:30:00+01:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, May 12</span><span class="event-day-times"><div class="event-card" id="event-88352" data-atlas-row data-atlas-ends="2027-05-12T18:30:00Z" data-atlas-show="k6428fc152f"><a class="time-chip" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88352/" aria-label="Wed, May 12 · 19:30 – view &amp; tickets"><time datetime="2027-05-12T19:30:00+01:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, May 26</span><span class="event-day-times"><div class="event-card" id="event-88354" data-atlas-row data-atlas-ends="2027-05-26T18:30:00Z" data-atlas-show="k6428fc152f"><a class="time-chip" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88354/" aria-label="Wed, May 26 · 19:30 – view &amp; tickets"><time datetime="2027-05-26T19:30:00+01:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jun 9</span><span class="event-day-times"><div class="event-card" id="event-88356" data-atlas-row data-atlas-ends="2027-06-09T18:30:00Z" data-atlas-show="k6428fc152f"><a class="time-chip" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88356/" aria-label="Wed, Jun 9 · 19:30 – view &amp; tickets"><time datetime="2027-06-09T19:30:00+01:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jun 23</span><span class="event-day-times"><div class="event-card" id="event-88358" data-atlas-row data-atlas-ends="2027-06-23T18:30:00Z" data-atlas-show="k6428fc152f"><a class="time-chip" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88358/" aria-label="Wed, Jun 23 · 19:30 – view &amp; tickets"><time datetime="2027-06-23T19:30:00+01:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jul 14</span><span class="event-day-times"><div class="event-card" id="event-88360" data-atlas-row data-atlas-ends="2027-07-14T18:30:00Z" data-atlas-show="k6428fc152f"><a class="time-chip" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88360/" aria-label="Wed, Jul 14 · 19:30 – view &amp; tickets"><time datetime="2027-07-14T19:30:00+01:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jul 28</span><span class="event-day-times"><div class="event-card" id="event-88362" data-atlas-row data-atlas-ends="2027-07-28T18:30:00Z" data-atlas-show="k6428fc152f"><a class="time-chip" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88362/" aria-label="Wed, Jul 28 · 19:30 – view &amp; tickets"><time datetime="2027-07-28T19:30:00+01:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Aug 11</span><span class="event-day-times"><div class="event-card" id="event-88364" data-atlas-row data-atlas-ends="2027-08-11T18:30:00Z" data-atlas-show="k6428fc152f"><a class="time-chip" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88364/" aria-label="Wed, Aug 11 · 19:30 – view &amp; tickets"><time datetime="2027-08-11T19:30:00+01:00">19:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-58729" data-atlas-row data-atlas-ends="2026-12-11T19:30:00Z" data-atlas-show="k2bf52f1c56">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy At The Fishermans Haunt</div>
-        <div class="event-time"><time datetime="2026-12-11T19:30:00+00:00">Fri, Dec 11 · 19:30</time></div>
-      </div>
+      <div class="event-title">Comedy At The Fishermans Haunt</div>
       <div class="event-meta"><span>The Fishermans Haunt</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-at-the-fishermans-haunt-58729/">View &amp; tickets →</a>
+      <div class="event-cadence">9 dates, through Fri, Aug 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-58729" data-atlas-row data-atlas-ends="2026-12-11T19:30:00Z" data-atlas-show="k2bf52f1c56"><time datetime="2026-12-11T19:30:00+00:00">Fri, Dec 11 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/comedy-at-the-fishermans-haunt-58729/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>8 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jan 8</span><span class="event-day-times"><div class="event-card" id="event-93087" data-atlas-row data-atlas-ends="2027-01-08T19:30:00Z" data-atlas-show="k2bf52f1c56"><a class="time-chip" href="/comedy-atlas/event/comedy-at-the-fishermans-haunt-93087/" aria-label="Fri, Jan 8 · 19:30 – view &amp; tickets"><time datetime="2027-01-08T19:30:00+00:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Feb 12</span><span class="event-day-times"><div class="event-card" id="event-93088" data-atlas-row data-atlas-ends="2027-02-12T19:30:00Z" data-atlas-show="k2bf52f1c56"><a class="time-chip" href="/comedy-atlas/event/comedy-at-the-fishermans-haunt-93088/" aria-label="Fri, Feb 12 · 19:30 – view &amp; tickets"><time datetime="2027-02-12T19:30:00+00:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Mar 12</span><span class="event-day-times"><div class="event-card" id="event-93089" data-atlas-row data-atlas-ends="2027-03-12T19:30:00Z" data-atlas-show="k2bf52f1c56"><a class="time-chip" href="/comedy-atlas/event/comedy-at-the-fishermans-haunt-93089/" aria-label="Fri, Mar 12 · 19:30 – view &amp; tickets"><time datetime="2027-03-12T19:30:00+00:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 9</span><span class="event-day-times"><div class="event-card" id="event-93090" data-atlas-row data-atlas-ends="2027-04-09T18:30:00Z" data-atlas-show="k2bf52f1c56"><a class="time-chip" href="/comedy-atlas/event/comedy-at-the-fishermans-haunt-93090/" aria-label="Fri, Apr 9 · 19:30 – view &amp; tickets"><time datetime="2027-04-09T19:30:00+01:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, May 14</span><span class="event-day-times"><div class="event-card" id="event-93091" data-atlas-row data-atlas-ends="2027-05-14T18:30:00Z" data-atlas-show="k2bf52f1c56"><a class="time-chip" href="/comedy-atlas/event/comedy-at-the-fishermans-haunt-93091/" aria-label="Fri, May 14 · 19:30 – view &amp; tickets"><time datetime="2027-05-14T19:30:00+01:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jun 11</span><span class="event-day-times"><div class="event-card" id="event-93092" data-atlas-row data-atlas-ends="2027-06-11T18:30:00Z" data-atlas-show="k2bf52f1c56"><a class="time-chip" href="/comedy-atlas/event/comedy-at-the-fishermans-haunt-93092/" aria-label="Fri, Jun 11 · 19:30 – view &amp; tickets"><time datetime="2027-06-11T19:30:00+01:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jul 9</span><span class="event-day-times"><div class="event-card" id="event-93093" data-atlas-row data-atlas-ends="2027-07-09T18:30:00Z" data-atlas-show="k2bf52f1c56"><a class="time-chip" href="/comedy-atlas/event/comedy-at-the-fishermans-haunt-93093/" aria-label="Fri, Jul 9 · 19:30 – view &amp; tickets"><time datetime="2027-07-09T19:30:00+01:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Aug 13</span><span class="event-day-times"><div class="event-card" id="event-93094" data-atlas-row data-atlas-ends="2027-08-13T18:30:00Z" data-atlas-show="k2bf52f1c56"><a class="time-chip" href="/comedy-atlas/event/comedy-at-the-fishermans-haunt-93094/" aria-label="Fri, Aug 13 · 19:30 – view &amp; tickets"><time datetime="2027-08-13T19:30:00+01:00">19:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-58731" data-atlas-row data-atlas-ends="2026-12-12T19:00:00Z" data-atlas-show="kc0e734718d">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">FOXY SCROOGE A Modern Take on A Christmas Carol</div>
-        <div class="event-time"><time datetime="2026-12-12T19:00:00+00:00">Sat, Dec 12 · 19:00</time></div>
-      </div>
+      <div class="event-title">FOXY SCROOGE A Modern Take on A Christmas Carol</div>
       <div class="event-meta"><span>Rubyz Cabaret</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/foxy-scrooge-a-modern-take-on-a-christmas-carol-58731/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Dec 19</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-58731" data-atlas-row data-atlas-ends="2026-12-12T19:00:00Z" data-atlas-show="kc0e734718d"><time datetime="2026-12-12T19:00:00+00:00">Sat, Dec 12 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/foxy-scrooge-a-modern-take-on-a-christmas-carol-58731/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Dec 19</span><span class="event-day-times"><div class="event-card" id="event-58738" data-atlas-row data-atlas-ends="2026-12-19T19:00:00Z" data-atlas-show="kc0e734718d"><a class="time-chip" href="/comedy-atlas/event/foxy-scrooge-a-modern-take-on-a-christmas-carol-58738/" aria-label="Sat, Dec 19 · 19:00 – view &amp; tickets"><time datetime="2026-12-19T19:00:00+00:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-58733" data-atlas-row data-atlas-ends="2026-12-15T19:30:00Z" data-atlas-show="k238349276a">
   <div class="event-card-inner">
@@ -246,291 +307,156 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-46866" data-atlas-row data-atlas-ends="2026-12-18T20:00:00Z" data-atlas-show="kb4444668a7">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laugh Out Loud Comedy Club - Bournemouth</div>
-        <div class="event-time"><time datetime="2026-12-18T20:00:00+00:00">Fri, Dec 18 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bournemouth Pavilion</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laugh-out-loud-comedy-club-bournemouth-46866/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-58738" data-atlas-row data-atlas-ends="2026-12-19T19:00:00Z" data-atlas-show="kc0e734718d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">FOXY SCROOGE A Modern Take on A Christmas Carol</div>
-        <div class="event-time"><time datetime="2026-12-19T19:00:00+00:00">Sat, Dec 19 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Rubyz Cabaret</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/foxy-scrooge-a-modern-take-on-a-christmas-carol-58738/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-58740" data-atlas-row data-atlas-ends="2026-12-21T07:30:00Z" data-atlas-show="kd00866b692">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy At Caplins Bar</div>
-        <div class="event-time"><time datetime="2026-12-21T07:30:00+00:00">Mon, Dec 21 · 07:30</time></div>
-      </div>
-      <div class="event-meta"><span>Chaplins Cellar Bar</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-at-caplins-bar-58740/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93087" data-atlas-row data-atlas-ends="2027-01-08T19:30:00Z" data-atlas-show="k2bf52f1c56">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy At The Fishermans Haunt</div>
-        <div class="event-time"><time datetime="2027-01-08T19:30:00+00:00">Fri, Jan 8 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Fishermans Haunt</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-at-the-fishermans-haunt-93087/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-70279" data-atlas-row data-atlas-ends="2027-01-11T19:30:00Z" data-atlas-show="k9c781b564d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ricky Gervais: Legend</div>
-        <div class="event-time"><time datetime="2027-01-11T19:30:00+00:00">Mon, Jan 11 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Bournemouth International Centre</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ricky-gervais-legend-70279/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-73924" data-atlas-row data-atlas-ends="2027-01-12T19:30:00Z" data-atlas-show="k9c781b564d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ricky Gervais: Legend</div>
-        <div class="event-time"><time datetime="2027-01-12T19:30:00+00:00">Tue, Jan 12 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Bournemouth International Centre</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ricky-gervais-legend-73924/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-88336" data-atlas-row data-atlas-ends="2027-01-13T19:30:00Z" data-atlas-show="k6428fc152f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laughing Bellys Comedy At The Snug</div>
-        <div class="event-time"><time datetime="2027-01-13T19:30:00+00:00">Wed, Jan 13 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Snug</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88336/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114030" data-atlas-row data-atlas-ends="2027-01-15T20:00:00Z" data-atlas-show="kb4444668a7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laugh Out Loud Comedy Club - Bournemouth</div>
-        <div class="event-time"><time datetime="2027-01-15T20:00:00+00:00">Fri, Jan 15 · 20:00</time></div>
-      </div>
+      <div class="event-title">Laugh Out Loud Comedy Club - Bournemouth</div>
       <div class="event-meta"><span>Bournemouth Pavilion</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laugh-out-loud-comedy-club-bournemouth-114030/">View &amp; tickets →</a>
+      <div class="event-cadence">5 dates, through Sat, May 8</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-46866" data-atlas-row data-atlas-ends="2026-12-18T20:00:00Z" data-atlas-show="kb4444668a7"><time datetime="2026-12-18T20:00:00+00:00">Fri, Dec 18 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/laugh-out-loud-comedy-club-bournemouth-46866/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>4 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jan 15</span><span class="event-day-times"><div class="event-card" id="event-114030" data-atlas-row data-atlas-ends="2027-01-15T20:00:00Z" data-atlas-show="kb4444668a7"><a class="time-chip" href="/comedy-atlas/event/laugh-out-loud-comedy-club-bournemouth-114030/" aria-label="Fri, Jan 15 · 20:00 – view &amp; tickets"><time datetime="2027-01-15T20:00:00+00:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Mar 26</span><span class="event-day-times"><div class="event-card" id="event-114036" data-atlas-row data-atlas-ends="2027-03-26T20:00:00Z" data-atlas-show="kb4444668a7"><a class="time-chip" href="/comedy-atlas/event/laugh-out-loud-comedy-club-bournemouth-114036/" aria-label="Fri, Mar 26 · 20:00 – view &amp; tickets"><time datetime="2027-03-26T20:00:00+00:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 9</span><span class="event-day-times"><div class="event-card" id="event-114038" data-atlas-row data-atlas-ends="2027-04-09T19:00:00Z" data-atlas-show="kb4444668a7"><a class="time-chip" href="/comedy-atlas/event/laugh-out-loud-comedy-club-bournemouth-114038/" aria-label="Fri, Apr 9 · 20:00 – view &amp; tickets"><time datetime="2027-04-09T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 8</span><span class="event-day-times"><div class="event-card" id="event-114044" data-atlas-row data-atlas-ends="2027-05-08T19:00:00Z" data-atlas-show="kb4444668a7"><a class="time-chip" href="/comedy-atlas/event/laugh-out-loud-comedy-club-bournemouth-114044/" aria-label="Sat, May 8 · 20:00 – view &amp; tickets"><time datetime="2027-05-08T20:00:00+01:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-88337" data-atlas-row data-atlas-ends="2027-01-18T07:30:00Z" data-atlas-show="kd00866b692">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy At Caplins Bar</div>
-        <div class="event-time"><time datetime="2027-01-18T07:30:00+00:00">Mon, Jan 18 · 07:30</time></div>
-      </div>
+      <div class="event-title">Comedy At Caplins Bar</div>
       <div class="event-meta"><span>Chaplins Cellar Bar</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-at-caplins-bar-88337/">View &amp; tickets →</a>
+      <div class="event-cadence">9 dates, through Mon, Aug 16</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-58740" data-atlas-row data-atlas-ends="2026-12-21T07:30:00Z" data-atlas-show="kd00866b692"><time datetime="2026-12-21T07:30:00+00:00">Mon, Dec 21 · 07:30</time><a class="ticket-link" href="/comedy-atlas/event/comedy-at-caplins-bar-58740/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>8 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Mon, Jan 18</span><span class="event-day-times"><div class="event-card" id="event-88337" data-atlas-row data-atlas-ends="2027-01-18T07:30:00Z" data-atlas-show="kd00866b692"><a class="time-chip" href="/comedy-atlas/event/comedy-at-caplins-bar-88337/" aria-label="Mon, Jan 18 · 07:30 – view &amp; tickets"><time datetime="2027-01-18T07:30:00+00:00">07:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Feb 15</span><span class="event-day-times"><div class="event-card" id="event-88341" data-atlas-row data-atlas-ends="2027-02-15T07:30:00Z" data-atlas-show="kd00866b692"><a class="time-chip" href="/comedy-atlas/event/comedy-at-caplins-bar-88341/" aria-label="Mon, Feb 15 · 07:30 – view &amp; tickets"><time datetime="2027-02-15T07:30:00+00:00">07:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Mar 15</span><span class="event-day-times"><div class="event-card" id="event-88345" data-atlas-row data-atlas-ends="2027-03-15T07:30:00Z" data-atlas-show="kd00866b692"><a class="time-chip" href="/comedy-atlas/event/comedy-at-caplins-bar-88345/" aria-label="Mon, Mar 15 · 07:30 – view &amp; tickets"><time datetime="2027-03-15T07:30:00+00:00">07:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Apr 19</span><span class="event-day-times"><div class="event-card" id="event-88349" data-atlas-row data-atlas-ends="2027-04-19T06:30:00Z" data-atlas-show="kd00866b692"><a class="time-chip" href="/comedy-atlas/event/comedy-at-caplins-bar-88349/" aria-label="Mon, Apr 19 · 07:30 – view &amp; tickets"><time datetime="2027-04-19T07:30:00+01:00">07:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, May 17</span><span class="event-day-times"><div class="event-card" id="event-88353" data-atlas-row data-atlas-ends="2027-05-17T06:30:00Z" data-atlas-show="kd00866b692"><a class="time-chip" href="/comedy-atlas/event/comedy-at-caplins-bar-88353/" aria-label="Mon, May 17 · 07:30 – view &amp; tickets"><time datetime="2027-05-17T07:30:00+01:00">07:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Jun 21</span><span class="event-day-times"><div class="event-card" id="event-88357" data-atlas-row data-atlas-ends="2027-06-21T06:30:00Z" data-atlas-show="kd00866b692"><a class="time-chip" href="/comedy-atlas/event/comedy-at-caplins-bar-88357/" aria-label="Mon, Jun 21 · 07:30 – view &amp; tickets"><time datetime="2027-06-21T07:30:00+01:00">07:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Jul 19</span><span class="event-day-times"><div class="event-card" id="event-88361" data-atlas-row data-atlas-ends="2027-07-19T06:30:00Z" data-atlas-show="kd00866b692"><a class="time-chip" href="/comedy-atlas/event/comedy-at-caplins-bar-88361/" aria-label="Mon, Jul 19 · 07:30 – view &amp; tickets"><time datetime="2027-07-19T07:30:00+01:00">07:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Aug 16</span><span class="event-day-times"><div class="event-card" id="event-88365" data-atlas-row data-atlas-ends="2027-08-16T06:30:00Z" data-atlas-show="kd00866b692"><a class="time-chip" href="/comedy-atlas/event/comedy-at-caplins-bar-88365/" aria-label="Mon, Aug 16 · 07:30 – view &amp; tickets"><time datetime="2027-08-16T07:30:00+01:00">07:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-118072" data-atlas-row data-atlas-ends="2027-01-23T19:00:00Z" data-atlas-show="k74c316a243">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Gimme Gimme Gimme at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-01-23T19:00:00+00:00">Sat, Jan 23 · 19:00</time></div>
-      </div>
+      <div class="event-title">Ricky Gervais: Legend</div>
+      <div class="event-meta"><span>Bournemouth International Centre</span></div>
+      <div class="event-cadence">2 dates, through Tue, Jan 12</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-70279" data-atlas-row data-atlas-ends="2027-01-11T19:30:00Z" data-atlas-show="k9c781b564d"><time datetime="2027-01-11T19:30:00+00:00">Mon, Jan 11 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/ricky-gervais-legend-70279/">View &amp; tickets →</a></div></div>
+      
+    </div>
+  </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Jan 12</span><span class="event-day-times"><div class="event-card" id="event-73924" data-atlas-row data-atlas-ends="2027-01-12T19:30:00Z" data-atlas-show="k9c781b564d"><a class="time-chip" href="/comedy-atlas/event/ricky-gervais-legend-73924/" aria-label="Tue, Jan 12 · 19:30 – view &amp; tickets"><time datetime="2027-01-12T19:30:00+00:00">19:30</time></a></div></span></div>
+    </div>
+  </details>
+</div>
+<div class="event-group" data-atlas-group>
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-title">Gimme Gimme Gimme at Rubyz Cabaret | Bournemouth Drag Show</div>
       <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/gimme-gimme-gimme-at-rubyz-cabaret-bournemouth-drag-show/">View &amp; tickets →</a>
+      <div class="event-cadence">Every Saturday · 10 dates</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-118072" data-atlas-row data-atlas-ends="2027-01-23T19:00:00Z" data-atlas-show="k74c316a243"><time datetime="2027-01-23T19:00:00+00:00">Sat, Jan 23 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/gimme-gimme-gimme-at-rubyz-cabaret-bournemouth-drag-show/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>9 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jan 30</span><span class="event-day-times"><div class="event-card" id="event-118073" data-atlas-row data-atlas-ends="2027-01-30T19:00:00Z" data-atlas-show="k74c316a243"><a class="time-chip" href="/comedy-atlas/event/gimme-gimme-gimme-at-rubyz-cabaret-bournemouth-drag-show-118073/" aria-label="Sat, Jan 30 · 19:00 – view &amp; tickets"><time datetime="2027-01-30T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 6</span><span class="event-day-times"><div class="event-card" id="event-118074" data-atlas-row data-atlas-ends="2027-02-06T19:00:00Z" data-atlas-show="k74c316a243"><a class="time-chip" href="/comedy-atlas/event/gimme-gimme-gimme-at-rubyz-cabaret-bournemouth-drag-show-118074/" aria-label="Sat, Feb 6 · 19:00 – view &amp; tickets"><time datetime="2027-02-06T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 13</span><span class="event-day-times"><div class="event-card" id="event-118075" data-atlas-row data-atlas-ends="2027-02-13T19:00:00Z" data-atlas-show="k74c316a243"><a class="time-chip" href="/comedy-atlas/event/gimme-gimme-gimme-at-rubyz-cabaret-bournemouth-drag-show-118075/" aria-label="Sat, Feb 13 · 19:00 – view &amp; tickets"><time datetime="2027-02-13T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 20</span><span class="event-day-times"><div class="event-card" id="event-118076" data-atlas-row data-atlas-ends="2027-02-20T19:00:00Z" data-atlas-show="k74c316a243"><a class="time-chip" href="/comedy-atlas/event/gimme-gimme-gimme-at-rubyz-cabaret-bournemouth-drag-show-118076/" aria-label="Sat, Feb 20 · 19:00 – view &amp; tickets"><time datetime="2027-02-20T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 27</span><span class="event-day-times"><div class="event-card" id="event-118077" data-atlas-row data-atlas-ends="2027-02-27T19:00:00Z" data-atlas-show="k74c316a243"><a class="time-chip" href="/comedy-atlas/event/gimme-gimme-gimme-at-rubyz-cabaret-bournemouth-drag-show-118077/" aria-label="Sat, Feb 27 · 19:00 – view &amp; tickets"><time datetime="2027-02-27T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 6</span><span class="event-day-times"><div class="event-card" id="event-118078" data-atlas-row data-atlas-ends="2027-03-06T19:00:00Z" data-atlas-show="k74c316a243"><a class="time-chip" href="/comedy-atlas/event/gimme-gimme-gimme-at-rubyz-cabaret-bournemouth-drag-show-118078/" aria-label="Sat, Mar 6 · 19:00 – view &amp; tickets"><time datetime="2027-03-06T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 13</span><span class="event-day-times"><div class="event-card" id="event-118079" data-atlas-row data-atlas-ends="2027-03-13T19:00:00Z" data-atlas-show="k74c316a243"><a class="time-chip" href="/comedy-atlas/event/gimme-gimme-gimme-at-rubyz-cabaret-bournemouth-drag-show-118079/" aria-label="Sat, Mar 13 · 19:00 – view &amp; tickets"><time datetime="2027-03-13T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 20</span><span class="event-day-times"><div class="event-card" id="event-118080" data-atlas-row data-atlas-ends="2027-03-20T19:00:00Z" data-atlas-show="k74c316a243"><a class="time-chip" href="/comedy-atlas/event/gimme-gimme-gimme-at-rubyz-cabaret-bournemouth-drag-show-118080/" aria-label="Sat, Mar 20 · 19:00 – view &amp; tickets"><time datetime="2027-03-20T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 27</span><span class="event-day-times"><div class="event-card" id="event-118081" data-atlas-row data-atlas-ends="2027-03-27T19:00:00Z" data-atlas-show="k74c316a243"><a class="time-chip" href="/comedy-atlas/event/gimme-gimme-gimme-at-rubyz-cabaret-bournemouth-drag-show-118081/" aria-label="Sat, Mar 27 · 19:00 – view &amp; tickets"><time datetime="2027-03-27T19:00:00+00:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-88338" data-atlas-row data-atlas-ends="2027-01-27T19:30:00Z" data-atlas-show="k6428fc152f">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laughing Bellys Comedy At The Snug</div>
-        <div class="event-time"><time datetime="2027-01-27T19:30:00+00:00">Wed, Jan 27 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Snug</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88338/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118073" data-atlas-row data-atlas-ends="2027-01-30T19:00:00Z" data-atlas-show="k74c316a243">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Gimme Gimme Gimme at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-01-30T19:00:00+00:00">Sat, Jan 30 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/gimme-gimme-gimme-at-rubyz-cabaret-bournemouth-drag-show-118073/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118074" data-atlas-row data-atlas-ends="2027-02-06T19:00:00Z" data-atlas-show="k74c316a243">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Gimme Gimme Gimme at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-02-06T19:00:00+00:00">Sat, Feb 6 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/gimme-gimme-gimme-at-rubyz-cabaret-bournemouth-drag-show-118074/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-47165" data-atlas-row data-atlas-ends="2027-02-10T19:30:00Z" data-atlas-show="kd28477feff">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Greg Davies - Full Fat Legend</div>
-        <div class="event-time"><time datetime="2027-02-10T19:30:00+00:00">Wed, Feb 10 · 19:30</time></div>
-      </div>
+      <div class="event-title">Greg Davies - Full Fat Legend</div>
       <div class="event-meta"><span>Bournemouth International Centre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/greg-davies-full-fat-legend-47165/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Thu, Feb 11</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-47165" data-atlas-row data-atlas-ends="2027-02-10T19:30:00Z" data-atlas-show="kd28477feff"><time datetime="2027-02-10T19:30:00+00:00">Wed, Feb 10 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/greg-davies-full-fat-legend-47165/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Feb 11</span><span class="event-day-times"><div class="event-card" id="event-47176" data-atlas-row data-atlas-ends="2027-02-11T19:30:00Z" data-atlas-show="kd28477feff"><a class="time-chip" href="/comedy-atlas/event/greg-davies-full-fat-legend-47176/" aria-label="Thu, Feb 11 · 19:30 – view &amp; tickets"><time datetime="2027-02-11T19:30:00+00:00">19:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-88340" data-atlas-row data-atlas-ends="2027-02-10T19:30:00Z" data-atlas-show="k6428fc152f">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laughing Bellys Comedy At The Snug</div>
-        <div class="event-time"><time datetime="2027-02-10T19:30:00+00:00">Wed, Feb 10 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Snug</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88340/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-47176" data-atlas-row data-atlas-ends="2027-02-11T19:30:00Z" data-atlas-show="kd28477feff">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Greg Davies - Full Fat Legend</div>
-        <div class="event-time"><time datetime="2027-02-11T19:30:00+00:00">Thu, Feb 11 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Bournemouth International Centre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/greg-davies-full-fat-legend-47176/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93088" data-atlas-row data-atlas-ends="2027-02-12T19:30:00Z" data-atlas-show="k2bf52f1c56">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy At The Fishermans Haunt</div>
-        <div class="event-time"><time datetime="2027-02-12T19:30:00+00:00">Fri, Feb 12 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Fishermans Haunt</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-at-the-fishermans-haunt-93088/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118075" data-atlas-row data-atlas-ends="2027-02-13T19:00:00Z" data-atlas-show="k74c316a243">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Gimme Gimme Gimme at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-02-13T19:00:00+00:00">Sat, Feb 13 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/gimme-gimme-gimme-at-rubyz-cabaret-bournemouth-drag-show-118075/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-88341" data-atlas-row data-atlas-ends="2027-02-15T07:30:00Z" data-atlas-show="kd00866b692">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy At Caplins Bar</div>
-        <div class="event-time"><time datetime="2027-02-15T07:30:00+00:00">Mon, Feb 15 · 07:30</time></div>
-      </div>
-      <div class="event-meta"><span>Chaplins Cellar Bar</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-at-caplins-bar-88341/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118076" data-atlas-row data-atlas-ends="2027-02-20T19:00:00Z" data-atlas-show="k74c316a243">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Gimme Gimme Gimme at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-02-20T19:00:00+00:00">Sat, Feb 20 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/gimme-gimme-gimme-at-rubyz-cabaret-bournemouth-drag-show-118076/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93099" data-atlas-row data-atlas-ends="2027-02-20T20:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-02-20T20:00:00+00:00">Sat, Feb 20 · 20:00</time></div>
-      </div>
+      <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
       <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth/">View &amp; tickets →</a>
+      <div class="event-cadence">Every Saturday · 27 dates</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-93099" data-atlas-row data-atlas-ends="2027-02-20T20:00:00Z" data-atlas-show="kdd9d6d554c"><time datetime="2027-02-20T20:00:00+00:00">Sat, Feb 20 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-88342" data-atlas-row data-atlas-ends="2027-02-24T19:30:00Z" data-atlas-show="k6428fc152f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laughing Bellys Comedy At The Snug</div>
-        <div class="event-time"><time datetime="2027-02-24T19:30:00+00:00">Wed, Feb 24 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Snug</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88342/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>26 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 27</span><span class="event-day-times"><div class="event-card" id="event-93100" data-atlas-row data-atlas-ends="2027-02-27T20:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93100/" aria-label="Sat, Feb 27 · 20:00 – view &amp; tickets"><time datetime="2027-02-27T20:00:00+00:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 6</span><span class="event-day-times"><div class="event-card" id="event-93101" data-atlas-row data-atlas-ends="2027-03-06T20:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93101/" aria-label="Sat, Mar 6 · 20:00 – view &amp; tickets"><time datetime="2027-03-06T20:00:00+00:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 13</span><span class="event-day-times"><div class="event-card" id="event-93102" data-atlas-row data-atlas-ends="2027-03-13T20:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93102/" aria-label="Sat, Mar 13 · 20:00 – view &amp; tickets"><time datetime="2027-03-13T20:00:00+00:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 20</span><span class="event-day-times"><div class="event-card" id="event-93103" data-atlas-row data-atlas-ends="2027-03-20T20:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93103/" aria-label="Sat, Mar 20 · 20:00 – view &amp; tickets"><time datetime="2027-03-20T20:00:00+00:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 27</span><span class="event-day-times"><div class="event-card" id="event-93104" data-atlas-row data-atlas-ends="2027-03-27T20:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93104/" aria-label="Sat, Mar 27 · 20:00 – view &amp; tickets"><time datetime="2027-03-27T20:00:00+00:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 3</span><span class="event-day-times"><div class="event-card" id="event-93105" data-atlas-row data-atlas-ends="2027-04-03T19:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93105/" aria-label="Sat, Apr 3 · 20:00 – view &amp; tickets"><time datetime="2027-04-03T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 10</span><span class="event-day-times"><div class="event-card" id="event-93106" data-atlas-row data-atlas-ends="2027-04-10T19:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93106/" aria-label="Sat, Apr 10 · 20:00 – view &amp; tickets"><time datetime="2027-04-10T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 17</span><span class="event-day-times"><div class="event-card" id="event-93107" data-atlas-row data-atlas-ends="2027-04-17T19:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93107/" aria-label="Sat, Apr 17 · 20:00 – view &amp; tickets"><time datetime="2027-04-17T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 24</span><span class="event-day-times"><div class="event-card" id="event-93108" data-atlas-row data-atlas-ends="2027-04-24T19:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93108/" aria-label="Sat, Apr 24 · 20:00 – view &amp; tickets"><time datetime="2027-04-24T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 1</span><span class="event-day-times"><div class="event-card" id="event-93109" data-atlas-row data-atlas-ends="2027-05-01T19:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93109/" aria-label="Sat, May 1 · 20:00 – view &amp; tickets"><time datetime="2027-05-01T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 8</span><span class="event-day-times"><div class="event-card" id="event-93110" data-atlas-row data-atlas-ends="2027-05-08T19:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93110/" aria-label="Sat, May 8 · 20:00 – view &amp; tickets"><time datetime="2027-05-08T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 15</span><span class="event-day-times"><div class="event-card" id="event-93111" data-atlas-row data-atlas-ends="2027-05-15T19:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93111/" aria-label="Sat, May 15 · 20:00 – view &amp; tickets"><time datetime="2027-05-15T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 22</span><span class="event-day-times"><div class="event-card" id="event-93112" data-atlas-row data-atlas-ends="2027-05-22T19:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93112/" aria-label="Sat, May 22 · 20:00 – view &amp; tickets"><time datetime="2027-05-22T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 29</span><span class="event-day-times"><div class="event-card" id="event-93113" data-atlas-row data-atlas-ends="2027-05-29T19:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93113/" aria-label="Sat, May 29 · 20:00 – view &amp; tickets"><time datetime="2027-05-29T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jun 5</span><span class="event-day-times"><div class="event-card" id="event-93114" data-atlas-row data-atlas-ends="2027-06-05T19:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93114/" aria-label="Sat, Jun 5 · 20:00 – view &amp; tickets"><time datetime="2027-06-05T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jun 12</span><span class="event-day-times"><div class="event-card" id="event-93115" data-atlas-row data-atlas-ends="2027-06-12T19:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93115/" aria-label="Sat, Jun 12 · 20:00 – view &amp; tickets"><time datetime="2027-06-12T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jun 19</span><span class="event-day-times"><div class="event-card" id="event-93116" data-atlas-row data-atlas-ends="2027-06-19T19:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93116/" aria-label="Sat, Jun 19 · 20:00 – view &amp; tickets"><time datetime="2027-06-19T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jun 26</span><span class="event-day-times"><div class="event-card" id="event-93117" data-atlas-row data-atlas-ends="2027-06-26T19:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93117/" aria-label="Sat, Jun 26 · 20:00 – view &amp; tickets"><time datetime="2027-06-26T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jul 3</span><span class="event-day-times"><div class="event-card" id="event-93118" data-atlas-row data-atlas-ends="2027-07-03T19:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93118/" aria-label="Sat, Jul 3 · 20:00 – view &amp; tickets"><time datetime="2027-07-03T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jul 10</span><span class="event-day-times"><div class="event-card" id="event-93119" data-atlas-row data-atlas-ends="2027-07-10T19:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93119/" aria-label="Sat, Jul 10 · 20:00 – view &amp; tickets"><time datetime="2027-07-10T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jul 17</span><span class="event-day-times"><div class="event-card" id="event-93120" data-atlas-row data-atlas-ends="2027-07-17T19:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93120/" aria-label="Sat, Jul 17 · 20:00 – view &amp; tickets"><time datetime="2027-07-17T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jul 24</span><span class="event-day-times"><div class="event-card" id="event-93121" data-atlas-row data-atlas-ends="2027-07-24T19:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93121/" aria-label="Sat, Jul 24 · 20:00 – view &amp; tickets"><time datetime="2027-07-24T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jul 31</span><span class="event-day-times"><div class="event-card" id="event-93122" data-atlas-row data-atlas-ends="2027-07-31T19:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93122/" aria-label="Sat, Jul 31 · 20:00 – view &amp; tickets"><time datetime="2027-07-31T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Aug 7</span><span class="event-day-times"><div class="event-card" id="event-93123" data-atlas-row data-atlas-ends="2027-08-07T19:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93123/" aria-label="Sat, Aug 7 · 20:00 – view &amp; tickets"><time datetime="2027-08-07T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Aug 14</span><span class="event-day-times"><div class="event-card" id="event-93124" data-atlas-row data-atlas-ends="2027-08-14T19:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93124/" aria-label="Sat, Aug 14 · 20:00 – view &amp; tickets"><time datetime="2027-08-14T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Aug 21</span><span class="event-day-times"><div class="event-card" id="event-93125" data-atlas-row data-atlas-ends="2027-08-21T19:00:00Z" data-atlas-show="kdd9d6d554c"><a class="time-chip" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93125/" aria-label="Sat, Aug 21 · 20:00 – view &amp; tickets"><time datetime="2027-08-21T20:00:00+01:00">20:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-47352" data-atlas-row data-atlas-ends="2027-02-26T19:30:00Z" data-atlas-show="k19c4f45878">
   <div class="event-card-inner">
@@ -545,343 +471,51 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-118077" data-atlas-row data-atlas-ends="2027-02-27T19:00:00Z" data-atlas-show="k74c316a243">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Gimme Gimme Gimme at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-02-27T19:00:00+00:00">Sat, Feb 27 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/gimme-gimme-gimme-at-rubyz-cabaret-bournemouth-drag-show-118077/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93100" data-atlas-row data-atlas-ends="2027-02-27T20:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-02-27T20:00:00+00:00">Sat, Feb 27 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93100/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118078" data-atlas-row data-atlas-ends="2027-03-06T19:00:00Z" data-atlas-show="k74c316a243">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Gimme Gimme Gimme at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-03-06T19:00:00+00:00">Sat, Mar 6 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/gimme-gimme-gimme-at-rubyz-cabaret-bournemouth-drag-show-118078/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93101" data-atlas-row data-atlas-ends="2027-03-06T20:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-03-06T20:00:00+00:00">Sat, Mar 6 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93101/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-88344" data-atlas-row data-atlas-ends="2027-03-10T19:30:00Z" data-atlas-show="k6428fc152f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laughing Bellys Comedy At The Snug</div>
-        <div class="event-time"><time datetime="2027-03-10T19:30:00+00:00">Wed, Mar 10 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Snug</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88344/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93089" data-atlas-row data-atlas-ends="2027-03-12T19:30:00Z" data-atlas-show="k2bf52f1c56">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy At The Fishermans Haunt</div>
-        <div class="event-time"><time datetime="2027-03-12T19:30:00+00:00">Fri, Mar 12 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Fishermans Haunt</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-at-the-fishermans-haunt-93089/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118079" data-atlas-row data-atlas-ends="2027-03-13T19:00:00Z" data-atlas-show="k74c316a243">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Gimme Gimme Gimme at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-03-13T19:00:00+00:00">Sat, Mar 13 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/gimme-gimme-gimme-at-rubyz-cabaret-bournemouth-drag-show-118079/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93102" data-atlas-row data-atlas-ends="2027-03-13T20:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-03-13T20:00:00+00:00">Sat, Mar 13 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93102/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-88345" data-atlas-row data-atlas-ends="2027-03-15T07:30:00Z" data-atlas-show="kd00866b692">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy At Caplins Bar</div>
-        <div class="event-time"><time datetime="2027-03-15T07:30:00+00:00">Mon, Mar 15 · 07:30</time></div>
-      </div>
-      <div class="event-meta"><span>Chaplins Cellar Bar</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-at-caplins-bar-88345/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-47563" data-atlas-row data-atlas-ends="2027-03-17T20:00:00Z" data-atlas-show="kec447b8cc6">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Romesh Ranganathan Will Change Your Life</div>
-        <div class="event-time"><time datetime="2027-03-17T20:00:00+00:00">Wed, Mar 17 · 20:00</time></div>
-      </div>
+      <div class="event-title">Romesh Ranganathan Will Change Your Life</div>
       <div class="event-meta"><span>Bournemouth International Centre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-47563/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sat, Mar 20</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-47563" data-atlas-row data-atlas-ends="2027-03-17T20:00:00Z" data-atlas-show="kec447b8cc6"><time datetime="2027-03-17T20:00:00+00:00">Wed, Mar 17 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-47563/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Mar 18</span><span class="event-day-times"><div class="event-card" id="event-47576" data-atlas-row data-atlas-ends="2027-03-18T20:00:00Z" data-atlas-show="kec447b8cc6"><a class="time-chip" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-47576/" aria-label="Thu, Mar 18 · 20:00 – view &amp; tickets"><time datetime="2027-03-18T20:00:00+00:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Mar 19</span><span class="event-day-times"><div class="event-card" id="event-47589" data-atlas-row data-atlas-ends="2027-03-19T20:00:00Z" data-atlas-show="kec447b8cc6"><a class="time-chip" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-47589/" aria-label="Fri, Mar 19 · 20:00 – view &amp; tickets"><time datetime="2027-03-19T20:00:00+00:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 20</span><span class="event-day-times"><div class="event-card" id="event-47603" data-atlas-row data-atlas-ends="2027-03-20T20:00:00Z" data-atlas-show="kec447b8cc6"><a class="time-chip" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-47603/" aria-label="Sat, Mar 20 · 20:00 – view &amp; tickets"><time datetime="2027-03-20T20:00:00+00:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-47576" data-atlas-row data-atlas-ends="2027-03-18T20:00:00Z" data-atlas-show="kec447b8cc6">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Romesh Ranganathan Will Change Your Life</div>
-        <div class="event-time"><time datetime="2027-03-18T20:00:00+00:00">Thu, Mar 18 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bournemouth International Centre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-47576/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-47589" data-atlas-row data-atlas-ends="2027-03-19T20:00:00Z" data-atlas-show="kec447b8cc6">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Romesh Ranganathan Will Change Your Life</div>
-        <div class="event-time"><time datetime="2027-03-19T20:00:00+00:00">Fri, Mar 19 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bournemouth International Centre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-47589/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118080" data-atlas-row data-atlas-ends="2027-03-20T19:00:00Z" data-atlas-show="k74c316a243">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Gimme Gimme Gimme at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-03-20T19:00:00+00:00">Sat, Mar 20 · 19:00</time></div>
-      </div>
+      <div class="event-title">Little Orphan Fannie at Rubyz Cabaret | Bournemouth Drag Show</div>
       <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/gimme-gimme-gimme-at-rubyz-cabaret-bournemouth-drag-show-118080/">View &amp; tickets →</a>
+      <div class="event-cadence">Every Saturday · 10 dates</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-118082" data-atlas-row data-atlas-ends="2027-04-03T18:00:00Z" data-atlas-show="k4b31469461"><time datetime="2027-04-03T19:00:00+01:00">Sat, Apr 3 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/little-orphan-fannie-at-rubyz-cabaret-bournemouth-drag-show/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-47603" data-atlas-row data-atlas-ends="2027-03-20T20:00:00Z" data-atlas-show="kec447b8cc6">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Romesh Ranganathan Will Change Your Life</div>
-        <div class="event-time"><time datetime="2027-03-20T20:00:00+00:00">Sat, Mar 20 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bournemouth International Centre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-47603/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>9 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Apr 10</span><span class="event-day-times"><div class="event-card" id="event-118083" data-atlas-row data-atlas-ends="2027-04-10T18:00:00Z" data-atlas-show="k4b31469461"><a class="time-chip" href="/comedy-atlas/event/little-orphan-fannie-at-rubyz-cabaret-bournemouth-drag-show-118083/" aria-label="Sat, Apr 10 · 19:00 – view &amp; tickets"><time datetime="2027-04-10T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 17</span><span class="event-day-times"><div class="event-card" id="event-118084" data-atlas-row data-atlas-ends="2027-04-17T18:00:00Z" data-atlas-show="k4b31469461"><a class="time-chip" href="/comedy-atlas/event/little-orphan-fannie-at-rubyz-cabaret-bournemouth-drag-show-118084/" aria-label="Sat, Apr 17 · 19:00 – view &amp; tickets"><time datetime="2027-04-17T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 24</span><span class="event-day-times"><div class="event-card" id="event-118085" data-atlas-row data-atlas-ends="2027-04-24T18:00:00Z" data-atlas-show="k4b31469461"><a class="time-chip" href="/comedy-atlas/event/little-orphan-fannie-at-rubyz-cabaret-bournemouth-drag-show-118085/" aria-label="Sat, Apr 24 · 19:00 – view &amp; tickets"><time datetime="2027-04-24T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 1</span><span class="event-day-times"><div class="event-card" id="event-118086" data-atlas-row data-atlas-ends="2027-05-01T18:00:00Z" data-atlas-show="k4b31469461"><a class="time-chip" href="/comedy-atlas/event/little-orphan-fannie-at-rubyz-cabaret-bournemouth-drag-show-118086/" aria-label="Sat, May 1 · 19:00 – view &amp; tickets"><time datetime="2027-05-01T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 8</span><span class="event-day-times"><div class="event-card" id="event-118087" data-atlas-row data-atlas-ends="2027-05-08T18:00:00Z" data-atlas-show="k4b31469461"><a class="time-chip" href="/comedy-atlas/event/little-orphan-fannie-at-rubyz-cabaret-bournemouth-drag-show-118087/" aria-label="Sat, May 8 · 19:00 – view &amp; tickets"><time datetime="2027-05-08T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 15</span><span class="event-day-times"><div class="event-card" id="event-118088" data-atlas-row data-atlas-ends="2027-05-15T18:00:00Z" data-atlas-show="k4b31469461"><a class="time-chip" href="/comedy-atlas/event/little-orphan-fannie-at-rubyz-cabaret-bournemouth-drag-show-118088/" aria-label="Sat, May 15 · 19:00 – view &amp; tickets"><time datetime="2027-05-15T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 22</span><span class="event-day-times"><div class="event-card" id="event-118089" data-atlas-row data-atlas-ends="2027-05-22T18:00:00Z" data-atlas-show="k4b31469461"><a class="time-chip" href="/comedy-atlas/event/little-orphan-fannie-at-rubyz-cabaret-bournemouth-drag-show-118089/" aria-label="Sat, May 22 · 19:00 – view &amp; tickets"><time datetime="2027-05-22T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 29</span><span class="event-day-times"><div class="event-card" id="event-118090" data-atlas-row data-atlas-ends="2027-05-29T18:00:00Z" data-atlas-show="k4b31469461"><a class="time-chip" href="/comedy-atlas/event/little-orphan-fannie-at-rubyz-cabaret-bournemouth-drag-show-118090/" aria-label="Sat, May 29 · 19:00 – view &amp; tickets"><time datetime="2027-05-29T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jun 5</span><span class="event-day-times"><div class="event-card" id="event-118091" data-atlas-row data-atlas-ends="2027-06-05T18:00:00Z" data-atlas-show="k4b31469461"><a class="time-chip" href="/comedy-atlas/event/little-orphan-fannie-at-rubyz-cabaret-bournemouth-drag-show-118091/" aria-label="Sat, Jun 5 · 19:00 – view &amp; tickets"><time datetime="2027-06-05T19:00:00+01:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-93103" data-atlas-row data-atlas-ends="2027-03-20T20:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-03-20T20:00:00+00:00">Sat, Mar 20 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93103/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-88346" data-atlas-row data-atlas-ends="2027-03-24T19:30:00Z" data-atlas-show="k6428fc152f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laughing Bellys Comedy At The Snug</div>
-        <div class="event-time"><time datetime="2027-03-24T19:30:00+00:00">Wed, Mar 24 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Snug</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88346/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114036" data-atlas-row data-atlas-ends="2027-03-26T20:00:00Z" data-atlas-show="kb4444668a7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laugh Out Loud Comedy Club - Bournemouth</div>
-        <div class="event-time"><time datetime="2027-03-26T20:00:00+00:00">Fri, Mar 26 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bournemouth Pavilion</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laugh-out-loud-comedy-club-bournemouth-114036/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118081" data-atlas-row data-atlas-ends="2027-03-27T19:00:00Z" data-atlas-show="k74c316a243">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Gimme Gimme Gimme at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-03-27T19:00:00+00:00">Sat, Mar 27 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/gimme-gimme-gimme-at-rubyz-cabaret-bournemouth-drag-show-118081/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93104" data-atlas-row data-atlas-ends="2027-03-27T20:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-03-27T20:00:00+00:00">Sat, Mar 27 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93104/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118082" data-atlas-row data-atlas-ends="2027-04-03T18:00:00Z" data-atlas-show="k4b31469461">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Little Orphan Fannie at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-04-03T19:00:00+01:00">Sat, Apr 3 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/little-orphan-fannie-at-rubyz-cabaret-bournemouth-drag-show/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93105" data-atlas-row data-atlas-ends="2027-04-03T19:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-04-03T20:00:00+01:00">Sat, Apr 3 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93105/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93090" data-atlas-row data-atlas-ends="2027-04-09T18:30:00Z" data-atlas-show="k2bf52f1c56">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy At The Fishermans Haunt</div>
-        <div class="event-time"><time datetime="2027-04-09T19:30:00+01:00">Fri, Apr 9 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Fishermans Haunt</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-at-the-fishermans-haunt-93090/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114038" data-atlas-row data-atlas-ends="2027-04-09T19:00:00Z" data-atlas-show="kb4444668a7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laugh Out Loud Comedy Club - Bournemouth</div>
-        <div class="event-time"><time datetime="2027-04-09T20:00:00+01:00">Fri, Apr 9 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bournemouth Pavilion</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laugh-out-loud-comedy-club-bournemouth-114038/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118083" data-atlas-row data-atlas-ends="2027-04-10T18:00:00Z" data-atlas-show="k4b31469461">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Little Orphan Fannie at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-04-10T19:00:00+01:00">Sat, Apr 10 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/little-orphan-fannie-at-rubyz-cabaret-bournemouth-drag-show-118083/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93106" data-atlas-row data-atlas-ends="2027-04-10T19:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-04-10T20:00:00+01:00">Sat, Apr 10 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93106/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-88348" data-atlas-row data-atlas-ends="2027-04-14T18:30:00Z" data-atlas-show="k6428fc152f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laughing Bellys Comedy At The Snug</div>
-        <div class="event-time"><time datetime="2027-04-14T19:30:00+01:00">Wed, Apr 14 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Snug</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88348/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-47768" data-atlas-row data-atlas-ends="2027-04-16T18:30:00Z" data-atlas-show="ke5a1fdd0b2">
   <div class="event-card-inner">
@@ -896,135 +530,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-118084" data-atlas-row data-atlas-ends="2027-04-17T18:00:00Z" data-atlas-show="k4b31469461">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Little Orphan Fannie at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-04-17T19:00:00+01:00">Sat, Apr 17 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/little-orphan-fannie-at-rubyz-cabaret-bournemouth-drag-show-118084/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93107" data-atlas-row data-atlas-ends="2027-04-17T19:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-04-17T20:00:00+01:00">Sat, Apr 17 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93107/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-88349" data-atlas-row data-atlas-ends="2027-04-19T06:30:00Z" data-atlas-show="kd00866b692">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy At Caplins Bar</div>
-        <div class="event-time"><time datetime="2027-04-19T07:30:00+01:00">Mon, Apr 19 · 07:30</time></div>
-      </div>
-      <div class="event-meta"><span>Chaplins Cellar Bar</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-at-caplins-bar-88349/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-47816" data-atlas-row data-atlas-ends="2027-04-22T18:30:00Z" data-atlas-show="kab4ca687df">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Alan Carr: Have I Said Too Much?</div>
-        <div class="event-time"><time datetime="2027-04-22T19:30:00+01:00">Thu, Apr 22 · 19:30</time></div>
-      </div>
+      <div class="event-title">Alan Carr: Have I Said Too Much?</div>
       <div class="event-meta"><span>Bournemouth International Centre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/alan-carr-have-i-said-too-much-47816/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Apr 24</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-47816" data-atlas-row data-atlas-ends="2027-04-22T18:30:00Z" data-atlas-show="kab4ca687df"><time datetime="2027-04-22T19:30:00+01:00">Thu, Apr 22 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/alan-carr-have-i-said-too-much-47816/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-47832" data-atlas-row data-atlas-ends="2027-04-23T18:30:00Z" data-atlas-show="kab4ca687df">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Alan Carr: Have I Said Too Much?</div>
-        <div class="event-time"><time datetime="2027-04-23T19:30:00+01:00">Fri, Apr 23 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Bournemouth International Centre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/alan-carr-have-i-said-too-much-47832/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Apr 23</span><span class="event-day-times"><div class="event-card" id="event-47832" data-atlas-row data-atlas-ends="2027-04-23T18:30:00Z" data-atlas-show="kab4ca687df"><a class="time-chip" href="/comedy-atlas/event/alan-carr-have-i-said-too-much-47832/" aria-label="Fri, Apr 23 · 19:30 – view &amp; tickets"><time datetime="2027-04-23T19:30:00+01:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 24</span><span class="event-day-times"><div class="event-card" id="event-47846" data-atlas-row data-atlas-ends="2027-04-24T18:30:00Z" data-atlas-show="kab4ca687df"><a class="time-chip" href="/comedy-atlas/event/alan-carr-have-i-said-too-much-47846/" aria-label="Sat, Apr 24 · 19:30 – view &amp; tickets"><time datetime="2027-04-24T19:30:00+01:00">19:30</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-118085" data-atlas-row data-atlas-ends="2027-04-24T18:00:00Z" data-atlas-show="k4b31469461">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Little Orphan Fannie at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-04-24T19:00:00+01:00">Sat, Apr 24 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/little-orphan-fannie-at-rubyz-cabaret-bournemouth-drag-show-118085/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-47846" data-atlas-row data-atlas-ends="2027-04-24T18:30:00Z" data-atlas-show="kab4ca687df">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Alan Carr: Have I Said Too Much?</div>
-        <div class="event-time"><time datetime="2027-04-24T19:30:00+01:00">Sat, Apr 24 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Bournemouth International Centre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/alan-carr-have-i-said-too-much-47846/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93108" data-atlas-row data-atlas-ends="2027-04-24T19:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-04-24T20:00:00+01:00">Sat, Apr 24 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93108/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-88350" data-atlas-row data-atlas-ends="2027-04-28T18:30:00Z" data-atlas-show="k6428fc152f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laughing Bellys Comedy At The Snug</div>
-        <div class="event-time"><time datetime="2027-04-28T19:30:00+01:00">Wed, Apr 28 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Snug</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88350/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118086" data-atlas-row data-atlas-ends="2027-05-01T18:00:00Z" data-atlas-show="k4b31469461">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Little Orphan Fannie at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-05-01T19:00:00+01:00">Sat, May 1 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/little-orphan-fannie-at-rubyz-cabaret-bournemouth-drag-show-118086/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-47904" data-atlas-row data-atlas-ends="2027-05-01T19:00:00Z" data-atlas-show="ka7c4fa9dd0">
   <div class="event-card-inner">
@@ -1036,58 +559,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Bournemouth International Centre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/mo-gilligan-the-mo-you-know-47904/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93109" data-atlas-row data-atlas-ends="2027-05-01T19:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-05-01T20:00:00+01:00">Sat, May 1 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93109/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118087" data-atlas-row data-atlas-ends="2027-05-08T18:00:00Z" data-atlas-show="k4b31469461">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Little Orphan Fannie at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-05-08T19:00:00+01:00">Sat, May 8 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/little-orphan-fannie-at-rubyz-cabaret-bournemouth-drag-show-118087/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93110" data-atlas-row data-atlas-ends="2027-05-08T19:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-05-08T20:00:00+01:00">Sat, May 8 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93110/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-114044" data-atlas-row data-atlas-ends="2027-05-08T19:00:00Z" data-atlas-show="kb4444668a7">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laugh Out Loud Comedy Club - Bournemouth</div>
-        <div class="event-time"><time datetime="2027-05-08T20:00:00+01:00">Sat, May 8 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Bournemouth Pavilion</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laugh-out-loud-comedy-club-bournemouth-114044/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1117,616 +588,50 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-88352" data-atlas-row data-atlas-ends="2027-05-12T18:30:00Z" data-atlas-show="k6428fc152f">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laughing Bellys Comedy At The Snug</div>
-        <div class="event-time"><time datetime="2027-05-12T19:30:00+01:00">Wed, May 12 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Snug</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88352/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93091" data-atlas-row data-atlas-ends="2027-05-14T18:30:00Z" data-atlas-show="k2bf52f1c56">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy At The Fishermans Haunt</div>
-        <div class="event-time"><time datetime="2027-05-14T19:30:00+01:00">Fri, May 14 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Fishermans Haunt</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-at-the-fishermans-haunt-93091/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118088" data-atlas-row data-atlas-ends="2027-05-15T18:00:00Z" data-atlas-show="k4b31469461">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Little Orphan Fannie at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-05-15T19:00:00+01:00">Sat, May 15 · 19:00</time></div>
-      </div>
+      <div class="event-title">MEN Girls at Rubyz Cabaret | Bournemouth Drag Show</div>
       <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/little-orphan-fannie-at-rubyz-cabaret-bournemouth-drag-show-118088/">View &amp; tickets →</a>
+      <div class="event-cadence">Every Saturday · 11 dates</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-118092" data-atlas-row data-atlas-ends="2027-06-12T18:00:00Z" data-atlas-show="kb6c6855b7e"><time datetime="2027-06-12T19:00:00+01:00">Sat, Jun 12 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>10 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jun 19</span><span class="event-day-times"><div class="event-card" id="event-118093" data-atlas-row data-atlas-ends="2027-06-19T18:00:00Z" data-atlas-show="kb6c6855b7e"><a class="time-chip" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show-118093/" aria-label="Sat, Jun 19 · 19:00 – view &amp; tickets"><time datetime="2027-06-19T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jun 26</span><span class="event-day-times"><div class="event-card" id="event-118094" data-atlas-row data-atlas-ends="2027-06-26T18:00:00Z" data-atlas-show="kb6c6855b7e"><a class="time-chip" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show-118094/" aria-label="Sat, Jun 26 · 19:00 – view &amp; tickets"><time datetime="2027-06-26T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jul 3</span><span class="event-day-times"><div class="event-card" id="event-118095" data-atlas-row data-atlas-ends="2027-07-03T18:00:00Z" data-atlas-show="kb6c6855b7e"><a class="time-chip" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show-118095/" aria-label="Sat, Jul 3 · 19:00 – view &amp; tickets"><time datetime="2027-07-03T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jul 10</span><span class="event-day-times"><div class="event-card" id="event-118096" data-atlas-row data-atlas-ends="2027-07-10T18:00:00Z" data-atlas-show="kb6c6855b7e"><a class="time-chip" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show-118096/" aria-label="Sat, Jul 10 · 19:00 – view &amp; tickets"><time datetime="2027-07-10T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jul 17</span><span class="event-day-times"><div class="event-card" id="event-118097" data-atlas-row data-atlas-ends="2027-07-17T18:00:00Z" data-atlas-show="kb6c6855b7e"><a class="time-chip" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show-118097/" aria-label="Sat, Jul 17 · 19:00 – view &amp; tickets"><time datetime="2027-07-17T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jul 24</span><span class="event-day-times"><div class="event-card" id="event-118098" data-atlas-row data-atlas-ends="2027-07-24T18:00:00Z" data-atlas-show="kb6c6855b7e"><a class="time-chip" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show-118098/" aria-label="Sat, Jul 24 · 19:00 – view &amp; tickets"><time datetime="2027-07-24T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jul 31</span><span class="event-day-times"><div class="event-card" id="event-118099" data-atlas-row data-atlas-ends="2027-07-31T18:00:00Z" data-atlas-show="kb6c6855b7e"><a class="time-chip" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show-118099/" aria-label="Sat, Jul 31 · 19:00 – view &amp; tickets"><time datetime="2027-07-31T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Aug 7</span><span class="event-day-times"><div class="event-card" id="event-118100" data-atlas-row data-atlas-ends="2027-08-07T18:00:00Z" data-atlas-show="kb6c6855b7e"><a class="time-chip" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show-118100/" aria-label="Sat, Aug 7 · 19:00 – view &amp; tickets"><time datetime="2027-08-07T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Aug 14</span><span class="event-day-times"><div class="event-card" id="event-118101" data-atlas-row data-atlas-ends="2027-08-14T18:00:00Z" data-atlas-show="kb6c6855b7e"><a class="time-chip" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show-118101/" aria-label="Sat, Aug 14 · 19:00 – view &amp; tickets"><time datetime="2027-08-14T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Aug 21</span><span class="event-day-times"><div class="event-card" id="event-118102" data-atlas-row data-atlas-ends="2027-08-21T18:00:00Z" data-atlas-show="kb6c6855b7e"><a class="time-chip" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show-118102/" aria-label="Sat, Aug 21 · 19:00 – view &amp; tickets"><time datetime="2027-08-21T19:00:00+01:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-93111" data-atlas-row data-atlas-ends="2027-05-15T19:00:00Z" data-atlas-show="kdd9d6d554c">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-05-15T20:00:00+01:00">Sat, May 15 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93111/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-88353" data-atlas-row data-atlas-ends="2027-05-17T06:30:00Z" data-atlas-show="kd00866b692">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy At Caplins Bar</div>
-        <div class="event-time"><time datetime="2027-05-17T07:30:00+01:00">Mon, May 17 · 07:30</time></div>
-      </div>
-      <div class="event-meta"><span>Chaplins Cellar Bar</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-at-caplins-bar-88353/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118089" data-atlas-row data-atlas-ends="2027-05-22T18:00:00Z" data-atlas-show="k4b31469461">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Little Orphan Fannie at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-05-22T19:00:00+01:00">Sat, May 22 · 19:00</time></div>
-      </div>
+      <div class="event-title">Pop Decades at Rubyz Cabaret | Bournemouth Drag Show</div>
       <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/little-orphan-fannie-at-rubyz-cabaret-bournemouth-drag-show-118089/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Sep 4</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-118103" data-atlas-row data-atlas-ends="2027-08-28T18:00:00Z" data-atlas-show="k45040bf242"><time datetime="2027-08-28T19:00:00+01:00">Sat, Aug 28 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/pop-decades-at-rubyz-cabaret-bournemouth-drag-show/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-93112" data-atlas-row data-atlas-ends="2027-05-22T19:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-05-22T20:00:00+01:00">Sat, May 22 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93112/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Sep 4</span><span class="event-day-times"><div class="event-card" id="event-118104" data-atlas-row data-atlas-ends="2027-09-04T18:00:00Z" data-atlas-show="k45040bf242"><a class="time-chip" href="/comedy-atlas/event/pop-decades-at-rubyz-cabaret-bournemouth-drag-show-118104/" aria-label="Sat, Sep 4 · 19:00 – view &amp; tickets"><time datetime="2027-09-04T19:00:00+01:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-88354" data-atlas-row data-atlas-ends="2027-05-26T18:30:00Z" data-atlas-show="k6428fc152f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laughing Bellys Comedy At The Snug</div>
-        <div class="event-time"><time datetime="2027-05-26T19:30:00+01:00">Wed, May 26 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Snug</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88354/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118090" data-atlas-row data-atlas-ends="2027-05-29T18:00:00Z" data-atlas-show="k4b31469461">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Little Orphan Fannie at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-05-29T19:00:00+01:00">Sat, May 29 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/little-orphan-fannie-at-rubyz-cabaret-bournemouth-drag-show-118090/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93113" data-atlas-row data-atlas-ends="2027-05-29T19:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-05-29T20:00:00+01:00">Sat, May 29 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93113/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118091" data-atlas-row data-atlas-ends="2027-06-05T18:00:00Z" data-atlas-show="k4b31469461">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Little Orphan Fannie at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-06-05T19:00:00+01:00">Sat, Jun 5 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/little-orphan-fannie-at-rubyz-cabaret-bournemouth-drag-show-118091/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93114" data-atlas-row data-atlas-ends="2027-06-05T19:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-06-05T20:00:00+01:00">Sat, Jun 5 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93114/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-88356" data-atlas-row data-atlas-ends="2027-06-09T18:30:00Z" data-atlas-show="k6428fc152f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laughing Bellys Comedy At The Snug</div>
-        <div class="event-time"><time datetime="2027-06-09T19:30:00+01:00">Wed, Jun 9 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Snug</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88356/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93092" data-atlas-row data-atlas-ends="2027-06-11T18:30:00Z" data-atlas-show="k2bf52f1c56">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy At The Fishermans Haunt</div>
-        <div class="event-time"><time datetime="2027-06-11T19:30:00+01:00">Fri, Jun 11 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Fishermans Haunt</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-at-the-fishermans-haunt-93092/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118092" data-atlas-row data-atlas-ends="2027-06-12T18:00:00Z" data-atlas-show="kb6c6855b7e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MEN Girls at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-06-12T19:00:00+01:00">Sat, Jun 12 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93115" data-atlas-row data-atlas-ends="2027-06-12T19:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-06-12T20:00:00+01:00">Sat, Jun 12 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93115/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118093" data-atlas-row data-atlas-ends="2027-06-19T18:00:00Z" data-atlas-show="kb6c6855b7e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MEN Girls at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-06-19T19:00:00+01:00">Sat, Jun 19 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show-118093/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93116" data-atlas-row data-atlas-ends="2027-06-19T19:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-06-19T20:00:00+01:00">Sat, Jun 19 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93116/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-88357" data-atlas-row data-atlas-ends="2027-06-21T06:30:00Z" data-atlas-show="kd00866b692">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy At Caplins Bar</div>
-        <div class="event-time"><time datetime="2027-06-21T07:30:00+01:00">Mon, Jun 21 · 07:30</time></div>
-      </div>
-      <div class="event-meta"><span>Chaplins Cellar Bar</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-at-caplins-bar-88357/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-88358" data-atlas-row data-atlas-ends="2027-06-23T18:30:00Z" data-atlas-show="k6428fc152f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laughing Bellys Comedy At The Snug</div>
-        <div class="event-time"><time datetime="2027-06-23T19:30:00+01:00">Wed, Jun 23 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Snug</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88358/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118094" data-atlas-row data-atlas-ends="2027-06-26T18:00:00Z" data-atlas-show="kb6c6855b7e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MEN Girls at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-06-26T19:00:00+01:00">Sat, Jun 26 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show-118094/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93117" data-atlas-row data-atlas-ends="2027-06-26T19:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-06-26T20:00:00+01:00">Sat, Jun 26 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93117/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118095" data-atlas-row data-atlas-ends="2027-07-03T18:00:00Z" data-atlas-show="kb6c6855b7e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MEN Girls at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-07-03T19:00:00+01:00">Sat, Jul 3 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show-118095/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93118" data-atlas-row data-atlas-ends="2027-07-03T19:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-07-03T20:00:00+01:00">Sat, Jul 3 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93118/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93093" data-atlas-row data-atlas-ends="2027-07-09T18:30:00Z" data-atlas-show="k2bf52f1c56">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy At The Fishermans Haunt</div>
-        <div class="event-time"><time datetime="2027-07-09T19:30:00+01:00">Fri, Jul 9 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Fishermans Haunt</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-at-the-fishermans-haunt-93093/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118096" data-atlas-row data-atlas-ends="2027-07-10T18:00:00Z" data-atlas-show="kb6c6855b7e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MEN Girls at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-07-10T19:00:00+01:00">Sat, Jul 10 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show-118096/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93119" data-atlas-row data-atlas-ends="2027-07-10T19:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-07-10T20:00:00+01:00">Sat, Jul 10 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93119/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-88360" data-atlas-row data-atlas-ends="2027-07-14T18:30:00Z" data-atlas-show="k6428fc152f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laughing Bellys Comedy At The Snug</div>
-        <div class="event-time"><time datetime="2027-07-14T19:30:00+01:00">Wed, Jul 14 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Snug</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88360/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118097" data-atlas-row data-atlas-ends="2027-07-17T18:00:00Z" data-atlas-show="kb6c6855b7e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MEN Girls at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-07-17T19:00:00+01:00">Sat, Jul 17 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show-118097/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93120" data-atlas-row data-atlas-ends="2027-07-17T19:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-07-17T20:00:00+01:00">Sat, Jul 17 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93120/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-88361" data-atlas-row data-atlas-ends="2027-07-19T06:30:00Z" data-atlas-show="kd00866b692">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy At Caplins Bar</div>
-        <div class="event-time"><time datetime="2027-07-19T07:30:00+01:00">Mon, Jul 19 · 07:30</time></div>
-      </div>
-      <div class="event-meta"><span>Chaplins Cellar Bar</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-at-caplins-bar-88361/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118098" data-atlas-row data-atlas-ends="2027-07-24T18:00:00Z" data-atlas-show="kb6c6855b7e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MEN Girls at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-07-24T19:00:00+01:00">Sat, Jul 24 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show-118098/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93121" data-atlas-row data-atlas-ends="2027-07-24T19:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-07-24T20:00:00+01:00">Sat, Jul 24 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93121/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-88362" data-atlas-row data-atlas-ends="2027-07-28T18:30:00Z" data-atlas-show="k6428fc152f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laughing Bellys Comedy At The Snug</div>
-        <div class="event-time"><time datetime="2027-07-28T19:30:00+01:00">Wed, Jul 28 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Snug</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88362/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118099" data-atlas-row data-atlas-ends="2027-07-31T18:00:00Z" data-atlas-show="kb6c6855b7e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MEN Girls at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-07-31T19:00:00+01:00">Sat, Jul 31 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show-118099/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93122" data-atlas-row data-atlas-ends="2027-07-31T19:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-07-31T20:00:00+01:00">Sat, Jul 31 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93122/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118100" data-atlas-row data-atlas-ends="2027-08-07T18:00:00Z" data-atlas-show="kb6c6855b7e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MEN Girls at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-08-07T19:00:00+01:00">Sat, Aug 7 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show-118100/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93123" data-atlas-row data-atlas-ends="2027-08-07T19:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-08-07T20:00:00+01:00">Sat, Aug 7 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93123/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-88364" data-atlas-row data-atlas-ends="2027-08-11T18:30:00Z" data-atlas-show="k6428fc152f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laughing Bellys Comedy At The Snug</div>
-        <div class="event-time"><time datetime="2027-08-11T19:30:00+01:00">Wed, Aug 11 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Snug</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laughing-bellys-comedy-at-the-snug-88364/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93094" data-atlas-row data-atlas-ends="2027-08-13T18:30:00Z" data-atlas-show="k2bf52f1c56">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy At The Fishermans Haunt</div>
-        <div class="event-time"><time datetime="2027-08-13T19:30:00+01:00">Fri, Aug 13 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>The Fishermans Haunt</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-at-the-fishermans-haunt-93094/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118101" data-atlas-row data-atlas-ends="2027-08-14T18:00:00Z" data-atlas-show="kb6c6855b7e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MEN Girls at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-08-14T19:00:00+01:00">Sat, Aug 14 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show-118101/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93124" data-atlas-row data-atlas-ends="2027-08-14T19:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-08-14T20:00:00+01:00">Sat, Aug 14 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93124/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-88365" data-atlas-row data-atlas-ends="2027-08-16T06:30:00Z" data-atlas-show="kd00866b692">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedy At Caplins Bar</div>
-        <div class="event-time"><time datetime="2027-08-16T07:30:00+01:00">Mon, Aug 16 · 07:30</time></div>
-      </div>
-      <div class="event-meta"><span>Chaplins Cellar Bar</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedy-at-caplins-bar-88365/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118102" data-atlas-row data-atlas-ends="2027-08-21T18:00:00Z" data-atlas-show="kb6c6855b7e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">MEN Girls at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-08-21T19:00:00+01:00">Sat, Aug 21 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/men-girls-at-rubyz-cabaret-bournemouth-drag-show-118102/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-93125" data-atlas-row data-atlas-ends="2027-08-21T19:00:00Z" data-atlas-show="kdd9d6d554c">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jaggers Comedy Club - Saturday Stand Up in Bournemouth</div>
-        <div class="event-time"><time datetime="2027-08-21T20:00:00+01:00">Sat, Aug 21 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Canvas</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jaggers-comedy-club-saturday-stand-up-in-bournemouth-93125/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118103" data-atlas-row data-atlas-ends="2027-08-28T18:00:00Z" data-atlas-show="k45040bf242">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Pop Decades at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-08-28T19:00:00+01:00">Sat, Aug 28 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/pop-decades-at-rubyz-cabaret-bournemouth-drag-show/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-118104" data-atlas-row data-atlas-ends="2027-09-04T18:00:00Z" data-atlas-show="k45040bf242">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Pop Decades at Rubyz Cabaret | Bournemouth Drag Show</div>
-        <div class="event-time"><time datetime="2027-09-04T19:00:00+01:00">Sat, Sep 4 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Hotel Celebrity</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/pop-decades-at-rubyz-cabaret-bournemouth-drag-show-118104/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-70330" data-atlas-row data-atlas-ends="2027-09-05T19:00:00Z" data-atlas-show="k12d1616db2">
   <div class="event-card-inner">
@@ -1802,6 +707,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

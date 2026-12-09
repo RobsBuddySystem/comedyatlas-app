@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -207,18 +232,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-52250" data-atlas-row data-atlas-ends="2026-12-12T03:30:00Z" data-atlas-show="k41d75defd5">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Tommy Davidson</div>
-        <div class="event-time"><time datetime="2026-12-11T19:30:00-08:00">Fri, Dec 11 · 19:30</time></div>
-      </div>
+      <div class="event-title">Tommy Davidson</div>
       <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tommy-davidson-52250/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, Dec 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-52250" data-atlas-row data-atlas-ends="2026-12-12T03:30:00Z" data-atlas-show="k41d75defd5"><time datetime="2026-12-11T19:30:00-08:00">Fri, Dec 11 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/tommy-davidson-52250/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Dec 12</span><span class="event-day-times"><div class="event-card" id="event-52332" data-atlas-row data-atlas-ends="2026-12-13T03:00:00Z" data-atlas-show="k41d75defd5"><a class="time-chip" href="/comedy-atlas/event/tommy-davidson-52332/" aria-label="Sat, Dec 12 · 19:00 – view &amp; tickets"><time datetime="2026-12-12T19:00:00-08:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Dec 13</span><span class="event-day-times"><div class="event-card" id="event-52400" data-atlas-row data-atlas-ends="2026-12-14T02:00:00Z" data-atlas-show="k41d75defd5"><a class="time-chip" href="/comedy-atlas/event/tommy-davidson-52400/" aria-label="Sun, Dec 13 · 18:00 – view &amp; tickets"><time datetime="2026-12-13T18:00:00-08:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-52257" data-atlas-row data-atlas-ends="2026-12-12T04:00:00Z" data-atlas-show="ka3a0d5a8fe">
   <div class="event-card-inner">
@@ -233,70 +264,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-52332" data-atlas-row data-atlas-ends="2026-12-13T03:00:00Z" data-atlas-show="k41d75defd5">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Tommy Davidson</div>
-        <div class="event-time"><time datetime="2026-12-12T19:00:00-08:00">Sat, Dec 12 · 19:00</time></div>
-      </div>
+      <div class="event-title">Marlon Wayans</div>
       <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tommy-davidson-52332/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, Dec 20</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-52543" data-atlas-row data-atlas-ends="2026-12-19T03:30:00Z" data-atlas-show="k8dde522ebf"><time datetime="2026-12-18T19:30:00-08:00">Fri, Dec 18 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/marlon-wayans-52543/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-52400" data-atlas-row data-atlas-ends="2026-12-14T02:00:00Z" data-atlas-show="k41d75defd5">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Tommy Davidson</div>
-        <div class="event-time"><time datetime="2026-12-13T18:00:00-08:00">Sun, Dec 13 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/tommy-davidson-52400/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Dec 19</span><span class="event-day-times"><div class="event-card" id="event-52605" data-atlas-row data-atlas-ends="2026-12-20T03:00:00Z" data-atlas-show="k8dde522ebf"><a class="time-chip" href="/comedy-atlas/event/marlon-wayans-52605/" aria-label="Sat, Dec 19 · 19:00 – view &amp; tickets"><time datetime="2026-12-19T19:00:00-08:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Dec 20</span><span class="event-day-times"><div class="event-card" id="event-52656" data-atlas-row data-atlas-ends="2026-12-21T02:00:00Z" data-atlas-show="k8dde522ebf"><a class="time-chip" href="/comedy-atlas/event/marlon-wayans-52656/" aria-label="Sun, Dec 20 · 18:00 – view &amp; tickets"><time datetime="2026-12-20T18:00:00-08:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-52543" data-atlas-row data-atlas-ends="2026-12-19T03:30:00Z" data-atlas-show="k8dde522ebf">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Marlon Wayans</div>
-        <div class="event-time"><time datetime="2026-12-18T19:30:00-08:00">Fri, Dec 18 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/marlon-wayans-52543/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-52605" data-atlas-row data-atlas-ends="2026-12-20T03:00:00Z" data-atlas-show="k8dde522ebf">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Marlon Wayans</div>
-        <div class="event-time"><time datetime="2026-12-19T19:00:00-08:00">Sat, Dec 19 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/marlon-wayans-52605/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-52656" data-atlas-row data-atlas-ends="2026-12-21T02:00:00Z" data-atlas-show="k8dde522ebf">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Marlon Wayans</div>
-        <div class="event-time"><time datetime="2026-12-20T18:00:00-08:00">Sun, Dec 20 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/marlon-wayans-52656/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-52718" data-atlas-row data-atlas-ends="2026-12-24T04:00:00Z" data-atlas-show="k53621aae03">
   <div class="event-card-inner">
@@ -311,44 +296,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-115127" data-atlas-row data-atlas-ends="2027-01-01T03:00:00Z" data-atlas-show="kdaee65b1ba">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Whitney Cummings</div>
-        <div class="event-time"><time datetime="2026-12-31T19:00:00-08:00">Thu, Dec 31 · 19:00</time></div>
-      </div>
+      <div class="event-title">Whitney Cummings</div>
       <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/whitney-cummings-115127/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Jan 2</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-115127" data-atlas-row data-atlas-ends="2027-01-01T03:00:00Z" data-atlas-show="kdaee65b1ba"><time datetime="2026-12-31T19:00:00-08:00">Thu, Dec 31 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/whitney-cummings-115127/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-115128" data-atlas-row data-atlas-ends="2027-01-02T03:30:00Z" data-atlas-show="kdaee65b1ba">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Whitney Cummings</div>
-        <div class="event-time"><time datetime="2027-01-01T19:30:00-08:00">Fri, Jan 1 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/whitney-cummings-115128/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jan 1</span><span class="event-day-times"><div class="event-card" id="event-115128" data-atlas-row data-atlas-ends="2027-01-02T03:30:00Z" data-atlas-show="kdaee65b1ba"><a class="time-chip" href="/comedy-atlas/event/whitney-cummings-115128/" aria-label="Fri, Jan 1 · 19:30 – view &amp; tickets"><time datetime="2027-01-01T19:30:00-08:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 2</span><span class="event-day-times"><div class="event-card" id="event-115129" data-atlas-row data-atlas-ends="2027-01-03T02:00:00Z" data-atlas-show="kdaee65b1ba"><a class="time-chip" href="/comedy-atlas/event/whitney-cummings-115129/" aria-label="Sat, Jan 2 · 18:00 – view &amp; tickets"><time datetime="2027-01-02T18:00:00-08:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-115129" data-atlas-row data-atlas-ends="2027-01-03T02:00:00Z" data-atlas-show="kdaee65b1ba">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Whitney Cummings</div>
-        <div class="event-time"><time datetime="2027-01-02T18:00:00-08:00">Sat, Jan 2 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/whitney-cummings-115129/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-52975" data-atlas-row data-atlas-ends="2027-01-07T04:00:00Z" data-atlas-show="ka4bdb4ef96">
   <div class="event-card-inner">
@@ -363,44 +328,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-69898" data-atlas-row data-atlas-ends="2027-01-09T03:30:00Z" data-atlas-show="kd7d4b847dc">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Lavell Crawford</div>
-        <div class="event-time"><time datetime="2027-01-08T19:30:00-08:00">Fri, Jan 8 · 19:30</time></div>
-      </div>
+      <div class="event-title">Lavell Crawford</div>
       <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/lavell-crawford-69898/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, Jan 10</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-69898" data-atlas-row data-atlas-ends="2027-01-09T03:30:00Z" data-atlas-show="kd7d4b847dc"><time datetime="2027-01-08T19:30:00-08:00">Fri, Jan 8 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/lavell-crawford-69898/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-69899" data-atlas-row data-atlas-ends="2027-01-10T02:00:00Z" data-atlas-show="kd7d4b847dc">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Lavell Crawford</div>
-        <div class="event-time"><time datetime="2027-01-09T18:00:00-08:00">Sat, Jan 9 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/lavell-crawford-69899/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jan 9</span><span class="event-day-times"><div class="event-card" id="event-69899" data-atlas-row data-atlas-ends="2027-01-10T02:00:00Z" data-atlas-show="kd7d4b847dc"><a class="time-chip" href="/comedy-atlas/event/lavell-crawford-69899/" aria-label="Sat, Jan 9 · 18:00 – view &amp; tickets"><time datetime="2027-01-09T18:00:00-08:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jan 10</span><span class="event-day-times"><div class="event-card" id="event-69900" data-atlas-row data-atlas-ends="2027-01-11T02:00:00Z" data-atlas-show="kd7d4b847dc"><a class="time-chip" href="/comedy-atlas/event/lavell-crawford-69900/" aria-label="Sun, Jan 10 · 18:00 – view &amp; tickets"><time datetime="2027-01-10T18:00:00-08:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-69900" data-atlas-row data-atlas-ends="2027-01-11T02:00:00Z" data-atlas-show="kd7d4b847dc">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Lavell Crawford</div>
-        <div class="event-time"><time datetime="2027-01-10T18:00:00-08:00">Sun, Jan 10 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/lavell-crawford-69900/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-53089" data-atlas-row data-atlas-ends="2027-01-15T04:00:00Z" data-atlas-show="kd36ecb838e">
   <div class="event-card-inner">
@@ -415,109 +360,61 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-53202" data-atlas-row data-atlas-ends="2027-01-23T03:30:00Z" data-atlas-show="kc85b3ce290">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Bill Bellamy</div>
-        <div class="event-time"><time datetime="2027-01-22T19:30:00-08:00">Fri, Jan 22 · 19:30</time></div>
-      </div>
+      <div class="event-title">Bill Bellamy</div>
       <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bill-bellamy-53202/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, Jan 24</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-53202" data-atlas-row data-atlas-ends="2027-01-23T03:30:00Z" data-atlas-show="kc85b3ce290"><time datetime="2027-01-22T19:30:00-08:00">Fri, Jan 22 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/bill-bellamy-53202/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jan 23</span><span class="event-day-times"><div class="event-card" id="event-53251" data-atlas-row data-atlas-ends="2027-01-24T03:00:00Z" data-atlas-show="kc85b3ce290"><a class="time-chip" href="/comedy-atlas/event/bill-bellamy-53251/" aria-label="Sat, Jan 23 · 19:00 – view &amp; tickets"><time datetime="2027-01-23T19:00:00-08:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jan 24</span><span class="event-day-times"><div class="event-card" id="event-53282" data-atlas-row data-atlas-ends="2027-01-25T02:00:00Z" data-atlas-show="kc85b3ce290"><a class="time-chip" href="/comedy-atlas/event/bill-bellamy-53282/" aria-label="Sun, Jan 24 · 18:00 – view &amp; tickets"><time datetime="2027-01-24T18:00:00-08:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-53251" data-atlas-row data-atlas-ends="2027-01-24T03:00:00Z" data-atlas-show="kc85b3ce290">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Bill Bellamy</div>
-        <div class="event-time"><time datetime="2027-01-23T19:00:00-08:00">Sat, Jan 23 · 19:00</time></div>
-      </div>
+      <div class="event-title">Ms. Pat</div>
       <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bill-bellamy-53251/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Feb 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-53509" data-atlas-row data-atlas-ends="2027-02-13T03:30:00Z" data-atlas-show="k0444d23009"><time datetime="2027-02-12T19:30:00-08:00">Fri, Feb 12 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/ms-pat-53509/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 13</span><span class="event-day-times"><div class="event-card" id="event-53550" data-atlas-row data-atlas-ends="2027-02-14T03:00:00Z" data-atlas-show="k0444d23009"><a class="time-chip" href="/comedy-atlas/event/ms-pat-53550/" aria-label="Sat, Feb 13 · 19:00 – view &amp; tickets"><time datetime="2027-02-13T19:00:00-08:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-53282" data-atlas-row data-atlas-ends="2027-01-25T02:00:00Z" data-atlas-show="kc85b3ce290">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Bill Bellamy</div>
-        <div class="event-time"><time datetime="2027-01-24T18:00:00-08:00">Sun, Jan 24 · 18:00</time></div>
-      </div>
+      <div class="event-title">Chris Distefano</div>
       <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bill-bellamy-53282/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, Feb 21</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-64244" data-atlas-row data-atlas-ends="2027-02-20T03:30:00Z" data-atlas-show="kc5f3e2db97"><time datetime="2027-02-19T19:30:00-08:00">Fri, Feb 19 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/chris-distefano-64244/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-53509" data-atlas-row data-atlas-ends="2027-02-13T03:30:00Z" data-atlas-show="k0444d23009">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ms. Pat</div>
-        <div class="event-time"><time datetime="2027-02-12T19:30:00-08:00">Fri, Feb 12 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ms-pat-53509/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 20</span><span class="event-day-times"><div class="event-card" id="event-64246" data-atlas-row data-atlas-ends="2027-02-21T00:30:00Z" data-atlas-show="kc5f3e2db97"><a class="time-chip" href="/comedy-atlas/event/chris-distefano-64246/" aria-label="Sat, Feb 20 · 16:30 – view &amp; tickets"><time datetime="2027-02-20T16:30:00-08:00">16:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Feb 21</span><span class="event-day-times"><div class="event-card" id="event-64252" data-atlas-row data-atlas-ends="2027-02-22T02:00:00Z" data-atlas-show="kc5f3e2db97"><a class="time-chip" href="/comedy-atlas/event/chris-distefano-64252/" aria-label="Sun, Feb 21 · 18:00 – view &amp; tickets"><time datetime="2027-02-21T18:00:00-08:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-53550" data-atlas-row data-atlas-ends="2027-02-14T03:00:00Z" data-atlas-show="k0444d23009">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Ms. Pat</div>
-        <div class="event-time"><time datetime="2027-02-13T19:00:00-08:00">Sat, Feb 13 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/ms-pat-53550/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-64244" data-atlas-row data-atlas-ends="2027-02-20T03:30:00Z" data-atlas-show="kc5f3e2db97">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chris Distefano</div>
-        <div class="event-time"><time datetime="2027-02-19T19:30:00-08:00">Fri, Feb 19 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chris-distefano-64244/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-64246" data-atlas-row data-atlas-ends="2027-02-21T00:30:00Z" data-atlas-show="kc5f3e2db97">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chris Distefano</div>
-        <div class="event-time"><time datetime="2027-02-20T16:30:00-08:00">Sat, Feb 20 · 16:30</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chris-distefano-64246/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-64252" data-atlas-row data-atlas-ends="2027-02-22T02:00:00Z" data-atlas-show="kc5f3e2db97">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Chris Distefano</div>
-        <div class="event-time"><time datetime="2027-02-21T18:00:00-08:00">Sun, Feb 21 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/chris-distefano-64252/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-53652" data-atlas-row data-atlas-ends="2027-02-25T04:00:00Z" data-atlas-show="k96be956e26">
   <div class="event-card-inner">
@@ -545,57 +442,25 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-61805" data-atlas-row data-atlas-ends="2027-03-12T04:00:00Z" data-atlas-show="k6f66c309f1">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Martin Amini</div>
-        <div class="event-time"><time datetime="2027-03-11T20:00:00-08:00">Thu, Mar 11 · 20:00</time></div>
-      </div>
+      <div class="event-title">Martin Amini</div>
       <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/martin-amini-61805/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sun, Mar 14</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-61805" data-atlas-row data-atlas-ends="2027-03-12T04:00:00Z" data-atlas-show="k6f66c309f1"><time datetime="2027-03-11T20:00:00-08:00">Thu, Mar 11 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/martin-amini-61805/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-61806" data-atlas-row data-atlas-ends="2027-03-13T03:30:00Z" data-atlas-show="k6f66c309f1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Martin Amini</div>
-        <div class="event-time"><time datetime="2027-03-12T19:30:00-08:00">Fri, Mar 12 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/martin-amini-61806/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Mar 12</span><span class="event-day-times"><div class="event-card" id="event-61806" data-atlas-row data-atlas-ends="2027-03-13T03:30:00Z" data-atlas-show="k6f66c309f1"><a class="time-chip" href="/comedy-atlas/event/martin-amini-61806/" aria-label="Fri, Mar 12 · 19:30 – view &amp; tickets"><time datetime="2027-03-12T19:30:00-08:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 13</span><span class="event-day-times"><div class="event-card" id="event-61808" data-atlas-row data-atlas-ends="2027-03-14T02:00:00Z" data-atlas-show="k6f66c309f1"><a class="time-chip" href="/comedy-atlas/event/martin-amini-61808/" aria-label="Sat, Mar 13 · 18:00 – view &amp; tickets"><time datetime="2027-03-13T18:00:00-08:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Mar 14</span><span class="event-day-times"><div class="event-card" id="event-61809" data-atlas-row data-atlas-ends="2027-03-15T01:00:00Z" data-atlas-show="k6f66c309f1"><a class="time-chip" href="/comedy-atlas/event/martin-amini-61809/" aria-label="Sun, Mar 14 · 18:00 – view &amp; tickets"><time datetime="2027-03-14T18:00:00-07:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-61808" data-atlas-row data-atlas-ends="2027-03-14T02:00:00Z" data-atlas-show="k6f66c309f1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Martin Amini</div>
-        <div class="event-time"><time datetime="2027-03-13T18:00:00-08:00">Sat, Mar 13 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/martin-amini-61808/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-61809" data-atlas-row data-atlas-ends="2027-03-15T01:00:00Z" data-atlas-show="k6f66c309f1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Martin Amini</div>
-        <div class="event-time"><time datetime="2027-03-14T18:00:00-07:00">Sun, Mar 14 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/martin-amini-61809/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-73527" data-atlas-row data-atlas-ends="2027-03-19T03:00:00Z" data-atlas-show="k22332d347d">
   <div class="event-card-inner">
@@ -610,44 +475,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-64307" data-atlas-row data-atlas-ends="2027-03-20T02:30:00Z" data-atlas-show="k0b81a0b655">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Desi Banks</div>
-        <div class="event-time"><time datetime="2027-03-19T19:30:00-07:00">Fri, Mar 19 · 19:30</time></div>
-      </div>
+      <div class="event-title">Desi Banks</div>
       <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/desi-banks-64307/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, Mar 21</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-64307" data-atlas-row data-atlas-ends="2027-03-20T02:30:00Z" data-atlas-show="k0b81a0b655"><time datetime="2027-03-19T19:30:00-07:00">Fri, Mar 19 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/desi-banks-64307/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-64311" data-atlas-row data-atlas-ends="2027-03-21T01:00:00Z" data-atlas-show="k0b81a0b655">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Desi Banks</div>
-        <div class="event-time"><time datetime="2027-03-20T18:00:00-07:00">Sat, Mar 20 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/desi-banks-64311/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Mar 20</span><span class="event-day-times"><div class="event-card" id="event-64311" data-atlas-row data-atlas-ends="2027-03-21T01:00:00Z" data-atlas-show="k0b81a0b655"><a class="time-chip" href="/comedy-atlas/event/desi-banks-64311/" aria-label="Sat, Mar 20 · 18:00 – view &amp; tickets"><time datetime="2027-03-20T18:00:00-07:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Mar 21</span><span class="event-day-times"><div class="event-card" id="event-64313" data-atlas-row data-atlas-ends="2027-03-22T01:00:00Z" data-atlas-show="k0b81a0b655"><a class="time-chip" href="/comedy-atlas/event/desi-banks-64313/" aria-label="Sun, Mar 21 · 18:00 – view &amp; tickets"><time datetime="2027-03-21T18:00:00-07:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-64313" data-atlas-row data-atlas-ends="2027-03-22T01:00:00Z" data-atlas-show="k0b81a0b655">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Desi Banks</div>
-        <div class="event-time"><time datetime="2027-03-21T18:00:00-07:00">Sun, Mar 21 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/desi-banks-64313/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-81796" data-atlas-row data-atlas-ends="2027-03-29T01:00:00Z" data-atlas-show="kd10442390f">
   <div class="event-card-inner">
@@ -675,70 +520,42 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-90200" data-atlas-row data-atlas-ends="2027-04-10T02:30:00Z" data-atlas-show="k0f01d65ad0">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Rickey Smiley</div>
-        <div class="event-time"><time datetime="2027-04-09T19:30:00-07:00">Fri, Apr 9 · 19:30</time></div>
-      </div>
+      <div class="event-title">Rickey Smiley</div>
       <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/rickey-smiley-90200/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Apr 10</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-90200" data-atlas-row data-atlas-ends="2027-04-10T02:30:00Z" data-atlas-show="k0f01d65ad0"><time datetime="2027-04-09T19:30:00-07:00">Fri, Apr 9 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/rickey-smiley-90200/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Apr 10</span><span class="event-day-times"><div class="event-card" id="event-90201" data-atlas-row data-atlas-ends="2027-04-11T01:00:00Z" data-atlas-show="k0f01d65ad0"><a class="time-chip" href="/comedy-atlas/event/rickey-smiley-90201/" aria-label="Sat, Apr 10 · 18:00 – view &amp; tickets"><time datetime="2027-04-10T18:00:00-07:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-90201" data-atlas-row data-atlas-ends="2027-04-11T01:00:00Z" data-atlas-show="k0f01d65ad0">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Rickey Smiley</div>
-        <div class="event-time"><time datetime="2027-04-10T18:00:00-07:00">Sat, Apr 10 · 18:00</time></div>
-      </div>
+      <div class="event-title">Carlos Mencia</div>
       <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/rickey-smiley-90201/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, May 2</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-92158" data-atlas-row data-atlas-ends="2027-05-01T02:30:00Z" data-atlas-show="kfaf0b1eb03"><time datetime="2027-04-30T19:30:00-07:00">Fri, Apr 30 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/carlos-mencia-92158/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-92158" data-atlas-row data-atlas-ends="2027-05-01T02:30:00Z" data-atlas-show="kfaf0b1eb03">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Carlos Mencia</div>
-        <div class="event-time"><time datetime="2027-04-30T19:30:00-07:00">Fri, Apr 30 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/carlos-mencia-92158/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, May 1</span><span class="event-day-times"><div class="event-card" id="event-92159" data-atlas-row data-atlas-ends="2027-05-02T01:00:00Z" data-atlas-show="kfaf0b1eb03"><a class="time-chip" href="/comedy-atlas/event/carlos-mencia-92159/" aria-label="Sat, May 1 · 18:00 – view &amp; tickets"><time datetime="2027-05-01T18:00:00-07:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, May 2</span><span class="event-day-times"><div class="event-card" id="event-92160" data-atlas-row data-atlas-ends="2027-05-03T01:00:00Z" data-atlas-show="kfaf0b1eb03"><a class="time-chip" href="/comedy-atlas/event/carlos-mencia-92160/" aria-label="Sun, May 2 · 18:00 – view &amp; tickets"><time datetime="2027-05-02T18:00:00-07:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-92159" data-atlas-row data-atlas-ends="2027-05-02T01:00:00Z" data-atlas-show="kfaf0b1eb03">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Carlos Mencia</div>
-        <div class="event-time"><time datetime="2027-05-01T18:00:00-07:00">Sat, May 1 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/carlos-mencia-92159/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-92160" data-atlas-row data-atlas-ends="2027-05-03T01:00:00Z" data-atlas-show="kfaf0b1eb03">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Carlos Mencia</div>
-        <div class="event-time"><time datetime="2027-05-02T18:00:00-07:00">Sun, May 2 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/carlos-mencia-92160/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-54201" data-atlas-row data-atlas-ends="2027-05-08T03:30:00Z" data-atlas-show="k3060f4a89e">
   <div class="event-card-inner">
@@ -753,44 +570,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-84504" data-atlas-row data-atlas-ends="2027-05-22T02:30:00Z" data-atlas-show="kcceebee752">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Craig Robinson</div>
-        <div class="event-time"><time datetime="2027-05-21T19:30:00-07:00">Fri, May 21 · 19:30</time></div>
-      </div>
+      <div class="event-title">Craig Robinson</div>
       <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/craig-robinson-84504/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, May 23</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-84504" data-atlas-row data-atlas-ends="2027-05-22T02:30:00Z" data-atlas-show="kcceebee752"><time datetime="2027-05-21T19:30:00-07:00">Fri, May 21 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/craig-robinson-84504/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-84505" data-atlas-row data-atlas-ends="2027-05-23T01:00:00Z" data-atlas-show="kcceebee752">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Craig Robinson</div>
-        <div class="event-time"><time datetime="2027-05-22T18:00:00-07:00">Sat, May 22 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/craig-robinson-84505/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, May 22</span><span class="event-day-times"><div class="event-card" id="event-84505" data-atlas-row data-atlas-ends="2027-05-23T01:00:00Z" data-atlas-show="kcceebee752"><a class="time-chip" href="/comedy-atlas/event/craig-robinson-84505/" aria-label="Sat, May 22 · 18:00 – view &amp; tickets"><time datetime="2027-05-22T18:00:00-07:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, May 23</span><span class="event-day-times"><div class="event-card" id="event-84506" data-atlas-row data-atlas-ends="2027-05-24T01:00:00Z" data-atlas-show="kcceebee752"><a class="time-chip" href="/comedy-atlas/event/craig-robinson-84506/" aria-label="Sun, May 23 · 18:00 – view &amp; tickets"><time datetime="2027-05-23T18:00:00-07:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-84506" data-atlas-row data-atlas-ends="2027-05-24T01:00:00Z" data-atlas-show="kcceebee752">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Craig Robinson</div>
-        <div class="event-time"><time datetime="2027-05-23T18:00:00-07:00">Sun, May 23 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/craig-robinson-84506/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-54274" data-atlas-row data-atlas-ends="2027-05-28T03:00:00Z" data-atlas-show="k489ec2b60f">
   <div class="event-card-inner">
@@ -805,83 +602,43 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-77140" data-atlas-row data-atlas-ends="2027-06-19T02:30:00Z" data-atlas-show="kbac71bc019">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOMMORE: The Chandelier Experience</div>
-        <div class="event-time"><time datetime="2027-06-18T19:30:00-07:00">Fri, Jun 18 · 19:30</time></div>
-      </div>
+      <div class="event-title">SOMMORE: The Chandelier Experience</div>
       <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sommore-the-chandelier-experience/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, Jun 20</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-77140" data-atlas-row data-atlas-ends="2027-06-19T02:30:00Z" data-atlas-show="kbac71bc019"><time datetime="2027-06-18T19:30:00-07:00">Fri, Jun 18 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/sommore-the-chandelier-experience/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jun 19</span><span class="event-day-times"><div class="event-card" id="event-77141" data-atlas-row data-atlas-ends="2027-06-20T01:00:00Z" data-atlas-show="kbac71bc019"><a class="time-chip" href="/comedy-atlas/event/sommore-the-chandelier-experience-77141/" aria-label="Sat, Jun 19 · 18:00 – view &amp; tickets"><time datetime="2027-06-19T18:00:00-07:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jun 20</span><span class="event-day-times"><div class="event-card" id="event-77142" data-atlas-row data-atlas-ends="2027-06-21T01:00:00Z" data-atlas-show="kbac71bc019"><a class="time-chip" href="/comedy-atlas/event/sommore-the-chandelier-experience-77142/" aria-label="Sun, Jun 20 · 18:00 – view &amp; tickets"><time datetime="2027-06-20T18:00:00-07:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-77141" data-atlas-row data-atlas-ends="2027-06-20T01:00:00Z" data-atlas-show="kbac71bc019">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOMMORE: The Chandelier Experience</div>
-        <div class="event-time"><time datetime="2027-06-19T18:00:00-07:00">Sat, Jun 19 · 18:00</time></div>
-      </div>
+      <div class="event-title">Donnell Rawlings</div>
       <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sommore-the-chandelier-experience-77141/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, Jun 27</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-54323" data-atlas-row data-atlas-ends="2027-06-26T02:30:00Z" data-atlas-show="kb5f467cb52"><time datetime="2027-06-25T19:30:00-07:00">Fri, Jun 25 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/donnell-rawlings-54323/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-77142" data-atlas-row data-atlas-ends="2027-06-21T01:00:00Z" data-atlas-show="kbac71bc019">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">SOMMORE: The Chandelier Experience</div>
-        <div class="event-time"><time datetime="2027-06-20T18:00:00-07:00">Sun, Jun 20 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/sommore-the-chandelier-experience-77142/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jun 26</span><span class="event-day-times"><div class="event-card" id="event-54329" data-atlas-row data-atlas-ends="2027-06-27T02:00:00Z" data-atlas-show="kb5f467cb52"><a class="time-chip" href="/comedy-atlas/event/donnell-rawlings-54329/" aria-label="Sat, Jun 26 · 19:00 – view &amp; tickets"><time datetime="2027-06-26T19:00:00-07:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jun 27</span><span class="event-day-times"><div class="event-card" id="event-54333" data-atlas-row data-atlas-ends="2027-06-28T01:00:00Z" data-atlas-show="kb5f467cb52"><a class="time-chip" href="/comedy-atlas/event/donnell-rawlings-54333/" aria-label="Sun, Jun 27 · 18:00 – view &amp; tickets"><time datetime="2027-06-27T18:00:00-07:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-54323" data-atlas-row data-atlas-ends="2027-06-26T02:30:00Z" data-atlas-show="kb5f467cb52">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Donnell Rawlings</div>
-        <div class="event-time"><time datetime="2027-06-25T19:30:00-07:00">Fri, Jun 25 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/donnell-rawlings-54323/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-54329" data-atlas-row data-atlas-ends="2027-06-27T02:00:00Z" data-atlas-show="kb5f467cb52">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Donnell Rawlings</div>
-        <div class="event-time"><time datetime="2027-06-26T19:00:00-07:00">Sat, Jun 26 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/donnell-rawlings-54329/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-54333" data-atlas-row data-atlas-ends="2027-06-28T01:00:00Z" data-atlas-show="kb5f467cb52">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Donnell Rawlings</div>
-        <div class="event-time"><time datetime="2027-06-27T18:00:00-07:00">Sun, Jun 27 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Ontario Improv</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/donnell-rawlings-54333/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <section id="atlas-city-comics"><h2 class="section-heading">Comedians recently on a Ontario bill</h2><div class="chip-row"><a class="chip" href="/comedy-atlas/comic/aries-spears/">Aries Spears</a><a class="chip" href="/comedy-atlas/comic/craig-robinson/">Craig Robinson</a><a class="chip" href="/comedy-atlas/comic/chris-distefano/">Chris Distefano</a><a class="chip" href="/comedy-atlas/comic/tommy-davidson/">Tommy Davidson</a><a class="chip" href="/comedy-atlas/comic/cristela-alonzo/">Cristela Alonzo</a><a class="chip" href="/comedy-atlas/comic/brooks-wheelan/">Brooks Wheelan</a><a class="chip" href="/comedy-atlas/comic/kountry-wayne/">Kountry Wayne</a><a class="chip" href="/comedy-atlas/comic/ms-pat/">Ms. Pat</a><a class="chip" href="/comedy-atlas/comic/franco-escamilla/">Franco Escamilla</a><a class="chip" href="/comedy-atlas/comic/loni-love/">Loni Love</a><a class="chip" href="/comedy-atlas/comic/chris-powell/">Chris Powell</a><a class="chip" href="/comedy-atlas/comic/pauly-shore/">Pauly Shore</a><a class="chip" href="/comedy-atlas/comic/jeff-dye/">Jeff Dye</a><a class="chip" href="/comedy-atlas/comic/karlous-miller/">Karlous Miller</a><a class="chip" href="/comedy-atlas/comic/martin-lawrence/">Martin Lawrence</a><a class="chip" href="/comedy-atlas/comic/nate-jackson/">Nate Jackson</a></div></section><section id="atlas-city-nearby"><h2 class="section-heading">Nearby comedy cities</h2><ul><li><a href="/comedy-atlas/city/fontana/">Comedy in Fontana</a> <span class="place-meta">1 upcoming show · about 11 km away</span></li><li><a href="/comedy-atlas/city/riverside/">Comedy in Riverside</a> <span class="place-meta">4 upcoming shows · about 19 km away</span></li><li><a href="/comedy-atlas/city/corona/">Comedy in Corona</a> <span class="place-meta">18 upcoming shows · about 29 km away</span></li><li><a href="/comedy-atlas/city/brea/">Comedy in Brea</a> <span class="place-meta">27 upcoming shows · about 36 km away</span></li><li><a href="/comedy-atlas/city/highland/">Comedy in Highland</a> <span class="place-meta">2 upcoming shows · about 37 km away</span></li></ul></section>
 <p style="margin-top:20px"><a href="/comedy-atlas/search/?q=Ontario&amp;type=event" class="back-link">Search Ontario shows →</a></p>
@@ -918,6 +675,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

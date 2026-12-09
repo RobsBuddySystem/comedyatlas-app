@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -207,31 +232,68 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-37697" data-atlas-row data-atlas-ends="2026-12-09T19:00:00Z" data-atlas-show="kb5d2cec446">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2026-12-09T19:00:00+00:00">Wed, Dec 9 · 19:00</time></div>
-      </div>
+      <div class="event-title">The Secret Comedy Club Wednesdays</div>
       <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37697/">View &amp; tickets →</a>
+      <div class="event-cadence">Every Wednesday · 29 dates</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-37697" data-atlas-row data-atlas-ends="2026-12-09T19:00:00Z" data-atlas-show="kb5d2cec446"><time datetime="2026-12-09T19:00:00+00:00">Wed, Dec 9 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37697/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>28 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Dec 16</span><span class="event-day-times"><div class="event-card" id="event-37701" data-atlas-row data-atlas-ends="2026-12-16T19:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37701/" aria-label="Wed, Dec 16 · 19:00 – view &amp; tickets"><time datetime="2026-12-16T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Dec 23</span><span class="event-day-times"><div class="event-card" id="event-37705" data-atlas-row data-atlas-ends="2026-12-23T19:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37705/" aria-label="Wed, Dec 23 · 19:00 – view &amp; tickets"><time datetime="2026-12-23T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Dec 30</span><span class="event-day-times"><div class="event-card" id="event-37709" data-atlas-row data-atlas-ends="2026-12-30T19:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37709/" aria-label="Wed, Dec 30 · 19:00 – view &amp; tickets"><time datetime="2026-12-30T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jan 6</span><span class="event-day-times"><div class="event-card" id="event-37713" data-atlas-row data-atlas-ends="2027-01-06T19:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37713/" aria-label="Wed, Jan 6 · 19:00 – view &amp; tickets"><time datetime="2027-01-06T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jan 13</span><span class="event-day-times"><div class="event-card" id="event-37717" data-atlas-row data-atlas-ends="2027-01-13T19:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37717/" aria-label="Wed, Jan 13 · 19:00 – view &amp; tickets"><time datetime="2027-01-13T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jan 20</span><span class="event-day-times"><div class="event-card" id="event-37721" data-atlas-row data-atlas-ends="2027-01-20T19:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37721/" aria-label="Wed, Jan 20 · 19:00 – view &amp; tickets"><time datetime="2027-01-20T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jan 27</span><span class="event-day-times"><div class="event-card" id="event-37725" data-atlas-row data-atlas-ends="2027-01-27T19:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37725/" aria-label="Wed, Jan 27 · 19:00 – view &amp; tickets"><time datetime="2027-01-27T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Feb 3</span><span class="event-day-times"><div class="event-card" id="event-37729" data-atlas-row data-atlas-ends="2027-02-03T19:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37729/" aria-label="Wed, Feb 3 · 19:00 – view &amp; tickets"><time datetime="2027-02-03T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Feb 10</span><span class="event-day-times"><div class="event-card" id="event-37733" data-atlas-row data-atlas-ends="2027-02-10T19:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37733/" aria-label="Wed, Feb 10 · 19:00 – view &amp; tickets"><time datetime="2027-02-10T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Feb 17</span><span class="event-day-times"><div class="event-card" id="event-37737" data-atlas-row data-atlas-ends="2027-02-17T19:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37737/" aria-label="Wed, Feb 17 · 19:00 – view &amp; tickets"><time datetime="2027-02-17T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Feb 24</span><span class="event-day-times"><div class="event-card" id="event-37741" data-atlas-row data-atlas-ends="2027-02-24T19:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37741/" aria-label="Wed, Feb 24 · 19:00 – view &amp; tickets"><time datetime="2027-02-24T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Mar 3</span><span class="event-day-times"><div class="event-card" id="event-37745" data-atlas-row data-atlas-ends="2027-03-03T19:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37745/" aria-label="Wed, Mar 3 · 19:00 – view &amp; tickets"><time datetime="2027-03-03T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Mar 10</span><span class="event-day-times"><div class="event-card" id="event-37749" data-atlas-row data-atlas-ends="2027-03-10T19:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37749/" aria-label="Wed, Mar 10 · 19:00 – view &amp; tickets"><time datetime="2027-03-10T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Mar 17</span><span class="event-day-times"><div class="event-card" id="event-37753" data-atlas-row data-atlas-ends="2027-03-17T19:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37753/" aria-label="Wed, Mar 17 · 19:00 – view &amp; tickets"><time datetime="2027-03-17T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Mar 24</span><span class="event-day-times"><div class="event-card" id="event-37757" data-atlas-row data-atlas-ends="2027-03-24T19:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37757/" aria-label="Wed, Mar 24 · 19:00 – view &amp; tickets"><time datetime="2027-03-24T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Mar 31</span><span class="event-day-times"><div class="event-card" id="event-37761" data-atlas-row data-atlas-ends="2027-03-31T18:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37761/" aria-label="Wed, Mar 31 · 19:00 – view &amp; tickets"><time datetime="2027-03-31T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Apr 7</span><span class="event-day-times"><div class="event-card" id="event-37765" data-atlas-row data-atlas-ends="2027-04-07T18:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37765/" aria-label="Wed, Apr 7 · 19:00 – view &amp; tickets"><time datetime="2027-04-07T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Apr 14</span><span class="event-day-times"><div class="event-card" id="event-37769" data-atlas-row data-atlas-ends="2027-04-14T18:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37769/" aria-label="Wed, Apr 14 · 19:00 – view &amp; tickets"><time datetime="2027-04-14T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Apr 21</span><span class="event-day-times"><div class="event-card" id="event-37773" data-atlas-row data-atlas-ends="2027-04-21T18:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37773/" aria-label="Wed, Apr 21 · 19:00 – view &amp; tickets"><time datetime="2027-04-21T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Apr 28</span><span class="event-day-times"><div class="event-card" id="event-37777" data-atlas-row data-atlas-ends="2027-04-28T18:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37777/" aria-label="Wed, Apr 28 · 19:00 – view &amp; tickets"><time datetime="2027-04-28T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, May 5</span><span class="event-day-times"><div class="event-card" id="event-37781" data-atlas-row data-atlas-ends="2027-05-05T18:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37781/" aria-label="Wed, May 5 · 19:00 – view &amp; tickets"><time datetime="2027-05-05T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, May 12</span><span class="event-day-times"><div class="event-card" id="event-37785" data-atlas-row data-atlas-ends="2027-05-12T18:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37785/" aria-label="Wed, May 12 · 19:00 – view &amp; tickets"><time datetime="2027-05-12T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, May 19</span><span class="event-day-times"><div class="event-card" id="event-37789" data-atlas-row data-atlas-ends="2027-05-19T18:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37789/" aria-label="Wed, May 19 · 19:00 – view &amp; tickets"><time datetime="2027-05-19T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, May 26</span><span class="event-day-times"><div class="event-card" id="event-37793" data-atlas-row data-atlas-ends="2027-05-26T18:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37793/" aria-label="Wed, May 26 · 19:00 – view &amp; tickets"><time datetime="2027-05-26T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jun 2</span><span class="event-day-times"><div class="event-card" id="event-37797" data-atlas-row data-atlas-ends="2027-06-02T18:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37797/" aria-label="Wed, Jun 2 · 19:00 – view &amp; tickets"><time datetime="2027-06-02T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jun 9</span><span class="event-day-times"><div class="event-card" id="event-37801" data-atlas-row data-atlas-ends="2027-06-09T18:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37801/" aria-label="Wed, Jun 9 · 19:00 – view &amp; tickets"><time datetime="2027-06-09T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jun 16</span><span class="event-day-times"><div class="event-card" id="event-37805" data-atlas-row data-atlas-ends="2027-06-16T18:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37805/" aria-label="Wed, Jun 16 · 19:00 – view &amp; tickets"><time datetime="2027-06-16T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jun 23</span><span class="event-day-times"><div class="event-card" id="event-37809" data-atlas-row data-atlas-ends="2027-06-23T18:00:00Z" data-atlas-show="kb5d2cec446"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37809/" aria-label="Wed, Jun 23 · 19:00 – view &amp; tickets"><time datetime="2027-06-23T19:00:00+01:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-46780" data-atlas-row data-atlas-ends="2026-12-09T19:00:00Z" data-atlas-show="kc0685e1943">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Bill Bailey - Vaudevillean</div>
-        <div class="event-time"><time datetime="2026-12-09T19:00:00+00:00">Wed, Dec 9 · 19:00</time></div>
-      </div>
+      <div class="event-title">Bill Bailey - Vaudevillean</div>
       <div class="event-meta"><span>The Brighton Centre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bill-bailey-vaudevillean-46780/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Thu, Dec 10</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-46780" data-atlas-row data-atlas-ends="2026-12-09T19:00:00Z" data-atlas-show="kc0685e1943"><time datetime="2026-12-09T19:00:00+00:00">Wed, Dec 9 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/bill-bailey-vaudevillean-46780/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Dec 10</span><span class="event-day-times"><div class="event-card" id="event-46787" data-atlas-row data-atlas-ends="2026-12-10T19:00:00Z" data-atlas-show="kc0685e1943"><a class="time-chip" href="/comedy-atlas/event/bill-bailey-vaudevillean-46787/" aria-label="Thu, Dec 10 · 19:00 – view &amp; tickets"><time datetime="2026-12-10T19:00:00+00:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-37334" data-atlas-row data-atlas-ends="2026-12-09T20:00:00Z" data-atlas-show="ka55111c178">
   <div class="event-card-inner">
@@ -243,19 +305,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Caroline Of Brunswick</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/cool-aid-comedy-37334/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-46787" data-atlas-row data-atlas-ends="2026-12-10T19:00:00Z" data-atlas-show="kc0685e1943">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Bill Bailey - Vaudevillean</div>
-        <div class="event-time"><time datetime="2026-12-10T19:00:00+00:00">Thu, Dec 10 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>The Brighton Centre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/bill-bailey-vaudevillean-46787/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -285,31 +334,95 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-37698" data-atlas-row data-atlas-ends="2026-12-11T19:00:00Z" data-atlas-show="kff958eda82">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2026-12-11T19:00:00+00:00">Fri, Dec 11 · 19:00</time></div>
-      </div>
+      <div class="event-title">The Secret Comedy Club Fridays</div>
       <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37698/">View &amp; tickets →</a>
+      <div class="event-cadence">Every Friday · 29 dates</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-37698" data-atlas-row data-atlas-ends="2026-12-11T19:00:00Z" data-atlas-show="kff958eda82"><time datetime="2026-12-11T19:00:00+00:00">Fri, Dec 11 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37698/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>28 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Dec 18</span><span class="event-day-times"><div class="event-card" id="event-37702" data-atlas-row data-atlas-ends="2026-12-18T19:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37702/" aria-label="Fri, Dec 18 · 19:00 – view &amp; tickets"><time datetime="2026-12-18T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Dec 25</span><span class="event-day-times"><div class="event-card" id="event-37706" data-atlas-row data-atlas-ends="2026-12-25T19:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37706/" aria-label="Fri, Dec 25 · 19:00 – view &amp; tickets"><time datetime="2026-12-25T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jan 1</span><span class="event-day-times"><div class="event-card" id="event-37710" data-atlas-row data-atlas-ends="2027-01-01T19:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37710/" aria-label="Fri, Jan 1 · 19:00 – view &amp; tickets"><time datetime="2027-01-01T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jan 8</span><span class="event-day-times"><div class="event-card" id="event-37714" data-atlas-row data-atlas-ends="2027-01-08T19:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37714/" aria-label="Fri, Jan 8 · 19:00 – view &amp; tickets"><time datetime="2027-01-08T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jan 15</span><span class="event-day-times"><div class="event-card" id="event-37718" data-atlas-row data-atlas-ends="2027-01-15T19:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37718/" aria-label="Fri, Jan 15 · 19:00 – view &amp; tickets"><time datetime="2027-01-15T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jan 22</span><span class="event-day-times"><div class="event-card" id="event-37722" data-atlas-row data-atlas-ends="2027-01-22T19:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37722/" aria-label="Fri, Jan 22 · 19:00 – view &amp; tickets"><time datetime="2027-01-22T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jan 29</span><span class="event-day-times"><div class="event-card" id="event-37726" data-atlas-row data-atlas-ends="2027-01-29T19:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37726/" aria-label="Fri, Jan 29 · 19:00 – view &amp; tickets"><time datetime="2027-01-29T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Feb 5</span><span class="event-day-times"><div class="event-card" id="event-37730" data-atlas-row data-atlas-ends="2027-02-05T19:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37730/" aria-label="Fri, Feb 5 · 19:00 – view &amp; tickets"><time datetime="2027-02-05T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Feb 12</span><span class="event-day-times"><div class="event-card" id="event-37734" data-atlas-row data-atlas-ends="2027-02-12T19:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37734/" aria-label="Fri, Feb 12 · 19:00 – view &amp; tickets"><time datetime="2027-02-12T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Feb 19</span><span class="event-day-times"><div class="event-card" id="event-37738" data-atlas-row data-atlas-ends="2027-02-19T19:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37738/" aria-label="Fri, Feb 19 · 19:00 – view &amp; tickets"><time datetime="2027-02-19T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Feb 26</span><span class="event-day-times"><div class="event-card" id="event-37742" data-atlas-row data-atlas-ends="2027-02-26T19:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37742/" aria-label="Fri, Feb 26 · 19:00 – view &amp; tickets"><time datetime="2027-02-26T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Mar 5</span><span class="event-day-times"><div class="event-card" id="event-37746" data-atlas-row data-atlas-ends="2027-03-05T19:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37746/" aria-label="Fri, Mar 5 · 19:00 – view &amp; tickets"><time datetime="2027-03-05T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Mar 12</span><span class="event-day-times"><div class="event-card" id="event-37750" data-atlas-row data-atlas-ends="2027-03-12T19:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37750/" aria-label="Fri, Mar 12 · 19:00 – view &amp; tickets"><time datetime="2027-03-12T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Mar 19</span><span class="event-day-times"><div class="event-card" id="event-37754" data-atlas-row data-atlas-ends="2027-03-19T19:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37754/" aria-label="Fri, Mar 19 · 19:00 – view &amp; tickets"><time datetime="2027-03-19T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Mar 26</span><span class="event-day-times"><div class="event-card" id="event-37758" data-atlas-row data-atlas-ends="2027-03-26T19:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37758/" aria-label="Fri, Mar 26 · 19:00 – view &amp; tickets"><time datetime="2027-03-26T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 2</span><span class="event-day-times"><div class="event-card" id="event-37762" data-atlas-row data-atlas-ends="2027-04-02T18:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37762/" aria-label="Fri, Apr 2 · 19:00 – view &amp; tickets"><time datetime="2027-04-02T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 9</span><span class="event-day-times"><div class="event-card" id="event-37766" data-atlas-row data-atlas-ends="2027-04-09T18:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37766/" aria-label="Fri, Apr 9 · 19:00 – view &amp; tickets"><time datetime="2027-04-09T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 16</span><span class="event-day-times"><div class="event-card" id="event-37770" data-atlas-row data-atlas-ends="2027-04-16T18:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37770/" aria-label="Fri, Apr 16 · 19:00 – view &amp; tickets"><time datetime="2027-04-16T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 23</span><span class="event-day-times"><div class="event-card" id="event-37774" data-atlas-row data-atlas-ends="2027-04-23T18:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37774/" aria-label="Fri, Apr 23 · 19:00 – view &amp; tickets"><time datetime="2027-04-23T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Apr 30</span><span class="event-day-times"><div class="event-card" id="event-37778" data-atlas-row data-atlas-ends="2027-04-30T18:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37778/" aria-label="Fri, Apr 30 · 19:00 – view &amp; tickets"><time datetime="2027-04-30T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, May 7</span><span class="event-day-times"><div class="event-card" id="event-37782" data-atlas-row data-atlas-ends="2027-05-07T18:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37782/" aria-label="Fri, May 7 · 19:00 – view &amp; tickets"><time datetime="2027-05-07T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, May 14</span><span class="event-day-times"><div class="event-card" id="event-37786" data-atlas-row data-atlas-ends="2027-05-14T18:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37786/" aria-label="Fri, May 14 · 19:00 – view &amp; tickets"><time datetime="2027-05-14T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, May 21</span><span class="event-day-times"><div class="event-card" id="event-37790" data-atlas-row data-atlas-ends="2027-05-21T18:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37790/" aria-label="Fri, May 21 · 19:00 – view &amp; tickets"><time datetime="2027-05-21T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, May 28</span><span class="event-day-times"><div class="event-card" id="event-37794" data-atlas-row data-atlas-ends="2027-05-28T18:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37794/" aria-label="Fri, May 28 · 19:00 – view &amp; tickets"><time datetime="2027-05-28T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jun 4</span><span class="event-day-times"><div class="event-card" id="event-37798" data-atlas-row data-atlas-ends="2027-06-04T18:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37798/" aria-label="Fri, Jun 4 · 19:00 – view &amp; tickets"><time datetime="2027-06-04T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jun 11</span><span class="event-day-times"><div class="event-card" id="event-37802" data-atlas-row data-atlas-ends="2027-06-11T18:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37802/" aria-label="Fri, Jun 11 · 19:00 – view &amp; tickets"><time datetime="2027-06-11T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jun 18</span><span class="event-day-times"><div class="event-card" id="event-37806" data-atlas-row data-atlas-ends="2027-06-18T18:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37806/" aria-label="Fri, Jun 18 · 19:00 – view &amp; tickets"><time datetime="2027-06-18T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Jun 25</span><span class="event-day-times"><div class="event-card" id="event-37810" data-atlas-row data-atlas-ends="2027-06-25T18:00:00Z" data-atlas-show="kff958eda82"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37810/" aria-label="Fri, Jun 25 · 19:00 – view &amp; tickets"><time datetime="2027-06-25T19:00:00+01:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-37699" data-atlas-row data-atlas-ends="2026-12-12T19:00:00Z" data-atlas-show="k30011e762d">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2026-12-12T19:00:00+00:00">Sat, Dec 12 · 19:00</time></div>
-      </div>
+      <div class="event-title">The Secret Comedy Club Saturdays</div>
       <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37699/">View &amp; tickets →</a>
+      <div class="event-cadence">Every Saturday · 29 dates</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-37699" data-atlas-row data-atlas-ends="2026-12-12T19:00:00Z" data-atlas-show="k30011e762d"><time datetime="2026-12-12T19:00:00+00:00">Sat, Dec 12 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37699/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>28 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Dec 19</span><span class="event-day-times"><div class="event-card" id="event-37703" data-atlas-row data-atlas-ends="2026-12-19T19:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37703/" aria-label="Sat, Dec 19 · 19:00 – view &amp; tickets"><time datetime="2026-12-19T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Dec 26</span><span class="event-day-times"><div class="event-card" id="event-37707" data-atlas-row data-atlas-ends="2026-12-26T19:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37707/" aria-label="Sat, Dec 26 · 19:00 – view &amp; tickets"><time datetime="2026-12-26T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 2</span><span class="event-day-times"><div class="event-card" id="event-37711" data-atlas-row data-atlas-ends="2027-01-02T19:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37711/" aria-label="Sat, Jan 2 · 19:00 – view &amp; tickets"><time datetime="2027-01-02T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 9</span><span class="event-day-times"><div class="event-card" id="event-37715" data-atlas-row data-atlas-ends="2027-01-09T19:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37715/" aria-label="Sat, Jan 9 · 19:00 – view &amp; tickets"><time datetime="2027-01-09T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 16</span><span class="event-day-times"><div class="event-card" id="event-37719" data-atlas-row data-atlas-ends="2027-01-16T19:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37719/" aria-label="Sat, Jan 16 · 19:00 – view &amp; tickets"><time datetime="2027-01-16T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 23</span><span class="event-day-times"><div class="event-card" id="event-37723" data-atlas-row data-atlas-ends="2027-01-23T19:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37723/" aria-label="Sat, Jan 23 · 19:00 – view &amp; tickets"><time datetime="2027-01-23T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 30</span><span class="event-day-times"><div class="event-card" id="event-37727" data-atlas-row data-atlas-ends="2027-01-30T19:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37727/" aria-label="Sat, Jan 30 · 19:00 – view &amp; tickets"><time datetime="2027-01-30T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 6</span><span class="event-day-times"><div class="event-card" id="event-37731" data-atlas-row data-atlas-ends="2027-02-06T19:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37731/" aria-label="Sat, Feb 6 · 19:00 – view &amp; tickets"><time datetime="2027-02-06T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 13</span><span class="event-day-times"><div class="event-card" id="event-37735" data-atlas-row data-atlas-ends="2027-02-13T19:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37735/" aria-label="Sat, Feb 13 · 19:00 – view &amp; tickets"><time datetime="2027-02-13T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 20</span><span class="event-day-times"><div class="event-card" id="event-37739" data-atlas-row data-atlas-ends="2027-02-20T19:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37739/" aria-label="Sat, Feb 20 · 19:00 – view &amp; tickets"><time datetime="2027-02-20T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 27</span><span class="event-day-times"><div class="event-card" id="event-37743" data-atlas-row data-atlas-ends="2027-02-27T19:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37743/" aria-label="Sat, Feb 27 · 19:00 – view &amp; tickets"><time datetime="2027-02-27T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 6</span><span class="event-day-times"><div class="event-card" id="event-37747" data-atlas-row data-atlas-ends="2027-03-06T19:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37747/" aria-label="Sat, Mar 6 · 19:00 – view &amp; tickets"><time datetime="2027-03-06T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 13</span><span class="event-day-times"><div class="event-card" id="event-37751" data-atlas-row data-atlas-ends="2027-03-13T19:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37751/" aria-label="Sat, Mar 13 · 19:00 – view &amp; tickets"><time datetime="2027-03-13T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 20</span><span class="event-day-times"><div class="event-card" id="event-37755" data-atlas-row data-atlas-ends="2027-03-20T19:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37755/" aria-label="Sat, Mar 20 · 19:00 – view &amp; tickets"><time datetime="2027-03-20T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Mar 27</span><span class="event-day-times"><div class="event-card" id="event-37759" data-atlas-row data-atlas-ends="2027-03-27T19:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37759/" aria-label="Sat, Mar 27 · 19:00 – view &amp; tickets"><time datetime="2027-03-27T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 3</span><span class="event-day-times"><div class="event-card" id="event-37763" data-atlas-row data-atlas-ends="2027-04-03T18:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37763/" aria-label="Sat, Apr 3 · 19:00 – view &amp; tickets"><time datetime="2027-04-03T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 10</span><span class="event-day-times"><div class="event-card" id="event-37767" data-atlas-row data-atlas-ends="2027-04-10T18:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37767/" aria-label="Sat, Apr 10 · 19:00 – view &amp; tickets"><time datetime="2027-04-10T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 17</span><span class="event-day-times"><div class="event-card" id="event-37771" data-atlas-row data-atlas-ends="2027-04-17T18:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37771/" aria-label="Sat, Apr 17 · 19:00 – view &amp; tickets"><time datetime="2027-04-17T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 24</span><span class="event-day-times"><div class="event-card" id="event-37775" data-atlas-row data-atlas-ends="2027-04-24T18:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37775/" aria-label="Sat, Apr 24 · 19:00 – view &amp; tickets"><time datetime="2027-04-24T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 1</span><span class="event-day-times"><div class="event-card" id="event-37779" data-atlas-row data-atlas-ends="2027-05-01T18:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37779/" aria-label="Sat, May 1 · 19:00 – view &amp; tickets"><time datetime="2027-05-01T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 8</span><span class="event-day-times"><div class="event-card" id="event-37783" data-atlas-row data-atlas-ends="2027-05-08T18:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37783/" aria-label="Sat, May 8 · 19:00 – view &amp; tickets"><time datetime="2027-05-08T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 15</span><span class="event-day-times"><div class="event-card" id="event-37787" data-atlas-row data-atlas-ends="2027-05-15T18:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37787/" aria-label="Sat, May 15 · 19:00 – view &amp; tickets"><time datetime="2027-05-15T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 22</span><span class="event-day-times"><div class="event-card" id="event-37791" data-atlas-row data-atlas-ends="2027-05-22T18:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37791/" aria-label="Sat, May 22 · 19:00 – view &amp; tickets"><time datetime="2027-05-22T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 29</span><span class="event-day-times"><div class="event-card" id="event-37795" data-atlas-row data-atlas-ends="2027-05-29T18:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37795/" aria-label="Sat, May 29 · 19:00 – view &amp; tickets"><time datetime="2027-05-29T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jun 5</span><span class="event-day-times"><div class="event-card" id="event-37799" data-atlas-row data-atlas-ends="2027-06-05T18:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37799/" aria-label="Sat, Jun 5 · 19:00 – view &amp; tickets"><time datetime="2027-06-05T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jun 12</span><span class="event-day-times"><div class="event-card" id="event-37803" data-atlas-row data-atlas-ends="2027-06-12T18:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37803/" aria-label="Sat, Jun 12 · 19:00 – view &amp; tickets"><time datetime="2027-06-12T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jun 19</span><span class="event-day-times"><div class="event-card" id="event-37807" data-atlas-row data-atlas-ends="2027-06-19T18:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37807/" aria-label="Sat, Jun 19 · 19:00 – view &amp; tickets"><time datetime="2027-06-19T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jun 26</span><span class="event-day-times"><div class="event-card" id="event-37811" data-atlas-row data-atlas-ends="2027-06-26T18:00:00Z" data-atlas-show="k30011e762d"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37811/" aria-label="Sat, Jun 26 · 19:00 – view &amp; tickets"><time datetime="2027-06-26T19:00:00+01:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-72671" data-atlas-row data-atlas-ends="2026-12-13T18:00:00Z" data-atlas-show="kfb3f75491e">
   <div class="event-card-inner">
@@ -324,57 +437,69 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-32768" data-atlas-row data-atlas-ends="2026-12-14T20:00:00Z" data-atlas-show="k47a88bbebd">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Manic Mugday - Brightons No.1 Comedy Show (on a Monday)</div>
-        <div class="event-time"><time datetime="2026-12-14T20:00:00+00:00">Mon, Dec 14 · 20:00</time></div>
-      </div>
+      <div class="event-title">Manic Mugday - Brightons No.1 Comedy Show (on a Monday)</div>
       <div class="event-meta"><span>Secret Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/manic-mugday-brightons-no-1-comedy-show-on-a-monday-32768/">View &amp; tickets →</a>
+      <div class="event-cadence">Every Monday · 3 dates</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-32768" data-atlas-row data-atlas-ends="2026-12-14T20:00:00Z" data-atlas-show="k47a88bbebd"><time datetime="2026-12-14T20:00:00+00:00">Mon, Dec 14 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/manic-mugday-brightons-no-1-comedy-show-on-a-monday-32768/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Mon, Dec 21</span><span class="event-day-times"><div class="event-card" id="event-32776" data-atlas-row data-atlas-ends="2026-12-21T20:00:00Z" data-atlas-show="k47a88bbebd"><a class="time-chip" href="/comedy-atlas/event/manic-mugday-brightons-no-1-comedy-show-on-a-monday-32776/" aria-label="Mon, Dec 21 · 20:00 – view &amp; tickets"><time datetime="2026-12-21T20:00:00+00:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Dec 28</span><span class="event-day-times"><div class="event-card" id="event-32784" data-atlas-row data-atlas-ends="2026-12-28T20:00:00Z" data-atlas-show="k47a88bbebd"><a class="time-chip" href="/comedy-atlas/event/manic-mugday-brightons-no-1-comedy-show-on-a-monday-32784/" aria-label="Mon, Dec 28 · 20:00 – view &amp; tickets"><time datetime="2026-12-28T20:00:00+00:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-37700" data-atlas-row data-atlas-ends="2026-12-15T19:00:00Z" data-atlas-show="kddbfcec774">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2026-12-15T19:00:00+00:00">Tue, Dec 15 · 19:00</time></div>
-      </div>
+      <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
       <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37700/">View &amp; tickets →</a>
+      <div class="event-cadence">Every Tuesday · 29 dates</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-37700" data-atlas-row data-atlas-ends="2026-12-15T19:00:00Z" data-atlas-show="kddbfcec774"><time datetime="2026-12-15T19:00:00+00:00">Tue, Dec 15 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37700/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-37701" data-atlas-row data-atlas-ends="2026-12-16T19:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2026-12-16T19:00:00+00:00">Wed, Dec 16 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37701/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>28 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Dec 22</span><span class="event-day-times"><div class="event-card" id="event-37704" data-atlas-row data-atlas-ends="2026-12-22T19:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37704/" aria-label="Tue, Dec 22 · 19:00 – view &amp; tickets"><time datetime="2026-12-22T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Dec 29</span><span class="event-day-times"><div class="event-card" id="event-37708" data-atlas-row data-atlas-ends="2026-12-29T19:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37708/" aria-label="Tue, Dec 29 · 19:00 – view &amp; tickets"><time datetime="2026-12-29T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Jan 5</span><span class="event-day-times"><div class="event-card" id="event-37712" data-atlas-row data-atlas-ends="2027-01-05T19:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37712/" aria-label="Tue, Jan 5 · 19:00 – view &amp; tickets"><time datetime="2027-01-05T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Jan 12</span><span class="event-day-times"><div class="event-card" id="event-37716" data-atlas-row data-atlas-ends="2027-01-12T19:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37716/" aria-label="Tue, Jan 12 · 19:00 – view &amp; tickets"><time datetime="2027-01-12T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Jan 19</span><span class="event-day-times"><div class="event-card" id="event-37720" data-atlas-row data-atlas-ends="2027-01-19T19:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37720/" aria-label="Tue, Jan 19 · 19:00 – view &amp; tickets"><time datetime="2027-01-19T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Jan 26</span><span class="event-day-times"><div class="event-card" id="event-37724" data-atlas-row data-atlas-ends="2027-01-26T19:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37724/" aria-label="Tue, Jan 26 · 19:00 – view &amp; tickets"><time datetime="2027-01-26T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Feb 2</span><span class="event-day-times"><div class="event-card" id="event-37728" data-atlas-row data-atlas-ends="2027-02-02T19:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37728/" aria-label="Tue, Feb 2 · 19:00 – view &amp; tickets"><time datetime="2027-02-02T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Feb 9</span><span class="event-day-times"><div class="event-card" id="event-37732" data-atlas-row data-atlas-ends="2027-02-09T19:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37732/" aria-label="Tue, Feb 9 · 19:00 – view &amp; tickets"><time datetime="2027-02-09T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Feb 16</span><span class="event-day-times"><div class="event-card" id="event-37736" data-atlas-row data-atlas-ends="2027-02-16T19:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37736/" aria-label="Tue, Feb 16 · 19:00 – view &amp; tickets"><time datetime="2027-02-16T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Feb 23</span><span class="event-day-times"><div class="event-card" id="event-37740" data-atlas-row data-atlas-ends="2027-02-23T19:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37740/" aria-label="Tue, Feb 23 · 19:00 – view &amp; tickets"><time datetime="2027-02-23T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Mar 2</span><span class="event-day-times"><div class="event-card" id="event-37744" data-atlas-row data-atlas-ends="2027-03-02T19:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37744/" aria-label="Tue, Mar 2 · 19:00 – view &amp; tickets"><time datetime="2027-03-02T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Mar 9</span><span class="event-day-times"><div class="event-card" id="event-37748" data-atlas-row data-atlas-ends="2027-03-09T19:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37748/" aria-label="Tue, Mar 9 · 19:00 – view &amp; tickets"><time datetime="2027-03-09T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Mar 16</span><span class="event-day-times"><div class="event-card" id="event-37752" data-atlas-row data-atlas-ends="2027-03-16T19:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37752/" aria-label="Tue, Mar 16 · 19:00 – view &amp; tickets"><time datetime="2027-03-16T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Mar 23</span><span class="event-day-times"><div class="event-card" id="event-37756" data-atlas-row data-atlas-ends="2027-03-23T19:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37756/" aria-label="Tue, Mar 23 · 19:00 – view &amp; tickets"><time datetime="2027-03-23T19:00:00+00:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Mar 30</span><span class="event-day-times"><div class="event-card" id="event-37760" data-atlas-row data-atlas-ends="2027-03-30T18:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37760/" aria-label="Tue, Mar 30 · 19:00 – view &amp; tickets"><time datetime="2027-03-30T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Apr 6</span><span class="event-day-times"><div class="event-card" id="event-37764" data-atlas-row data-atlas-ends="2027-04-06T18:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37764/" aria-label="Tue, Apr 6 · 19:00 – view &amp; tickets"><time datetime="2027-04-06T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Apr 13</span><span class="event-day-times"><div class="event-card" id="event-37768" data-atlas-row data-atlas-ends="2027-04-13T18:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37768/" aria-label="Tue, Apr 13 · 19:00 – view &amp; tickets"><time datetime="2027-04-13T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Apr 20</span><span class="event-day-times"><div class="event-card" id="event-37772" data-atlas-row data-atlas-ends="2027-04-20T18:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37772/" aria-label="Tue, Apr 20 · 19:00 – view &amp; tickets"><time datetime="2027-04-20T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Apr 27</span><span class="event-day-times"><div class="event-card" id="event-37776" data-atlas-row data-atlas-ends="2027-04-27T18:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37776/" aria-label="Tue, Apr 27 · 19:00 – view &amp; tickets"><time datetime="2027-04-27T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, May 4</span><span class="event-day-times"><div class="event-card" id="event-37780" data-atlas-row data-atlas-ends="2027-05-04T18:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37780/" aria-label="Tue, May 4 · 19:00 – view &amp; tickets"><time datetime="2027-05-04T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, May 11</span><span class="event-day-times"><div class="event-card" id="event-37784" data-atlas-row data-atlas-ends="2027-05-11T18:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37784/" aria-label="Tue, May 11 · 19:00 – view &amp; tickets"><time datetime="2027-05-11T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, May 18</span><span class="event-day-times"><div class="event-card" id="event-37788" data-atlas-row data-atlas-ends="2027-05-18T18:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37788/" aria-label="Tue, May 18 · 19:00 – view &amp; tickets"><time datetime="2027-05-18T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, May 25</span><span class="event-day-times"><div class="event-card" id="event-37792" data-atlas-row data-atlas-ends="2027-05-25T18:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37792/" aria-label="Tue, May 25 · 19:00 – view &amp; tickets"><time datetime="2027-05-25T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Jun 1</span><span class="event-day-times"><div class="event-card" id="event-37796" data-atlas-row data-atlas-ends="2027-06-01T18:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37796/" aria-label="Tue, Jun 1 · 19:00 – view &amp; tickets"><time datetime="2027-06-01T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Jun 8</span><span class="event-day-times"><div class="event-card" id="event-37800" data-atlas-row data-atlas-ends="2027-06-08T18:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37800/" aria-label="Tue, Jun 8 · 19:00 – view &amp; tickets"><time datetime="2027-06-08T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Jun 15</span><span class="event-day-times"><div class="event-card" id="event-37804" data-atlas-row data-atlas-ends="2027-06-15T18:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37804/" aria-label="Tue, Jun 15 · 19:00 – view &amp; tickets"><time datetime="2027-06-15T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Jun 22</span><span class="event-day-times"><div class="event-card" id="event-37808" data-atlas-row data-atlas-ends="2027-06-22T18:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37808/" aria-label="Tue, Jun 22 · 19:00 – view &amp; tickets"><time datetime="2027-06-22T19:00:00+01:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Jun 29</span><span class="event-day-times"><div class="event-card" id="event-37812" data-atlas-row data-atlas-ends="2027-06-29T18:00:00Z" data-atlas-show="kddbfcec774"><a class="time-chip" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37812/" aria-label="Tue, Jun 29 · 19:00 – view &amp; tickets"><time datetime="2027-06-29T19:00:00+01:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-37702" data-atlas-row data-atlas-ends="2026-12-18T19:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2026-12-18T19:00:00+00:00">Fri, Dec 18 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37702/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-37340" data-atlas-row data-atlas-ends="2026-12-18T20:00:00Z" data-atlas-show="ka8390215c3">
   <div class="event-card-inner">
@@ -399,19 +524,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>The New Port Arms</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/comedy-night-at-the-new-port-arms-58321/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37703" data-atlas-row data-atlas-ends="2026-12-19T19:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2026-12-19T19:00:00+00:00">Sat, Dec 19 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37703/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -441,252 +553,74 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-32776" data-atlas-row data-atlas-ends="2026-12-21T20:00:00Z" data-atlas-show="k47a88bbebd">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Manic Mugday - Brightons No.1 Comedy Show (on a Monday)</div>
-        <div class="event-time"><time datetime="2026-12-21T20:00:00+00:00">Mon, Dec 21 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Secret Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/manic-mugday-brightons-no-1-comedy-show-on-a-monday-32776/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37704" data-atlas-row data-atlas-ends="2026-12-22T19:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2026-12-22T19:00:00+00:00">Tue, Dec 22 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37704/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37705" data-atlas-row data-atlas-ends="2026-12-23T19:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2026-12-23T19:00:00+00:00">Wed, Dec 23 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37705/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37706" data-atlas-row data-atlas-ends="2026-12-25T19:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2026-12-25T19:00:00+00:00">Fri, Dec 25 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37706/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37707" data-atlas-row data-atlas-ends="2026-12-26T19:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2026-12-26T19:00:00+00:00">Sat, Dec 26 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37707/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-32784" data-atlas-row data-atlas-ends="2026-12-28T20:00:00Z" data-atlas-show="k47a88bbebd">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Manic Mugday - Brightons No.1 Comedy Show (on a Monday)</div>
-        <div class="event-time"><time datetime="2026-12-28T20:00:00+00:00">Mon, Dec 28 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Secret Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/manic-mugday-brightons-no-1-comedy-show-on-a-monday-32784/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37708" data-atlas-row data-atlas-ends="2026-12-29T19:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2026-12-29T19:00:00+00:00">Tue, Dec 29 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37708/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37709" data-atlas-row data-atlas-ends="2026-12-30T19:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2026-12-30T19:00:00+00:00">Wed, Dec 30 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37709/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37710" data-atlas-row data-atlas-ends="2027-01-01T19:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-01-01T19:00:00+00:00">Fri, Jan 1 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37710/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37711" data-atlas-row data-atlas-ends="2027-01-02T19:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-01-02T19:00:00+00:00">Sat, Jan 2 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37711/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37712" data-atlas-row data-atlas-ends="2027-01-05T19:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-01-05T19:00:00+00:00">Tue, Jan 5 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37712/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37713" data-atlas-row data-atlas-ends="2027-01-06T19:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-01-06T19:00:00+00:00">Wed, Jan 6 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37713/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-32569" data-atlas-row data-atlas-ends="2027-01-07T18:45:00Z" data-atlas-show="ke5770d2285">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush</div>
-        <div class="event-time"><time datetime="2027-01-07T18:45:00+00:00">Thu, Jan 7 · 18:45</time></div>
-      </div>
+      <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush</div>
       <div class="event-meta"><span>Madam Lola&#x27;s Cabaret And Vaudeville</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-32569/">View &amp; tickets →</a>
+      <div class="event-cadence">6 dates, through Thu, Jun 3</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-32569" data-atlas-row data-atlas-ends="2027-01-07T18:45:00Z" data-atlas-show="ke5770d2285"><time datetime="2027-01-07T18:45:00+00:00">Thu, Jan 7 · 18:45</time><a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-32569/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>5 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Feb 4</span><span class="event-day-times"><div class="event-card" id="event-32570" data-atlas-row data-atlas-ends="2027-02-04T18:45:00Z" data-atlas-show="ke5770d2285"><a class="time-chip" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-32570/" aria-label="Thu, Feb 4 · 18:45 – view &amp; tickets"><time datetime="2027-02-04T18:45:00+00:00">18:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Mar 4</span><span class="event-day-times"><div class="event-card" id="event-32572" data-atlas-row data-atlas-ends="2027-03-04T18:45:00Z" data-atlas-show="ke5770d2285"><a class="time-chip" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-32572/" aria-label="Thu, Mar 4 · 18:45 – view &amp; tickets"><time datetime="2027-03-04T18:45:00+00:00">18:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Apr 1</span><span class="event-day-times"><div class="event-card" id="event-32573" data-atlas-row data-atlas-ends="2027-04-01T17:45:00Z" data-atlas-show="ke5770d2285"><a class="time-chip" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-32573/" aria-label="Thu, Apr 1 · 18:45 – view &amp; tickets"><time datetime="2027-04-01T18:45:00+01:00">18:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, May 6</span><span class="event-day-times"><div class="event-card" id="event-32575" data-atlas-row data-atlas-ends="2027-05-06T17:45:00Z" data-atlas-show="ke5770d2285"><a class="time-chip" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-32575/" aria-label="Thu, May 6 · 18:45 – view &amp; tickets"><time datetime="2027-05-06T18:45:00+01:00">18:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Jun 3</span><span class="event-day-times"><div class="event-card" id="event-32576" data-atlas-row data-atlas-ends="2027-06-03T17:45:00Z" data-atlas-show="ke5770d2285"><a class="time-chip" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-32576/" aria-label="Thu, Jun 3 · 18:45 – view &amp; tickets"><time datetime="2027-06-03T18:45:00+01:00">18:45</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-67594" data-atlas-row data-atlas-ends="2027-01-07T18:45:00Z" data-atlas-show="k7aa63cc814">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush Comedy</div>
-        <div class="event-time"><time datetime="2027-01-07T18:45:00+00:00">Thu, Jan 7 · 18:45</time></div>
-      </div>
+      <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush Comedy</div>
       <div class="event-meta"><span>Madam Lola&#x27;s Cabaret And Vaudeville</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-67594/">View &amp; tickets →</a>
+      <div class="event-cadence">7 dates, through Thu, Jul 1</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-67594" data-atlas-row data-atlas-ends="2027-01-07T18:45:00Z" data-atlas-show="k7aa63cc814"><time datetime="2027-01-07T18:45:00+00:00">Thu, Jan 7 · 18:45</time><a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-67594/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>6 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Feb 4</span><span class="event-day-times"><div class="event-card" id="event-67595" data-atlas-row data-atlas-ends="2027-02-04T18:45:00Z" data-atlas-show="k7aa63cc814"><a class="time-chip" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-67595/" aria-label="Thu, Feb 4 · 18:45 – view &amp; tickets"><time datetime="2027-02-04T18:45:00+00:00">18:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Mar 4</span><span class="event-day-times"><div class="event-card" id="event-67596" data-atlas-row data-atlas-ends="2027-03-04T18:45:00Z" data-atlas-show="k7aa63cc814"><a class="time-chip" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-67596/" aria-label="Thu, Mar 4 · 18:45 – view &amp; tickets"><time datetime="2027-03-04T18:45:00+00:00">18:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Apr 1</span><span class="event-day-times"><div class="event-card" id="event-67597" data-atlas-row data-atlas-ends="2027-04-01T17:45:00Z" data-atlas-show="k7aa63cc814"><a class="time-chip" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-67597/" aria-label="Thu, Apr 1 · 18:45 – view &amp; tickets"><time datetime="2027-04-01T18:45:00+01:00">18:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, May 6</span><span class="event-day-times"><div class="event-card" id="event-67598" data-atlas-row data-atlas-ends="2027-05-06T17:45:00Z" data-atlas-show="k7aa63cc814"><a class="time-chip" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-67598/" aria-label="Thu, May 6 · 18:45 – view &amp; tickets"><time datetime="2027-05-06T18:45:00+01:00">18:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Jun 3</span><span class="event-day-times"><div class="event-card" id="event-67600" data-atlas-row data-atlas-ends="2027-06-03T17:45:00Z" data-atlas-show="k7aa63cc814"><a class="time-chip" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-67600/" aria-label="Thu, Jun 3 · 18:45 – view &amp; tickets"><time datetime="2027-06-03T18:45:00+01:00">18:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Jul 1</span><span class="event-day-times"><div class="event-card" id="event-67601" data-atlas-row data-atlas-ends="2027-07-01T17:45:00Z" data-atlas-show="k7aa63cc814"><a class="time-chip" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-67601/" aria-label="Thu, Jul 1 · 18:45 – view &amp; tickets"><time datetime="2027-07-01T18:45:00+01:00">18:45</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-92253" data-atlas-row data-atlas-ends="2027-01-07T18:45:00Z" data-atlas-show="k1628a3c829">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush | Comedy &amp; Cabaret</div>
-        <div class="event-time"><time datetime="2027-01-07T18:45:00+00:00">Thu, Jan 7 · 18:45</time></div>
-      </div>
+      <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush | Comedy &amp; Cabaret</div>
       <div class="event-meta"><span>Madam Lola&#x27;s Cabaret And Vaudeville</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-cabaret-92253/">View &amp; tickets →</a>
+      <div class="event-cadence">8 dates, through Thu, Aug 5</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-92253" data-atlas-row data-atlas-ends="2027-01-07T18:45:00Z" data-atlas-show="k1628a3c829"><time datetime="2027-01-07T18:45:00+00:00">Thu, Jan 7 · 18:45</time><a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-cabaret-92253/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-37714" data-atlas-row data-atlas-ends="2027-01-08T19:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-01-08T19:00:00+00:00">Fri, Jan 8 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37714/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>7 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Feb 4</span><span class="event-day-times"><div class="event-card" id="event-92254" data-atlas-row data-atlas-ends="2027-02-04T18:45:00Z" data-atlas-show="k1628a3c829"><a class="time-chip" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-cabaret-92254/" aria-label="Thu, Feb 4 · 18:45 – view &amp; tickets"><time datetime="2027-02-04T18:45:00+00:00">18:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Mar 4</span><span class="event-day-times"><div class="event-card" id="event-92255" data-atlas-row data-atlas-ends="2027-03-04T18:45:00Z" data-atlas-show="k1628a3c829"><a class="time-chip" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-cabaret-92255/" aria-label="Thu, Mar 4 · 18:45 – view &amp; tickets"><time datetime="2027-03-04T18:45:00+00:00">18:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Apr 1</span><span class="event-day-times"><div class="event-card" id="event-92257" data-atlas-row data-atlas-ends="2027-04-01T17:45:00Z" data-atlas-show="k1628a3c829"><a class="time-chip" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-cabaret-92257/" aria-label="Thu, Apr 1 · 18:45 – view &amp; tickets"><time datetime="2027-04-01T18:45:00+01:00">18:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, May 6</span><span class="event-day-times"><div class="event-card" id="event-92259" data-atlas-row data-atlas-ends="2027-05-06T17:45:00Z" data-atlas-show="k1628a3c829"><a class="time-chip" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-cabaret-92259/" aria-label="Thu, May 6 · 18:45 – view &amp; tickets"><time datetime="2027-05-06T18:45:00+01:00">18:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Jun 3</span><span class="event-day-times"><div class="event-card" id="event-92260" data-atlas-row data-atlas-ends="2027-06-03T17:45:00Z" data-atlas-show="k1628a3c829"><a class="time-chip" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-cabaret-92260/" aria-label="Thu, Jun 3 · 18:45 – view &amp; tickets"><time datetime="2027-06-03T18:45:00+01:00">18:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Jul 1</span><span class="event-day-times"><div class="event-card" id="event-92261" data-atlas-row data-atlas-ends="2027-07-01T17:45:00Z" data-atlas-show="k1628a3c829"><a class="time-chip" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-cabaret-92261/" aria-label="Thu, Jul 1 · 18:45 – view &amp; tickets"><time datetime="2027-07-01T18:45:00+01:00">18:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Aug 5</span><span class="event-day-times"><div class="event-card" id="event-92262" data-atlas-row data-atlas-ends="2027-08-05T17:45:00Z" data-atlas-show="k1628a3c829"><a class="time-chip" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-cabaret-92262/" aria-label="Thu, Aug 5 · 18:45 – view &amp; tickets"><time datetime="2027-08-05T18:45:00+01:00">18:45</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-37715" data-atlas-row data-atlas-ends="2027-01-09T19:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-01-09T19:00:00+00:00">Sat, Jan 9 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37715/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37716" data-atlas-row data-atlas-ends="2027-01-12T19:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-01-12T19:00:00+00:00">Tue, Jan 12 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37716/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37717" data-atlas-row data-atlas-ends="2027-01-13T19:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-01-13T19:00:00+00:00">Wed, Jan 13 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37717/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-59631" data-atlas-row data-atlas-ends="2027-01-14T19:00:00Z" data-atlas-show="kbf209d7af5">
   <div class="event-card-inner">
@@ -701,356 +635,41 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-37718" data-atlas-row data-atlas-ends="2027-01-15T19:00:00Z" data-atlas-show="kff958eda82">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-01-15T19:00:00+00:00">Fri, Jan 15 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37718/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37719" data-atlas-row data-atlas-ends="2027-01-16T19:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-01-16T19:00:00+00:00">Sat, Jan 16 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37719/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37720" data-atlas-row data-atlas-ends="2027-01-19T19:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-01-19T19:00:00+00:00">Tue, Jan 19 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37720/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37721" data-atlas-row data-atlas-ends="2027-01-20T19:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-01-20T19:00:00+00:00">Wed, Jan 20 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37721/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37722" data-atlas-row data-atlas-ends="2027-01-22T19:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-01-22T19:00:00+00:00">Fri, Jan 22 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37722/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37723" data-atlas-row data-atlas-ends="2027-01-23T19:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-01-23T19:00:00+00:00">Sat, Jan 23 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37723/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37724" data-atlas-row data-atlas-ends="2027-01-26T19:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-01-26T19:00:00+00:00">Tue, Jan 26 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37724/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37725" data-atlas-row data-atlas-ends="2027-01-27T19:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-01-27T19:00:00+00:00">Wed, Jan 27 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37725/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-47031" data-atlas-row data-atlas-ends="2027-01-28T19:00:00Z" data-atlas-show="k30322ec573">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jack Whitehall - Bad Influence</div>
-        <div class="event-time"><time datetime="2027-01-28T19:00:00+00:00">Thu, Jan 28 · 19:00</time></div>
-      </div>
+      <div class="event-title">Jack Whitehall - Bad Influence</div>
       <div class="event-meta"><span>The Brighton Centre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jack-whitehall-bad-influence-47031/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Fri, Jan 29</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-47031" data-atlas-row data-atlas-ends="2027-01-28T19:00:00Z" data-atlas-show="k30322ec573"><time datetime="2027-01-28T19:00:00+00:00">Thu, Jan 28 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/jack-whitehall-bad-influence-47031/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jan 29</span><span class="event-day-times"><div class="event-card" id="event-47050" data-atlas-row data-atlas-ends="2027-01-29T20:00:00Z" data-atlas-show="k30322ec573"><a class="time-chip" href="/comedy-atlas/event/jack-whitehall-bad-influence-47050/" aria-label="Fri, Jan 29 · 20:00 – view &amp; tickets"><time datetime="2027-01-29T20:00:00+00:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-37726" data-atlas-row data-atlas-ends="2027-01-29T19:00:00Z" data-atlas-show="kff958eda82">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-01-29T19:00:00+00:00">Fri, Jan 29 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37726/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-47050" data-atlas-row data-atlas-ends="2027-01-29T20:00:00Z" data-atlas-show="k30322ec573">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Jack Whitehall - Bad Influence</div>
-        <div class="event-time"><time datetime="2027-01-29T20:00:00+00:00">Fri, Jan 29 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>The Brighton Centre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/jack-whitehall-bad-influence-47050/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37727" data-atlas-row data-atlas-ends="2027-01-30T19:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-01-30T19:00:00+00:00">Sat, Jan 30 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37727/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37728" data-atlas-row data-atlas-ends="2027-02-02T19:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-02-02T19:00:00+00:00">Tue, Feb 2 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37728/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37729" data-atlas-row data-atlas-ends="2027-02-03T19:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-02-03T19:00:00+00:00">Wed, Feb 3 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37729/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-32570" data-atlas-row data-atlas-ends="2027-02-04T18:45:00Z" data-atlas-show="ke5770d2285">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush</div>
-        <div class="event-time"><time datetime="2027-02-04T18:45:00+00:00">Thu, Feb 4 · 18:45</time></div>
-      </div>
-      <div class="event-meta"><span>Madam Lola&#x27;s Cabaret And Vaudeville</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-32570/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-67595" data-atlas-row data-atlas-ends="2027-02-04T18:45:00Z" data-atlas-show="k7aa63cc814">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush Comedy</div>
-        <div class="event-time"><time datetime="2027-02-04T18:45:00+00:00">Thu, Feb 4 · 18:45</time></div>
-      </div>
-      <div class="event-meta"><span>Madam Lola&#x27;s Cabaret And Vaudeville</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-67595/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-92254" data-atlas-row data-atlas-ends="2027-02-04T18:45:00Z" data-atlas-show="k1628a3c829">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush | Comedy &amp; Cabaret</div>
-        <div class="event-time"><time datetime="2027-02-04T18:45:00+00:00">Thu, Feb 4 · 18:45</time></div>
-      </div>
-      <div class="event-meta"><span>Madam Lola&#x27;s Cabaret And Vaudeville</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-cabaret-92254/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37730" data-atlas-row data-atlas-ends="2027-02-05T19:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-02-05T19:00:00+00:00">Fri, Feb 5 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37730/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-92903" data-atlas-row data-atlas-ends="2027-02-05T20:00:00Z" data-atlas-show="kdcf8b3c93d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Joanne McNally: Pinotphile</div>
-        <div class="event-time"><time datetime="2027-02-05T20:00:00+00:00">Fri, Feb 5 · 20:00</time></div>
-      </div>
+      <div class="event-title">Joanne McNally: Pinotphile</div>
       <div class="event-meta"><span>Brighton Dome</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/joanne-mcnally-pinotphile-92903/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Feb 6</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-92903" data-atlas-row data-atlas-ends="2027-02-05T20:00:00Z" data-atlas-show="kdcf8b3c93d"><time datetime="2027-02-05T20:00:00+00:00">Fri, Feb 5 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/joanne-mcnally-pinotphile-92903/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-37731" data-atlas-row data-atlas-ends="2027-02-06T19:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-02-06T19:00:00+00:00">Sat, Feb 6 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37731/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 6</span><span class="event-day-times"><div class="event-card" id="event-71928" data-atlas-row data-atlas-ends="2027-02-06T20:00:00Z" data-atlas-show="kdcf8b3c93d"><a class="time-chip" href="/comedy-atlas/event/joanne-mcnally-pinotphile-71928/" aria-label="Sat, Feb 6 · 20:00 – view &amp; tickets"><time datetime="2027-02-06T20:00:00+00:00">20:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-71928" data-atlas-row data-atlas-ends="2027-02-06T20:00:00Z" data-atlas-show="kdcf8b3c93d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Joanne McNally: Pinotphile</div>
-        <div class="event-time"><time datetime="2027-02-06T20:00:00+00:00">Sat, Feb 6 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Brighton Dome</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/joanne-mcnally-pinotphile-71928/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37732" data-atlas-row data-atlas-ends="2027-02-09T19:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-02-09T19:00:00+00:00">Tue, Feb 9 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37732/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37733" data-atlas-row data-atlas-ends="2027-02-10T19:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-02-10T19:00:00+00:00">Wed, Feb 10 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37733/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37734" data-atlas-row data-atlas-ends="2027-02-12T19:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-02-12T19:00:00+00:00">Fri, Feb 12 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37734/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37735" data-atlas-row data-atlas-ends="2027-02-13T19:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-02-13T19:00:00+00:00">Sat, Feb 13 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37735/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37736" data-atlas-row data-atlas-ends="2027-02-16T19:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-02-16T19:00:00+00:00">Tue, Feb 16 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37736/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37737" data-atlas-row data-atlas-ends="2027-02-17T19:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-02-17T19:00:00+00:00">Wed, Feb 17 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37737/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-47265" data-atlas-row data-atlas-ends="2027-02-18T19:30:00Z" data-atlas-show="kd18370eac8">
   <div class="event-card-inner">
@@ -1062,32 +681,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Brighton Dome</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/al-murray-all-you-need-is-guv-47265/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37738" data-atlas-row data-atlas-ends="2027-02-19T19:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-02-19T19:00:00+00:00">Fri, Feb 19 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37738/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37739" data-atlas-row data-atlas-ends="2027-02-20T19:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-02-20T19:00:00+00:00">Sat, Feb 20 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37739/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1117,31 +710,27 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-47319" data-atlas-row data-atlas-ends="2027-02-21T20:00:00Z" data-atlas-show="k288faae8ab">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Romesh Ranganathan Will Change Your Life</div>
-        <div class="event-time"><time datetime="2027-02-21T20:00:00+00:00">Sun, Feb 21 · 20:00</time></div>
-      </div>
+      <div class="event-title">Romesh Ranganathan Will Change Your Life</div>
       <div class="event-meta"><span>Brighton Dome</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-47319/">View &amp; tickets →</a>
+      <div class="event-cadence">6 dates, through Sun, Feb 28</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-47319" data-atlas-row data-atlas-ends="2027-02-21T20:00:00Z" data-atlas-show="k288faae8ab"><time datetime="2027-02-21T20:00:00+00:00">Sun, Feb 21 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-47319/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-37740" data-atlas-row data-atlas-ends="2027-02-23T19:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-02-23T19:00:00+00:00">Tue, Feb 23 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37740/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>5 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Feb 24</span><span class="event-day-times"><div class="event-card" id="event-47331" data-atlas-row data-atlas-ends="2027-02-24T20:00:00Z" data-atlas-show="k288faae8ab"><a class="time-chip" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-47331/" aria-label="Wed, Feb 24 · 20:00 – view &amp; tickets"><time datetime="2027-02-24T20:00:00+00:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Feb 25</span><span class="event-day-times"><div class="event-card" id="event-47347" data-atlas-row data-atlas-ends="2027-02-25T20:00:00Z" data-atlas-show="k288faae8ab"><a class="time-chip" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-47347/" aria-label="Thu, Feb 25 · 20:00 – view &amp; tickets"><time datetime="2027-02-25T20:00:00+00:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Fri, Feb 26</span><span class="event-day-times"><div class="event-card" id="event-47363" data-atlas-row data-atlas-ends="2027-02-26T20:00:00Z" data-atlas-show="k288faae8ab"><a class="time-chip" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-47363/" aria-label="Fri, Feb 26 · 20:00 – view &amp; tickets"><time datetime="2027-02-26T20:00:00+00:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Feb 27</span><span class="event-day-times"><div class="event-card" id="event-47390" data-atlas-row data-atlas-ends="2027-02-27T20:00:00Z" data-atlas-show="k288faae8ab"><a class="time-chip" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-47390/" aria-label="Sat, Feb 27 · 20:00 – view &amp; tickets"><time datetime="2027-02-27T20:00:00+00:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Feb 28</span><span class="event-day-times"><div class="event-card" id="event-47408" data-atlas-row data-atlas-ends="2027-02-28T20:00:00Z" data-atlas-show="k288faae8ab"><a class="time-chip" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-47408/" aria-label="Sun, Feb 28 · 20:00 – view &amp; tickets"><time datetime="2027-02-28T20:00:00+00:00">20:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-75588" data-atlas-row data-atlas-ends="2027-02-23T20:00:00Z" data-atlas-show="kdb2048953b">
   <div class="event-card-inner">
@@ -1153,32 +742,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Brighton Komedia</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/eric-rushton-could-well-be-in-75588/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37741" data-atlas-row data-atlas-ends="2027-02-24T19:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-02-24T19:00:00+00:00">Wed, Feb 24 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37741/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-47331" data-atlas-row data-atlas-ends="2027-02-24T20:00:00Z" data-atlas-show="k288faae8ab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Romesh Ranganathan Will Change Your Life</div>
-        <div class="event-time"><time datetime="2027-02-24T20:00:00+00:00">Wed, Feb 24 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Brighton Dome</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-47331/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1195,32 +758,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-47347" data-atlas-row data-atlas-ends="2027-02-25T20:00:00Z" data-atlas-show="k288faae8ab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Romesh Ranganathan Will Change Your Life</div>
-        <div class="event-time"><time datetime="2027-02-25T20:00:00+00:00">Thu, Feb 25 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Brighton Dome</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-47347/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37742" data-atlas-row data-atlas-ends="2027-02-26T19:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-02-26T19:00:00+00:00">Fri, Feb 26 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37742/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-47361" data-atlas-row data-atlas-ends="2027-02-26T20:00:00Z" data-atlas-show="ka451d04645">
   <div class="event-card-inner">
     
@@ -1231,123 +768,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Corn Exchange, Brighton</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/jimmy-rees-in-reel-life-47361/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-47363" data-atlas-row data-atlas-ends="2027-02-26T20:00:00Z" data-atlas-show="k288faae8ab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Romesh Ranganathan Will Change Your Life</div>
-        <div class="event-time"><time datetime="2027-02-26T20:00:00+00:00">Fri, Feb 26 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Brighton Dome</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-47363/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37743" data-atlas-row data-atlas-ends="2027-02-27T19:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-02-27T19:00:00+00:00">Sat, Feb 27 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37743/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-47390" data-atlas-row data-atlas-ends="2027-02-27T20:00:00Z" data-atlas-show="k288faae8ab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Romesh Ranganathan Will Change Your Life</div>
-        <div class="event-time"><time datetime="2027-02-27T20:00:00+00:00">Sat, Feb 27 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Brighton Dome</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-47390/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-47408" data-atlas-row data-atlas-ends="2027-02-28T20:00:00Z" data-atlas-show="k288faae8ab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Romesh Ranganathan Will Change Your Life</div>
-        <div class="event-time"><time datetime="2027-02-28T20:00:00+00:00">Sun, Feb 28 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Brighton Dome</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/romesh-ranganathan-will-change-your-life-47408/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37744" data-atlas-row data-atlas-ends="2027-03-02T19:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-03-02T19:00:00+00:00">Tue, Mar 2 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37744/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37745" data-atlas-row data-atlas-ends="2027-03-03T19:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-03-03T19:00:00+00:00">Wed, Mar 3 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37745/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-32572" data-atlas-row data-atlas-ends="2027-03-04T18:45:00Z" data-atlas-show="ke5770d2285">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush</div>
-        <div class="event-time"><time datetime="2027-03-04T18:45:00+00:00">Thu, Mar 4 · 18:45</time></div>
-      </div>
-      <div class="event-meta"><span>Madam Lola&#x27;s Cabaret And Vaudeville</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-32572/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-67596" data-atlas-row data-atlas-ends="2027-03-04T18:45:00Z" data-atlas-show="k7aa63cc814">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush Comedy</div>
-        <div class="event-time"><time datetime="2027-03-04T18:45:00+00:00">Thu, Mar 4 · 18:45</time></div>
-      </div>
-      <div class="event-meta"><span>Madam Lola&#x27;s Cabaret And Vaudeville</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-67596/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-92255" data-atlas-row data-atlas-ends="2027-03-04T18:45:00Z" data-atlas-show="k1628a3c829">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush | Comedy &amp; Cabaret</div>
-        <div class="event-time"><time datetime="2027-03-04T18:45:00+00:00">Thu, Mar 4 · 18:45</time></div>
-      </div>
-      <div class="event-meta"><span>Madam Lola&#x27;s Cabaret And Vaudeville</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-cabaret-92255/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1364,19 +784,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-37746" data-atlas-row data-atlas-ends="2027-03-05T19:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-03-05T19:00:00+00:00">Fri, Mar 5 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37746/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-47443" data-atlas-row data-atlas-ends="2027-03-05T19:30:00Z" data-atlas-show="kf655e17489">
   <div class="event-card-inner">
     
@@ -1390,97 +797,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-37747" data-atlas-row data-atlas-ends="2027-03-06T19:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-03-06T19:00:00+00:00">Sat, Mar 6 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37747/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37748" data-atlas-row data-atlas-ends="2027-03-09T19:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-03-09T19:00:00+00:00">Tue, Mar 9 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37748/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37749" data-atlas-row data-atlas-ends="2027-03-10T19:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-03-10T19:00:00+00:00">Wed, Mar 10 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37749/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37750" data-atlas-row data-atlas-ends="2027-03-12T19:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-03-12T19:00:00+00:00">Fri, Mar 12 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37750/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37751" data-atlas-row data-atlas-ends="2027-03-13T19:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-03-13T19:00:00+00:00">Sat, Mar 13 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37751/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37752" data-atlas-row data-atlas-ends="2027-03-16T19:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-03-16T19:00:00+00:00">Tue, Mar 16 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37752/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37753" data-atlas-row data-atlas-ends="2027-03-17T19:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-03-17T19:00:00+00:00">Wed, Mar 17 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37753/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-91184" data-atlas-row data-atlas-ends="2027-03-18T19:00:00Z" data-atlas-show="kbc621f0b63">
   <div class="event-card-inner">
     
@@ -1491,58 +807,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Chalk, Brighton</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/david-cross-91184/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37754" data-atlas-row data-atlas-ends="2027-03-19T19:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-03-19T19:00:00+00:00">Fri, Mar 19 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37754/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37755" data-atlas-row data-atlas-ends="2027-03-20T19:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-03-20T19:00:00+00:00">Sat, Mar 20 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37755/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37756" data-atlas-row data-atlas-ends="2027-03-23T19:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-03-23T19:00:00+00:00">Tue, Mar 23 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37756/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37757" data-atlas-row data-atlas-ends="2027-03-24T19:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-03-24T19:00:00+00:00">Wed, Mar 24 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37757/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1572,32 +836,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-37758" data-atlas-row data-atlas-ends="2027-03-26T19:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-03-26T19:00:00+00:00">Fri, Mar 26 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37758/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37759" data-atlas-row data-atlas-ends="2027-03-27T19:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-03-27T19:00:00+00:00">Sat, Mar 27 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37759/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-77042" data-atlas-row data-atlas-ends="2027-03-28T14:00:00Z" data-atlas-show="k0476548cec">
   <div class="event-card-inner">
     
@@ -1608,32 +846,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Theatre Royal - Brighton</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/gyles-brandreth-up-memory-lane-77042/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37760" data-atlas-row data-atlas-ends="2027-03-30T18:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-03-30T19:00:00+01:00">Tue, Mar 30 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37760/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37761" data-atlas-row data-atlas-ends="2027-03-31T18:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-03-31T19:00:00+01:00">Wed, Mar 31 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37761/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1650,123 +862,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-32573" data-atlas-row data-atlas-ends="2027-04-01T17:45:00Z" data-atlas-show="ke5770d2285">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush</div>
-        <div class="event-time"><time datetime="2027-04-01T18:45:00+01:00">Thu, Apr 1 · 18:45</time></div>
-      </div>
-      <div class="event-meta"><span>Madam Lola&#x27;s Cabaret And Vaudeville</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-32573/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-67597" data-atlas-row data-atlas-ends="2027-04-01T17:45:00Z" data-atlas-show="k7aa63cc814">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush Comedy</div>
-        <div class="event-time"><time datetime="2027-04-01T18:45:00+01:00">Thu, Apr 1 · 18:45</time></div>
-      </div>
-      <div class="event-meta"><span>Madam Lola&#x27;s Cabaret And Vaudeville</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-67597/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-92257" data-atlas-row data-atlas-ends="2027-04-01T17:45:00Z" data-atlas-show="k1628a3c829">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush | Comedy &amp; Cabaret</div>
-        <div class="event-time"><time datetime="2027-04-01T18:45:00+01:00">Thu, Apr 1 · 18:45</time></div>
-      </div>
-      <div class="event-meta"><span>Madam Lola&#x27;s Cabaret And Vaudeville</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-cabaret-92257/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37762" data-atlas-row data-atlas-ends="2027-04-02T18:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-04-02T19:00:00+01:00">Fri, Apr 2 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37762/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37763" data-atlas-row data-atlas-ends="2027-04-03T18:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-04-03T19:00:00+01:00">Sat, Apr 3 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37763/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37764" data-atlas-row data-atlas-ends="2027-04-06T18:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-04-06T19:00:00+01:00">Tue, Apr 6 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37764/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37765" data-atlas-row data-atlas-ends="2027-04-07T18:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-04-07T19:00:00+01:00">Wed, Apr 7 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37765/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37766" data-atlas-row data-atlas-ends="2027-04-09T18:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-04-09T19:00:00+01:00">Fri, Apr 9 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37766/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37767" data-atlas-row data-atlas-ends="2027-04-10T18:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-04-10T19:00:00+01:00">Sat, Apr 10 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37767/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-47722" data-atlas-row data-atlas-ends="2027-04-10T18:30:00Z" data-atlas-show="k964b0fba8d">
   <div class="event-card-inner">
     
@@ -1777,32 +872,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Brighton Dome</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/troy-hawke-never-stop-never-change-47722/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37768" data-atlas-row data-atlas-ends="2027-04-13T18:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-04-13T19:00:00+01:00">Tue, Apr 13 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37768/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37769" data-atlas-row data-atlas-ends="2027-04-14T18:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-04-14T19:00:00+01:00">Wed, Apr 14 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37769/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1819,32 +888,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-37770" data-atlas-row data-atlas-ends="2027-04-16T18:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-04-16T19:00:00+01:00">Fri, Apr 16 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37770/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37771" data-atlas-row data-atlas-ends="2027-04-17T18:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-04-17T19:00:00+01:00">Sat, Apr 17 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37771/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-47798" data-atlas-row data-atlas-ends="2027-04-18T18:30:00Z" data-atlas-show="kd801119d39">
   <div class="event-card-inner">
     
@@ -1855,32 +898,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Forge Comedy Club</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/matt-bragg-stand-up-comic-47798/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37772" data-atlas-row data-atlas-ends="2027-04-20T18:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-04-20T19:00:00+01:00">Tue, Apr 20 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37772/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37773" data-atlas-row data-atlas-ends="2027-04-21T18:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-04-21T19:00:00+01:00">Wed, Apr 21 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37773/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1897,19 +914,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-37774" data-atlas-row data-atlas-ends="2027-04-23T18:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-04-23T19:00:00+01:00">Fri, Apr 23 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37774/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-47835" data-atlas-row data-atlas-ends="2027-04-23T18:30:00Z" data-atlas-show="k78b4619c50">
   <div class="event-card-inner">
     
@@ -1920,19 +924,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Brighton Dome</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/julian-clary-fully-dilated-47835/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37775" data-atlas-row data-atlas-ends="2027-04-24T18:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-04-24T19:00:00+01:00">Sat, Apr 24 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37775/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1949,84 +940,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-37776" data-atlas-row data-atlas-ends="2027-04-27T18:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-04-27T19:00:00+01:00">Tue, Apr 27 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37776/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37777" data-atlas-row data-atlas-ends="2027-04-28T18:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-04-28T19:00:00+01:00">Wed, Apr 28 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37777/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37778" data-atlas-row data-atlas-ends="2027-04-30T18:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-04-30T19:00:00+01:00">Fri, Apr 30 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37778/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37779" data-atlas-row data-atlas-ends="2027-05-01T18:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-05-01T19:00:00+01:00">Sat, May 1 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37779/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37780" data-atlas-row data-atlas-ends="2027-05-04T18:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-05-04T19:00:00+01:00">Tue, May 4 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37780/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37781" data-atlas-row data-atlas-ends="2027-05-05T18:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-05-05T19:00:00+01:00">Wed, May 5 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37781/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-120955" data-atlas-row data-atlas-ends="2027-05-05T18:30:00Z" data-atlas-show="k5815ec84e3">
   <div class="event-card-inner">
     
@@ -2037,71 +950,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Brighton Dome</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/iliza-shlesinger-free-nights-and-weekends-120955/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-32575" data-atlas-row data-atlas-ends="2027-05-06T17:45:00Z" data-atlas-show="ke5770d2285">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush</div>
-        <div class="event-time"><time datetime="2027-05-06T18:45:00+01:00">Thu, May 6 · 18:45</time></div>
-      </div>
-      <div class="event-meta"><span>Madam Lola&#x27;s Cabaret And Vaudeville</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-32575/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-67598" data-atlas-row data-atlas-ends="2027-05-06T17:45:00Z" data-atlas-show="k7aa63cc814">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush Comedy</div>
-        <div class="event-time"><time datetime="2027-05-06T18:45:00+01:00">Thu, May 6 · 18:45</time></div>
-      </div>
-      <div class="event-meta"><span>Madam Lola&#x27;s Cabaret And Vaudeville</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-67598/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-92259" data-atlas-row data-atlas-ends="2027-05-06T17:45:00Z" data-atlas-show="k1628a3c829">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush | Comedy &amp; Cabaret</div>
-        <div class="event-time"><time datetime="2027-05-06T18:45:00+01:00">Thu, May 6 · 18:45</time></div>
-      </div>
-      <div class="event-meta"><span>Madam Lola&#x27;s Cabaret And Vaudeville</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-cabaret-92259/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37782" data-atlas-row data-atlas-ends="2027-05-07T18:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-05-07T19:00:00+01:00">Fri, May 7 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37782/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37783" data-atlas-row data-atlas-ends="2027-05-08T18:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-05-08T19:00:00+01:00">Sat, May 8 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37783/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -2118,32 +966,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-37784" data-atlas-row data-atlas-ends="2027-05-11T18:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-05-11T19:00:00+01:00">Tue, May 11 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37784/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37785" data-atlas-row data-atlas-ends="2027-05-12T18:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-05-12T19:00:00+01:00">Wed, May 12 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37785/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-117753" data-atlas-row data-atlas-ends="2027-05-12T18:30:00Z" data-atlas-show="kc2362d4324">
   <div class="event-card-inner">
     
@@ -2154,110 +976,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Brighton Dome</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/lucy-darling-117753/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37786" data-atlas-row data-atlas-ends="2027-05-14T18:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-05-14T19:00:00+01:00">Fri, May 14 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37786/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37787" data-atlas-row data-atlas-ends="2027-05-15T18:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-05-15T19:00:00+01:00">Sat, May 15 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37787/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37788" data-atlas-row data-atlas-ends="2027-05-18T18:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-05-18T19:00:00+01:00">Tue, May 18 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37788/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37789" data-atlas-row data-atlas-ends="2027-05-19T18:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-05-19T19:00:00+01:00">Wed, May 19 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37789/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37790" data-atlas-row data-atlas-ends="2027-05-21T18:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-05-21T19:00:00+01:00">Fri, May 21 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37790/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37791" data-atlas-row data-atlas-ends="2027-05-22T18:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-05-22T19:00:00+01:00">Sat, May 22 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37791/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37792" data-atlas-row data-atlas-ends="2027-05-25T18:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-05-25T19:00:00+01:00">Tue, May 25 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37792/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37793" data-atlas-row data-atlas-ends="2027-05-26T18:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-05-26T19:00:00+01:00">Wed, May 26 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37793/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -2274,148 +992,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-37794" data-atlas-row data-atlas-ends="2027-05-28T18:00:00Z" data-atlas-show="kff958eda82">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-05-28T19:00:00+01:00">Fri, May 28 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37794/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37795" data-atlas-row data-atlas-ends="2027-05-29T18:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-05-29T19:00:00+01:00">Sat, May 29 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37795/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37796" data-atlas-row data-atlas-ends="2027-06-01T18:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-06-01T19:00:00+01:00">Tue, Jun 1 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37796/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37797" data-atlas-row data-atlas-ends="2027-06-02T18:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-06-02T19:00:00+01:00">Wed, Jun 2 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37797/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-32576" data-atlas-row data-atlas-ends="2027-06-03T17:45:00Z" data-atlas-show="ke5770d2285">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush</div>
-        <div class="event-time"><time datetime="2027-06-03T18:45:00+01:00">Thu, Jun 3 · 18:45</time></div>
-      </div>
-      <div class="event-meta"><span>Madam Lola&#x27;s Cabaret And Vaudeville</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-32576/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-67600" data-atlas-row data-atlas-ends="2027-06-03T17:45:00Z" data-atlas-show="k7aa63cc814">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush Comedy</div>
-        <div class="event-time"><time datetime="2027-06-03T18:45:00+01:00">Thu, Jun 3 · 18:45</time></div>
-      </div>
-      <div class="event-meta"><span>Madam Lola&#x27;s Cabaret And Vaudeville</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-67600/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-92260" data-atlas-row data-atlas-ends="2027-06-03T17:45:00Z" data-atlas-show="k1628a3c829">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush | Comedy &amp; Cabaret</div>
-        <div class="event-time"><time datetime="2027-06-03T18:45:00+01:00">Thu, Jun 3 · 18:45</time></div>
-      </div>
-      <div class="event-meta"><span>Madam Lola&#x27;s Cabaret And Vaudeville</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-cabaret-92260/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37798" data-atlas-row data-atlas-ends="2027-06-04T18:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-06-04T19:00:00+01:00">Fri, Jun 4 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37798/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-48157" data-atlas-row data-atlas-ends="2027-06-04T18:30:00Z" data-atlas-show="k07ebf7e4d9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Alan Carr: Have I Said Too Much?</div>
-        <div class="event-time"><time datetime="2027-06-04T19:30:00+01:00">Fri, Jun 4 · 19:30</time></div>
-      </div>
+      <div class="event-title">Alan Carr: Have I Said Too Much?</div>
       <div class="event-meta"><span>Brighton Dome</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/alan-carr-have-i-said-too-much-48157/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Jun 5</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-48157" data-atlas-row data-atlas-ends="2027-06-04T18:30:00Z" data-atlas-show="k07ebf7e4d9"><time datetime="2027-06-04T19:30:00+01:00">Fri, Jun 4 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/alan-carr-have-i-said-too-much-48157/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-48159" data-atlas-row data-atlas-ends="2027-06-05T14:00:00Z" data-atlas-show="k07ebf7e4d9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Alan Carr: Have I Said Too Much?</div>
-        <div class="event-time"><time datetime="2027-06-05T15:00:00+01:00">Sat, Jun 5 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>Brighton Dome</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/alan-carr-have-i-said-too-much-48159/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jun 5</span><span class="event-day-times"><div class="event-card" id="event-48159" data-atlas-row data-atlas-ends="2027-06-05T14:00:00Z" data-atlas-show="k07ebf7e4d9"><a class="time-chip" href="/comedy-atlas/event/alan-carr-have-i-said-too-much-48159/" aria-label="Sat, Jun 5 · 15:00 – view &amp; tickets"><time datetime="2027-06-05T15:00:00+01:00">15:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-37799" data-atlas-row data-atlas-ends="2027-06-05T18:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-06-05T19:00:00+01:00">Sat, Jun 5 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37799/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-71878" data-atlas-row data-atlas-ends="2027-06-06T18:30:00Z" data-atlas-show="k0040a53d9a">
   <div class="event-card-inner">
@@ -2430,32 +1023,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-37800" data-atlas-row data-atlas-ends="2027-06-08T18:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-06-08T19:00:00+01:00">Tue, Jun 8 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37800/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37801" data-atlas-row data-atlas-ends="2027-06-09T18:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-06-09T19:00:00+01:00">Wed, Jun 9 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37801/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-59977" data-atlas-row data-atlas-ends="2027-06-10T18:30:00Z" data-atlas-show="k7f7a1a15e4">
   <div class="event-card-inner">
     
@@ -2466,71 +1033,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Corn Exchange, Brighton</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/john-kearns-tilting-at-windmills-59977/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37802" data-atlas-row data-atlas-ends="2027-06-11T18:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-06-11T19:00:00+01:00">Fri, Jun 11 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37802/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37803" data-atlas-row data-atlas-ends="2027-06-12T18:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-06-12T19:00:00+01:00">Sat, Jun 12 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37803/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37804" data-atlas-row data-atlas-ends="2027-06-15T18:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-06-15T19:00:00+01:00">Tue, Jun 15 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37804/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37805" data-atlas-row data-atlas-ends="2027-06-16T18:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-06-16T19:00:00+01:00">Wed, Jun 16 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37805/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37806" data-atlas-row data-atlas-ends="2027-06-18T18:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-06-18T19:00:00+01:00">Fri, Jun 18 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37806/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -2560,45 +1062,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-37807" data-atlas-row data-atlas-ends="2027-06-19T18:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-06-19T19:00:00+01:00">Sat, Jun 19 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37807/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37808" data-atlas-row data-atlas-ends="2027-06-22T18:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-06-22T19:00:00+01:00">Tue, Jun 22 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37808/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37809" data-atlas-row data-atlas-ends="2027-06-23T18:00:00Z" data-atlas-show="kb5d2cec446">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Wednesdays</div>
-        <div class="event-time"><time datetime="2027-06-23T19:00:00+01:00">Wed, Jun 23 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-wednesdays-37809/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-48220" data-atlas-row data-atlas-ends="2027-06-24T18:30:00Z" data-atlas-show="k7cafd9fce8">
   <div class="event-card-inner">
     
@@ -2609,32 +1072,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Corn Exchange, Brighton</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/scott-bennett-stuff-48220/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37810" data-atlas-row data-atlas-ends="2027-06-25T18:00:00Z" data-atlas-show="kff958eda82">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Fridays</div>
-        <div class="event-time"><time datetime="2027-06-25T19:00:00+01:00">Fri, Jun 25 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-fridays-37810/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-37811" data-atlas-row data-atlas-ends="2027-06-26T18:00:00Z" data-atlas-show="k30011e762d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Saturdays</div>
-        <div class="event-time"><time datetime="2027-06-26T19:00:00+01:00">Sat, Jun 26 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-saturdays-37811/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -2651,45 +1088,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-37812" data-atlas-row data-atlas-ends="2027-06-29T18:00:00Z" data-atlas-show="kddbfcec774">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The Secret Comedy Club Open Mic AKA See You Next Tuesday</div>
-        <div class="event-time"><time datetime="2027-06-29T19:00:00+01:00">Tue, Jun 29 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Artista Cafe And Gallery</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-secret-comedy-club-open-mic-aka-see-you-next-tuesday-37812/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-67601" data-atlas-row data-atlas-ends="2027-07-01T17:45:00Z" data-atlas-show="k7aa63cc814">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush Comedy</div>
-        <div class="event-time"><time datetime="2027-07-01T18:45:00+01:00">Thu, Jul 1 · 18:45</time></div>
-      </div>
-      <div class="event-meta"><span>Madam Lola&#x27;s Cabaret And Vaudeville</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-67601/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-92261" data-atlas-row data-atlas-ends="2027-07-01T17:45:00Z" data-atlas-show="k1628a3c829">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush | Comedy &amp; Cabaret</div>
-        <div class="event-time"><time datetime="2027-07-01T18:45:00+01:00">Thu, Jul 1 · 18:45</time></div>
-      </div>
-      <div class="event-meta"><span>Madam Lola&#x27;s Cabaret And Vaudeville</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-cabaret-92261/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-117810" data-atlas-row data-atlas-ends="2027-07-30T18:00:00Z" data-atlas-show="k5d127c9e60">
   <div class="event-card-inner">
     
@@ -2700,19 +1098,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Horizon</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/hoedown-showdown-brighton/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-92262" data-atlas-row data-atlas-ends="2027-08-05T17:45:00Z" data-atlas-show="k1628a3c829">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Madam Lola&#x27;s Presents: The Hot Flush | Comedy &amp; Cabaret</div>
-        <div class="event-time"><time datetime="2027-08-05T18:45:00+01:00">Thu, Aug 5 · 18:45</time></div>
-      </div>
-      <div class="event-meta"><span>Madam Lola&#x27;s Cabaret And Vaudeville</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/madam-lola-s-presents-the-hot-flush-comedy-cabaret-92262/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -2881,6 +1266,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

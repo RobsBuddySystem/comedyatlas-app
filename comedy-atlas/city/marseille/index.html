@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -194,18 +219,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 
 <section id="atlas-city-venues"><h2 class="section-heading">Comedy venues in Marseille</h2><ul><li>LE CEPAC SILO <span class="place-meta">33 upcoming shows</span></li><li>Espace Julien <span class="place-meta">19 upcoming shows</span></li><li>LE DOME MARSEILLE <span class="place-meta">10 upcoming shows</span></li><li>Marseille Comedy Club <span class="place-meta">5 upcoming shows</span></li><li>Comédie Club Vieux Port (Espace Kev Adams) <span class="place-meta">4 upcoming shows</span></li><li>La Grange <span class="place-meta">4 upcoming shows</span></li><li>ATELIER DES ARTS <span class="place-meta">1 upcoming show</span></li><li>L&#x27;Antidote <span class="place-meta">1 upcoming show</span></li><li>L&#x27;Art Dû <span class="place-meta">1 upcoming show</span></li><li>LaMAM - Maison des Arts Marseille <span class="place-meta">1 upcoming show</span></li></ul></section><section id="atlas-city-nights"><h2 class="section-heading">Regular nights in Marseille</h2><ul><li>Raclette Comedy at Marseille Comedy Club <span class="place-meta">5 upcoming dates, every Wednesday; next Wed 9 Dec</span></li></ul></section>
 <h2 class="section-heading">Upcoming shows</h2>
-<div class="event-card" id="event-73728" data-atlas-row data-atlas-ends="2026-12-09T19:00:00Z" data-atlas-show="k2bca4432c2">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Julien Vinh dans Couronne</div>
-        <div class="event-time"><time datetime="2026-12-09T20:00:00+01:00">Wed, Dec 9 · 20:00</time></div>
-      </div>
+      <div class="event-title">Julien Vinh dans Couronne</div>
       <div class="event-meta"><span>Comédie Club Vieux Port (Espace Kev Adams)</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/julien-vinh-dans-couronne-73728/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Wed, Dec 16</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-73728" data-atlas-row data-atlas-ends="2026-12-09T19:00:00Z" data-atlas-show="k2bca4432c2"><time datetime="2026-12-09T20:00:00+01:00">Wed, Dec 9 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/julien-vinh-dans-couronne-73728/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Dec 16</span><span class="event-day-times"><div class="event-card" id="event-73729" data-atlas-row data-atlas-ends="2026-12-16T19:00:00Z" data-atlas-show="k2bca4432c2"><a class="time-chip" href="/comedy-atlas/event/julien-vinh-dans-couronne-73729/" aria-label="Wed, Dec 16 · 20:00 – view &amp; tickets"><time datetime="2026-12-16T20:00:00+01:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-96757" data-atlas-row data-atlas-ends="2026-12-09T19:00:00Z" data-atlas-show="kc52dca724d">
   <div class="event-card-inner">
@@ -220,18 +250,26 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108868" data-atlas-row data-atlas-ends="2026-12-09T19:00:00Z" data-atlas-show="kd3437d3013">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Raclette Comedy</div>
-        <div class="event-time"><time datetime="2026-12-09T20:00:00+01:00">Wed, Dec 9 · 20:00</time></div>
-      </div>
+      <div class="event-title">Raclette Comedy</div>
       <div class="event-meta"><span>Marseille Comedy Club</span><span class="sep">·</span><span>France comedy sessions</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/raclette-comedy-108868/">View &amp; tickets →</a>
+      <div class="event-cadence">5 dates, through Wed, Jan 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-108868" data-atlas-row data-atlas-ends="2026-12-09T19:00:00Z" data-atlas-show="kd3437d3013"><time datetime="2026-12-09T20:00:00+01:00">Wed, Dec 9 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/raclette-comedy-108868/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>4 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Dec 16</span><span class="event-day-times"><div class="event-card" id="event-108869" data-atlas-row data-atlas-ends="2026-12-16T19:00:00Z" data-atlas-show="kd3437d3013"><a class="time-chip" href="/comedy-atlas/event/raclette-comedy-108869/" aria-label="Wed, Dec 16 · 20:00 – view &amp; tickets"><time datetime="2026-12-16T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Dec 23</span><span class="event-day-times"><div class="event-card" id="event-108870" data-atlas-row data-atlas-ends="2026-12-23T19:00:00Z" data-atlas-show="kd3437d3013"><a class="time-chip" href="/comedy-atlas/event/raclette-comedy-108870/" aria-label="Wed, Dec 23 · 20:00 – view &amp; tickets"><time datetime="2026-12-23T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jan 6</span><span class="event-day-times"><div class="event-card" id="event-108871" data-atlas-row data-atlas-ends="2027-01-06T19:00:00Z" data-atlas-show="kd3437d3013"><a class="time-chip" href="/comedy-atlas/event/raclette-comedy-108871/" aria-label="Wed, Jan 6 · 20:00 – view &amp; tickets"><time datetime="2027-01-06T20:00:00+01:00">20:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jan 13</span><span class="event-day-times"><div class="event-card" id="event-108872" data-atlas-row data-atlas-ends="2027-01-13T19:00:00Z" data-atlas-show="kd3437d3013"><a class="time-chip" href="/comedy-atlas/event/raclette-comedy-108872/" aria-label="Wed, Jan 13 · 20:00 – view &amp; tickets"><time datetime="2027-01-13T20:00:00+01:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-96823" data-atlas-row data-atlas-ends="2026-12-10T19:30:00Z" data-atlas-show="k09f94a222d">
   <div class="event-card-inner">
@@ -259,18 +297,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-81532" data-atlas-row data-atlas-ends="2026-12-13T17:00:00Z" data-atlas-show="k609833a721">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laurent Febvay dans L&#x27;odeur du Basilic</div>
-        <div class="event-time"><time datetime="2026-12-13T18:00:00+01:00">Sun, Dec 13 · 18:00</time></div>
-      </div>
+      <div class="event-title">Laurent Febvay dans L&#x27;odeur du Basilic</div>
       <div class="event-meta"><span>Comédie Club Vieux Port (Espace Kev Adams)</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laurent-febvay-dans-l-odeur-du-basilic-81532/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, Dec 20</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-81532" data-atlas-row data-atlas-ends="2026-12-13T17:00:00Z" data-atlas-show="k609833a721"><time datetime="2026-12-13T18:00:00+01:00">Sun, Dec 13 · 18:00</time><a class="ticket-link" href="/comedy-atlas/event/laurent-febvay-dans-l-odeur-du-basilic-81532/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Dec 20</span><span class="event-day-times"><div class="event-card" id="event-81533" data-atlas-row data-atlas-ends="2026-12-20T17:00:00Z" data-atlas-show="k609833a721"><a class="time-chip" href="/comedy-atlas/event/laurent-febvay-dans-l-odeur-du-basilic-81533/" aria-label="Sun, Dec 20 · 18:00 – view &amp; tickets"><time datetime="2026-12-20T18:00:00+01:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-94046" data-atlas-row data-atlas-ends="2026-12-13T17:00:00Z" data-atlas-show="k48c90c93ff">
   <div class="event-card-inner">
@@ -295,32 +338,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>L&#x27;Art Dû</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/marion-augine-dans-modern-girl-113900/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-73729" data-atlas-row data-atlas-ends="2026-12-16T19:00:00Z" data-atlas-show="k2bca4432c2">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Julien Vinh dans Couronne</div>
-        <div class="event-time"><time datetime="2026-12-16T20:00:00+01:00">Wed, Dec 16 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Club Vieux Port (Espace Kev Adams)</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/julien-vinh-dans-couronne-73729/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108869" data-atlas-row data-atlas-ends="2026-12-16T19:00:00Z" data-atlas-show="kd3437d3013">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Raclette Comedy</div>
-        <div class="event-time"><time datetime="2026-12-16T20:00:00+01:00">Wed, Dec 16 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Marseille Comedy Club</span><span class="sep">·</span><span>France comedy sessions</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/raclette-comedy-108869/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -402,19 +419,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-81533" data-atlas-row data-atlas-ends="2026-12-20T17:00:00Z" data-atlas-show="k609833a721">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Laurent Febvay dans L&#x27;odeur du Basilic</div>
-        <div class="event-time"><time datetime="2026-12-20T18:00:00+01:00">Sun, Dec 20 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Comédie Club Vieux Port (Espace Kev Adams)</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/laurent-febvay-dans-l-odeur-du-basilic-81533/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-108876" data-atlas-row data-atlas-ends="2026-12-20T18:00:00Z" data-atlas-show="kff846f0ebd">
   <div class="event-card-inner">
     
@@ -438,19 +442,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Marseille Comedy Club</span><span class="sep">·</span><span>France comedy sessions</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/mabeeelle-dans-stand-up-karaoke-et-girls-girls-girls-89673/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108870" data-atlas-row data-atlas-ends="2026-12-23T19:00:00Z" data-atlas-show="kd3437d3013">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Raclette Comedy</div>
-        <div class="event-time"><time datetime="2026-12-23T20:00:00+01:00">Wed, Dec 23 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Marseille Comedy Club</span><span class="sep">·</span><span>France comedy sessions</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/raclette-comedy-108870/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -493,19 +484,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-108871" data-atlas-row data-atlas-ends="2027-01-06T19:00:00Z" data-atlas-show="kd3437d3013">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Raclette Comedy</div>
-        <div class="event-time"><time datetime="2027-01-06T20:00:00+01:00">Wed, Jan 6 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Marseille Comedy Club</span><span class="sep">·</span><span>France comedy sessions</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/raclette-comedy-108871/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
 <div class="event-card" id="event-97978" data-atlas-row data-atlas-ends="2027-01-08T19:00:00Z" data-atlas-show="kbd7b90dab3">
   <div class="event-card-inner">
     
@@ -516,19 +494,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>LE CEPAC SILO</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/verino-97978/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-108872" data-atlas-row data-atlas-ends="2027-01-13T19:00:00Z" data-atlas-show="kd3437d3013">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Raclette Comedy</div>
-        <div class="event-time"><time datetime="2027-01-13T20:00:00+01:00">Wed, Jan 13 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Marseille Comedy Club</span><span class="sep">·</span><span>France comedy sessions</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/raclette-comedy-108872/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -714,18 +679,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-107367" data-atlas-row data-atlas-ends="2027-02-19T19:00:00Z" data-atlas-show="k324b83b07d">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA LETTRE</div>
-        <div class="event-time"><time datetime="2027-02-19T20:00:00+01:00">Fri, Feb 19 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>LE CEPAC SILO</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-lettre-107367/">View &amp; tickets →</a>
+      <div class="event-title">LA LETTRE</div>
+      <div class="event-meta"><span>LE CEPAC SILO</span></div>
+      <div class="event-cadence">2 dates, through Sat, Feb 20</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-107367" data-atlas-row data-atlas-ends="2027-02-19T19:00:00Z" data-atlas-show="k324b83b07d"><time datetime="2027-02-19T20:00:00+01:00">Fri, Feb 19 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/la-lettre-107367/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 20</span><span class="event-day-times"><div class="event-card" id="event-115625" data-atlas-row data-atlas-ends="2027-02-20T19:00:00Z" data-atlas-show="k324b83b07d"><a class="time-chip" href="/comedy-atlas/event/la-lettre-115625/" aria-label="Sat, Feb 20 · 20:00 – view &amp; tickets"><time datetime="2027-02-20T20:00:00+01:00">20:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
 <div class="event-card" id="event-107369" data-atlas-row data-atlas-ends="2027-02-19T19:00:00Z" data-atlas-show="k52e333ffd5">
   <div class="event-card-inner">
@@ -750,19 +720,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>LE DOME MARSEILLE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/marine-leonardi-107414/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-115625" data-atlas-row data-atlas-ends="2027-02-20T19:00:00Z" data-atlas-show="k324b83b07d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">LA LETTRE</div>
-        <div class="event-time"><time datetime="2027-02-20T20:00:00+01:00">Sat, Feb 20 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>LE CEPAC SILO</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/la-lettre-115625/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1347,6 +1304,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

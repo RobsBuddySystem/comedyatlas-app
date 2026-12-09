@@ -158,6 +158,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
+
+.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
+.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
+.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.event-group .event-card time{font-size:13px;font-weight:600}
+.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
+.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
+.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
+.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.event-next .event-card{padding:6px 0}
+.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
+.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
+.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
+.event-more summary::-webkit-details-marker{display:none}
+.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
+.event-more[open] summary::before{content:"\2212"}
+.event-more-list{display:flex;flex-direction:column;gap:0}
+.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
+.event-day:first-child{border-top:0}
+.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
+.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.event-day-times .event-card{display:inline-block;padding:0}
+.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
+.time-chip:hover{background:var(--purple);color:#fff}
+.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -194,109 +219,61 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 
 <section id="atlas-city-venues"><h2 class="section-heading">Comedy venues in Naples</h2><ul><li><a href="/comedy-atlas/venue/off-the-hook-comedy-club/">Off The Hook Comedy Club</a> <span class="place-meta">48 upcoming shows</span></li></ul></section>
 <h2 class="section-heading">Upcoming shows</h2>
-<div class="event-card" id="event-22468" data-atlas-row data-atlas-ends="2026-12-10T23:30:00Z" data-atlas-show="comedian-ben-bankas-live-in-naples-florida">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Ben Bankas Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2026-12-10T18:30:00-05:00">Thu, Dec 10 · 18:30</time></div>
-      </div>
+      <div class="event-title">Comedian Ben Bankas Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-ben-bankas-live-in-naples-florida/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Dec 12</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22468" data-atlas-row data-atlas-ends="2026-12-10T23:30:00Z" data-atlas-show="comedian-ben-bankas-live-in-naples-florida"><time datetime="2026-12-10T18:30:00-05:00">Thu, Dec 10 · 18:30</time><a class="ticket-link" href="/comedy-atlas/event/comedian-ben-bankas-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/comedian-ben-bankas-live-in-naples-florida/">About this show →</a>
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Dec 11</span><span class="event-day-times"><div class="event-card" id="event-22469" data-atlas-row data-atlas-ends="2026-12-11T23:30:00Z" data-atlas-show="comedian-ben-bankas-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-ben-bankas-live-in-naples-florida-22469/" aria-label="Fri, Dec 11 · 18:30 – view &amp; tickets"><time datetime="2026-12-11T18:30:00-05:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Dec 12</span><span class="event-day-times"><div class="event-card" id="event-22471" data-atlas-row data-atlas-ends="2026-12-12T23:00:00Z" data-atlas-show="comedian-ben-bankas-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-ben-bankas-live-in-naples-florida-22471/" aria-label="Sat, Dec 12 · 18:00 – view &amp; tickets"><time datetime="2026-12-12T18:00:00-05:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-22469" data-atlas-row data-atlas-ends="2026-12-11T23:30:00Z" data-atlas-show="comedian-ben-bankas-live-in-naples-florida">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Ben Bankas Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2026-12-11T18:30:00-05:00">Fri, Dec 11 · 18:30</time></div>
-      </div>
+      <div class="event-title">Comedian Jeff Allen Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-ben-bankas-live-in-naples-florida-22469/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, Dec 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22473" data-atlas-row data-atlas-ends="2026-12-13T20:00:00Z" data-atlas-show="comedian-jeff-allen-live-in-naples-florida"><time datetime="2026-12-13T15:00:00-05:00">Sun, Dec 13 · 15:00</time><a class="ticket-link" href="/comedy-atlas/event/comedian-jeff-allen-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/comedian-jeff-allen-live-in-naples-florida/">About this show →</a>
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Dec 13</span><span class="event-day-times"><div class="event-card" id="event-22474" data-atlas-row data-atlas-ends="2026-12-13T23:00:00Z" data-atlas-show="comedian-jeff-allen-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-jeff-allen-live-in-naples-florida-22474/" aria-label="Sun, Dec 13 · 18:00 – view &amp; tickets"><time datetime="2026-12-13T18:00:00-05:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-22471" data-atlas-row data-atlas-ends="2026-12-12T23:00:00Z" data-atlas-show="comedian-ben-bankas-live-in-naples-florida">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Ben Bankas Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2026-12-12T18:00:00-05:00">Sat, Dec 12 · 18:00</time></div>
-      </div>
+      <div class="event-title">Comedian Dale Jones Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-ben-bankas-live-in-naples-florida-22471/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Wed, Dec 16</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22475" data-atlas-row data-atlas-ends="2026-12-15T00:00:00Z" data-atlas-show="comedian-dale-jones-live-in-naples-florida"><time datetime="2026-12-14T19:00:00-05:00">Mon, Dec 14 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/comedian-dale-jones-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/comedian-dale-jones-live-in-naples-florida/">About this show →</a>
     </div>
   </div>
-</div>
-<div class="event-card" id="event-22473" data-atlas-row data-atlas-ends="2026-12-13T20:00:00Z" data-atlas-show="comedian-jeff-allen-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Jeff Allen Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2026-12-13T15:00:00-05:00">Sun, Dec 13 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-jeff-allen-live-in-naples-florida/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Dec 15</span><span class="event-day-times"><div class="event-card" id="event-22476" data-atlas-row data-atlas-ends="2026-12-16T00:00:00Z" data-atlas-show="comedian-dale-jones-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-dale-jones-live-in-naples-florida-22476/" aria-label="Tue, Dec 15 · 19:00 – view &amp; tickets"><time datetime="2026-12-15T19:00:00-05:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Dec 16</span><span class="event-day-times"><div class="event-card" id="event-22477" data-atlas-row data-atlas-ends="2026-12-17T00:00:00Z" data-atlas-show="comedian-dale-jones-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-dale-jones-live-in-naples-florida-22477/" aria-label="Wed, Dec 16 · 19:00 – view &amp; tickets"><time datetime="2026-12-16T19:00:00-05:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-22474" data-atlas-row data-atlas-ends="2026-12-13T23:00:00Z" data-atlas-show="comedian-jeff-allen-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Jeff Allen Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2026-12-13T18:00:00-05:00">Sun, Dec 13 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-jeff-allen-live-in-naples-florida-22474/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22475" data-atlas-row data-atlas-ends="2026-12-15T00:00:00Z" data-atlas-show="comedian-dale-jones-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Dale Jones Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2026-12-14T19:00:00-05:00">Mon, Dec 14 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-dale-jones-live-in-naples-florida/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22476" data-atlas-row data-atlas-ends="2026-12-16T00:00:00Z" data-atlas-show="comedian-dale-jones-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Dale Jones Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2026-12-15T19:00:00-05:00">Tue, Dec 15 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-dale-jones-live-in-naples-florida-22476/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22477" data-atlas-row data-atlas-ends="2026-12-17T00:00:00Z" data-atlas-show="comedian-dale-jones-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Dale Jones Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2026-12-16T19:00:00-05:00">Wed, Dec 16 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-dale-jones-live-in-naples-florida-22477/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-24808" data-atlas-row data-atlas-ends="2026-12-18T00:00:00Z" data-atlas-show="k92ddf48b7e">
   <div class="event-card-inner">
@@ -311,57 +288,41 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-22478" data-atlas-row data-atlas-ends="2026-12-18T23:30:00Z" data-atlas-show="comedian-chris-distefano-live-in-naples-florida">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Chris Distefano Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2026-12-18T18:30:00-05:00">Fri, Dec 18 · 18:30</time></div>
-      </div>
+      <div class="event-title">Comedian Chris Distefano Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-chris-distefano-live-in-naples-florida/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Dec 19</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22478" data-atlas-row data-atlas-ends="2026-12-18T23:30:00Z" data-atlas-show="comedian-chris-distefano-live-in-naples-florida"><time datetime="2026-12-18T18:30:00-05:00">Fri, Dec 18 · 18:30</time><a class="ticket-link" href="/comedy-atlas/event/comedian-chris-distefano-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/comedian-chris-distefano-live-in-naples-florida/">About this show →</a>
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Dec 19</span><span class="event-day-times"><div class="event-card" id="event-22481" data-atlas-row data-atlas-ends="2026-12-19T23:30:00Z" data-atlas-show="comedian-chris-distefano-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-chris-distefano-live-in-naples-florida-22481/" aria-label="Sat, Dec 19 · 18:30 – view &amp; tickets"><time datetime="2026-12-19T18:30:00-05:00">18:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-36643" data-atlas-row data-atlas-ends="2026-12-18T23:30:00Z" data-atlas-show="kc053d47f6b">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Corey B Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2026-12-18T18:30:00-05:00">Fri, Dec 18 · 18:30</time></div>
-      </div>
+      <div class="event-title">Comedian Corey B Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-corey-b-live-in-naples-florida/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Dec 19</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-36643" data-atlas-row data-atlas-ends="2026-12-18T23:30:00Z" data-atlas-show="kc053d47f6b"><time datetime="2026-12-18T18:30:00-05:00">Fri, Dec 18 · 18:30</time><a class="ticket-link" href="/comedy-atlas/event/comedian-corey-b-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-22481" data-atlas-row data-atlas-ends="2026-12-19T23:30:00Z" data-atlas-show="comedian-chris-distefano-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Chris Distefano Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2026-12-19T18:30:00-05:00">Sat, Dec 19 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-chris-distefano-live-in-naples-florida-22481/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Dec 19</span><span class="event-day-times"><div class="event-card" id="event-36644" data-atlas-row data-atlas-ends="2026-12-20T01:00:00Z" data-atlas-show="kc053d47f6b"><a class="time-chip" href="/comedy-atlas/event/comedian-corey-b-live-in-naples-florida-36644/" aria-label="Sat, Dec 19 · 20:00 – view &amp; tickets"><time datetime="2026-12-19T20:00:00-05:00">20:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-36644" data-atlas-row data-atlas-ends="2026-12-20T01:00:00Z" data-atlas-show="kc053d47f6b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Corey B Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2026-12-19T20:00:00-05:00">Sat, Dec 19 · 20:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-corey-b-live-in-naples-florida-36644/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-25187" data-atlas-row data-atlas-ends="2026-12-20T23:30:00Z" data-atlas-show="k1dc482fb1c">
   <div class="event-card-inner">
@@ -376,135 +337,63 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-31140" data-atlas-row data-atlas-ends="2026-12-21T23:30:00Z" data-atlas-show="k850af33b3f">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Jim Florentine Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2026-12-21T18:30:00-05:00">Mon, Dec 21 · 18:30</time></div>
-      </div>
+      <div class="event-title">Comedian Jim Florentine Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-jim-florentine-live-in-naples-florida/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Wed, Dec 23</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-31140" data-atlas-row data-atlas-ends="2026-12-21T23:30:00Z" data-atlas-show="k850af33b3f"><time datetime="2026-12-21T18:30:00-05:00">Mon, Dec 21 · 18:30</time><a class="ticket-link" href="/comedy-atlas/event/comedian-jim-florentine-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Dec 22</span><span class="event-day-times"><div class="event-card" id="event-31141" data-atlas-row data-atlas-ends="2026-12-22T23:30:00Z" data-atlas-show="k850af33b3f"><a class="time-chip" href="/comedy-atlas/event/comedian-jim-florentine-live-in-naples-florida-31141/" aria-label="Tue, Dec 22 · 18:30 – view &amp; tickets"><time datetime="2026-12-22T18:30:00-05:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Dec 23</span><span class="event-day-times"><div class="event-card" id="event-31142" data-atlas-row data-atlas-ends="2026-12-23T23:30:00Z" data-atlas-show="k850af33b3f"><a class="time-chip" href="/comedy-atlas/event/comedian-jim-florentine-live-in-naples-florida-31142/" aria-label="Wed, Dec 23 · 18:30 – view &amp; tickets"><time datetime="2026-12-23T18:30:00-05:00">18:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-31141" data-atlas-row data-atlas-ends="2026-12-22T23:30:00Z" data-atlas-show="k850af33b3f">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Jim Florentine Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2026-12-22T18:30:00-05:00">Tue, Dec 22 · 18:30</time></div>
-      </div>
+      <div class="event-title">Off the Hook Comedy Club is Closed for Christmas!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-jim-florentine-live-in-naples-florida-31141/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Fri, Dec 25</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22482" data-atlas-row data-atlas-ends="2026-12-24T23:00:00Z" data-atlas-show="off-the-hook-comedy-club-is-closed-for-christmas"><time datetime="2026-12-24T18:00:00-05:00">Thu, Dec 24 · 18:00</time><a class="ticket-link" href="/comedy-atlas/event/off-the-hook-comedy-club-is-closed-for-christmas/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/off-the-hook-comedy-club-is-closed-for-christmas/">About this show →</a>
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Dec 25</span><span class="event-day-times"><div class="event-card" id="event-22483" data-atlas-row data-atlas-ends="2026-12-25T23:00:00Z" data-atlas-show="off-the-hook-comedy-club-is-closed-for-christmas"><a class="time-chip" href="/comedy-atlas/event/off-the-hook-comedy-club-is-closed-for-christmas-22483/" aria-label="Fri, Dec 25 · 18:00 – view &amp; tickets"><time datetime="2026-12-25T18:00:00-05:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-31142" data-atlas-row data-atlas-ends="2026-12-23T23:30:00Z" data-atlas-show="k850af33b3f">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Jim Florentine Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2026-12-23T18:30:00-05:00">Wed, Dec 23 · 18:30</time></div>
-      </div>
+      <div class="event-title">Insanely Funny Tour: Anthony Rodia Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-jim-florentine-live-in-naples-florida-31142/">View &amp; tickets →</a>
+      <div class="event-cadence">5 dates, through Wed, Dec 30</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22484" data-atlas-row data-atlas-ends="2026-12-26T23:00:00Z" data-atlas-show="insanely-funny-tour-anthony-rodia-live-in-naples-florida"><time datetime="2026-12-26T18:00:00-05:00">Sat, Dec 26 · 18:00</time><a class="ticket-link" href="/comedy-atlas/event/insanely-funny-tour-anthony-rodia-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/insanely-funny-tour-anthony-rodia-live-in-naples-florida/">About this show →</a>
     </div>
   </div>
-</div>
-<div class="event-card" id="event-22482" data-atlas-row data-atlas-ends="2026-12-24T23:00:00Z" data-atlas-show="off-the-hook-comedy-club-is-closed-for-christmas">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Off the Hook Comedy Club is Closed for Christmas!</div>
-        <div class="event-time"><time datetime="2026-12-24T18:00:00-05:00">Thu, Dec 24 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/off-the-hook-comedy-club-is-closed-for-christmas/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>4 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Dec 27</span><span class="event-day-times"><div class="event-card" id="event-22486" data-atlas-row data-atlas-ends="2026-12-27T23:00:00Z" data-atlas-show="insanely-funny-tour-anthony-rodia-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/insanely-funny-tour-anthony-rodia-live-in-naples-florida-22486/" aria-label="Sun, Dec 27 · 18:00 – view &amp; tickets"><time datetime="2026-12-27T18:00:00-05:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Mon, Dec 28</span><span class="event-day-times"><div class="event-card" id="event-22488" data-atlas-row data-atlas-ends="2026-12-28T23:00:00Z" data-atlas-show="insanely-funny-tour-anthony-rodia-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/insanely-funny-tour-anthony-rodia-live-in-naples-florida-22488/" aria-label="Mon, Dec 28 · 18:00 – view &amp; tickets"><time datetime="2026-12-28T18:00:00-05:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Dec 29</span><span class="event-day-times"><div class="event-card" id="event-22489" data-atlas-row data-atlas-ends="2026-12-29T23:00:00Z" data-atlas-show="insanely-funny-tour-anthony-rodia-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/insanely-funny-tour-anthony-rodia-live-in-naples-florida-22489/" aria-label="Tue, Dec 29 · 18:00 – view &amp; tickets"><time datetime="2026-12-29T18:00:00-05:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Dec 30</span><span class="event-day-times"><div class="event-card" id="event-22490" data-atlas-row data-atlas-ends="2026-12-30T23:00:00Z" data-atlas-show="insanely-funny-tour-anthony-rodia-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/insanely-funny-tour-anthony-rodia-live-in-naples-florida-22490/" aria-label="Wed, Dec 30 · 18:00 – view &amp; tickets"><time datetime="2026-12-30T18:00:00-05:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-22483" data-atlas-row data-atlas-ends="2026-12-25T23:00:00Z" data-atlas-show="off-the-hook-comedy-club-is-closed-for-christmas">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Off the Hook Comedy Club is Closed for Christmas!</div>
-        <div class="event-time"><time datetime="2026-12-25T18:00:00-05:00">Fri, Dec 25 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/off-the-hook-comedy-club-is-closed-for-christmas-22483/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22484" data-atlas-row data-atlas-ends="2026-12-26T23:00:00Z" data-atlas-show="insanely-funny-tour-anthony-rodia-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Insanely Funny Tour: Anthony Rodia Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2026-12-26T18:00:00-05:00">Sat, Dec 26 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/insanely-funny-tour-anthony-rodia-live-in-naples-florida/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22486" data-atlas-row data-atlas-ends="2026-12-27T23:00:00Z" data-atlas-show="insanely-funny-tour-anthony-rodia-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Insanely Funny Tour: Anthony Rodia Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2026-12-27T18:00:00-05:00">Sun, Dec 27 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/insanely-funny-tour-anthony-rodia-live-in-naples-florida-22486/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22488" data-atlas-row data-atlas-ends="2026-12-28T23:00:00Z" data-atlas-show="insanely-funny-tour-anthony-rodia-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Insanely Funny Tour: Anthony Rodia Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2026-12-28T18:00:00-05:00">Mon, Dec 28 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/insanely-funny-tour-anthony-rodia-live-in-naples-florida-22488/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22489" data-atlas-row data-atlas-ends="2026-12-29T23:00:00Z" data-atlas-show="insanely-funny-tour-anthony-rodia-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Insanely Funny Tour: Anthony Rodia Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2026-12-29T18:00:00-05:00">Tue, Dec 29 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/insanely-funny-tour-anthony-rodia-live-in-naples-florida-22489/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22490" data-atlas-row data-atlas-ends="2026-12-30T23:00:00Z" data-atlas-show="insanely-funny-tour-anthony-rodia-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Insanely Funny Tour: Anthony Rodia Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2026-12-30T18:00:00-05:00">Wed, Dec 30 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/insanely-funny-tour-anthony-rodia-live-in-naples-florida-22490/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-22491" data-atlas-row data-atlas-ends="2026-12-31T23:00:00Z" data-atlas-show="new-year-s-eve-celebration-with-comedian-anthony-rodia-live-in-naples-florida">
   <div class="event-card-inner">
@@ -519,57 +408,41 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-32030" data-atlas-row data-atlas-ends="2027-01-02T01:30:00Z" data-atlas-show="k472eaa5b8a">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Rob Schneider Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-01T20:30:00-05:00">Fri, Jan 1 · 20:30</time></div>
-      </div>
+      <div class="event-title">Comedian Rob Schneider Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-rob-schneider-live-in-naples-florida-32030/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Jan 2</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-32030" data-atlas-row data-atlas-ends="2027-01-02T01:30:00Z" data-atlas-show="k472eaa5b8a"><time datetime="2027-01-01T20:30:00-05:00">Fri, Jan 1 · 20:30</time><a class="ticket-link" href="/comedy-atlas/event/comedian-rob-schneider-live-in-naples-florida-32030/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Jan 2</span><span class="event-day-times"><div class="event-card" id="event-32032" data-atlas-row data-atlas-ends="2027-01-03T02:00:00Z" data-atlas-show="k472eaa5b8a"><a class="time-chip" href="/comedy-atlas/event/comedian-rob-schneider-live-in-naples-florida-32032/" aria-label="Sat, Jan 2 · 21:00 – view &amp; tickets"><time datetime="2027-01-02T21:00:00-05:00">21:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-32032" data-atlas-row data-atlas-ends="2027-01-03T02:00:00Z" data-atlas-show="k472eaa5b8a">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Rob Schneider Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-02T21:00:00-05:00">Sat, Jan 2 · 21:00</time></div>
-      </div>
+      <div class="event-title">Comedian Bobby Collins Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-rob-schneider-live-in-naples-florida-32032/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, Jan 3</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22493" data-atlas-row data-atlas-ends="2027-01-03T21:30:00Z" data-atlas-show="comedian-bobby-collins-live-in-naples-florida"><time datetime="2027-01-03T16:30:00-05:00">Sun, Jan 3 · 16:30</time><a class="ticket-link" href="/comedy-atlas/event/comedian-bobby-collins-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/comedian-bobby-collins-live-in-naples-florida/">About this show →</a>
     </div>
   </div>
-</div>
-<div class="event-card" id="event-22493" data-atlas-row data-atlas-ends="2027-01-03T21:30:00Z" data-atlas-show="comedian-bobby-collins-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Bobby Collins Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-03T16:30:00-05:00">Sun, Jan 3 · 16:30</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-bobby-collins-live-in-naples-florida/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Jan 3</span><span class="event-day-times"><div class="event-card" id="event-22494" data-atlas-row data-atlas-ends="2027-01-03T23:30:00Z" data-atlas-show="comedian-bobby-collins-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-bobby-collins-live-in-naples-florida-22494/" aria-label="Sun, Jan 3 · 18:30 – view &amp; tickets"><time datetime="2027-01-03T18:30:00-05:00">18:30</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-22494" data-atlas-row data-atlas-ends="2027-01-03T23:30:00Z" data-atlas-show="comedian-bobby-collins-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Bobby Collins Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-03T18:30:00-05:00">Sun, Jan 3 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-bobby-collins-live-in-naples-florida-22494/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-22495" data-atlas-row data-atlas-ends="2027-01-06T00:00:00Z" data-atlas-show="comedian-rocky-dale-davis-live-in-naples-florida">
   <div class="event-card-inner">
@@ -584,161 +457,81 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-22496" data-atlas-row data-atlas-ends="2027-01-08T00:00:00Z" data-atlas-show="comedian-joe-devito-live-in-naples-florida">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Joe DeVito Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-07T19:00:00-05:00">Thu, Jan 7 · 19:00</time></div>
-      </div>
+      <div class="event-title">Comedian Joe DeVito Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-joe-devito-live-in-naples-florida/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sun, Jan 10</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22496" data-atlas-row data-atlas-ends="2027-01-08T00:00:00Z" data-atlas-show="comedian-joe-devito-live-in-naples-florida"><time datetime="2027-01-07T19:00:00-05:00">Thu, Jan 7 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/comedian-joe-devito-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/comedian-joe-devito-live-in-naples-florida/">About this show →</a>
     </div>
   </div>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jan 8</span><span class="event-day-times"><div class="event-card" id="event-22497" data-atlas-row data-atlas-ends="2027-01-08T23:30:00Z" data-atlas-show="comedian-joe-devito-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-joe-devito-live-in-naples-florida-22497/" aria-label="Fri, Jan 8 · 18:30 – view &amp; tickets"><time datetime="2027-01-08T18:30:00-05:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 9</span><span class="event-day-times"><div class="event-card" id="event-22499" data-atlas-row data-atlas-ends="2027-01-09T23:00:00Z" data-atlas-show="comedian-joe-devito-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-joe-devito-live-in-naples-florida-22499/" aria-label="Sat, Jan 9 · 18:00 – view &amp; tickets"><time datetime="2027-01-09T18:00:00-05:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Jan 10</span><span class="event-day-times"><div class="event-card" id="event-22501" data-atlas-row data-atlas-ends="2027-01-10T23:00:00Z" data-atlas-show="comedian-joe-devito-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-joe-devito-live-in-naples-florida-22501/" aria-label="Sun, Jan 10 · 18:00 – view &amp; tickets"><time datetime="2027-01-10T18:00:00-05:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-22497" data-atlas-row data-atlas-ends="2027-01-08T23:30:00Z" data-atlas-show="comedian-joe-devito-live-in-naples-florida">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Joe DeVito Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-08T18:30:00-05:00">Fri, Jan 8 · 18:30</time></div>
-      </div>
+      <div class="event-title">Comedian Tara Cannistraci Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-joe-devito-live-in-naples-florida-22497/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Wed, Jan 13</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-24984" data-atlas-row data-atlas-ends="2027-01-11T23:45:00Z" data-atlas-show="kf8006b9efd"><time datetime="2027-01-11T18:45:00-05:00">Mon, Jan 11 · 18:45</time><a class="ticket-link" href="/comedy-atlas/event/comedian-tara-cannistraci-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Jan 12</span><span class="event-day-times"><div class="event-card" id="event-24985" data-atlas-row data-atlas-ends="2027-01-12T23:45:00Z" data-atlas-show="kf8006b9efd"><a class="time-chip" href="/comedy-atlas/event/comedian-tara-cannistraci-live-in-naples-florida-24985/" aria-label="Tue, Jan 12 · 18:45 – view &amp; tickets"><time datetime="2027-01-12T18:45:00-05:00">18:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jan 13</span><span class="event-day-times"><div class="event-card" id="event-24987" data-atlas-row data-atlas-ends="2027-01-14T00:00:00Z" data-atlas-show="kf8006b9efd"><a class="time-chip" href="/comedy-atlas/event/comedian-tara-cannistraci-live-in-naples-florida-24987/" aria-label="Wed, Jan 13 · 19:00 – view &amp; tickets"><time datetime="2027-01-13T19:00:00-05:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-22499" data-atlas-row data-atlas-ends="2027-01-09T23:00:00Z" data-atlas-show="comedian-joe-devito-live-in-naples-florida">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Joe DeVito Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-09T18:00:00-05:00">Sat, Jan 9 · 18:00</time></div>
-      </div>
+      <div class="event-title">Comedian Tim Meadows Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-joe-devito-live-in-naples-florida-22499/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Jan 16</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22502" data-atlas-row data-atlas-ends="2027-01-14T23:45:00Z" data-atlas-show="comedian-tim-meadows-live-in-naples-florida"><time datetime="2027-01-14T18:45:00-05:00">Thu, Jan 14 · 18:45</time><a class="ticket-link" href="/comedy-atlas/event/comedian-tim-meadows-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/comedian-tim-meadows-live-in-naples-florida/">About this show →</a>
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jan 15</span><span class="event-day-times"><div class="event-card" id="event-22503" data-atlas-row data-atlas-ends="2027-01-15T23:30:00Z" data-atlas-show="comedian-tim-meadows-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-tim-meadows-live-in-naples-florida-22503/" aria-label="Fri, Jan 15 · 18:30 – view &amp; tickets"><time datetime="2027-01-15T18:30:00-05:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 16</span><span class="event-day-times"><div class="event-card" id="event-22505" data-atlas-row data-atlas-ends="2027-01-16T23:00:00Z" data-atlas-show="comedian-tim-meadows-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-tim-meadows-live-in-naples-florida-22505/" aria-label="Sat, Jan 16 · 18:00 – view &amp; tickets"><time datetime="2027-01-16T18:00:00-05:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-22501" data-atlas-row data-atlas-ends="2027-01-10T23:00:00Z" data-atlas-show="comedian-joe-devito-live-in-naples-florida">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Joe DeVito Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-10T18:00:00-05:00">Sun, Jan 10 · 18:00</time></div>
-      </div>
+      <div class="event-title">Comedian Pinky Patel Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-joe-devito-live-in-naples-florida-22501/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, Jan 17</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-31757" data-atlas-row data-atlas-ends="2027-01-16T20:00:00Z" data-atlas-show="k1e66d76e3a"><time datetime="2027-01-16T15:00:00-05:00">Sat, Jan 16 · 15:00</time><a class="ticket-link" href="/comedy-atlas/event/comedian-pinky-patel-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-24984" data-atlas-row data-atlas-ends="2027-01-11T23:45:00Z" data-atlas-show="kf8006b9efd">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Tara Cannistraci Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-11T18:45:00-05:00">Mon, Jan 11 · 18:45</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-tara-cannistraci-live-in-naples-florida/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Jan 17</span><span class="event-day-times"><div class="event-card" id="event-31758" data-atlas-row data-atlas-ends="2027-01-17T20:00:00Z" data-atlas-show="k1e66d76e3a"><a class="time-chip" href="/comedy-atlas/event/comedian-pinky-patel-live-in-naples-florida-31758/" aria-label="Sun, Jan 17 · 15:00 – view &amp; tickets"><time datetime="2027-01-17T15:00:00-05:00">15:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-24985" data-atlas-row data-atlas-ends="2027-01-12T23:45:00Z" data-atlas-show="kf8006b9efd">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Tara Cannistraci Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-12T18:45:00-05:00">Tue, Jan 12 · 18:45</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-tara-cannistraci-live-in-naples-florida-24985/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-24987" data-atlas-row data-atlas-ends="2027-01-14T00:00:00Z" data-atlas-show="kf8006b9efd">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Tara Cannistraci Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-13T19:00:00-05:00">Wed, Jan 13 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-tara-cannistraci-live-in-naples-florida-24987/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22502" data-atlas-row data-atlas-ends="2027-01-14T23:45:00Z" data-atlas-show="comedian-tim-meadows-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Tim Meadows Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-14T18:45:00-05:00">Thu, Jan 14 · 18:45</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-tim-meadows-live-in-naples-florida/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22503" data-atlas-row data-atlas-ends="2027-01-15T23:30:00Z" data-atlas-show="comedian-tim-meadows-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Tim Meadows Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-15T18:30:00-05:00">Fri, Jan 15 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-tim-meadows-live-in-naples-florida-22503/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-31757" data-atlas-row data-atlas-ends="2027-01-16T20:00:00Z" data-atlas-show="k1e66d76e3a">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Pinky Patel Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-16T15:00:00-05:00">Sat, Jan 16 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-pinky-patel-live-in-naples-florida/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22505" data-atlas-row data-atlas-ends="2027-01-16T23:00:00Z" data-atlas-show="comedian-tim-meadows-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Tim Meadows Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-16T18:00:00-05:00">Sat, Jan 16 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-tim-meadows-live-in-naples-florida-22505/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-31758" data-atlas-row data-atlas-ends="2027-01-17T20:00:00Z" data-atlas-show="k1e66d76e3a">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Pinky Patel Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-17T15:00:00-05:00">Sun, Jan 17 · 15:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-pinky-patel-live-in-naples-florida-31758/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-23707" data-atlas-row data-atlas-ends="2027-01-17T22:00:00Z" data-atlas-show="comedian-ellen-skrmetti-live-in-naples-florida">
   <div class="event-card-inner">
@@ -766,226 +559,119 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-22507" data-atlas-row data-atlas-ends="2027-01-19T00:00:00Z" data-atlas-show="comedian-juston-mckinney-live-in-naples-florida">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Juston McKinney Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-18T19:00:00-05:00">Mon, Jan 18 · 19:00</time></div>
-      </div>
+      <div class="event-title">Comedian Juston McKinney Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-juston-mckinney-live-in-naples-florida/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Wed, Jan 20</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22507" data-atlas-row data-atlas-ends="2027-01-19T00:00:00Z" data-atlas-show="comedian-juston-mckinney-live-in-naples-florida"><time datetime="2027-01-18T19:00:00-05:00">Mon, Jan 18 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/comedian-juston-mckinney-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/comedian-juston-mckinney-live-in-naples-florida/">About this show →</a>
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Jan 19</span><span class="event-day-times"><div class="event-card" id="event-22508" data-atlas-row data-atlas-ends="2027-01-20T00:00:00Z" data-atlas-show="comedian-juston-mckinney-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-juston-mckinney-live-in-naples-florida-22508/" aria-label="Tue, Jan 19 · 19:00 – view &amp; tickets"><time datetime="2027-01-19T19:00:00-05:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jan 20</span><span class="event-day-times"><div class="event-card" id="event-22509" data-atlas-row data-atlas-ends="2027-01-21T00:00:00Z" data-atlas-show="comedian-juston-mckinney-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-juston-mckinney-live-in-naples-florida-22509/" aria-label="Wed, Jan 20 · 19:00 – view &amp; tickets"><time datetime="2027-01-20T19:00:00-05:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-22508" data-atlas-row data-atlas-ends="2027-01-20T00:00:00Z" data-atlas-show="comedian-juston-mckinney-live-in-naples-florida">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Juston McKinney Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-19T19:00:00-05:00">Tue, Jan 19 · 19:00</time></div>
-      </div>
+      <div class="event-title">Comedian Joe Machi Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-juston-mckinney-live-in-naples-florida-22508/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Jan 23</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-31035" data-atlas-row data-atlas-ends="2027-01-21T23:30:00Z" data-atlas-show="ke6d7c2637d"><time datetime="2027-01-21T18:30:00-05:00">Thu, Jan 21 · 18:30</time><a class="ticket-link" href="/comedy-atlas/event/comedian-joe-machi-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Jan 22</span><span class="event-day-times"><div class="event-card" id="event-31036" data-atlas-row data-atlas-ends="2027-01-22T23:30:00Z" data-atlas-show="ke6d7c2637d"><a class="time-chip" href="/comedy-atlas/event/comedian-joe-machi-live-in-naples-florida-31036/" aria-label="Fri, Jan 22 · 18:30 – view &amp; tickets"><time datetime="2027-01-22T18:30:00-05:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Jan 23</span><span class="event-day-times"><div class="event-card" id="event-31038" data-atlas-row data-atlas-ends="2027-01-23T23:00:00Z" data-atlas-show="ke6d7c2637d"><a class="time-chip" href="/comedy-atlas/event/comedian-joe-machi-live-in-naples-florida-31038/" aria-label="Sat, Jan 23 · 18:00 – view &amp; tickets"><time datetime="2027-01-23T18:00:00-05:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-22509" data-atlas-row data-atlas-ends="2027-01-21T00:00:00Z" data-atlas-show="comedian-juston-mckinney-live-in-naples-florida">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Juston McKinney Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-20T19:00:00-05:00">Wed, Jan 20 · 19:00</time></div>
-      </div>
+      <div class="event-title">Comedian Monique Marvez Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-juston-mckinney-live-in-naples-florida-22509/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sun, Jan 24</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22510" data-atlas-row data-atlas-ends="2027-01-23T20:00:00Z" data-atlas-show="comedian-monique-marvez-live-in-naples-florida"><time datetime="2027-01-23T15:00:00-05:00">Sat, Jan 23 · 15:00</time><a class="ticket-link" href="/comedy-atlas/event/comedian-monique-marvez-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/comedian-monique-marvez-live-in-naples-florida/">About this show →</a>
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sun, Jan 24</span><span class="event-day-times"><div class="event-card" id="event-22511" data-atlas-row data-atlas-ends="2027-01-24T19:00:00Z" data-atlas-show="comedian-monique-marvez-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-monique-marvez-live-in-naples-florida-22511/" aria-label="Sun, Jan 24 · 14:00 – view &amp; tickets"><time datetime="2027-01-24T14:00:00-05:00">14:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-31035" data-atlas-row data-atlas-ends="2027-01-21T23:30:00Z" data-atlas-show="ke6d7c2637d">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Joe Machi Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-21T18:30:00-05:00">Thu, Jan 21 · 18:30</time></div>
-      </div>
+      <div class="event-title">Comedian Bob Marley Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-joe-machi-live-in-naples-florida/">View &amp; tickets →</a>
+      <div class="event-cadence">5 dates, through Thu, Jan 28</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22512" data-atlas-row data-atlas-ends="2027-01-25T22:30:00Z" data-atlas-show="comedian-bob-marley-live-in-naples-florida"><time datetime="2027-01-25T17:30:00-05:00">Mon, Jan 25 · 17:30</time><a class="ticket-link" href="/comedy-atlas/event/comedian-bob-marley-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/comedian-bob-marley-live-in-naples-florida/">About this show →</a>
     </div>
   </div>
+  <details class="event-more">
+    <summary>4 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Mon, Jan 25</span><span class="event-day-times"><div class="event-card" id="event-22513" data-atlas-row data-atlas-ends="2027-01-26T00:30:00Z" data-atlas-show="comedian-bob-marley-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-bob-marley-live-in-naples-florida-22513/" aria-label="Mon, Jan 25 · 19:30 – view &amp; tickets"><time datetime="2027-01-25T19:30:00-05:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Tue, Jan 26</span><span class="event-day-times"><div class="event-card" id="event-22515" data-atlas-row data-atlas-ends="2027-01-27T00:30:00Z" data-atlas-show="comedian-bob-marley-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-bob-marley-live-in-naples-florida-22515/" aria-label="Tue, Jan 26 · 19:30 – view &amp; tickets"><time datetime="2027-01-26T19:30:00-05:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Jan 27</span><span class="event-day-times"><div class="event-card" id="event-22517" data-atlas-row data-atlas-ends="2027-01-28T00:30:00Z" data-atlas-show="comedian-bob-marley-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-bob-marley-live-in-naples-florida-22517/" aria-label="Wed, Jan 27 · 19:30 – view &amp; tickets"><time datetime="2027-01-27T19:30:00-05:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Jan 28</span><span class="event-day-times"><div class="event-card" id="event-22519" data-atlas-row data-atlas-ends="2027-01-29T00:30:00Z" data-atlas-show="comedian-bob-marley-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-bob-marley-live-in-naples-florida-22519/" aria-label="Thu, Jan 28 · 19:30 – view &amp; tickets"><time datetime="2027-01-28T19:30:00-05:00">19:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-31036" data-atlas-row data-atlas-ends="2027-01-22T23:30:00Z" data-atlas-show="ke6d7c2637d">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Joe Machi Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-22T18:30:00-05:00">Fri, Jan 22 · 18:30</time></div>
-      </div>
+      <div class="event-title">Comedian Henry Cho Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-joe-machi-live-in-naples-florida-31036/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Tue, Feb 2</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22520" data-atlas-row data-atlas-ends="2027-02-02T00:00:00Z" data-atlas-show="comedian-henry-cho-live-in-naples-florida"><time datetime="2027-02-01T19:00:00-05:00">Mon, Feb 1 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/comedian-henry-cho-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/comedian-henry-cho-live-in-naples-florida/">About this show →</a>
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Feb 2</span><span class="event-day-times"><div class="event-card" id="event-22521" data-atlas-row data-atlas-ends="2027-02-03T00:00:00Z" data-atlas-show="comedian-henry-cho-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-henry-cho-live-in-naples-florida-22521/" aria-label="Tue, Feb 2 · 19:00 – view &amp; tickets"><time datetime="2027-02-02T19:00:00-05:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-22510" data-atlas-row data-atlas-ends="2027-01-23T20:00:00Z" data-atlas-show="comedian-monique-marvez-live-in-naples-florida">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Monique Marvez Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-23T15:00:00-05:00">Sat, Jan 23 · 15:00</time></div>
-      </div>
+      <div class="event-title">Comedian Craig Shoemaker Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-monique-marvez-live-in-naples-florida/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Thu, Feb 4</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-32008" data-atlas-row data-atlas-ends="2027-02-03T22:30:00Z" data-atlas-show="k85c29021be"><time datetime="2027-02-03T17:30:00-05:00">Wed, Feb 3 · 17:30</time><a class="ticket-link" href="/comedy-atlas/event/comedian-craig-shoemaker-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-31038" data-atlas-row data-atlas-ends="2027-01-23T23:00:00Z" data-atlas-show="ke6d7c2637d">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Joe Machi Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-23T18:00:00-05:00">Sat, Jan 23 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-joe-machi-live-in-naples-florida-31038/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Feb 3</span><span class="event-day-times"><div class="event-card" id="event-32009" data-atlas-row data-atlas-ends="2027-02-04T00:30:00Z" data-atlas-show="k85c29021be"><a class="time-chip" href="/comedy-atlas/event/comedian-craig-shoemaker-live-in-naples-florida-32009/" aria-label="Wed, Feb 3 · 19:30 – view &amp; tickets"><time datetime="2027-02-03T19:30:00-05:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Feb 4</span><span class="event-day-times"><div class="event-card" id="event-32011" data-atlas-row data-atlas-ends="2027-02-05T00:30:00Z" data-atlas-show="k85c29021be"><a class="time-chip" href="/comedy-atlas/event/comedian-craig-shoemaker-live-in-naples-florida-32011/" aria-label="Thu, Feb 4 · 19:30 – view &amp; tickets"><time datetime="2027-02-04T19:30:00-05:00">19:30</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-22511" data-atlas-row data-atlas-ends="2027-01-24T19:00:00Z" data-atlas-show="comedian-monique-marvez-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Monique Marvez Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-24T14:00:00-05:00">Sun, Jan 24 · 14:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-monique-marvez-live-in-naples-florida-22511/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22512" data-atlas-row data-atlas-ends="2027-01-25T22:30:00Z" data-atlas-show="comedian-bob-marley-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Bob Marley Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-25T17:30:00-05:00">Mon, Jan 25 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-bob-marley-live-in-naples-florida/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22513" data-atlas-row data-atlas-ends="2027-01-26T00:30:00Z" data-atlas-show="comedian-bob-marley-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Bob Marley Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-25T19:30:00-05:00">Mon, Jan 25 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-bob-marley-live-in-naples-florida-22513/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22515" data-atlas-row data-atlas-ends="2027-01-27T00:30:00Z" data-atlas-show="comedian-bob-marley-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Bob Marley Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-26T19:30:00-05:00">Tue, Jan 26 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-bob-marley-live-in-naples-florida-22515/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22517" data-atlas-row data-atlas-ends="2027-01-28T00:30:00Z" data-atlas-show="comedian-bob-marley-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Bob Marley Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-27T19:30:00-05:00">Wed, Jan 27 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-bob-marley-live-in-naples-florida-22517/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22519" data-atlas-row data-atlas-ends="2027-01-29T00:30:00Z" data-atlas-show="comedian-bob-marley-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Bob Marley Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-01-28T19:30:00-05:00">Thu, Jan 28 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-bob-marley-live-in-naples-florida-22519/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22520" data-atlas-row data-atlas-ends="2027-02-02T00:00:00Z" data-atlas-show="comedian-henry-cho-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Henry Cho Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-01T19:00:00-05:00">Mon, Feb 1 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-henry-cho-live-in-naples-florida/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22521" data-atlas-row data-atlas-ends="2027-02-03T00:00:00Z" data-atlas-show="comedian-henry-cho-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Henry Cho Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-02T19:00:00-05:00">Tue, Feb 2 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-henry-cho-live-in-naples-florida-22521/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-32008" data-atlas-row data-atlas-ends="2027-02-03T22:30:00Z" data-atlas-show="k85c29021be">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Craig Shoemaker Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-03T17:30:00-05:00">Wed, Feb 3 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-craig-shoemaker-live-in-naples-florida/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-32009" data-atlas-row data-atlas-ends="2027-02-04T00:30:00Z" data-atlas-show="k85c29021be">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Craig Shoemaker Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-03T19:30:00-05:00">Wed, Feb 3 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-craig-shoemaker-live-in-naples-florida-32009/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-31143" data-atlas-row data-atlas-ends="2027-02-05T00:00:00Z" data-atlas-show="k70227915cd">
   <div class="event-card-inner">
@@ -1000,44 +686,24 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-32011" data-atlas-row data-atlas-ends="2027-02-05T00:30:00Z" data-atlas-show="k85c29021be">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Craig Shoemaker Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-04T19:30:00-05:00">Thu, Feb 4 · 19:30</time></div>
-      </div>
+      <div class="event-title">Comedian Chris D&#x27;Elia Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-craig-shoemaker-live-in-naples-florida-32011/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, Feb 7</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22522" data-atlas-row data-atlas-ends="2027-02-05T23:30:00Z" data-atlas-show="comedian-chris-d-elia-live-in-naples-florida"><time datetime="2027-02-05T18:30:00-05:00">Fri, Feb 5 · 18:30</time><a class="ticket-link" href="/comedy-atlas/event/comedian-chris-d-elia-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/comedian-chris-d-elia-live-in-naples-florida/">About this show →</a>
     </div>
   </div>
-</div>
-<div class="event-card" id="event-22522" data-atlas-row data-atlas-ends="2027-02-05T23:30:00Z" data-atlas-show="comedian-chris-d-elia-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Chris D&#x27;Elia Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-05T18:30:00-05:00">Fri, Feb 5 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-chris-d-elia-live-in-naples-florida/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 6</span><span class="event-day-times"><div class="event-card" id="event-22524" data-atlas-row data-atlas-ends="2027-02-06T23:00:00Z" data-atlas-show="comedian-chris-d-elia-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-chris-d-elia-live-in-naples-florida-22524/" aria-label="Sat, Feb 6 · 18:00 – view &amp; tickets"><time datetime="2027-02-06T18:00:00-05:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Feb 7</span><span class="event-day-times"><div class="event-card" id="event-22526" data-atlas-row data-atlas-ends="2027-02-07T23:00:00Z" data-atlas-show="comedian-chris-d-elia-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-chris-d-elia-live-in-naples-florida-22526/" aria-label="Sun, Feb 7 · 18:00 – view &amp; tickets"><time datetime="2027-02-07T18:00:00-05:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-22524" data-atlas-row data-atlas-ends="2027-02-06T23:00:00Z" data-atlas-show="comedian-chris-d-elia-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Chris D&#x27;Elia Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-06T18:00:00-05:00">Sat, Feb 6 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-chris-d-elia-live-in-naples-florida-22524/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-37555" data-atlas-row data-atlas-ends="2027-02-07T20:00:00Z" data-atlas-show="kdfe5d7801a">
   <div class="event-card-inner">
@@ -1052,135 +718,62 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-22526" data-atlas-row data-atlas-ends="2027-02-07T23:00:00Z" data-atlas-show="comedian-chris-d-elia-live-in-naples-florida">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Chris D&#x27;Elia Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-07T18:00:00-05:00">Sun, Feb 7 · 18:00</time></div>
-      </div>
+      <div class="event-title">Piff the Magic Dragon Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-chris-d-elia-live-in-naples-florida-22526/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Thu, Feb 11</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22527" data-atlas-row data-atlas-ends="2027-02-09T22:30:00Z" data-atlas-show="piff-the-magic-dragon-live-in-naples-florida"><time datetime="2027-02-09T17:30:00-05:00">Tue, Feb 9 · 17:30</time><a class="ticket-link" href="/comedy-atlas/event/piff-the-magic-dragon-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/piff-the-magic-dragon-live-in-naples-florida/">About this show →</a>
     </div>
   </div>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Feb 9</span><span class="event-day-times"><div class="event-card" id="event-22528" data-atlas-row data-atlas-ends="2027-02-10T00:30:00Z" data-atlas-show="piff-the-magic-dragon-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/piff-the-magic-dragon-live-in-naples-florida-22528/" aria-label="Tue, Feb 9 · 19:30 – view &amp; tickets"><time datetime="2027-02-09T19:30:00-05:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Feb 10</span><span class="event-day-times"><div class="event-card" id="event-22530" data-atlas-row data-atlas-ends="2027-02-11T00:30:00Z" data-atlas-show="piff-the-magic-dragon-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/piff-the-magic-dragon-live-in-naples-florida-22530/" aria-label="Wed, Feb 10 · 19:30 – view &amp; tickets"><time datetime="2027-02-10T19:30:00-05:00">19:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Feb 11</span><span class="event-day-times"><div class="event-card" id="event-22532" data-atlas-row data-atlas-ends="2027-02-12T00:30:00Z" data-atlas-show="piff-the-magic-dragon-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/piff-the-magic-dragon-live-in-naples-florida-22532/" aria-label="Thu, Feb 11 · 19:30 – view &amp; tickets"><time datetime="2027-02-11T19:30:00-05:00">19:30</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-22527" data-atlas-row data-atlas-ends="2027-02-09T22:30:00Z" data-atlas-show="piff-the-magic-dragon-live-in-naples-florida">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Piff the Magic Dragon Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-09T17:30:00-05:00">Tue, Feb 9 · 17:30</time></div>
-      </div>
+      <div class="event-title">Comedian Patrick Warburton Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/piff-the-magic-dragon-live-in-naples-florida/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, Feb 14</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-31765" data-atlas-row data-atlas-ends="2027-02-12T23:00:00Z" data-atlas-show="k569eadd4c1"><time datetime="2027-02-12T18:00:00-05:00">Fri, Feb 12 · 18:00</time><a class="ticket-link" href="/comedy-atlas/event/comedian-patrick-warburton-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 13</span><span class="event-day-times"><div class="event-card" id="event-31768" data-atlas-row data-atlas-ends="2027-02-14T00:00:00Z" data-atlas-show="k569eadd4c1"><a class="time-chip" href="/comedy-atlas/event/comedian-patrick-warburton-live-in-naples-florida-31768/" aria-label="Sat, Feb 13 · 19:00 – view &amp; tickets"><time datetime="2027-02-13T19:00:00-05:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Feb 14</span><span class="event-day-times"><div class="event-card" id="event-31770" data-atlas-row data-atlas-ends="2027-02-15T00:00:00Z" data-atlas-show="k569eadd4c1"><a class="time-chip" href="/comedy-atlas/event/comedian-patrick-warburton-live-in-naples-florida-31770/" aria-label="Sun, Feb 14 · 19:00 – view &amp; tickets"><time datetime="2027-02-14T19:00:00-05:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-22528" data-atlas-row data-atlas-ends="2027-02-10T00:30:00Z" data-atlas-show="piff-the-magic-dragon-live-in-naples-florida">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Piff the Magic Dragon Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-09T19:30:00-05:00">Tue, Feb 9 · 19:30</time></div>
-      </div>
+      <div class="event-title">Comedian Andrew Dice Clay Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/piff-the-magic-dragon-live-in-naples-florida-22528/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Tue, Feb 16</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22533" data-atlas-row data-atlas-ends="2027-02-16T00:00:00Z" data-atlas-show="comedian-andrew-dice-clay-live-in-naples-florida"><time datetime="2027-02-15T19:00:00-05:00">Mon, Feb 15 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/comedian-andrew-dice-clay-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/comedian-andrew-dice-clay-live-in-naples-florida/">About this show →</a>
     </div>
   </div>
-</div>
-<div class="event-card" id="event-22530" data-atlas-row data-atlas-ends="2027-02-11T00:30:00Z" data-atlas-show="piff-the-magic-dragon-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Piff the Magic Dragon Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-10T19:30:00-05:00">Wed, Feb 10 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/piff-the-magic-dragon-live-in-naples-florida-22530/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Feb 16</span><span class="event-day-times"><div class="event-card" id="event-22534" data-atlas-row data-atlas-ends="2027-02-17T00:00:00Z" data-atlas-show="comedian-andrew-dice-clay-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-andrew-dice-clay-live-in-naples-florida-22534/" aria-label="Tue, Feb 16 · 19:00 – view &amp; tickets"><time datetime="2027-02-16T19:00:00-05:00">19:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-22532" data-atlas-row data-atlas-ends="2027-02-12T00:30:00Z" data-atlas-show="piff-the-magic-dragon-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Piff the Magic Dragon Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-11T19:30:00-05:00">Thu, Feb 11 · 19:30</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/piff-the-magic-dragon-live-in-naples-florida-22532/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-31765" data-atlas-row data-atlas-ends="2027-02-12T23:00:00Z" data-atlas-show="k569eadd4c1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Patrick Warburton Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-12T18:00:00-05:00">Fri, Feb 12 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-patrick-warburton-live-in-naples-florida/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-31768" data-atlas-row data-atlas-ends="2027-02-14T00:00:00Z" data-atlas-show="k569eadd4c1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Patrick Warburton Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-13T19:00:00-05:00">Sat, Feb 13 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-patrick-warburton-live-in-naples-florida-31768/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-31770" data-atlas-row data-atlas-ends="2027-02-15T00:00:00Z" data-atlas-show="k569eadd4c1">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Patrick Warburton Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-14T19:00:00-05:00">Sun, Feb 14 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-patrick-warburton-live-in-naples-florida-31770/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22533" data-atlas-row data-atlas-ends="2027-02-16T00:00:00Z" data-atlas-show="comedian-andrew-dice-clay-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Andrew Dice Clay Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-15T19:00:00-05:00">Mon, Feb 15 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-andrew-dice-clay-live-in-naples-florida/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-22534" data-atlas-row data-atlas-ends="2027-02-17T00:00:00Z" data-atlas-show="comedian-andrew-dice-clay-live-in-naples-florida">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Andrew Dice Clay Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-16T19:00:00-05:00">Tue, Feb 16 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-andrew-dice-clay-live-in-naples-florida-22534/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-37465" data-atlas-row data-atlas-ends="2027-02-18T00:00:00Z" data-atlas-show="k8576c9284f">
   <div class="event-card-inner">
@@ -1208,31 +801,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-31041" data-atlas-row data-atlas-ends="2027-02-19T23:00:00Z" data-atlas-show="k8e10cc5aab">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The ‘From Whose Line Is It Anyway?’ Tour with Colin &amp; Brad Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-19T18:00:00-05:00">Fri, Feb 19 · 18:00</time></div>
-      </div>
+      <div class="event-title">The ‘From Whose Line Is It Anyway?’ Tour with Colin &amp; Brad Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-from-whose-line-is-it-anyway-tour-with-colin-brad-live-in-naples-florida/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Sat, Feb 20</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-31041" data-atlas-row data-atlas-ends="2027-02-19T23:00:00Z" data-atlas-show="k8e10cc5aab"><time datetime="2027-02-19T18:00:00-05:00">Fri, Feb 19 · 18:00</time><a class="ticket-link" href="/comedy-atlas/event/the-from-whose-line-is-it-anyway-tour-with-colin-brad-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-31043" data-atlas-row data-atlas-ends="2027-02-20T23:00:00Z" data-atlas-show="k8e10cc5aab">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">The ‘From Whose Line Is It Anyway?’ Tour with Colin &amp; Brad Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-20T18:00:00-05:00">Sat, Feb 20 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/the-from-whose-line-is-it-anyway-tour-with-colin-brad-live-in-naples-florida-31043/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 20</span><span class="event-day-times"><div class="event-card" id="event-31043" data-atlas-row data-atlas-ends="2027-02-20T23:00:00Z" data-atlas-show="k8e10cc5aab"><a class="time-chip" href="/comedy-atlas/event/the-from-whose-line-is-it-anyway-tour-with-colin-brad-live-in-naples-florida-31043/" aria-label="Sat, Feb 20 · 18:00 – view &amp; tickets"><time datetime="2027-02-20T18:00:00-05:00">18:00</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-22535" data-atlas-row data-atlas-ends="2027-02-21T20:00:00Z" data-atlas-show="comedian-yakov-smirnoff-live-in-naples-florida">
   <div class="event-card-inner">
@@ -1247,31 +832,23 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-31774" data-atlas-row data-atlas-ends="2027-02-22T22:30:00Z" data-atlas-show="ka014f41bad">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Psychic Medium Cindy Kaza Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-22T17:30:00-05:00">Mon, Feb 22 · 17:30</time></div>
-      </div>
+      <div class="event-title">Psychic Medium Cindy Kaza Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/psychic-medium-cindy-kaza-live-in-naples-florida/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Tue, Feb 23</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-31774" data-atlas-row data-atlas-ends="2027-02-22T22:30:00Z" data-atlas-show="ka014f41bad"><time datetime="2027-02-22T17:30:00-05:00">Mon, Feb 22 · 17:30</time><a class="ticket-link" href="/comedy-atlas/event/psychic-medium-cindy-kaza-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-31775" data-atlas-row data-atlas-ends="2027-02-23T22:30:00Z" data-atlas-show="ka014f41bad">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Psychic Medium Cindy Kaza Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-23T17:30:00-05:00">Tue, Feb 23 · 17:30</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/psychic-medium-cindy-kaza-live-in-naples-florida-31775/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Feb 23</span><span class="event-day-times"><div class="event-card" id="event-31775" data-atlas-row data-atlas-ends="2027-02-23T22:30:00Z" data-atlas-show="ka014f41bad"><a class="time-chip" href="/comedy-atlas/event/psychic-medium-cindy-kaza-live-in-naples-florida-31775/" aria-label="Tue, Feb 23 · 17:30 – view &amp; tickets"><time datetime="2027-02-23T17:30:00-05:00">17:30</time></a></div></span></div>
     </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-24194" data-atlas-row data-atlas-ends="2027-02-25T00:00:00Z" data-atlas-show="comedian-rob-magnotti-live-in-naples-florida">
   <div class="event-card-inner">
@@ -1286,83 +863,43 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-24988" data-atlas-row data-atlas-ends="2027-02-26T23:30:00Z" data-atlas-show="k024fcd6dd5">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Adam Carolla Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-26T18:30:00-05:00">Fri, Feb 26 · 18:30</time></div>
-      </div>
+      <div class="event-title">Comedian Adam Carolla Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-adam-carolla-live-in-naples-florida/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, Feb 28</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-24988" data-atlas-row data-atlas-ends="2027-02-26T23:30:00Z" data-atlas-show="k024fcd6dd5"><time datetime="2027-02-26T18:30:00-05:00">Fri, Feb 26 · 18:30</time><a class="ticket-link" href="/comedy-atlas/event/comedian-adam-carolla-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Feb 27</span><span class="event-day-times"><div class="event-card" id="event-24990" data-atlas-row data-atlas-ends="2027-02-27T23:00:00Z" data-atlas-show="k024fcd6dd5"><a class="time-chip" href="/comedy-atlas/event/comedian-adam-carolla-live-in-naples-florida-24990/" aria-label="Sat, Feb 27 · 18:00 – view &amp; tickets"><time datetime="2027-02-27T18:00:00-05:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Feb 28</span><span class="event-day-times"><div class="event-card" id="event-24992" data-atlas-row data-atlas-ends="2027-02-28T23:00:00Z" data-atlas-show="k024fcd6dd5"><a class="time-chip" href="/comedy-atlas/event/comedian-adam-carolla-live-in-naples-florida-24992/" aria-label="Sun, Feb 28 · 18:00 – view &amp; tickets"><time datetime="2027-02-28T18:00:00-05:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-24990" data-atlas-row data-atlas-ends="2027-02-27T23:00:00Z" data-atlas-show="k024fcd6dd5">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Adam Carolla Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-27T18:00:00-05:00">Sat, Feb 27 · 18:00</time></div>
-      </div>
+      <div class="event-title">Comedian Marlon Wayans Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-adam-carolla-live-in-naples-florida-24990/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sun, Mar 7</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-32069" data-atlas-row data-atlas-ends="2027-03-05T23:30:00Z" data-atlas-show="k2e7561b73f"><time datetime="2027-03-05T18:30:00-05:00">Fri, Mar 5 · 18:30</time><a class="ticket-link" href="/comedy-atlas/event/comedian-marlon-wayans-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-24992" data-atlas-row data-atlas-ends="2027-02-28T23:00:00Z" data-atlas-show="k024fcd6dd5">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Adam Carolla Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-02-28T18:00:00-05:00">Sun, Feb 28 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-adam-carolla-live-in-naples-florida-24992/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Sat, Mar 6</span><span class="event-day-times"><div class="event-card" id="event-32071" data-atlas-row data-atlas-ends="2027-03-06T23:00:00Z" data-atlas-show="k2e7561b73f"><a class="time-chip" href="/comedy-atlas/event/comedian-marlon-wayans-live-in-naples-florida-32071/" aria-label="Sat, Mar 6 · 18:00 – view &amp; tickets"><time datetime="2027-03-06T18:00:00-05:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Mar 7</span><span class="event-day-times"><div class="event-card" id="event-32073" data-atlas-row data-atlas-ends="2027-03-07T23:00:00Z" data-atlas-show="k2e7561b73f"><a class="time-chip" href="/comedy-atlas/event/comedian-marlon-wayans-live-in-naples-florida-32073/" aria-label="Sun, Mar 7 · 18:00 – view &amp; tickets"><time datetime="2027-03-07T18:00:00-05:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-32069" data-atlas-row data-atlas-ends="2027-03-05T23:30:00Z" data-atlas-show="k2e7561b73f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Marlon Wayans Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-03-05T18:30:00-05:00">Fri, Mar 5 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-marlon-wayans-live-in-naples-florida/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-32071" data-atlas-row data-atlas-ends="2027-03-06T23:00:00Z" data-atlas-show="k2e7561b73f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Marlon Wayans Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-03-06T18:00:00-05:00">Sat, Mar 6 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-marlon-wayans-live-in-naples-florida-32071/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-32073" data-atlas-row data-atlas-ends="2027-03-07T23:00:00Z" data-atlas-show="k2e7561b73f">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Marlon Wayans Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-03-07T18:00:00-05:00">Sun, Mar 7 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-marlon-wayans-live-in-naples-florida-32073/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <div class="event-card" id="event-33178" data-atlas-row data-atlas-ends="2027-03-08T22:00:00Z" data-atlas-show="kd8ecc34db1">
   <div class="event-card-inner">
@@ -1390,252 +927,120 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-card" id="event-22536" data-atlas-row data-atlas-ends="2027-03-09T23:45:00Z" data-atlas-show="comedian-caroline-rhea-live-in-naples-florida">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Caroline Rhea Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-03-09T18:45:00-05:00">Tue, Mar 9 · 18:45</time></div>
-      </div>
+      <div class="event-title">Comedian Caroline Rhea Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-caroline-rhea-live-in-naples-florida/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Thu, Mar 11</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22536" data-atlas-row data-atlas-ends="2027-03-09T23:45:00Z" data-atlas-show="comedian-caroline-rhea-live-in-naples-florida"><time datetime="2027-03-09T18:45:00-05:00">Tue, Mar 9 · 18:45</time><a class="ticket-link" href="/comedy-atlas/event/comedian-caroline-rhea-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/comedian-caroline-rhea-live-in-naples-florida/">About this show →</a>
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Wed, Mar 10</span><span class="event-day-times"><div class="event-card" id="event-22537" data-atlas-row data-atlas-ends="2027-03-10T23:45:00Z" data-atlas-show="comedian-caroline-rhea-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-caroline-rhea-live-in-naples-florida-22537/" aria-label="Wed, Mar 10 · 18:45 – view &amp; tickets"><time datetime="2027-03-10T18:45:00-05:00">18:45</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Thu, Mar 11</span><span class="event-day-times"><div class="event-card" id="event-22538" data-atlas-row data-atlas-ends="2027-03-11T23:45:00Z" data-atlas-show="comedian-caroline-rhea-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-caroline-rhea-live-in-naples-florida-22538/" aria-label="Thu, Mar 11 · 18:45 – view &amp; tickets"><time datetime="2027-03-11T18:45:00-05:00">18:45</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-22537" data-atlas-row data-atlas-ends="2027-03-10T23:45:00Z" data-atlas-show="comedian-caroline-rhea-live-in-naples-florida">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Caroline Rhea Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-03-10T18:45:00-05:00">Wed, Mar 10 · 18:45</time></div>
-      </div>
+      <div class="event-title">Comedian Joe Matarese Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-caroline-rhea-live-in-naples-florida-22537/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Wed, Mar 24</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-22539" data-atlas-row data-atlas-ends="2027-03-22T23:00:00Z" data-atlas-show="comedian-joe-matarese-live-in-naples-florida"><time datetime="2027-03-22T19:00:00-04:00">Mon, Mar 22 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/comedian-joe-matarese-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      <a class="series-link" href="/comedy-atlas/show/comedian-joe-matarese-live-in-naples-florida/">About this show →</a>
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Tue, Mar 23</span><span class="event-day-times"><div class="event-card" id="event-22540" data-atlas-row data-atlas-ends="2027-03-23T23:00:00Z" data-atlas-show="comedian-joe-matarese-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-joe-matarese-live-in-naples-florida-22540/" aria-label="Tue, Mar 23 · 19:00 – view &amp; tickets"><time datetime="2027-03-23T19:00:00-04:00">19:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Wed, Mar 24</span><span class="event-day-times"><div class="event-card" id="event-22541" data-atlas-row data-atlas-ends="2027-03-24T23:00:00Z" data-atlas-show="comedian-joe-matarese-live-in-naples-florida"><a class="time-chip" href="/comedy-atlas/event/comedian-joe-matarese-live-in-naples-florida-22541/" aria-label="Wed, Mar 24 · 19:00 – view &amp; tickets"><time datetime="2027-03-24T19:00:00-04:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-22538" data-atlas-row data-atlas-ends="2027-03-11T23:45:00Z" data-atlas-show="comedian-caroline-rhea-live-in-naples-florida">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Caroline Rhea Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-03-11T18:45:00-05:00">Thu, Mar 11 · 18:45</time></div>
-      </div>
+      <div class="event-title">Comedian Gabby Bryan Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-caroline-rhea-live-in-naples-florida-22538/">View &amp; tickets →</a>
+      <div class="event-cadence">2 dates, through Thu, Mar 25</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-31045" data-atlas-row data-atlas-ends="2027-03-25T21:00:00Z" data-atlas-show="kf5373d74b9"><time datetime="2027-03-25T17:00:00-04:00">Thu, Mar 25 · 17:00</time><a class="ticket-link" href="/comedy-atlas/event/comedian-gabby-bryan-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>1 more date</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Thu, Mar 25</span><span class="event-day-times"><div class="event-card" id="event-31046" data-atlas-row data-atlas-ends="2027-03-25T23:00:00Z" data-atlas-show="kf5373d74b9"><a class="time-chip" href="/comedy-atlas/event/comedian-gabby-bryan-live-in-naples-florida-31046/" aria-label="Thu, Mar 25 · 19:00 – view &amp; tickets"><time datetime="2027-03-25T19:00:00-04:00">19:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-22539" data-atlas-row data-atlas-ends="2027-03-22T23:00:00Z" data-atlas-show="comedian-joe-matarese-live-in-naples-florida">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Joe Matarese Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-03-22T19:00:00-04:00">Mon, Mar 22 · 19:00</time></div>
-      </div>
+      <div class="event-title">Comedian Greg Warren Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-joe-matarese-live-in-naples-florida/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sun, Apr 4</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-31144" data-atlas-row data-atlas-ends="2027-04-01T23:00:00Z" data-atlas-show="k6c6ec363ce"><time datetime="2027-04-01T19:00:00-04:00">Thu, Apr 1 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/comedian-greg-warren-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Apr 2</span><span class="event-day-times"><div class="event-card" id="event-31145" data-atlas-row data-atlas-ends="2027-04-02T22:30:00Z" data-atlas-show="k6c6ec363ce"><a class="time-chip" href="/comedy-atlas/event/comedian-greg-warren-live-in-naples-florida-31145/" aria-label="Fri, Apr 2 · 18:30 – view &amp; tickets"><time datetime="2027-04-02T18:30:00-04:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 3</span><span class="event-day-times"><div class="event-card" id="event-31147" data-atlas-row data-atlas-ends="2027-04-03T22:00:00Z" data-atlas-show="k6c6ec363ce"><a class="time-chip" href="/comedy-atlas/event/comedian-greg-warren-live-in-naples-florida-31147/" aria-label="Sat, Apr 3 · 18:00 – view &amp; tickets"><time datetime="2027-04-03T18:00:00-04:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, Apr 4</span><span class="event-day-times"><div class="event-card" id="event-31149" data-atlas-row data-atlas-ends="2027-04-04T22:00:00Z" data-atlas-show="k6c6ec363ce"><a class="time-chip" href="/comedy-atlas/event/comedian-greg-warren-live-in-naples-florida-31149/" aria-label="Sun, Apr 4 · 18:00 – view &amp; tickets"><time datetime="2027-04-04T18:00:00-04:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-22540" data-atlas-row data-atlas-ends="2027-03-23T23:00:00Z" data-atlas-show="comedian-joe-matarese-live-in-naples-florida">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Joe Matarese Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-03-23T19:00:00-04:00">Tue, Mar 23 · 19:00</time></div>
-      </div>
+      <div class="event-title">Comedian Caitlin Peluffo Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-joe-matarese-live-in-naples-florida-22540/">View &amp; tickets →</a>
+      <div class="event-cadence">3 dates, through Sat, Apr 24</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-31047" data-atlas-row data-atlas-ends="2027-04-22T23:00:00Z" data-atlas-show="ked0271796e"><time datetime="2027-04-22T19:00:00-04:00">Thu, Apr 22 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/comedian-caitlin-peluffo-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
+  <details class="event-more">
+    <summary>2 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, Apr 23</span><span class="event-day-times"><div class="event-card" id="event-31048" data-atlas-row data-atlas-ends="2027-04-23T22:30:00Z" data-atlas-show="ked0271796e"><a class="time-chip" href="/comedy-atlas/event/comedian-caitlin-peluffo-live-in-naples-florida-31048/" aria-label="Fri, Apr 23 · 18:30 – view &amp; tickets"><time datetime="2027-04-23T18:30:00-04:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, Apr 24</span><span class="event-day-times"><div class="event-card" id="event-31050" data-atlas-row data-atlas-ends="2027-04-24T22:00:00Z" data-atlas-show="ked0271796e"><a class="time-chip" href="/comedy-atlas/event/comedian-caitlin-peluffo-live-in-naples-florida-31050/" aria-label="Sat, Apr 24 · 18:00 – view &amp; tickets"><time datetime="2027-04-24T18:00:00-04:00">18:00</time></a></div></span></div>
+    </div>
+  </details>
 </div>
-<div class="event-card" id="event-22541" data-atlas-row data-atlas-ends="2027-03-24T23:00:00Z" data-atlas-show="comedian-joe-matarese-live-in-naples-florida">
+<div class="event-group" data-atlas-group>
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Joe Matarese Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-03-24T19:00:00-04:00">Wed, Mar 24 · 19:00</time></div>
-      </div>
+      <div class="event-title">Comedian Aries Spears Live in Naples, Florida!</div>
       <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-joe-matarese-live-in-naples-florida-22541/">View &amp; tickets →</a>
+      <div class="event-cadence">4 dates, through Sun, May 9</div>
+      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-33227" data-atlas-row data-atlas-ends="2027-05-06T23:00:00Z" data-atlas-show="k7c809c285b"><time datetime="2027-05-06T19:00:00-04:00">Thu, May 6 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/comedian-aries-spears-live-in-naples-florida/">View &amp; tickets →</a></div></div>
+      
     </div>
   </div>
-</div>
-<div class="event-card" id="event-31045" data-atlas-row data-atlas-ends="2027-03-25T21:00:00Z" data-atlas-show="kf5373d74b9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Gabby Bryan Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-03-25T17:00:00-04:00">Thu, Mar 25 · 17:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-gabby-bryan-live-in-naples-florida/">View &amp; tickets →</a>
+  <details class="event-more">
+    <summary>3 more dates</summary>
+    <div class="event-more-list">
+<div class="event-day"><span class="event-day-label">Fri, May 7</span><span class="event-day-times"><div class="event-card" id="event-33228" data-atlas-row data-atlas-ends="2027-05-07T22:30:00Z" data-atlas-show="k7c809c285b"><a class="time-chip" href="/comedy-atlas/event/comedian-aries-spears-live-in-naples-florida-33228/" aria-label="Fri, May 7 · 18:30 – view &amp; tickets"><time datetime="2027-05-07T18:30:00-04:00">18:30</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sat, May 8</span><span class="event-day-times"><div class="event-card" id="event-33230" data-atlas-row data-atlas-ends="2027-05-08T22:00:00Z" data-atlas-show="k7c809c285b"><a class="time-chip" href="/comedy-atlas/event/comedian-aries-spears-live-in-naples-florida-33230/" aria-label="Sat, May 8 · 18:00 – view &amp; tickets"><time datetime="2027-05-08T18:00:00-04:00">18:00</time></a></div></span></div>
+<div class="event-day"><span class="event-day-label">Sun, May 9</span><span class="event-day-times"><div class="event-card" id="event-33232" data-atlas-row data-atlas-ends="2027-05-09T22:00:00Z" data-atlas-show="k7c809c285b"><a class="time-chip" href="/comedy-atlas/event/comedian-aries-spears-live-in-naples-florida-33232/" aria-label="Sun, May 9 · 18:00 – view &amp; tickets"><time datetime="2027-05-09T18:00:00-04:00">18:00</time></a></div></span></div>
     </div>
-  </div>
-</div>
-<div class="event-card" id="event-31046" data-atlas-row data-atlas-ends="2027-03-25T23:00:00Z" data-atlas-show="kf5373d74b9">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Gabby Bryan Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-03-25T19:00:00-04:00">Thu, Mar 25 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-gabby-bryan-live-in-naples-florida-31046/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-31144" data-atlas-row data-atlas-ends="2027-04-01T23:00:00Z" data-atlas-show="k6c6ec363ce">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Greg Warren Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-04-01T19:00:00-04:00">Thu, Apr 1 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-greg-warren-live-in-naples-florida/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-31145" data-atlas-row data-atlas-ends="2027-04-02T22:30:00Z" data-atlas-show="k6c6ec363ce">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Greg Warren Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-04-02T18:30:00-04:00">Fri, Apr 2 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-greg-warren-live-in-naples-florida-31145/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-31147" data-atlas-row data-atlas-ends="2027-04-03T22:00:00Z" data-atlas-show="k6c6ec363ce">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Greg Warren Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-04-03T18:00:00-04:00">Sat, Apr 3 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-greg-warren-live-in-naples-florida-31147/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-31149" data-atlas-row data-atlas-ends="2027-04-04T22:00:00Z" data-atlas-show="k6c6ec363ce">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Greg Warren Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-04-04T18:00:00-04:00">Sun, Apr 4 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-greg-warren-live-in-naples-florida-31149/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-31047" data-atlas-row data-atlas-ends="2027-04-22T23:00:00Z" data-atlas-show="ked0271796e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Caitlin Peluffo Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-04-22T19:00:00-04:00">Thu, Apr 22 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-caitlin-peluffo-live-in-naples-florida/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-31048" data-atlas-row data-atlas-ends="2027-04-23T22:30:00Z" data-atlas-show="ked0271796e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Caitlin Peluffo Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-04-23T18:30:00-04:00">Fri, Apr 23 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-caitlin-peluffo-live-in-naples-florida-31048/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-31050" data-atlas-row data-atlas-ends="2027-04-24T22:00:00Z" data-atlas-show="ked0271796e">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Caitlin Peluffo Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-04-24T18:00:00-04:00">Sat, Apr 24 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-caitlin-peluffo-live-in-naples-florida-31050/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-33227" data-atlas-row data-atlas-ends="2027-05-06T23:00:00Z" data-atlas-show="k7c809c285b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Aries Spears Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-05-06T19:00:00-04:00">Thu, May 6 · 19:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-aries-spears-live-in-naples-florida/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-33228" data-atlas-row data-atlas-ends="2027-05-07T22:30:00Z" data-atlas-show="k7c809c285b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Aries Spears Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-05-07T18:30:00-04:00">Fri, May 7 · 18:30</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-aries-spears-live-in-naples-florida-33228/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-33230" data-atlas-row data-atlas-ends="2027-05-08T22:00:00Z" data-atlas-show="k7c809c285b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Aries Spears Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-05-08T18:00:00-04:00">Sat, May 8 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-aries-spears-live-in-naples-florida-33230/">View &amp; tickets →</a>
-    </div>
-  </div>
-</div>
-<div class="event-card" id="event-33232" data-atlas-row data-atlas-ends="2027-05-09T22:00:00Z" data-atlas-show="k7c809c285b">
-  <div class="event-card-inner">
-    
-    <div class="event-card-body">
-      <div class="event-top">
-        <div class="event-title">Comedian Aries Spears Live in Naples, Florida!</div>
-        <div class="event-time"><time datetime="2027-05-09T18:00:00-04:00">Sun, May 9 · 18:00</time></div>
-      </div>
-      <div class="event-meta"><span>Off The Hook Comedy Club</span><span class="sep">·</span><span>Off The Hook Comedy Club</span></div>
-      <a class="ticket-link" href="/comedy-atlas/event/comedian-aries-spears-live-in-naples-florida-33232/">View &amp; tickets →</a>
-    </div>
-  </div>
+  </details>
 </div>
 <section id="atlas-city-comics"><h2 class="section-heading">Comedians recently on a Naples bill</h2><div class="chip-row"><a class="chip" href="/comedy-atlas/comic/aries-spears/">Aries Spears</a><a class="chip" href="/comedy-atlas/comic/greg-warren/">Greg Warren</a><a class="chip" href="/comedy-atlas/comic/joe-devito/">Joe DeVito</a><a class="chip" href="/comedy-atlas/comic/carlos-mencia/">Carlos Mencia</a><a class="chip" href="/comedy-atlas/comic/shayne-smith/">Shayne Smith</a><a class="chip" href="/comedy-atlas/comic/tom-shillue/">Tom Shillue</a><a class="chip" href="/comedy-atlas/comic/caroline-rhea/">Caroline Rhea</a><a class="chip" href="/comedy-atlas/comic/adam-carolla/">Adam Carolla</a><a class="chip" href="/comedy-atlas/comic/chris-d-elia/">Chris D&#x27;Elia</a><a class="chip" href="/comedy-atlas/comic/craig-shoemaker/">Craig Shoemaker</a><a class="chip" href="/comedy-atlas/comic/tim-meadows/">Tim Meadows</a><a class="chip" href="/comedy-atlas/comic/jim-florentine/">Jim Florentine</a><a class="chip" href="/comedy-atlas/comic/bryan-callen/">Bryan Callen</a><a class="chip" href="/comedy-atlas/comic/jeff-dye/">Jeff Dye</a><a class="chip" href="/comedy-atlas/comic/andrew-dice-clay/">Andrew Dice Clay</a><a class="chip" href="/comedy-atlas/comic/henry-cho/">Henry Cho</a><a class="chip" href="/comedy-atlas/comic/chris-distefano/">Chris Distefano</a><a class="chip" href="/comedy-atlas/comic/tom-cotter/">Tom Cotter</a><a class="chip" href="/comedy-atlas/comic/yakov-smirnoff/">Yakov Smirnoff</a><a class="chip" href="/comedy-atlas/comic/emo-philips/">Emo Philips</a><a class="chip" href="/comedy-atlas/comic/d-j-demers/">D.J. Demers</a><a class="chip" href="/comedy-atlas/comic/rachid-badouri/">Rachid Badouri</a><a class="chip" href="/comedy-atlas/comic/ron-taylor/">Ron Taylor</a><a class="chip" href="/comedy-atlas/comic/jessimae-peluso/">Jessimae Peluso</a></div></section><section id="atlas-city-nearby"><h2 class="section-heading">Nearby comedy cities</h2><ul><li><a href="/comedy-atlas/city/estero/">Comedy in Estero</a> <span class="place-meta">4 upcoming shows · about 33 km away</span></li><li><a href="/comedy-atlas/city/immokalee/">Comedy in Immokalee</a> <span class="place-meta">1 upcoming show · about 48 km away</span></li><li><a href="/comedy-atlas/city/okeechobee/">Comedy in Okeechobee</a> <span class="place-meta">2 upcoming shows · about 128 km away</span></li><li><a href="/comedy-atlas/city/sarasota/">Comedy in Sarasota</a> <span class="place-meta">1 upcoming show · about 153 km away</span></li><li><a href="/comedy-atlas/city/hollywood/">Comedy in Hollywood</a> <span class="place-meta">15 upcoming shows · about 165 km away</span></li></ul></section>
 <p style="margin-top:20px"><a href="/comedy-atlas/search/?q=Naples&amp;type=event" class="back-link">Search Naples shows →</a></p>
@@ -1672,6 +1077,13 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
+</script>
+<script>
+(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
+var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
+o();window.addEventListener('hashchange',o);
+var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
+for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>
