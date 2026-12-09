@@ -158,31 +158,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
-
-.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
-.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
-.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
-.event-group .event-card time{font-size:13px;font-weight:600}
-.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
-.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
-.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
-.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-.event-next .event-card{padding:6px 0}
-.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
-.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
-.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
-.event-more summary::-webkit-details-marker{display:none}
-.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
-.event-more[open] summary::before{content:"\2212"}
-.event-more-list{display:flex;flex-direction:column;gap:0}
-.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
-.event-day:first-child{border-top:0}
-.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
-.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
-.event-day-times .event-card{display:inline-block;padding:0}
-.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
-.time-chip:hover{background:var(--purple);color:#fff}
-.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -219,64 +194,44 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 
 <section id="atlas-city-venues"><h2 class="section-heading">Comedy venues in Barcelona</h2><ul><li><a href="/comedy-atlas/venue/the-clubhouse-laietana-nikki-s/">The Clubhouse: Laietana &amp; Nikki&#x27;s</a> <span class="place-meta">32 upcoming shows</span></li><li><a href="/comedy-atlas/venue/the-comedy-clubhouse/">The Comedy Clubhouse</a> <span class="place-meta">4 upcoming shows</span></li><li><a href="/comedy-atlas/venue/the-comedy-clubhouse-laietana/">The Comedy Clubhouse: Laietana</a> <span class="place-meta">4 upcoming shows</span></li><li><a href="/comedy-atlas/venue/the-comedy-clubhouse-canvis-nous/">The Comedy Clubhouse: Canvis Nous</a> <span class="place-meta">2 upcoming shows</span></li><li><a href="/comedy-atlas/venue/secret-comedy-club-barcelona/">Secret Comedy Club Barcelona</a> <span class="place-meta">1 upcoming show</span></li></ul></section><section id="atlas-city-nights"><h2 class="section-heading">Regular nights in Barcelona</h2><ul><li>Wednesday Night Comedy at The Comedy Clubhouse <span class="place-meta">38 upcoming dates, every Wednesday; next Wed 9 Dec</span></li><li><a href="/comedy-atlas/show/open-writing-workshop/">Open Writing Workshop</a> at The Clubhouse: Laietana &amp; Nikki&#x27;s <span class="place-meta">20 upcoming dates, every Saturday; next Sat 12 Dec</span></li><li><a href="/comedy-atlas/show/the-sunday-service/">The Sunday Service</a> at The Comedy Clubhouse: Laietana <span class="place-meta">20 upcoming dates, every Sunday; next Sun 13 Dec</span></li><li><a href="/comedy-atlas/show/typical-adult-behavior-improv-comedy/">Typical Adult Behavior  • Improv Comedy</a> at The Comedy Clubhouse <span class="place-meta">19 upcoming dates, every Thursday; next Thu 10 Dec</span></li><li><a href="/comedy-atlas/show/pub-quiz-league/">Pub Quiz League</a> at The Clubhouse: Laietana &amp; Nikki&#x27;s <span class="place-meta">4 upcoming dates, every Wednesday; next Wed 9 Dec</span></li><li>Pub Quiz show at The Clubhouse: Laietana &amp; Nikki&#x27;s <span class="place-meta">4 upcoming dates, every Wednesday; next Wed 9 Dec</span></li><li><a href="/comedy-atlas/show/coming-in-hot-696/">Coming In Hot</a> at The Clubhouse: Laietana &amp; Nikki&#x27;s <span class="place-meta">3 upcoming dates, every Monday; next Mon 14 Dec</span></li><li><a href="/comedy-atlas/show/fat-goose/">Fat Goose</a> at The Clubhouse: Laietana &amp; Nikki&#x27;s <span class="place-meta">3 upcoming dates, every Tuesday; next Tue 15 Dec</span></li><li><a href="/comedy-atlas/show/hatetaly-litalia-e-bella-ma-non-ci-vivrei/">Hatetaly • L’Italia è bella ma non ci vivrei</a> at The Clubhouse: Laietana &amp; Nikki&#x27;s <span class="place-meta">3 upcoming dates, every Wednesday; next Wed 9 Dec</span></li></ul></section>
 <h2 class="section-heading">Upcoming shows</h2>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-4686" data-atlas-row data-atlas-ends="2026-12-09T18:30:00Z" data-atlas-show="hatetaly-litalia-e-bella-ma-non-ci-vivrei">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Hatetaly • L’Italia è bella ma non ci vivrei</div>
+      <div class="event-top">
+        <div class="event-title">Hatetaly • L’Italia è bella ma non ci vivrei</div>
+        <div class="event-time"><time datetime="2026-12-09T18:30:00+01:00">Wed, Dec 9 · 18:30</time></div>
+      </div>
       <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
-      <div class="event-cadence">Every Wednesday · 3 dates</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-4686" data-atlas-row data-atlas-ends="2026-12-09T18:30:00Z" data-atlas-show="hatetaly-litalia-e-bella-ma-non-ci-vivrei"><time datetime="2026-12-09T18:30:00+01:00">Wed, Dec 9 · 18:30</time><a class="ticket-link" href="/comedy-atlas/event/hatetaly-litalia-e-bella-ma-non-ci-vivrei-4686/">View &amp; tickets →</a></div></div>
-      <a class="series-link" href="/comedy-atlas/show/hatetaly-litalia-e-bella-ma-non-ci-vivrei/">About this show →</a>
+      <a class="ticket-link" href="/comedy-atlas/event/hatetaly-litalia-e-bella-ma-non-ci-vivrei-4686/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Wed, Dec 16</span><span class="event-day-times"><div class="event-card" id="event-4687" data-atlas-row data-atlas-ends="2026-12-16T18:30:00Z" data-atlas-show="hatetaly-litalia-e-bella-ma-non-ci-vivrei"><a class="time-chip" href="/comedy-atlas/event/hatetaly-litalia-e-bella-ma-non-ci-vivrei-4687/" aria-label="Wed, Dec 16 · 18:30 – view &amp; tickets"><time datetime="2026-12-16T18:30:00+01:00">18:30</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Dec 23</span><span class="event-day-times"><div class="event-card" id="event-4688" data-atlas-row data-atlas-ends="2026-12-23T18:30:00Z" data-atlas-show="hatetaly-litalia-e-bella-ma-non-ci-vivrei"><a class="time-chip" href="/comedy-atlas/event/hatetaly-litalia-e-bella-ma-non-ci-vivrei-4688/" aria-label="Wed, Dec 23 · 18:30 – view &amp; tickets"><time datetime="2026-12-23T18:30:00+01:00">18:30</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-4652" data-atlas-row data-atlas-ends="2026-12-09T21:30:00Z" data-atlas-show="pub-quiz-league">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Pub Quiz League</div>
+      <div class="event-top">
+        <div class="event-title">Pub Quiz League</div>
+        <div class="event-time"><time datetime="2026-12-09T20:00:00+01:00">Wed, Dec 9 · 20:00</time></div>
+      </div>
       <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
-      <div class="event-cadence">Every Wednesday · 4 dates</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-4652" data-atlas-row data-atlas-ends="2026-12-09T21:30:00Z" data-atlas-show="pub-quiz-league"><time datetime="2026-12-09T20:00:00+01:00">Wed, Dec 9 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/pub-quiz-league-4652/">View &amp; tickets →</a></div></div>
-      <a class="series-link" href="/comedy-atlas/show/pub-quiz-league/">About this show →</a>
+      <a class="ticket-link" href="/comedy-atlas/event/pub-quiz-league-4652/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>3 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Wed, Dec 16</span><span class="event-day-times"><div class="event-card" id="event-4653" data-atlas-row data-atlas-ends="2026-12-16T21:30:00Z" data-atlas-show="pub-quiz-league"><a class="time-chip" href="/comedy-atlas/event/pub-quiz-league-4653/" aria-label="Wed, Dec 16 · 20:00 – view &amp; tickets"><time datetime="2026-12-16T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Dec 23</span><span class="event-day-times"><div class="event-card" id="event-4654" data-atlas-row data-atlas-ends="2026-12-23T21:30:00Z" data-atlas-show="pub-quiz-league"><a class="time-chip" href="/comedy-atlas/event/pub-quiz-league-4654/" aria-label="Wed, Dec 23 · 20:00 – view &amp; tickets"><time datetime="2026-12-23T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Dec 30</span><span class="event-day-times"><div class="event-card" id="event-4655" data-atlas-row data-atlas-ends="2026-12-30T21:30:00Z" data-atlas-show="pub-quiz-league"><a class="time-chip" href="/comedy-atlas/event/pub-quiz-league-4655/" aria-label="Wed, Dec 30 · 20:00 – view &amp; tickets"><time datetime="2026-12-30T20:00:00+01:00">20:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-76162" data-atlas-row data-atlas-ends="2026-12-09T21:30:00Z" data-atlas-show="ke55dda0233">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Pub Quiz show</div>
+      <div class="event-top">
+        <div class="event-title">Pub Quiz show</div>
+        <div class="event-time"><time datetime="2026-12-09T20:00:00+01:00">Wed, Dec 9 · 20:00</time></div>
+      </div>
       <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span></div>
-      <div class="event-cadence">Every Wednesday · 4 dates</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-76162" data-atlas-row data-atlas-ends="2026-12-09T21:30:00Z" data-atlas-show="ke55dda0233"><time datetime="2026-12-09T20:00:00+01:00">Wed, Dec 9 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/pub-quiz-show-76162/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/pub-quiz-show-76162/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>3 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Wed, Dec 16</span><span class="event-day-times"><div class="event-card" id="event-76163" data-atlas-row data-atlas-ends="2026-12-16T21:30:00Z" data-atlas-show="ke55dda0233"><a class="time-chip" href="/comedy-atlas/event/pub-quiz-show-76163/" aria-label="Wed, Dec 16 · 20:00 – view &amp; tickets"><time datetime="2026-12-16T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Dec 23</span><span class="event-day-times"><div class="event-card" id="event-76164" data-atlas-row data-atlas-ends="2026-12-23T21:30:00Z" data-atlas-show="ke55dda0233"><a class="time-chip" href="/comedy-atlas/event/pub-quiz-show-76164/" aria-label="Wed, Dec 23 · 20:00 – view &amp; tickets"><time datetime="2026-12-23T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Dec 30</span><span class="event-day-times"><div class="event-card" id="event-76165" data-atlas-row data-atlas-ends="2026-12-30T21:30:00Z" data-atlas-show="ke55dda0233"><a class="time-chip" href="/comedy-atlas/event/pub-quiz-show-76165/" aria-label="Wed, Dec 30 · 20:00 – view &amp; tickets"><time datetime="2026-12-30T20:00:00+01:00">20:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
 <div class="event-card" id="event-4214" data-atlas-row data-atlas-ends="2026-12-09T20:30:00Z" data-atlas-show="comedians-dragons">
   <div class="event-card-inner">
@@ -291,186 +246,96 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-92634" data-atlas-row data-atlas-ends="2026-12-09T21:30:00Z" data-atlas-show="kd43d17a25b">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Wednesday Night Comedy</div>
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2026-12-09T21:00:00+01:00">Wed, Dec 9 · 21:00</time></div>
+      </div>
       <div class="event-meta"><span>The Comedy Clubhouse</span></div>
-      <div class="event-cadence">Every Wednesday · 38 dates</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-92634" data-atlas-row data-atlas-ends="2026-12-09T21:30:00Z" data-atlas-show="kd43d17a25b"><time datetime="2026-12-09T21:00:00+01:00">Wed, Dec 9 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92634/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92634/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>37 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Wed, Dec 16</span><span class="event-day-times"><div class="event-card" id="event-92635" data-atlas-row data-atlas-ends="2026-12-16T21:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92635/" aria-label="Wed, Dec 16 · 21:00 – view &amp; tickets"><time datetime="2026-12-16T21:00:00+01:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Dec 23</span><span class="event-day-times"><div class="event-card" id="event-92636" data-atlas-row data-atlas-ends="2026-12-23T21:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92636/" aria-label="Wed, Dec 23 · 21:00 – view &amp; tickets"><time datetime="2026-12-23T21:00:00+01:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Dec 30</span><span class="event-day-times"><div class="event-card" id="event-92637" data-atlas-row data-atlas-ends="2026-12-30T21:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92637/" aria-label="Wed, Dec 30 · 21:00 – view &amp; tickets"><time datetime="2026-12-30T21:00:00+01:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Jan 6</span><span class="event-day-times"><div class="event-card" id="event-92638" data-atlas-row data-atlas-ends="2027-01-06T21:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92638/" aria-label="Wed, Jan 6 · 21:00 – view &amp; tickets"><time datetime="2027-01-06T21:00:00+01:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Jan 13</span><span class="event-day-times"><div class="event-card" id="event-92639" data-atlas-row data-atlas-ends="2027-01-13T21:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92639/" aria-label="Wed, Jan 13 · 21:00 – view &amp; tickets"><time datetime="2027-01-13T21:00:00+01:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Jan 20</span><span class="event-day-times"><div class="event-card" id="event-92640" data-atlas-row data-atlas-ends="2027-01-20T21:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92640/" aria-label="Wed, Jan 20 · 21:00 – view &amp; tickets"><time datetime="2027-01-20T21:00:00+01:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Jan 27</span><span class="event-day-times"><div class="event-card" id="event-92641" data-atlas-row data-atlas-ends="2027-01-27T21:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92641/" aria-label="Wed, Jan 27 · 21:00 – view &amp; tickets"><time datetime="2027-01-27T21:00:00+01:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Feb 3</span><span class="event-day-times"><div class="event-card" id="event-92642" data-atlas-row data-atlas-ends="2027-02-03T21:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92642/" aria-label="Wed, Feb 3 · 21:00 – view &amp; tickets"><time datetime="2027-02-03T21:00:00+01:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Feb 10</span><span class="event-day-times"><div class="event-card" id="event-92643" data-atlas-row data-atlas-ends="2027-02-10T21:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92643/" aria-label="Wed, Feb 10 · 21:00 – view &amp; tickets"><time datetime="2027-02-10T21:00:00+01:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Feb 17</span><span class="event-day-times"><div class="event-card" id="event-92644" data-atlas-row data-atlas-ends="2027-02-17T21:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92644/" aria-label="Wed, Feb 17 · 21:00 – view &amp; tickets"><time datetime="2027-02-17T21:00:00+01:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Feb 24</span><span class="event-day-times"><div class="event-card" id="event-92645" data-atlas-row data-atlas-ends="2027-02-24T21:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92645/" aria-label="Wed, Feb 24 · 21:00 – view &amp; tickets"><time datetime="2027-02-24T21:00:00+01:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Mar 3</span><span class="event-day-times"><div class="event-card" id="event-92646" data-atlas-row data-atlas-ends="2027-03-03T21:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92646/" aria-label="Wed, Mar 3 · 21:00 – view &amp; tickets"><time datetime="2027-03-03T21:00:00+01:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Mar 10</span><span class="event-day-times"><div class="event-card" id="event-92647" data-atlas-row data-atlas-ends="2027-03-10T21:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92647/" aria-label="Wed, Mar 10 · 21:00 – view &amp; tickets"><time datetime="2027-03-10T21:00:00+01:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Mar 17</span><span class="event-day-times"><div class="event-card" id="event-92648" data-atlas-row data-atlas-ends="2027-03-17T21:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92648/" aria-label="Wed, Mar 17 · 21:00 – view &amp; tickets"><time datetime="2027-03-17T21:00:00+01:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Mar 24</span><span class="event-day-times"><div class="event-card" id="event-92649" data-atlas-row data-atlas-ends="2027-03-24T21:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92649/" aria-label="Wed, Mar 24 · 21:00 – view &amp; tickets"><time datetime="2027-03-24T21:00:00+01:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Mar 31</span><span class="event-day-times"><div class="event-card" id="event-92650" data-atlas-row data-atlas-ends="2027-03-31T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92650/" aria-label="Wed, Mar 31 · 21:00 – view &amp; tickets"><time datetime="2027-03-31T21:00:00+02:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Apr 7</span><span class="event-day-times"><div class="event-card" id="event-92651" data-atlas-row data-atlas-ends="2027-04-07T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92651/" aria-label="Wed, Apr 7 · 21:00 – view &amp; tickets"><time datetime="2027-04-07T21:00:00+02:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Apr 14</span><span class="event-day-times"><div class="event-card" id="event-92652" data-atlas-row data-atlas-ends="2027-04-14T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92652/" aria-label="Wed, Apr 14 · 21:00 – view &amp; tickets"><time datetime="2027-04-14T21:00:00+02:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Apr 21</span><span class="event-day-times"><div class="event-card" id="event-92653" data-atlas-row data-atlas-ends="2027-04-21T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92653/" aria-label="Wed, Apr 21 · 21:00 – view &amp; tickets"><time datetime="2027-04-21T21:00:00+02:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Apr 28</span><span class="event-day-times"><div class="event-card" id="event-92654" data-atlas-row data-atlas-ends="2027-04-28T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92654/" aria-label="Wed, Apr 28 · 21:00 – view &amp; tickets"><time datetime="2027-04-28T21:00:00+02:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, May 5</span><span class="event-day-times"><div class="event-card" id="event-92655" data-atlas-row data-atlas-ends="2027-05-05T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92655/" aria-label="Wed, May 5 · 21:00 – view &amp; tickets"><time datetime="2027-05-05T21:00:00+02:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, May 12</span><span class="event-day-times"><div class="event-card" id="event-92656" data-atlas-row data-atlas-ends="2027-05-12T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92656/" aria-label="Wed, May 12 · 21:00 – view &amp; tickets"><time datetime="2027-05-12T21:00:00+02:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, May 19</span><span class="event-day-times"><div class="event-card" id="event-92657" data-atlas-row data-atlas-ends="2027-05-19T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92657/" aria-label="Wed, May 19 · 21:00 – view &amp; tickets"><time datetime="2027-05-19T21:00:00+02:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, May 26</span><span class="event-day-times"><div class="event-card" id="event-92658" data-atlas-row data-atlas-ends="2027-05-26T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92658/" aria-label="Wed, May 26 · 21:00 – view &amp; tickets"><time datetime="2027-05-26T21:00:00+02:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Jun 2</span><span class="event-day-times"><div class="event-card" id="event-92659" data-atlas-row data-atlas-ends="2027-06-02T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92659/" aria-label="Wed, Jun 2 · 21:00 – view &amp; tickets"><time datetime="2027-06-02T21:00:00+02:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Jun 9</span><span class="event-day-times"><div class="event-card" id="event-92660" data-atlas-row data-atlas-ends="2027-06-09T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92660/" aria-label="Wed, Jun 9 · 21:00 – view &amp; tickets"><time datetime="2027-06-09T21:00:00+02:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Jun 16</span><span class="event-day-times"><div class="event-card" id="event-92661" data-atlas-row data-atlas-ends="2027-06-16T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92661/" aria-label="Wed, Jun 16 · 21:00 – view &amp; tickets"><time datetime="2027-06-16T21:00:00+02:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Jun 23</span><span class="event-day-times"><div class="event-card" id="event-92662" data-atlas-row data-atlas-ends="2027-06-23T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92662/" aria-label="Wed, Jun 23 · 21:00 – view &amp; tickets"><time datetime="2027-06-23T21:00:00+02:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Jun 30</span><span class="event-day-times"><div class="event-card" id="event-92663" data-atlas-row data-atlas-ends="2027-06-30T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92663/" aria-label="Wed, Jun 30 · 21:00 – view &amp; tickets"><time datetime="2027-06-30T21:00:00+02:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Jul 7</span><span class="event-day-times"><div class="event-card" id="event-92664" data-atlas-row data-atlas-ends="2027-07-07T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92664/" aria-label="Wed, Jul 7 · 21:00 – view &amp; tickets"><time datetime="2027-07-07T21:00:00+02:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Jul 14</span><span class="event-day-times"><div class="event-card" id="event-92665" data-atlas-row data-atlas-ends="2027-07-14T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92665/" aria-label="Wed, Jul 14 · 21:00 – view &amp; tickets"><time datetime="2027-07-14T21:00:00+02:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Jul 21</span><span class="event-day-times"><div class="event-card" id="event-92666" data-atlas-row data-atlas-ends="2027-07-21T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92666/" aria-label="Wed, Jul 21 · 21:00 – view &amp; tickets"><time datetime="2027-07-21T21:00:00+02:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Jul 28</span><span class="event-day-times"><div class="event-card" id="event-92667" data-atlas-row data-atlas-ends="2027-07-28T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92667/" aria-label="Wed, Jul 28 · 21:00 – view &amp; tickets"><time datetime="2027-07-28T21:00:00+02:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Aug 4</span><span class="event-day-times"><div class="event-card" id="event-92668" data-atlas-row data-atlas-ends="2027-08-04T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92668/" aria-label="Wed, Aug 4 · 21:00 – view &amp; tickets"><time datetime="2027-08-04T21:00:00+02:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Aug 11</span><span class="event-day-times"><div class="event-card" id="event-92669" data-atlas-row data-atlas-ends="2027-08-11T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92669/" aria-label="Wed, Aug 11 · 21:00 – view &amp; tickets"><time datetime="2027-08-11T21:00:00+02:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Aug 18</span><span class="event-day-times"><div class="event-card" id="event-92670" data-atlas-row data-atlas-ends="2027-08-18T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92670/" aria-label="Wed, Aug 18 · 21:00 – view &amp; tickets"><time datetime="2027-08-18T21:00:00+02:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Wed, Aug 25</span><span class="event-day-times"><div class="event-card" id="event-92671" data-atlas-row data-atlas-ends="2027-08-25T20:30:00Z" data-atlas-show="kd43d17a25b"><a class="time-chip" href="/comedy-atlas/event/wednesday-night-comedy-92671/" aria-label="Wed, Aug 25 · 21:00 – view &amp; tickets"><time datetime="2027-08-25T21:00:00+02:00">21:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-4613" data-atlas-row data-atlas-ends="2026-12-10T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Typical Adult Behavior  • Improv Comedy</div>
+      <div class="event-top">
+        <div class="event-title">Typical Adult Behavior  • Improv Comedy</div>
+        <div class="event-time"><time datetime="2026-12-10T20:00:00+01:00">Thu, Dec 10 · 20:00</time></div>
+      </div>
       <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
-      <div class="event-cadence">Every Thursday · 19 dates</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-4613" data-atlas-row data-atlas-ends="2026-12-10T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy"><time datetime="2026-12-10T20:00:00+01:00">Thu, Dec 10 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4613/">View &amp; tickets →</a></div></div>
-      <a class="series-link" href="/comedy-atlas/show/typical-adult-behavior-improv-comedy/">About this show →</a>
+      <a class="ticket-link" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4613/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>18 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Thu, Dec 17</span><span class="event-day-times"><div class="event-card" id="event-4614" data-atlas-row data-atlas-ends="2026-12-17T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy"><a class="time-chip" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4614/" aria-label="Thu, Dec 17 · 20:00 – view &amp; tickets"><time datetime="2026-12-17T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Thu, Dec 24</span><span class="event-day-times"><div class="event-card" id="event-4615" data-atlas-row data-atlas-ends="2026-12-24T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy"><a class="time-chip" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4615/" aria-label="Thu, Dec 24 · 20:00 – view &amp; tickets"><time datetime="2026-12-24T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Thu, Dec 31</span><span class="event-day-times"><div class="event-card" id="event-4616" data-atlas-row data-atlas-ends="2026-12-31T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy"><a class="time-chip" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4616/" aria-label="Thu, Dec 31 · 20:00 – view &amp; tickets"><time datetime="2026-12-31T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Thu, Jan 7</span><span class="event-day-times"><div class="event-card" id="event-4617" data-atlas-row data-atlas-ends="2027-01-07T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy"><a class="time-chip" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4617/" aria-label="Thu, Jan 7 · 20:00 – view &amp; tickets"><time datetime="2027-01-07T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Thu, Jan 14</span><span class="event-day-times"><div class="event-card" id="event-4618" data-atlas-row data-atlas-ends="2027-01-14T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy"><a class="time-chip" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4618/" aria-label="Thu, Jan 14 · 20:00 – view &amp; tickets"><time datetime="2027-01-14T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Thu, Jan 21</span><span class="event-day-times"><div class="event-card" id="event-4619" data-atlas-row data-atlas-ends="2027-01-21T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy"><a class="time-chip" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4619/" aria-label="Thu, Jan 21 · 20:00 – view &amp; tickets"><time datetime="2027-01-21T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Thu, Jan 28</span><span class="event-day-times"><div class="event-card" id="event-4620" data-atlas-row data-atlas-ends="2027-01-28T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy"><a class="time-chip" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4620/" aria-label="Thu, Jan 28 · 20:00 – view &amp; tickets"><time datetime="2027-01-28T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Thu, Feb 4</span><span class="event-day-times"><div class="event-card" id="event-4621" data-atlas-row data-atlas-ends="2027-02-04T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy"><a class="time-chip" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4621/" aria-label="Thu, Feb 4 · 20:00 – view &amp; tickets"><time datetime="2027-02-04T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Thu, Feb 11</span><span class="event-day-times"><div class="event-card" id="event-4622" data-atlas-row data-atlas-ends="2027-02-11T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy"><a class="time-chip" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4622/" aria-label="Thu, Feb 11 · 20:00 – view &amp; tickets"><time datetime="2027-02-11T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Thu, Feb 18</span><span class="event-day-times"><div class="event-card" id="event-4623" data-atlas-row data-atlas-ends="2027-02-18T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy"><a class="time-chip" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4623/" aria-label="Thu, Feb 18 · 20:00 – view &amp; tickets"><time datetime="2027-02-18T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Thu, Feb 25</span><span class="event-day-times"><div class="event-card" id="event-4624" data-atlas-row data-atlas-ends="2027-02-25T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy"><a class="time-chip" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4624/" aria-label="Thu, Feb 25 · 20:00 – view &amp; tickets"><time datetime="2027-02-25T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Thu, Mar 4</span><span class="event-day-times"><div class="event-card" id="event-4625" data-atlas-row data-atlas-ends="2027-03-04T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy"><a class="time-chip" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4625/" aria-label="Thu, Mar 4 · 20:00 – view &amp; tickets"><time datetime="2027-03-04T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Thu, Mar 11</span><span class="event-day-times"><div class="event-card" id="event-4626" data-atlas-row data-atlas-ends="2027-03-11T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy"><a class="time-chip" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4626/" aria-label="Thu, Mar 11 · 20:00 – view &amp; tickets"><time datetime="2027-03-11T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Thu, Mar 18</span><span class="event-day-times"><div class="event-card" id="event-4627" data-atlas-row data-atlas-ends="2027-03-18T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy"><a class="time-chip" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4627/" aria-label="Thu, Mar 18 · 20:00 – view &amp; tickets"><time datetime="2027-03-18T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Thu, Mar 25</span><span class="event-day-times"><div class="event-card" id="event-4628" data-atlas-row data-atlas-ends="2027-03-25T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy"><a class="time-chip" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4628/" aria-label="Thu, Mar 25 · 20:00 – view &amp; tickets"><time datetime="2027-03-25T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Thu, Apr 1</span><span class="event-day-times"><div class="event-card" id="event-4629" data-atlas-row data-atlas-ends="2027-04-01T19:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy"><a class="time-chip" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4629/" aria-label="Thu, Apr 1 · 20:00 – view &amp; tickets"><time datetime="2027-04-01T20:00:00+02:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Thu, Apr 8</span><span class="event-day-times"><div class="event-card" id="event-4630" data-atlas-row data-atlas-ends="2027-04-08T19:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy"><a class="time-chip" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4630/" aria-label="Thu, Apr 8 · 20:00 – view &amp; tickets"><time datetime="2027-04-08T20:00:00+02:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Thu, Apr 15</span><span class="event-day-times"><div class="event-card" id="event-4631" data-atlas-row data-atlas-ends="2027-04-15T19:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy"><a class="time-chip" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4631/" aria-label="Thu, Apr 15 · 20:00 – view &amp; tickets"><time datetime="2027-04-15T20:00:00+02:00">20:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-4267" data-atlas-row data-atlas-ends="2026-12-11T20:45:00Z" data-atlas-show="the-spotlight-fri-sat">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">The Spotlight  • Fri &amp; Sat</div>
+      <div class="event-top">
+        <div class="event-title">The Spotlight  • Fri &amp; Sat</div>
+        <div class="event-time"><time datetime="2026-12-11T20:00:00+01:00">Fri, Dec 11 · 20:00</time></div>
+      </div>
       <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
-      <div class="event-cadence">4 dates, through Sat, Dec 19</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-4267" data-atlas-row data-atlas-ends="2026-12-11T20:45:00Z" data-atlas-show="the-spotlight-fri-sat"><time datetime="2026-12-11T20:00:00+01:00">Fri, Dec 11 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/the-spotlight-fri-sat-4267/">View &amp; tickets →</a></div></div>
-      <a class="series-link" href="/comedy-atlas/show/the-spotlight-fri-sat/">About this show →</a>
+      <a class="ticket-link" href="/comedy-atlas/event/the-spotlight-fri-sat-4267/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>3 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Dec 12</span><span class="event-day-times"><div class="event-card" id="event-4268" data-atlas-row data-atlas-ends="2026-12-12T20:45:00Z" data-atlas-show="the-spotlight-fri-sat"><a class="time-chip" href="/comedy-atlas/event/the-spotlight-fri-sat-4268/" aria-label="Sat, Dec 12 · 20:00 – view &amp; tickets"><time datetime="2026-12-12T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Fri, Dec 18</span><span class="event-day-times"><div class="event-card" id="event-4269" data-atlas-row data-atlas-ends="2026-12-18T20:45:00Z" data-atlas-show="the-spotlight-fri-sat"><a class="time-chip" href="/comedy-atlas/event/the-spotlight-fri-sat-4269/" aria-label="Fri, Dec 18 · 20:00 – view &amp; tickets"><time datetime="2026-12-18T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Dec 19</span><span class="event-day-times"><div class="event-card" id="event-4270" data-atlas-row data-atlas-ends="2026-12-19T20:45:00Z" data-atlas-show="the-spotlight-fri-sat"><a class="time-chip" href="/comedy-atlas/event/the-spotlight-fri-sat-4270/" aria-label="Sat, Dec 19 · 20:00 – view &amp; tickets"><time datetime="2026-12-19T20:00:00+01:00">20:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-4285" data-atlas-row data-atlas-ends="2026-12-11T22:59:00Z" data-atlas-show="friday-night-live">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Friday Night Live</div>
+      <div class="event-top">
+        <div class="event-title">Friday Night Live</div>
+        <div class="event-time"><time datetime="2026-12-11T22:00:00+01:00">Fri, Dec 11 · 22:00</time></div>
+      </div>
       <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
-      <div class="event-cadence">2 dates, through Fri, Dec 18</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-4285" data-atlas-row data-atlas-ends="2026-12-11T22:59:00Z" data-atlas-show="friday-night-live"><time datetime="2026-12-11T22:00:00+01:00">Fri, Dec 11 · 22:00</time><a class="ticket-link" href="/comedy-atlas/event/friday-night-live-4285/">View &amp; tickets →</a></div></div>
-      <a class="series-link" href="/comedy-atlas/show/friday-night-live/">About this show →</a>
+      <a class="ticket-link" href="/comedy-atlas/event/friday-night-live-4285/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>1 more date</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Fri, Dec 18</span><span class="event-day-times"><div class="event-card" id="event-4286" data-atlas-row data-atlas-ends="2026-12-18T22:59:00Z" data-atlas-show="friday-night-live"><a class="time-chip" href="/comedy-atlas/event/friday-night-live-4286/" aria-label="Fri, Dec 18 · 22:00 – view &amp; tickets"><time datetime="2026-12-18T22:00:00+01:00">22:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-4476" data-atlas-row data-atlas-ends="2026-12-12T16:00:00Z" data-atlas-show="open-writing-workshop">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Open Writing Workshop</div>
+      <div class="event-top">
+        <div class="event-title">Open Writing Workshop</div>
+        <div class="event-time"><time datetime="2026-12-12T15:00:00+01:00">Sat, Dec 12 · 15:00</time></div>
+      </div>
       <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
-      <div class="event-cadence">Every Saturday · 20 dates</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-4476" data-atlas-row data-atlas-ends="2026-12-12T16:00:00Z" data-atlas-show="open-writing-workshop"><time datetime="2026-12-12T15:00:00+01:00">Sat, Dec 12 · 15:00</time><a class="ticket-link" href="/comedy-atlas/event/open-writing-workshop-4476/">View &amp; tickets →</a></div></div>
-      <a class="series-link" href="/comedy-atlas/show/open-writing-workshop/">About this show →</a>
+      <a class="ticket-link" href="/comedy-atlas/event/open-writing-workshop-4476/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>19 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Dec 19</span><span class="event-day-times"><div class="event-card" id="event-4477" data-atlas-row data-atlas-ends="2026-12-19T16:00:00Z" data-atlas-show="open-writing-workshop"><a class="time-chip" href="/comedy-atlas/event/open-writing-workshop-4477/" aria-label="Sat, Dec 19 · 15:00 – view &amp; tickets"><time datetime="2026-12-19T15:00:00+01:00">15:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Dec 26</span><span class="event-day-times"><div class="event-card" id="event-4478" data-atlas-row data-atlas-ends="2026-12-26T16:00:00Z" data-atlas-show="open-writing-workshop"><a class="time-chip" href="/comedy-atlas/event/open-writing-workshop-4478/" aria-label="Sat, Dec 26 · 15:00 – view &amp; tickets"><time datetime="2026-12-26T15:00:00+01:00">15:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Jan 2</span><span class="event-day-times"><div class="event-card" id="event-4479" data-atlas-row data-atlas-ends="2027-01-02T16:00:00Z" data-atlas-show="open-writing-workshop"><a class="time-chip" href="/comedy-atlas/event/open-writing-workshop-4479/" aria-label="Sat, Jan 2 · 15:00 – view &amp; tickets"><time datetime="2027-01-02T15:00:00+01:00">15:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Jan 9</span><span class="event-day-times"><div class="event-card" id="event-4480" data-atlas-row data-atlas-ends="2027-01-09T16:00:00Z" data-atlas-show="open-writing-workshop"><a class="time-chip" href="/comedy-atlas/event/open-writing-workshop-4480/" aria-label="Sat, Jan 9 · 15:00 – view &amp; tickets"><time datetime="2027-01-09T15:00:00+01:00">15:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Jan 16</span><span class="event-day-times"><div class="event-card" id="event-4481" data-atlas-row data-atlas-ends="2027-01-16T16:00:00Z" data-atlas-show="open-writing-workshop"><a class="time-chip" href="/comedy-atlas/event/open-writing-workshop-4481/" aria-label="Sat, Jan 16 · 15:00 – view &amp; tickets"><time datetime="2027-01-16T15:00:00+01:00">15:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Jan 23</span><span class="event-day-times"><div class="event-card" id="event-4482" data-atlas-row data-atlas-ends="2027-01-23T16:00:00Z" data-atlas-show="open-writing-workshop"><a class="time-chip" href="/comedy-atlas/event/open-writing-workshop-4482/" aria-label="Sat, Jan 23 · 15:00 – view &amp; tickets"><time datetime="2027-01-23T15:00:00+01:00">15:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Jan 30</span><span class="event-day-times"><div class="event-card" id="event-4483" data-atlas-row data-atlas-ends="2027-01-30T16:00:00Z" data-atlas-show="open-writing-workshop"><a class="time-chip" href="/comedy-atlas/event/open-writing-workshop-4483/" aria-label="Sat, Jan 30 · 15:00 – view &amp; tickets"><time datetime="2027-01-30T15:00:00+01:00">15:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Feb 6</span><span class="event-day-times"><div class="event-card" id="event-4484" data-atlas-row data-atlas-ends="2027-02-06T16:00:00Z" data-atlas-show="open-writing-workshop"><a class="time-chip" href="/comedy-atlas/event/open-writing-workshop-4484/" aria-label="Sat, Feb 6 · 15:00 – view &amp; tickets"><time datetime="2027-02-06T15:00:00+01:00">15:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Feb 13</span><span class="event-day-times"><div class="event-card" id="event-4485" data-atlas-row data-atlas-ends="2027-02-13T16:00:00Z" data-atlas-show="open-writing-workshop"><a class="time-chip" href="/comedy-atlas/event/open-writing-workshop-4485/" aria-label="Sat, Feb 13 · 15:00 – view &amp; tickets"><time datetime="2027-02-13T15:00:00+01:00">15:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Feb 20</span><span class="event-day-times"><div class="event-card" id="event-4486" data-atlas-row data-atlas-ends="2027-02-20T16:00:00Z" data-atlas-show="open-writing-workshop"><a class="time-chip" href="/comedy-atlas/event/open-writing-workshop-4486/" aria-label="Sat, Feb 20 · 15:00 – view &amp; tickets"><time datetime="2027-02-20T15:00:00+01:00">15:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Feb 27</span><span class="event-day-times"><div class="event-card" id="event-4487" data-atlas-row data-atlas-ends="2027-02-27T16:00:00Z" data-atlas-show="open-writing-workshop"><a class="time-chip" href="/comedy-atlas/event/open-writing-workshop-4487/" aria-label="Sat, Feb 27 · 15:00 – view &amp; tickets"><time datetime="2027-02-27T15:00:00+01:00">15:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Mar 6</span><span class="event-day-times"><div class="event-card" id="event-4488" data-atlas-row data-atlas-ends="2027-03-06T16:00:00Z" data-atlas-show="open-writing-workshop"><a class="time-chip" href="/comedy-atlas/event/open-writing-workshop-4488/" aria-label="Sat, Mar 6 · 15:00 – view &amp; tickets"><time datetime="2027-03-06T15:00:00+01:00">15:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Mar 13</span><span class="event-day-times"><div class="event-card" id="event-4489" data-atlas-row data-atlas-ends="2027-03-13T16:00:00Z" data-atlas-show="open-writing-workshop"><a class="time-chip" href="/comedy-atlas/event/open-writing-workshop-4489/" aria-label="Sat, Mar 13 · 15:00 – view &amp; tickets"><time datetime="2027-03-13T15:00:00+01:00">15:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Mar 20</span><span class="event-day-times"><div class="event-card" id="event-4490" data-atlas-row data-atlas-ends="2027-03-20T16:00:00Z" data-atlas-show="open-writing-workshop"><a class="time-chip" href="/comedy-atlas/event/open-writing-workshop-4490/" aria-label="Sat, Mar 20 · 15:00 – view &amp; tickets"><time datetime="2027-03-20T15:00:00+01:00">15:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Mar 27</span><span class="event-day-times"><div class="event-card" id="event-4491" data-atlas-row data-atlas-ends="2027-03-27T16:00:00Z" data-atlas-show="open-writing-workshop"><a class="time-chip" href="/comedy-atlas/event/open-writing-workshop-4491/" aria-label="Sat, Mar 27 · 15:00 – view &amp; tickets"><time datetime="2027-03-27T15:00:00+01:00">15:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Apr 3</span><span class="event-day-times"><div class="event-card" id="event-4492" data-atlas-row data-atlas-ends="2027-04-03T15:00:00Z" data-atlas-show="open-writing-workshop"><a class="time-chip" href="/comedy-atlas/event/open-writing-workshop-4492/" aria-label="Sat, Apr 3 · 15:00 – view &amp; tickets"><time datetime="2027-04-03T15:00:00+02:00">15:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Apr 10</span><span class="event-day-times"><div class="event-card" id="event-4493" data-atlas-row data-atlas-ends="2027-04-10T15:00:00Z" data-atlas-show="open-writing-workshop"><a class="time-chip" href="/comedy-atlas/event/open-writing-workshop-4493/" aria-label="Sat, Apr 10 · 15:00 – view &amp; tickets"><time datetime="2027-04-10T15:00:00+02:00">15:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Apr 17</span><span class="event-day-times"><div class="event-card" id="event-4494" data-atlas-row data-atlas-ends="2027-04-17T15:00:00Z" data-atlas-show="open-writing-workshop"><a class="time-chip" href="/comedy-atlas/event/open-writing-workshop-4494/" aria-label="Sat, Apr 17 · 15:00 – view &amp; tickets"><time datetime="2027-04-17T15:00:00+02:00">15:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Apr 24</span><span class="event-day-times"><div class="event-card" id="event-9089" data-atlas-row data-atlas-ends="2027-04-24T15:00:00Z" data-atlas-show="open-writing-workshop"><a class="time-chip" href="/comedy-atlas/event/open-writing-workshop-9089/" aria-label="Sat, Apr 24 · 15:00 – view &amp; tickets"><time datetime="2027-04-24T15:00:00+02:00">15:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-4192" data-atlas-row data-atlas-ends="2026-12-12T17:30:00Z" data-atlas-show="show-up-go-up">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Show Up Go Up</div>
+      <div class="event-top">
+        <div class="event-title">Show Up Go Up</div>
+        <div class="event-time"><time datetime="2026-12-12T17:00:00+01:00">Sat, Dec 12 · 17:00</time></div>
+      </div>
       <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
-      <div class="event-cadence">2 dates, through Sat, Dec 19</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-4192" data-atlas-row data-atlas-ends="2026-12-12T17:30:00Z" data-atlas-show="show-up-go-up"><time datetime="2026-12-12T17:00:00+01:00">Sat, Dec 12 · 17:00</time><a class="ticket-link" href="/comedy-atlas/event/show-up-go-up-4192/">View &amp; tickets →</a></div></div>
-      <a class="series-link" href="/comedy-atlas/show/show-up-go-up/">About this show →</a>
+      <a class="ticket-link" href="/comedy-atlas/event/show-up-go-up-4192/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>1 more date</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Dec 19</span><span class="event-day-times"><div class="event-card" id="event-4193" data-atlas-row data-atlas-ends="2026-12-19T17:30:00Z" data-atlas-show="show-up-go-up"><a class="time-chip" href="/comedy-atlas/event/show-up-go-up-4193/" aria-label="Sat, Dec 19 · 17:00 – view &amp; tickets"><time datetime="2026-12-19T17:00:00+01:00">17:00</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-4268" data-atlas-row data-atlas-ends="2026-12-12T20:45:00Z" data-atlas-show="the-spotlight-fri-sat">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">The Spotlight  • Fri &amp; Sat</div>
+        <div class="event-time"><time datetime="2026-12-12T20:00:00+01:00">Sat, Dec 12 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-spotlight-fri-sat-4268/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
 </div>
 <div class="event-card" id="event-4219" data-atlas-row data-atlas-ends="2026-12-12T22:55:00Z" data-atlas-show="atomic-comedy-lgbtq-friends">
   <div class="event-card-inner">
@@ -498,78 +363,44 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-4069" data-atlas-row data-atlas-ends="2026-12-13T20:45:00Z" data-atlas-show="the-sunday-service">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">The Sunday Service</div>
+      <div class="event-top">
+        <div class="event-title">The Sunday Service</div>
+        <div class="event-time"><time datetime="2026-12-13T20:00:00+01:00">Sun, Dec 13 · 20:00</time></div>
+      </div>
       <div class="event-meta"><span>The Comedy Clubhouse: Laietana</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
-      <div class="event-cadence">Every Sunday · 20 dates</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-4069" data-atlas-row data-atlas-ends="2026-12-13T20:45:00Z" data-atlas-show="the-sunday-service"><time datetime="2026-12-13T20:00:00+01:00">Sun, Dec 13 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/the-sunday-service-4069/">View &amp; tickets →</a></div></div>
-      <a class="series-link" href="/comedy-atlas/show/the-sunday-service/">About this show →</a>
+      <a class="ticket-link" href="/comedy-atlas/event/the-sunday-service-4069/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>19 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sun, Dec 20</span><span class="event-day-times"><div class="event-card" id="event-4070" data-atlas-row data-atlas-ends="2026-12-20T20:45:00Z" data-atlas-show="the-sunday-service"><a class="time-chip" href="/comedy-atlas/event/the-sunday-service-4070/" aria-label="Sun, Dec 20 · 20:00 – view &amp; tickets"><time datetime="2026-12-20T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Dec 27</span><span class="event-day-times"><div class="event-card" id="event-4071" data-atlas-row data-atlas-ends="2026-12-27T20:45:00Z" data-atlas-show="the-sunday-service"><a class="time-chip" href="/comedy-atlas/event/the-sunday-service-4071/" aria-label="Sun, Dec 27 · 20:00 – view &amp; tickets"><time datetime="2026-12-27T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Jan 3</span><span class="event-day-times"><div class="event-card" id="event-4072" data-atlas-row data-atlas-ends="2027-01-03T20:45:00Z" data-atlas-show="the-sunday-service"><a class="time-chip" href="/comedy-atlas/event/the-sunday-service-4072/" aria-label="Sun, Jan 3 · 20:00 – view &amp; tickets"><time datetime="2027-01-03T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Jan 10</span><span class="event-day-times"><div class="event-card" id="event-4073" data-atlas-row data-atlas-ends="2027-01-10T20:45:00Z" data-atlas-show="the-sunday-service"><a class="time-chip" href="/comedy-atlas/event/the-sunday-service-4073/" aria-label="Sun, Jan 10 · 20:00 – view &amp; tickets"><time datetime="2027-01-10T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Jan 17</span><span class="event-day-times"><div class="event-card" id="event-4074" data-atlas-row data-atlas-ends="2027-01-17T20:45:00Z" data-atlas-show="the-sunday-service"><a class="time-chip" href="/comedy-atlas/event/the-sunday-service-4074/" aria-label="Sun, Jan 17 · 20:00 – view &amp; tickets"><time datetime="2027-01-17T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Jan 24</span><span class="event-day-times"><div class="event-card" id="event-4075" data-atlas-row data-atlas-ends="2027-01-24T20:45:00Z" data-atlas-show="the-sunday-service"><a class="time-chip" href="/comedy-atlas/event/the-sunday-service-4075/" aria-label="Sun, Jan 24 · 20:00 – view &amp; tickets"><time datetime="2027-01-24T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Jan 31</span><span class="event-day-times"><div class="event-card" id="event-4076" data-atlas-row data-atlas-ends="2027-01-31T20:45:00Z" data-atlas-show="the-sunday-service"><a class="time-chip" href="/comedy-atlas/event/the-sunday-service-4076/" aria-label="Sun, Jan 31 · 20:00 – view &amp; tickets"><time datetime="2027-01-31T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Feb 7</span><span class="event-day-times"><div class="event-card" id="event-4077" data-atlas-row data-atlas-ends="2027-02-07T20:45:00Z" data-atlas-show="the-sunday-service"><a class="time-chip" href="/comedy-atlas/event/the-sunday-service-4077/" aria-label="Sun, Feb 7 · 20:00 – view &amp; tickets"><time datetime="2027-02-07T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Feb 14</span><span class="event-day-times"><div class="event-card" id="event-4078" data-atlas-row data-atlas-ends="2027-02-14T20:45:00Z" data-atlas-show="the-sunday-service"><a class="time-chip" href="/comedy-atlas/event/the-sunday-service-4078/" aria-label="Sun, Feb 14 · 20:00 – view &amp; tickets"><time datetime="2027-02-14T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Feb 21</span><span class="event-day-times"><div class="event-card" id="event-4079" data-atlas-row data-atlas-ends="2027-02-21T20:45:00Z" data-atlas-show="the-sunday-service"><a class="time-chip" href="/comedy-atlas/event/the-sunday-service-4079/" aria-label="Sun, Feb 21 · 20:00 – view &amp; tickets"><time datetime="2027-02-21T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Feb 28</span><span class="event-day-times"><div class="event-card" id="event-4080" data-atlas-row data-atlas-ends="2027-02-28T20:45:00Z" data-atlas-show="the-sunday-service"><a class="time-chip" href="/comedy-atlas/event/the-sunday-service-4080/" aria-label="Sun, Feb 28 · 20:00 – view &amp; tickets"><time datetime="2027-02-28T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Mar 7</span><span class="event-day-times"><div class="event-card" id="event-4081" data-atlas-row data-atlas-ends="2027-03-07T20:45:00Z" data-atlas-show="the-sunday-service"><a class="time-chip" href="/comedy-atlas/event/the-sunday-service-4081/" aria-label="Sun, Mar 7 · 20:00 – view &amp; tickets"><time datetime="2027-03-07T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Mar 14</span><span class="event-day-times"><div class="event-card" id="event-4082" data-atlas-row data-atlas-ends="2027-03-14T20:45:00Z" data-atlas-show="the-sunday-service"><a class="time-chip" href="/comedy-atlas/event/the-sunday-service-4082/" aria-label="Sun, Mar 14 · 20:00 – view &amp; tickets"><time datetime="2027-03-14T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Mar 21</span><span class="event-day-times"><div class="event-card" id="event-4083" data-atlas-row data-atlas-ends="2027-03-21T20:45:00Z" data-atlas-show="the-sunday-service"><a class="time-chip" href="/comedy-atlas/event/the-sunday-service-4083/" aria-label="Sun, Mar 21 · 20:00 – view &amp; tickets"><time datetime="2027-03-21T20:00:00+01:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Mar 28</span><span class="event-day-times"><div class="event-card" id="event-4084" data-atlas-row data-atlas-ends="2027-03-28T19:45:00Z" data-atlas-show="the-sunday-service"><a class="time-chip" href="/comedy-atlas/event/the-sunday-service-4084/" aria-label="Sun, Mar 28 · 20:00 – view &amp; tickets"><time datetime="2027-03-28T20:00:00+02:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Apr 4</span><span class="event-day-times"><div class="event-card" id="event-4085" data-atlas-row data-atlas-ends="2027-04-04T19:45:00Z" data-atlas-show="the-sunday-service"><a class="time-chip" href="/comedy-atlas/event/the-sunday-service-4085/" aria-label="Sun, Apr 4 · 20:00 – view &amp; tickets"><time datetime="2027-04-04T20:00:00+02:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Apr 11</span><span class="event-day-times"><div class="event-card" id="event-4086" data-atlas-row data-atlas-ends="2027-04-11T19:45:00Z" data-atlas-show="the-sunday-service"><a class="time-chip" href="/comedy-atlas/event/the-sunday-service-4086/" aria-label="Sun, Apr 11 · 20:00 – view &amp; tickets"><time datetime="2027-04-11T20:00:00+02:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Apr 18</span><span class="event-day-times"><div class="event-card" id="event-4087" data-atlas-row data-atlas-ends="2027-04-18T19:45:00Z" data-atlas-show="the-sunday-service"><a class="time-chip" href="/comedy-atlas/event/the-sunday-service-4087/" aria-label="Sun, Apr 18 · 20:00 – view &amp; tickets"><time datetime="2027-04-18T20:00:00+02:00">20:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Apr 25</span><span class="event-day-times"><div class="event-card" id="event-9186" data-atlas-row data-atlas-ends="2027-04-25T19:45:00Z" data-atlas-show="the-sunday-service"><a class="time-chip" href="/comedy-atlas/event/the-sunday-service-9186/" aria-label="Sun, Apr 25 · 20:00 – view &amp; tickets"><time datetime="2027-04-25T20:00:00+02:00">20:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-23803" data-atlas-row data-atlas-ends="2026-12-13T20:45:00Z" data-atlas-show="sunday-night-comedy">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Sunday Night Comedy</div>
+      <div class="event-top">
+        <div class="event-title">Sunday Night Comedy</div>
+        <div class="event-time"><time datetime="2026-12-13T20:00:00+01:00">Sun, Dec 13 · 20:00</time></div>
+      </div>
       <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
-      <div class="event-cadence">2 dates, through Sun, Dec 20</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-23803" data-atlas-row data-atlas-ends="2026-12-13T20:45:00Z" data-atlas-show="sunday-night-comedy"><time datetime="2026-12-13T20:00:00+01:00">Sun, Dec 13 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/sunday-night-comedy-23803/">View &amp; tickets →</a></div></div>
-      <a class="series-link" href="/comedy-atlas/show/sunday-night-comedy/">About this show →</a>
+      <a class="ticket-link" href="/comedy-atlas/event/sunday-night-comedy-23803/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>1 more date</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sun, Dec 20</span><span class="event-day-times"><div class="event-card" id="event-23804" data-atlas-row data-atlas-ends="2026-12-20T20:45:00Z" data-atlas-show="sunday-night-comedy"><a class="time-chip" href="/comedy-atlas/event/sunday-night-comedy-23804/" aria-label="Sun, Dec 20 · 20:00 – view &amp; tickets"><time datetime="2026-12-20T20:00:00+01:00">20:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-4123" data-atlas-row data-atlas-ends="2026-12-14T19:45:00Z" data-atlas-show="coming-in-hot-696">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Coming In Hot</div>
+      <div class="event-top">
+        <div class="event-title">Coming In Hot</div>
+        <div class="event-time"><time datetime="2026-12-14T19:30:00+01:00">Mon, Dec 14 · 19:30</time></div>
+      </div>
       <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
-      <div class="event-cadence">Every Monday · 3 dates</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-4123" data-atlas-row data-atlas-ends="2026-12-14T19:45:00Z" data-atlas-show="coming-in-hot-696"><time datetime="2026-12-14T19:30:00+01:00">Mon, Dec 14 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/coming-in-hot-4123/">View &amp; tickets →</a></div></div>
-      <a class="series-link" href="/comedy-atlas/show/coming-in-hot-696/">About this show →</a>
+      <a class="ticket-link" href="/comedy-atlas/event/coming-in-hot-4123/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Mon, Dec 21</span><span class="event-day-times"><div class="event-card" id="event-4124" data-atlas-row data-atlas-ends="2026-12-21T19:45:00Z" data-atlas-show="coming-in-hot-696"><a class="time-chip" href="/comedy-atlas/event/coming-in-hot-4124/" aria-label="Mon, Dec 21 · 19:30 – view &amp; tickets"><time datetime="2026-12-21T19:30:00+01:00">19:30</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Mon, Dec 28</span><span class="event-day-times"><div class="event-card" id="event-4125" data-atlas-row data-atlas-ends="2026-12-28T19:45:00Z" data-atlas-show="coming-in-hot-696"><a class="time-chip" href="/comedy-atlas/event/coming-in-hot-4125/" aria-label="Mon, Dec 28 · 19:30 – view &amp; tickets"><time datetime="2026-12-28T19:30:00+01:00">19:30</time></a></div></span></div>
-    </div>
-  </details>
 </div>
 <div class="event-card" id="event-4147" data-atlas-row data-atlas-ends="2026-12-14T22:00:00Z" data-atlas-show="shitty-mic">
   <div class="event-card-inner">
@@ -584,24 +415,18 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-23824" data-atlas-row data-atlas-ends="2026-12-15T20:00:00Z" data-atlas-show="fat-goose">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Fat Goose</div>
+      <div class="event-top">
+        <div class="event-title">Fat Goose</div>
+        <div class="event-time"><time datetime="2026-12-15T19:30:00+01:00">Tue, Dec 15 · 19:30</time></div>
+      </div>
       <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
-      <div class="event-cadence">Every Tuesday · 3 dates</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-23824" data-atlas-row data-atlas-ends="2026-12-15T20:00:00Z" data-atlas-show="fat-goose"><time datetime="2026-12-15T19:30:00+01:00">Tue, Dec 15 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/fat-goose-23824/">View &amp; tickets →</a></div></div>
-      <a class="series-link" href="/comedy-atlas/show/fat-goose/">About this show →</a>
+      <a class="ticket-link" href="/comedy-atlas/event/fat-goose-23824/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Tue, Dec 22</span><span class="event-day-times"><div class="event-card" id="event-23825" data-atlas-row data-atlas-ends="2026-12-22T20:00:00Z" data-atlas-show="fat-goose"><a class="time-chip" href="/comedy-atlas/event/fat-goose-23825/" aria-label="Tue, Dec 22 · 19:30 – view &amp; tickets"><time datetime="2026-12-22T19:30:00+01:00">19:30</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Tue, Dec 29</span><span class="event-day-times"><div class="event-card" id="event-23826" data-atlas-row data-atlas-ends="2026-12-29T20:00:00Z" data-atlas-show="fat-goose"><a class="time-chip" href="/comedy-atlas/event/fat-goose-23826/" aria-label="Tue, Dec 29 · 19:30 – view &amp; tickets"><time datetime="2026-12-29T19:30:00+01:00">19:30</time></a></div></span></div>
-    </div>
-  </details>
 </div>
 <div class="event-card" id="event-4102" data-atlas-row data-atlas-ends="2026-12-15T22:00:00Z" data-atlas-show="big-mic-energy">
   <div class="event-card-inner">
@@ -616,6 +441,45 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
+<div class="event-card" id="event-4687" data-atlas-row data-atlas-ends="2026-12-16T18:30:00Z" data-atlas-show="hatetaly-litalia-e-bella-ma-non-ci-vivrei">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Hatetaly • L’Italia è bella ma non ci vivrei</div>
+        <div class="event-time"><time datetime="2026-12-16T18:30:00+01:00">Wed, Dec 16 · 18:30</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/hatetaly-litalia-e-bella-ma-non-ci-vivrei-4687/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4653" data-atlas-row data-atlas-ends="2026-12-16T21:30:00Z" data-atlas-show="pub-quiz-league">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Pub Quiz League</div>
+        <div class="event-time"><time datetime="2026-12-16T20:00:00+01:00">Wed, Dec 16 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/pub-quiz-league-4653/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-76163" data-atlas-row data-atlas-ends="2026-12-16T21:30:00Z" data-atlas-show="ke55dda0233">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Pub Quiz show</div>
+        <div class="event-time"><time datetime="2026-12-16T20:00:00+01:00">Wed, Dec 16 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/pub-quiz-show-76163/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
 <div class="event-card" id="event-4157" data-atlas-row data-atlas-ends="2026-12-16T21:30:00Z" data-atlas-show="midweek-crisis">
   <div class="event-card-inner">
     
@@ -626,6 +490,32 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>The Comedy Clubhouse: Laietana</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/midweek-crisis-4157/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92635" data-atlas-row data-atlas-ends="2026-12-16T21:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2026-12-16T21:00:00+01:00">Wed, Dec 16 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92635/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4614" data-atlas-row data-atlas-ends="2026-12-17T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Typical Adult Behavior  • Improv Comedy</div>
+        <div class="event-time"><time datetime="2026-12-17T20:00:00+01:00">Thu, Dec 17 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4614/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -668,6 +558,71 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
+<div class="event-card" id="event-4269" data-atlas-row data-atlas-ends="2026-12-18T20:45:00Z" data-atlas-show="the-spotlight-fri-sat">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">The Spotlight  • Fri &amp; Sat</div>
+        <div class="event-time"><time datetime="2026-12-18T20:00:00+01:00">Fri, Dec 18 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-spotlight-fri-sat-4269/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4286" data-atlas-row data-atlas-ends="2026-12-18T22:59:00Z" data-atlas-show="friday-night-live">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Friday Night Live</div>
+        <div class="event-time"><time datetime="2026-12-18T22:00:00+01:00">Fri, Dec 18 · 22:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/friday-night-live-4286/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4477" data-atlas-row data-atlas-ends="2026-12-19T16:00:00Z" data-atlas-show="open-writing-workshop">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Open Writing Workshop</div>
+        <div class="event-time"><time datetime="2026-12-19T15:00:00+01:00">Sat, Dec 19 · 15:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/open-writing-workshop-4477/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4193" data-atlas-row data-atlas-ends="2026-12-19T17:30:00Z" data-atlas-show="show-up-go-up">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Show Up Go Up</div>
+        <div class="event-time"><time datetime="2026-12-19T17:00:00+01:00">Sat, Dec 19 · 17:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/show-up-go-up-4193/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4270" data-atlas-row data-atlas-ends="2026-12-19T20:45:00Z" data-atlas-show="the-spotlight-fri-sat">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">The Spotlight  • Fri &amp; Sat</div>
+        <div class="event-time"><time datetime="2026-12-19T20:00:00+01:00">Sat, Dec 19 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-spotlight-fri-sat-4270/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
 <div class="event-card" id="event-4163" data-atlas-row data-atlas-ends="2026-12-19T22:45:00Z" data-atlas-show="the-offenders">
   <div class="event-card-inner">
     
@@ -678,6 +633,58 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>The Comedy Clubhouse: Canvis Nous</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/the-offenders-4163/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4070" data-atlas-row data-atlas-ends="2026-12-20T20:45:00Z" data-atlas-show="the-sunday-service">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">The Sunday Service</div>
+        <div class="event-time"><time datetime="2026-12-20T20:00:00+01:00">Sun, Dec 20 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse: Laietana</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-sunday-service-4070/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-23804" data-atlas-row data-atlas-ends="2026-12-20T20:45:00Z" data-atlas-show="sunday-night-comedy">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Sunday Night Comedy</div>
+        <div class="event-time"><time datetime="2026-12-20T20:00:00+01:00">Sun, Dec 20 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/sunday-night-comedy-23804/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4124" data-atlas-row data-atlas-ends="2026-12-21T19:45:00Z" data-atlas-show="coming-in-hot-696">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Coming In Hot</div>
+        <div class="event-time"><time datetime="2026-12-21T19:30:00+01:00">Mon, Dec 21 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/coming-in-hot-4124/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-23825" data-atlas-row data-atlas-ends="2026-12-22T20:00:00Z" data-atlas-show="fat-goose">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Fat Goose</div>
+        <div class="event-time"><time datetime="2026-12-22T19:30:00+01:00">Tue, Dec 22 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/fat-goose-23825/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -694,6 +701,84 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
+<div class="event-card" id="event-4688" data-atlas-row data-atlas-ends="2026-12-23T18:30:00Z" data-atlas-show="hatetaly-litalia-e-bella-ma-non-ci-vivrei">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Hatetaly • L’Italia è bella ma non ci vivrei</div>
+        <div class="event-time"><time datetime="2026-12-23T18:30:00+01:00">Wed, Dec 23 · 18:30</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/hatetaly-litalia-e-bella-ma-non-ci-vivrei-4688/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4654" data-atlas-row data-atlas-ends="2026-12-23T21:30:00Z" data-atlas-show="pub-quiz-league">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Pub Quiz League</div>
+        <div class="event-time"><time datetime="2026-12-23T20:00:00+01:00">Wed, Dec 23 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/pub-quiz-league-4654/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-76164" data-atlas-row data-atlas-ends="2026-12-23T21:30:00Z" data-atlas-show="ke55dda0233">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Pub Quiz show</div>
+        <div class="event-time"><time datetime="2026-12-23T20:00:00+01:00">Wed, Dec 23 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/pub-quiz-show-76164/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92636" data-atlas-row data-atlas-ends="2026-12-23T21:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2026-12-23T21:00:00+01:00">Wed, Dec 23 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92636/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4615" data-atlas-row data-atlas-ends="2026-12-24T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Typical Adult Behavior  • Improv Comedy</div>
+        <div class="event-time"><time datetime="2026-12-24T20:00:00+01:00">Thu, Dec 24 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4615/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4478" data-atlas-row data-atlas-ends="2026-12-26T16:00:00Z" data-atlas-show="open-writing-workshop">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Open Writing Workshop</div>
+        <div class="event-time"><time datetime="2026-12-26T15:00:00+01:00">Sat, Dec 26 · 15:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/open-writing-workshop-4478/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
 <div class="event-card" id="event-4705" data-atlas-row data-atlas-ends="2026-12-27T19:30:00Z" data-atlas-show="pasta-fresca-show">
   <div class="event-card-inner">
     
@@ -707,23 +792,304 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-4071" data-atlas-row data-atlas-ends="2026-12-27T20:45:00Z" data-atlas-show="the-sunday-service">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">ROMA COMEDY CLASH - stand-up comedy in italiano</div>
-      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span></div>
-      <div class="event-cadence">2 dates, through Mon, Jan 11</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-71848" data-atlas-row data-atlas-ends="2027-01-10T18:30:00Z" data-atlas-show="k4f78ca682b"><time datetime="2027-01-10T18:00:00+01:00">Sun, Jan 10 · 18:00</time><a class="ticket-link" href="/comedy-atlas/event/roma-comedy-clash-stand-up-comedy-in-italiano/">View &amp; tickets →</a></div></div>
-      
+      <div class="event-top">
+        <div class="event-title">The Sunday Service</div>
+        <div class="event-time"><time datetime="2026-12-27T20:00:00+01:00">Sun, Dec 27 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse: Laietana</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-sunday-service-4071/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>1 more date</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Mon, Jan 11</span><span class="event-day-times"><div class="event-card" id="event-71849" data-atlas-row data-atlas-ends="2027-01-11T20:00:00Z" data-atlas-show="k4f78ca682b"><a class="time-chip" href="/comedy-atlas/event/roma-comedy-clash-stand-up-comedy-in-italiano-71849/" aria-label="Mon, Jan 11 · 19:30 – view &amp; tickets"><time datetime="2027-01-11T19:30:00+01:00">19:30</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-4125" data-atlas-row data-atlas-ends="2026-12-28T19:45:00Z" data-atlas-show="coming-in-hot-696">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Coming In Hot</div>
+        <div class="event-time"><time datetime="2026-12-28T19:30:00+01:00">Mon, Dec 28 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/coming-in-hot-4125/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
+</div>
+<div class="event-card" id="event-23826" data-atlas-row data-atlas-ends="2026-12-29T20:00:00Z" data-atlas-show="fat-goose">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Fat Goose</div>
+        <div class="event-time"><time datetime="2026-12-29T19:30:00+01:00">Tue, Dec 29 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/fat-goose-23826/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4655" data-atlas-row data-atlas-ends="2026-12-30T21:30:00Z" data-atlas-show="pub-quiz-league">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Pub Quiz League</div>
+        <div class="event-time"><time datetime="2026-12-30T20:00:00+01:00">Wed, Dec 30 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/pub-quiz-league-4655/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-76165" data-atlas-row data-atlas-ends="2026-12-30T21:30:00Z" data-atlas-show="ke55dda0233">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Pub Quiz show</div>
+        <div class="event-time"><time datetime="2026-12-30T20:00:00+01:00">Wed, Dec 30 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/pub-quiz-show-76165/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92637" data-atlas-row data-atlas-ends="2026-12-30T21:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2026-12-30T21:00:00+01:00">Wed, Dec 30 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92637/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4616" data-atlas-row data-atlas-ends="2026-12-31T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Typical Adult Behavior  • Improv Comedy</div>
+        <div class="event-time"><time datetime="2026-12-31T20:00:00+01:00">Thu, Dec 31 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4616/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4479" data-atlas-row data-atlas-ends="2027-01-02T16:00:00Z" data-atlas-show="open-writing-workshop">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Open Writing Workshop</div>
+        <div class="event-time"><time datetime="2027-01-02T15:00:00+01:00">Sat, Jan 2 · 15:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/open-writing-workshop-4479/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4072" data-atlas-row data-atlas-ends="2027-01-03T20:45:00Z" data-atlas-show="the-sunday-service">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">The Sunday Service</div>
+        <div class="event-time"><time datetime="2027-01-03T20:00:00+01:00">Sun, Jan 3 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse: Laietana</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-sunday-service-4072/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92638" data-atlas-row data-atlas-ends="2027-01-06T21:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-01-06T21:00:00+01:00">Wed, Jan 6 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92638/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4617" data-atlas-row data-atlas-ends="2027-01-07T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Typical Adult Behavior  • Improv Comedy</div>
+        <div class="event-time"><time datetime="2027-01-07T20:00:00+01:00">Thu, Jan 7 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4617/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4480" data-atlas-row data-atlas-ends="2027-01-09T16:00:00Z" data-atlas-show="open-writing-workshop">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Open Writing Workshop</div>
+        <div class="event-time"><time datetime="2027-01-09T15:00:00+01:00">Sat, Jan 9 · 15:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/open-writing-workshop-4480/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-71848" data-atlas-row data-atlas-ends="2027-01-10T18:30:00Z" data-atlas-show="k4f78ca682b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">ROMA COMEDY CLASH - stand-up comedy in italiano</div>
+        <div class="event-time"><time datetime="2027-01-10T18:00:00+01:00">Sun, Jan 10 · 18:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/roma-comedy-clash-stand-up-comedy-in-italiano/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4073" data-atlas-row data-atlas-ends="2027-01-10T20:45:00Z" data-atlas-show="the-sunday-service">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">The Sunday Service</div>
+        <div class="event-time"><time datetime="2027-01-10T20:00:00+01:00">Sun, Jan 10 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse: Laietana</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-sunday-service-4073/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-71849" data-atlas-row data-atlas-ends="2027-01-11T20:00:00Z" data-atlas-show="k4f78ca682b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">ROMA COMEDY CLASH - stand-up comedy in italiano</div>
+        <div class="event-time"><time datetime="2027-01-11T19:30:00+01:00">Mon, Jan 11 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/roma-comedy-clash-stand-up-comedy-in-italiano-71849/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92639" data-atlas-row data-atlas-ends="2027-01-13T21:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-01-13T21:00:00+01:00">Wed, Jan 13 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92639/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4618" data-atlas-row data-atlas-ends="2027-01-14T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Typical Adult Behavior  • Improv Comedy</div>
+        <div class="event-time"><time datetime="2027-01-14T20:00:00+01:00">Thu, Jan 14 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4618/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4481" data-atlas-row data-atlas-ends="2027-01-16T16:00:00Z" data-atlas-show="open-writing-workshop">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Open Writing Workshop</div>
+        <div class="event-time"><time datetime="2027-01-16T15:00:00+01:00">Sat, Jan 16 · 15:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/open-writing-workshop-4481/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4074" data-atlas-row data-atlas-ends="2027-01-17T20:45:00Z" data-atlas-show="the-sunday-service">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">The Sunday Service</div>
+        <div class="event-time"><time datetime="2027-01-17T20:00:00+01:00">Sun, Jan 17 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse: Laietana</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-sunday-service-4074/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92640" data-atlas-row data-atlas-ends="2027-01-20T21:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-01-20T21:00:00+01:00">Wed, Jan 20 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92640/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4619" data-atlas-row data-atlas-ends="2027-01-21T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Typical Adult Behavior  • Improv Comedy</div>
+        <div class="event-time"><time datetime="2027-01-21T20:00:00+01:00">Thu, Jan 21 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4619/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4482" data-atlas-row data-atlas-ends="2027-01-23T16:00:00Z" data-atlas-show="open-writing-workshop">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Open Writing Workshop</div>
+        <div class="event-time"><time datetime="2027-01-23T15:00:00+01:00">Sat, Jan 23 · 15:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/open-writing-workshop-4482/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4075" data-atlas-row data-atlas-ends="2027-01-24T20:45:00Z" data-atlas-show="the-sunday-service">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">The Sunday Service</div>
+        <div class="event-time"><time datetime="2027-01-24T20:00:00+01:00">Sun, Jan 24 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse: Laietana</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-sunday-service-4075/">View &amp; tickets →</a>
+    </div>
+  </div>
 </div>
 <div class="event-card" id="event-66025" data-atlas-row data-atlas-ends="2027-01-25T20:30:00Z" data-atlas-show="k8cc397fda4">
   <div class="event-card-inner">
@@ -735,6 +1101,45 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/in-buona-fede-tiziano-la-bella/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92641" data-atlas-row data-atlas-ends="2027-01-27T21:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-01-27T21:00:00+01:00">Wed, Jan 27 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92641/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4620" data-atlas-row data-atlas-ends="2027-01-28T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Typical Adult Behavior  • Improv Comedy</div>
+        <div class="event-time"><time datetime="2027-01-28T20:00:00+01:00">Thu, Jan 28 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4620/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4483" data-atlas-row data-atlas-ends="2027-01-30T16:00:00Z" data-atlas-show="open-writing-workshop">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Open Writing Workshop</div>
+        <div class="event-time"><time datetime="2027-01-30T15:00:00+01:00">Sat, Jan 30 · 15:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/open-writing-workshop-4483/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -751,6 +1156,58 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
+<div class="event-card" id="event-4076" data-atlas-row data-atlas-ends="2027-01-31T20:45:00Z" data-atlas-show="the-sunday-service">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">The Sunday Service</div>
+        <div class="event-time"><time datetime="2027-01-31T20:00:00+01:00">Sun, Jan 31 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse: Laietana</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-sunday-service-4076/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92642" data-atlas-row data-atlas-ends="2027-02-03T21:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-02-03T21:00:00+01:00">Wed, Feb 3 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92642/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4621" data-atlas-row data-atlas-ends="2027-02-04T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Typical Adult Behavior  • Improv Comedy</div>
+        <div class="event-time"><time datetime="2027-02-04T20:00:00+01:00">Thu, Feb 4 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4621/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4484" data-atlas-row data-atlas-ends="2027-02-06T16:00:00Z" data-atlas-show="open-writing-workshop">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Open Writing Workshop</div>
+        <div class="event-time"><time datetime="2027-02-06T15:00:00+01:00">Sat, Feb 6 · 15:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/open-writing-workshop-4484/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
 <div class="event-card" id="event-71842" data-atlas-row data-atlas-ends="2027-02-07T18:45:00Z" data-atlas-show="k59b179876a">
   <div class="event-card-inner">
     
@@ -761,6 +1218,110 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/skincare-per-lapocalisse-laura-formenti/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4077" data-atlas-row data-atlas-ends="2027-02-07T20:45:00Z" data-atlas-show="the-sunday-service">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">The Sunday Service</div>
+        <div class="event-time"><time datetime="2027-02-07T20:00:00+01:00">Sun, Feb 7 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse: Laietana</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-sunday-service-4077/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92643" data-atlas-row data-atlas-ends="2027-02-10T21:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-02-10T21:00:00+01:00">Wed, Feb 10 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92643/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4622" data-atlas-row data-atlas-ends="2027-02-11T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Typical Adult Behavior  • Improv Comedy</div>
+        <div class="event-time"><time datetime="2027-02-11T20:00:00+01:00">Thu, Feb 11 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4622/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4485" data-atlas-row data-atlas-ends="2027-02-13T16:00:00Z" data-atlas-show="open-writing-workshop">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Open Writing Workshop</div>
+        <div class="event-time"><time datetime="2027-02-13T15:00:00+01:00">Sat, Feb 13 · 15:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/open-writing-workshop-4485/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4078" data-atlas-row data-atlas-ends="2027-02-14T20:45:00Z" data-atlas-show="the-sunday-service">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">The Sunday Service</div>
+        <div class="event-time"><time datetime="2027-02-14T20:00:00+01:00">Sun, Feb 14 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse: Laietana</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-sunday-service-4078/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92644" data-atlas-row data-atlas-ends="2027-02-17T21:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-02-17T21:00:00+01:00">Wed, Feb 17 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92644/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4623" data-atlas-row data-atlas-ends="2027-02-18T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Typical Adult Behavior  • Improv Comedy</div>
+        <div class="event-time"><time datetime="2027-02-18T20:00:00+01:00">Thu, Feb 18 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4623/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4486" data-atlas-row data-atlas-ends="2027-02-20T16:00:00Z" data-atlas-show="open-writing-workshop">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Open Writing Workshop</div>
+        <div class="event-time"><time datetime="2027-02-20T15:00:00+01:00">Sat, Feb 20 · 15:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/open-writing-workshop-4486/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -777,6 +1338,58 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
+<div class="event-card" id="event-4079" data-atlas-row data-atlas-ends="2027-02-21T20:45:00Z" data-atlas-show="the-sunday-service">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">The Sunday Service</div>
+        <div class="event-time"><time datetime="2027-02-21T20:00:00+01:00">Sun, Feb 21 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse: Laietana</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-sunday-service-4079/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92645" data-atlas-row data-atlas-ends="2027-02-24T21:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-02-24T21:00:00+01:00">Wed, Feb 24 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92645/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4624" data-atlas-row data-atlas-ends="2027-02-25T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Typical Adult Behavior  • Improv Comedy</div>
+        <div class="event-time"><time datetime="2027-02-25T20:00:00+01:00">Thu, Feb 25 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4624/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4487" data-atlas-row data-atlas-ends="2027-02-27T16:00:00Z" data-atlas-show="open-writing-workshop">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Open Writing Workshop</div>
+        <div class="event-time"><time datetime="2027-02-27T15:00:00+01:00">Sat, Feb 27 · 15:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/open-writing-workshop-4487/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
 <div class="event-card" id="event-71843" data-atlas-row data-atlas-ends="2027-02-28T18:45:00Z" data-atlas-show="kce9080eb40">
   <div class="event-card-inner">
     
@@ -787,6 +1400,110 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/articolo-1-monir-ghassem/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4080" data-atlas-row data-atlas-ends="2027-02-28T20:45:00Z" data-atlas-show="the-sunday-service">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">The Sunday Service</div>
+        <div class="event-time"><time datetime="2027-02-28T20:00:00+01:00">Sun, Feb 28 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse: Laietana</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-sunday-service-4080/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92646" data-atlas-row data-atlas-ends="2027-03-03T21:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-03-03T21:00:00+01:00">Wed, Mar 3 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92646/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4625" data-atlas-row data-atlas-ends="2027-03-04T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Typical Adult Behavior  • Improv Comedy</div>
+        <div class="event-time"><time datetime="2027-03-04T20:00:00+01:00">Thu, Mar 4 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4625/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4488" data-atlas-row data-atlas-ends="2027-03-06T16:00:00Z" data-atlas-show="open-writing-workshop">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Open Writing Workshop</div>
+        <div class="event-time"><time datetime="2027-03-06T15:00:00+01:00">Sat, Mar 6 · 15:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/open-writing-workshop-4488/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4081" data-atlas-row data-atlas-ends="2027-03-07T20:45:00Z" data-atlas-show="the-sunday-service">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">The Sunday Service</div>
+        <div class="event-time"><time datetime="2027-03-07T20:00:00+01:00">Sun, Mar 7 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse: Laietana</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-sunday-service-4081/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92647" data-atlas-row data-atlas-ends="2027-03-10T21:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-03-10T21:00:00+01:00">Wed, Mar 10 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92647/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4626" data-atlas-row data-atlas-ends="2027-03-11T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Typical Adult Behavior  • Improv Comedy</div>
+        <div class="event-time"><time datetime="2027-03-11T20:00:00+01:00">Thu, Mar 11 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4626/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4489" data-atlas-row data-atlas-ends="2027-03-13T16:00:00Z" data-atlas-show="open-writing-workshop">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Open Writing Workshop</div>
+        <div class="event-time"><time datetime="2027-03-13T15:00:00+01:00">Sat, Mar 13 · 15:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/open-writing-workshop-4489/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -803,6 +1520,19 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
+<div class="event-card" id="event-4082" data-atlas-row data-atlas-ends="2027-03-14T20:45:00Z" data-atlas-show="the-sunday-service">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">The Sunday Service</div>
+        <div class="event-time"><time datetime="2027-03-14T20:00:00+01:00">Sun, Mar 14 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse: Laietana</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-sunday-service-4082/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
 <div class="event-card" id="event-71009" data-atlas-row data-atlas-ends="2027-03-16T19:30:00Z" data-atlas-show="k067bcb07a6">
   <div class="event-card-inner">
     
@@ -813,6 +1543,45 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Venue TBA</span><span class="sep">·</span><span>the Comedy Nomad</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/the-biggest-problem-in-the-world-victor-patrascan-in-barcelona-71009/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92648" data-atlas-row data-atlas-ends="2027-03-17T21:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-03-17T21:00:00+01:00">Wed, Mar 17 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92648/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4627" data-atlas-row data-atlas-ends="2027-03-18T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Typical Adult Behavior  • Improv Comedy</div>
+        <div class="event-time"><time datetime="2027-03-18T20:00:00+01:00">Thu, Mar 18 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4627/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4490" data-atlas-row data-atlas-ends="2027-03-20T16:00:00Z" data-atlas-show="open-writing-workshop">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Open Writing Workshop</div>
+        <div class="event-time"><time datetime="2027-03-20T15:00:00+01:00">Sat, Mar 20 · 15:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/open-writing-workshop-4490/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -829,6 +1598,110 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
+<div class="event-card" id="event-4083" data-atlas-row data-atlas-ends="2027-03-21T20:45:00Z" data-atlas-show="the-sunday-service">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">The Sunday Service</div>
+        <div class="event-time"><time datetime="2027-03-21T20:00:00+01:00">Sun, Mar 21 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse: Laietana</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-sunday-service-4083/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92649" data-atlas-row data-atlas-ends="2027-03-24T21:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-03-24T21:00:00+01:00">Wed, Mar 24 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92649/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4628" data-atlas-row data-atlas-ends="2027-03-25T20:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Typical Adult Behavior  • Improv Comedy</div>
+        <div class="event-time"><time datetime="2027-03-25T20:00:00+01:00">Thu, Mar 25 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4628/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4491" data-atlas-row data-atlas-ends="2027-03-27T16:00:00Z" data-atlas-show="open-writing-workshop">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Open Writing Workshop</div>
+        <div class="event-time"><time datetime="2027-03-27T15:00:00+01:00">Sat, Mar 27 · 15:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/open-writing-workshop-4491/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4084" data-atlas-row data-atlas-ends="2027-03-28T19:45:00Z" data-atlas-show="the-sunday-service">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">The Sunday Service</div>
+        <div class="event-time"><time datetime="2027-03-28T20:00:00+02:00">Sun, Mar 28 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse: Laietana</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-sunday-service-4084/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92650" data-atlas-row data-atlas-ends="2027-03-31T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-03-31T21:00:00+02:00">Wed, Mar 31 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92650/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4629" data-atlas-row data-atlas-ends="2027-04-01T19:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Typical Adult Behavior  • Improv Comedy</div>
+        <div class="event-time"><time datetime="2027-04-01T20:00:00+02:00">Thu, Apr 1 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4629/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4492" data-atlas-row data-atlas-ends="2027-04-03T15:00:00Z" data-atlas-show="open-writing-workshop">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Open Writing Workshop</div>
+        <div class="event-time"><time datetime="2027-04-03T15:00:00+02:00">Sat, Apr 3 · 15:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/open-writing-workshop-4492/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
 <div class="event-card" id="event-72170" data-atlas-row data-atlas-ends="2027-04-04T17:30:00Z" data-atlas-show="kbcb93caf58">
   <div class="event-card-inner">
     
@@ -839,6 +1712,58 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/federica-daloi-lho-letto-su-google/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4085" data-atlas-row data-atlas-ends="2027-04-04T19:45:00Z" data-atlas-show="the-sunday-service">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">The Sunday Service</div>
+        <div class="event-time"><time datetime="2027-04-04T20:00:00+02:00">Sun, Apr 4 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse: Laietana</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-sunday-service-4085/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92651" data-atlas-row data-atlas-ends="2027-04-07T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-04-07T21:00:00+02:00">Wed, Apr 7 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92651/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4630" data-atlas-row data-atlas-ends="2027-04-08T19:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Typical Adult Behavior  • Improv Comedy</div>
+        <div class="event-time"><time datetime="2027-04-08T20:00:00+02:00">Thu, Apr 8 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4630/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4493" data-atlas-row data-atlas-ends="2027-04-10T15:00:00Z" data-atlas-show="open-writing-workshop">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Open Writing Workshop</div>
+        <div class="event-time"><time datetime="2027-04-10T15:00:00+02:00">Sat, Apr 10 · 15:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/open-writing-workshop-4493/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -855,6 +1780,97 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
+<div class="event-card" id="event-4086" data-atlas-row data-atlas-ends="2027-04-11T19:45:00Z" data-atlas-show="the-sunday-service">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">The Sunday Service</div>
+        <div class="event-time"><time datetime="2027-04-11T20:00:00+02:00">Sun, Apr 11 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse: Laietana</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-sunday-service-4086/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92652" data-atlas-row data-atlas-ends="2027-04-14T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-04-14T21:00:00+02:00">Wed, Apr 14 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92652/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4631" data-atlas-row data-atlas-ends="2027-04-15T19:45:00Z" data-atlas-show="typical-adult-behavior-improv-comedy">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Typical Adult Behavior  • Improv Comedy</div>
+        <div class="event-time"><time datetime="2027-04-15T20:00:00+02:00">Thu, Apr 15 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/typical-adult-behavior-improv-comedy-4631/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4494" data-atlas-row data-atlas-ends="2027-04-17T15:00:00Z" data-atlas-show="open-writing-workshop">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Open Writing Workshop</div>
+        <div class="event-time"><time datetime="2027-04-17T15:00:00+02:00">Sat, Apr 17 · 15:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/open-writing-workshop-4494/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-4087" data-atlas-row data-atlas-ends="2027-04-18T19:45:00Z" data-atlas-show="the-sunday-service">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">The Sunday Service</div>
+        <div class="event-time"><time datetime="2027-04-18T20:00:00+02:00">Sun, Apr 18 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse: Laietana</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-sunday-service-4087/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92653" data-atlas-row data-atlas-ends="2027-04-21T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-04-21T21:00:00+02:00">Wed, Apr 21 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92653/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-9089" data-atlas-row data-atlas-ends="2027-04-24T15:00:00Z" data-atlas-show="open-writing-workshop">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Open Writing Workshop</div>
+        <div class="event-time"><time datetime="2027-04-24T15:00:00+02:00">Sat, Apr 24 · 15:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/open-writing-workshop-9089/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
 <div class="event-card" id="event-87916" data-atlas-row data-atlas-ends="2027-04-25T18:00:00Z" data-atlas-show="k26113d6355">
   <div class="event-card-inner">
     
@@ -865,6 +1881,45 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/paolo-eskere-stand-up-comedy-in-italiano/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-9186" data-atlas-row data-atlas-ends="2027-04-25T19:45:00Z" data-atlas-show="the-sunday-service">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">The Sunday Service</div>
+        <div class="event-time"><time datetime="2027-04-25T20:00:00+02:00">Sun, Apr 25 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse: Laietana</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/the-sunday-service-9186/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92654" data-atlas-row data-atlas-ends="2027-04-28T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-04-28T21:00:00+02:00">Wed, Apr 28 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92654/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92655" data-atlas-row data-atlas-ends="2027-05-05T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-05-05T21:00:00+02:00">Wed, May 5 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92655/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -881,6 +1936,32 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
+<div class="event-card" id="event-92656" data-atlas-row data-atlas-ends="2027-05-12T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-05-12T21:00:00+02:00">Wed, May 12 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92656/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92657" data-atlas-row data-atlas-ends="2027-05-19T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-05-19T21:00:00+02:00">Wed, May 19 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92657/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
 <div class="event-card" id="event-87918" data-atlas-row data-atlas-ends="2027-05-23T18:00:00Z" data-atlas-show="k466aa9128a">
   <div class="event-card-inner">
     
@@ -891,6 +1972,19 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/laura-pusceddu/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92658" data-atlas-row data-atlas-ends="2027-05-26T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-05-26T21:00:00+02:00">Wed, May 26 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92658/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -907,6 +2001,19 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
+<div class="event-card" id="event-92659" data-atlas-row data-atlas-ends="2027-06-02T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-06-02T21:00:00+02:00">Wed, Jun 2 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92659/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
 <div class="event-card" id="event-87919" data-atlas-row data-atlas-ends="2027-06-07T19:30:00Z" data-atlas-show="kf8af6fdf26">
   <div class="event-card-inner">
     
@@ -917,6 +2024,19 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/angelo-amaro-stand-up-comedy-in-italiano/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92660" data-atlas-row data-atlas-ends="2027-06-09T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-06-09T21:00:00+02:00">Wed, Jun 9 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92660/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -933,6 +2053,19 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
+<div class="event-card" id="event-92661" data-atlas-row data-atlas-ends="2027-06-16T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-06-16T21:00:00+02:00">Wed, Jun 16 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92661/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
 <div class="event-card" id="event-87921" data-atlas-row data-atlas-ends="2027-06-20T18:00:00Z" data-atlas-show="k603f007757">
   <div class="event-card-inner">
     
@@ -946,6 +2079,19 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
+<div class="event-card" id="event-92662" data-atlas-row data-atlas-ends="2027-06-23T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-06-23T21:00:00+02:00">Wed, Jun 23 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92662/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
 <div class="event-card" id="event-119669" data-atlas-row data-atlas-ends="2027-06-27T18:00:00Z" data-atlas-show="ke27a9de6ff">
   <div class="event-card-inner">
     
@@ -956,6 +2102,123 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>The Clubhouse: Laietana &amp; Nikki&#x27;s</span><span class="sep">·</span><span>The Comedy Clubhouse</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/simona-pirozzi-stand-up-in-italiano-puo-contenere-tracce-di-napoletano/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92663" data-atlas-row data-atlas-ends="2027-06-30T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-06-30T21:00:00+02:00">Wed, Jun 30 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92663/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92664" data-atlas-row data-atlas-ends="2027-07-07T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-07-07T21:00:00+02:00">Wed, Jul 7 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92664/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92665" data-atlas-row data-atlas-ends="2027-07-14T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-07-14T21:00:00+02:00">Wed, Jul 14 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92665/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92666" data-atlas-row data-atlas-ends="2027-07-21T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-07-21T21:00:00+02:00">Wed, Jul 21 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92666/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92667" data-atlas-row data-atlas-ends="2027-07-28T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-07-28T21:00:00+02:00">Wed, Jul 28 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92667/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92668" data-atlas-row data-atlas-ends="2027-08-04T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-08-04T21:00:00+02:00">Wed, Aug 4 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92668/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92669" data-atlas-row data-atlas-ends="2027-08-11T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-08-11T21:00:00+02:00">Wed, Aug 11 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92669/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92670" data-atlas-row data-atlas-ends="2027-08-18T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-08-18T21:00:00+02:00">Wed, Aug 18 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92670/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-92671" data-atlas-row data-atlas-ends="2027-08-25T20:30:00Z" data-atlas-show="kd43d17a25b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Wednesday Night Comedy</div>
+        <div class="event-time"><time datetime="2027-08-25T21:00:00+02:00">Wed, Aug 25 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>The Comedy Clubhouse</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/wednesday-night-comedy-92671/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -994,13 +2257,6 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
-</script>
-<script>
-(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
-var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
-o();window.addEventListener('hashchange',o);
-var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
-for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

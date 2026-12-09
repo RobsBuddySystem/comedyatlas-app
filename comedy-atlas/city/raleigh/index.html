@@ -158,31 +158,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
-
-.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
-.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
-.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
-.event-group .event-card time{font-size:13px;font-weight:600}
-.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
-.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
-.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
-.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-.event-next .event-card{padding:6px 0}
-.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
-.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
-.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
-.event-more summary::-webkit-details-marker{display:none}
-.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
-.event-more[open] summary::before{content:"\2212"}
-.event-more-list{display:flex;flex-direction:column;gap:0}
-.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
-.event-day:first-child{border-top:0}
-.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
-.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
-.event-day-times .event-card{display:inline-block;padding:0}
-.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
-.time-chip:hover{background:var(--purple);color:#fff}
-.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -232,43 +207,83 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-30606" data-atlas-row data-atlas-ends="2026-12-12T00:00:00Z" data-atlas-show="k69b54c1839">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Special Event: Tacarra Williams</div>
+      <div class="event-top">
+        <div class="event-title">Special Event: Tacarra Williams</div>
+        <div class="event-time"><time datetime="2026-12-11T19:00:00-05:00">Fri, Dec 11 · 19:00</time></div>
+      </div>
       <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sun, Dec 13</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-30606" data-atlas-row data-atlas-ends="2026-12-12T00:00:00Z" data-atlas-show="k69b54c1839"><time datetime="2026-12-11T19:00:00-05:00">Fri, Dec 11 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/special-event-tacarra-williams/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-tacarra-williams/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Dec 12</span><span class="event-day-times"><div class="event-card" id="event-30608" data-atlas-row data-atlas-ends="2026-12-13T00:00:00Z" data-atlas-show="k69b54c1839"><a class="time-chip" href="/comedy-atlas/event/special-event-tacarra-williams-30608/" aria-label="Sat, Dec 12 · 19:00 – view &amp; tickets"><time datetime="2026-12-12T19:00:00-05:00">19:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Dec 13</span><span class="event-day-times"><div class="event-card" id="event-30610" data-atlas-row data-atlas-ends="2026-12-14T00:00:00Z" data-atlas-show="k69b54c1839"><a class="time-chip" href="/comedy-atlas/event/special-event-tacarra-williams-30610/" aria-label="Sun, Dec 13 · 19:00 – view &amp; tickets"><time datetime="2026-12-13T19:00:00-05:00">19:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-21037" data-atlas-row data-atlas-ends="2026-12-12T00:30:00Z" data-atlas-show="room-861-at-goodnights-ahamed-weinberg">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Room 861 at Goodnights: Ahamed Weinberg</div>
+      <div class="event-top">
+        <div class="event-title">Room 861 at Goodnights: Ahamed Weinberg</div>
+        <div class="event-time"><time datetime="2026-12-11T19:30:00-05:00">Fri, Dec 11 · 19:30</time></div>
+      </div>
       <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sun, Dec 13</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-21037" data-atlas-row data-atlas-ends="2026-12-12T00:30:00Z" data-atlas-show="room-861-at-goodnights-ahamed-weinberg"><time datetime="2026-12-11T19:30:00-05:00">Fri, Dec 11 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/room-861-at-goodnights-ahamed-weinberg/">View &amp; tickets →</a></div></div>
-      <a class="series-link" href="/comedy-atlas/show/room-861-at-goodnights-ahamed-weinberg/">About this show →</a>
+      <a class="ticket-link" href="/comedy-atlas/event/room-861-at-goodnights-ahamed-weinberg/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Dec 12</span><span class="event-day-times"><div class="event-card" id="event-21039" data-atlas-row data-atlas-ends="2026-12-13T00:30:00Z" data-atlas-show="room-861-at-goodnights-ahamed-weinberg"><a class="time-chip" href="/comedy-atlas/event/room-861-at-goodnights-ahamed-weinberg-21039/" aria-label="Sat, Dec 12 · 19:30 – view &amp; tickets"><time datetime="2026-12-12T19:30:00-05:00">19:30</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Dec 13</span><span class="event-day-times"><div class="event-card" id="event-21041" data-atlas-row data-atlas-ends="2026-12-14T00:30:00Z" data-atlas-show="room-861-at-goodnights-ahamed-weinberg"><a class="time-chip" href="/comedy-atlas/event/room-861-at-goodnights-ahamed-weinberg-21041/" aria-label="Sun, Dec 13 · 19:30 – view &amp; tickets"><time datetime="2026-12-13T19:30:00-05:00">19:30</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-30608" data-atlas-row data-atlas-ends="2026-12-13T00:00:00Z" data-atlas-show="k69b54c1839">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Tacarra Williams</div>
+        <div class="event-time"><time datetime="2026-12-12T19:00:00-05:00">Sat, Dec 12 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-tacarra-williams-30608/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
+</div>
+<div class="event-card" id="event-21039" data-atlas-row data-atlas-ends="2026-12-13T00:30:00Z" data-atlas-show="room-861-at-goodnights-ahamed-weinberg">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Room 861 at Goodnights: Ahamed Weinberg</div>
+        <div class="event-time"><time datetime="2026-12-12T19:30:00-05:00">Sat, Dec 12 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/room-861-at-goodnights-ahamed-weinberg-21039/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-30610" data-atlas-row data-atlas-ends="2026-12-14T00:00:00Z" data-atlas-show="k69b54c1839">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Tacarra Williams</div>
+        <div class="event-time"><time datetime="2026-12-13T19:00:00-05:00">Sun, Dec 13 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-tacarra-williams-30610/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-21041" data-atlas-row data-atlas-ends="2026-12-14T00:30:00Z" data-atlas-show="room-861-at-goodnights-ahamed-weinberg">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Room 861 at Goodnights: Ahamed Weinberg</div>
+        <div class="event-time"><time datetime="2026-12-13T19:30:00-05:00">Sun, Dec 13 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/room-861-at-goodnights-ahamed-weinberg-21041/">View &amp; tickets →</a>
+    </div>
+  </div>
 </div>
 <div class="event-card" id="event-21042" data-atlas-row data-atlas-ends="2026-12-16T23:30:00Z" data-atlas-show="special-event-sammy-obeid">
   <div class="event-card-inner">
@@ -283,24 +298,18 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-30625" data-atlas-row data-atlas-ends="2026-12-19T00:30:00Z" data-atlas-show="kca3ed01490">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Room 861 at Goodnights: Clint Coley</div>
+      <div class="event-top">
+        <div class="event-title">Room 861 at Goodnights: Clint Coley</div>
+        <div class="event-time"><time datetime="2026-12-18T19:30:00-05:00">Fri, Dec 18 · 19:30</time></div>
+      </div>
       <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sun, Dec 20</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-30625" data-atlas-row data-atlas-ends="2026-12-19T00:30:00Z" data-atlas-show="kca3ed01490"><time datetime="2026-12-18T19:30:00-05:00">Fri, Dec 18 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/room-861-at-goodnights-clint-coley/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/room-861-at-goodnights-clint-coley/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Dec 19</span><span class="event-day-times"><div class="event-card" id="event-30627" data-atlas-row data-atlas-ends="2026-12-20T00:30:00Z" data-atlas-show="kca3ed01490"><a class="time-chip" href="/comedy-atlas/event/room-861-at-goodnights-clint-coley-30627/" aria-label="Sat, Dec 19 · 19:30 – view &amp; tickets"><time datetime="2026-12-19T19:30:00-05:00">19:30</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Dec 20</span><span class="event-day-times"><div class="event-card" id="event-30629" data-atlas-row data-atlas-ends="2026-12-21T00:30:00Z" data-atlas-show="kca3ed01490"><a class="time-chip" href="/comedy-atlas/event/room-861-at-goodnights-clint-coley-30629/" aria-label="Sun, Dec 20 · 19:30 – view &amp; tickets"><time datetime="2026-12-20T19:30:00-05:00">19:30</time></a></div></span></div>
-    </div>
-  </details>
 </div>
 <div class="event-card" id="event-31138" data-atlas-row data-atlas-ends="2026-12-19T21:30:00Z" data-atlas-show="k42d74d1d16">
   <div class="event-card-inner">
@@ -315,61 +324,135 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-30627" data-atlas-row data-atlas-ends="2026-12-20T00:30:00Z" data-atlas-show="kca3ed01490">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Special Event: Ashley Gavin</div>
+      <div class="event-top">
+        <div class="event-title">Room 861 at Goodnights: Clint Coley</div>
+        <div class="event-time"><time datetime="2026-12-19T19:30:00-05:00">Sat, Dec 19 · 19:30</time></div>
+      </div>
       <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sun, Jan 17</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-21043" data-atlas-row data-atlas-ends="2027-01-16T00:00:00Z" data-atlas-show="special-event-ashley-gavin"><time datetime="2027-01-15T19:00:00-05:00">Fri, Jan 15 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/special-event-ashley-gavin/">View &amp; tickets →</a></div></div>
-      <a class="series-link" href="/comedy-atlas/show/special-event-ashley-gavin/">About this show →</a>
+      <a class="ticket-link" href="/comedy-atlas/event/room-861-at-goodnights-clint-coley-30627/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Jan 16</span><span class="event-day-times"><div class="event-card" id="event-21047" data-atlas-row data-atlas-ends="2027-01-17T00:00:00Z" data-atlas-show="special-event-ashley-gavin"><a class="time-chip" href="/comedy-atlas/event/special-event-ashley-gavin-21047/" aria-label="Sat, Jan 16 · 19:00 – view &amp; tickets"><time datetime="2027-01-16T19:00:00-05:00">19:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Jan 17</span><span class="event-day-times"><div class="event-card" id="event-21051" data-atlas-row data-atlas-ends="2027-01-18T00:00:00Z" data-atlas-show="special-event-ashley-gavin"><a class="time-chip" href="/comedy-atlas/event/special-event-ashley-gavin-21051/" aria-label="Sun, Jan 17 · 19:00 – view &amp; tickets"><time datetime="2027-01-17T19:00:00-05:00">19:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-30629" data-atlas-row data-atlas-ends="2026-12-21T00:30:00Z" data-atlas-show="kca3ed01490">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Room 861 at Goodnights: David Jolly</div>
+      <div class="event-top">
+        <div class="event-title">Room 861 at Goodnights: Clint Coley</div>
+        <div class="event-time"><time datetime="2026-12-20T19:30:00-05:00">Sun, Dec 20 · 19:30</time></div>
+      </div>
       <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sun, Jan 17</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-21044" data-atlas-row data-atlas-ends="2027-01-16T00:30:00Z" data-atlas-show="room-861-at-goodnights-david-jolly"><time datetime="2027-01-15T19:30:00-05:00">Fri, Jan 15 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/room-861-at-goodnights-david-jolly/">View &amp; tickets →</a></div></div>
-      <a class="series-link" href="/comedy-atlas/show/room-861-at-goodnights-david-jolly/">About this show →</a>
+      <a class="ticket-link" href="/comedy-atlas/event/room-861-at-goodnights-clint-coley-30629/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Jan 16</span><span class="event-day-times"><div class="event-card" id="event-21048" data-atlas-row data-atlas-ends="2027-01-17T00:30:00Z" data-atlas-show="room-861-at-goodnights-david-jolly"><a class="time-chip" href="/comedy-atlas/event/room-861-at-goodnights-david-jolly-21048/" aria-label="Sat, Jan 16 · 19:30 – view &amp; tickets"><time datetime="2027-01-16T19:30:00-05:00">19:30</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Jan 17</span><span class="event-day-times"><div class="event-card" id="event-21052" data-atlas-row data-atlas-ends="2027-01-18T00:30:00Z" data-atlas-show="room-861-at-goodnights-david-jolly"><a class="time-chip" href="/comedy-atlas/event/room-861-at-goodnights-david-jolly-21052/" aria-label="Sun, Jan 17 · 19:30 – view &amp; tickets"><time datetime="2027-01-17T19:30:00-05:00">19:30</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-21043" data-atlas-row data-atlas-ends="2027-01-16T00:00:00Z" data-atlas-show="special-event-ashley-gavin">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Room 861 at Goodnights: Chloe Radcliffe</div>
+      <div class="event-top">
+        <div class="event-title">Special Event: Ashley Gavin</div>
+        <div class="event-time"><time datetime="2027-01-15T19:00:00-05:00">Fri, Jan 15 · 19:00</time></div>
+      </div>
       <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
-      <div class="event-cadence">2 dates, through Sat, Jan 23</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-21053" data-atlas-row data-atlas-ends="2027-01-23T00:30:00Z" data-atlas-show="room-861-at-goodnights-chloe-radcliffe"><time datetime="2027-01-22T19:30:00-05:00">Fri, Jan 22 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/room-861-at-goodnights-chloe-radcliffe/">View &amp; tickets →</a></div></div>
-      <a class="series-link" href="/comedy-atlas/show/room-861-at-goodnights-chloe-radcliffe/">About this show →</a>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-ashley-gavin/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>1 more date</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Jan 23</span><span class="event-day-times"><div class="event-card" id="event-21055" data-atlas-row data-atlas-ends="2027-01-24T00:30:00Z" data-atlas-show="room-861-at-goodnights-chloe-radcliffe"><a class="time-chip" href="/comedy-atlas/event/room-861-at-goodnights-chloe-radcliffe-21055/" aria-label="Sat, Jan 23 · 19:30 – view &amp; tickets"><time datetime="2027-01-23T19:30:00-05:00">19:30</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-21044" data-atlas-row data-atlas-ends="2027-01-16T00:30:00Z" data-atlas-show="room-861-at-goodnights-david-jolly">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Room 861 at Goodnights: David Jolly</div>
+        <div class="event-time"><time datetime="2027-01-15T19:30:00-05:00">Fri, Jan 15 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/room-861-at-goodnights-david-jolly/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
+</div>
+<div class="event-card" id="event-21047" data-atlas-row data-atlas-ends="2027-01-17T00:00:00Z" data-atlas-show="special-event-ashley-gavin">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Ashley Gavin</div>
+        <div class="event-time"><time datetime="2027-01-16T19:00:00-05:00">Sat, Jan 16 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-ashley-gavin-21047/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-21048" data-atlas-row data-atlas-ends="2027-01-17T00:30:00Z" data-atlas-show="room-861-at-goodnights-david-jolly">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Room 861 at Goodnights: David Jolly</div>
+        <div class="event-time"><time datetime="2027-01-16T19:30:00-05:00">Sat, Jan 16 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/room-861-at-goodnights-david-jolly-21048/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-21051" data-atlas-row data-atlas-ends="2027-01-18T00:00:00Z" data-atlas-show="special-event-ashley-gavin">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Ashley Gavin</div>
+        <div class="event-time"><time datetime="2027-01-17T19:00:00-05:00">Sun, Jan 17 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-ashley-gavin-21051/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-21052" data-atlas-row data-atlas-ends="2027-01-18T00:30:00Z" data-atlas-show="room-861-at-goodnights-david-jolly">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Room 861 at Goodnights: David Jolly</div>
+        <div class="event-time"><time datetime="2027-01-17T19:30:00-05:00">Sun, Jan 17 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/room-861-at-goodnights-david-jolly-21052/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-21053" data-atlas-row data-atlas-ends="2027-01-23T00:30:00Z" data-atlas-show="room-861-at-goodnights-chloe-radcliffe">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Room 861 at Goodnights: Chloe Radcliffe</div>
+        <div class="event-time"><time datetime="2027-01-22T19:30:00-05:00">Fri, Jan 22 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/room-861-at-goodnights-chloe-radcliffe/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-21055" data-atlas-row data-atlas-ends="2027-01-24T00:30:00Z" data-atlas-show="room-861-at-goodnights-chloe-radcliffe">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Room 861 at Goodnights: Chloe Radcliffe</div>
+        <div class="event-time"><time datetime="2027-01-23T19:30:00-05:00">Sat, Jan 23 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/room-861-at-goodnights-chloe-radcliffe-21055/">View &amp; tickets →</a>
+    </div>
+  </div>
 </div>
 <div class="event-card" id="event-30507" data-atlas-row data-atlas-ends="2027-01-25T00:30:00Z" data-atlas-show="kadf1b71ca3">
   <div class="event-card-inner">
@@ -410,23 +493,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-25029" data-atlas-row data-atlas-ends="2027-02-13T00:30:00Z" data-atlas-show="k76c6f174ec">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Room 861 at Goodnights: Jessica Michelle Singleton</div>
+      <div class="event-top">
+        <div class="event-title">Room 861 at Goodnights: Jessica Michelle Singleton</div>
+        <div class="event-time"><time datetime="2027-02-12T19:30:00-05:00">Fri, Feb 12 · 19:30</time></div>
+      </div>
       <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
-      <div class="event-cadence">2 dates, through Sat, Feb 13</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-25029" data-atlas-row data-atlas-ends="2027-02-13T00:30:00Z" data-atlas-show="k76c6f174ec"><time datetime="2027-02-12T19:30:00-05:00">Fri, Feb 12 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/room-861-at-goodnights-jessica-michelle-singleton/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/room-861-at-goodnights-jessica-michelle-singleton/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>1 more date</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Feb 13</span><span class="event-day-times"><div class="event-card" id="event-25031" data-atlas-row data-atlas-ends="2027-02-14T00:30:00Z" data-atlas-show="k76c6f174ec"><a class="time-chip" href="/comedy-atlas/event/room-861-at-goodnights-jessica-michelle-singleton-25031/" aria-label="Sat, Feb 13 · 19:30 – view &amp; tickets"><time datetime="2027-02-13T19:30:00-05:00">19:30</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-25031" data-atlas-row data-atlas-ends="2027-02-14T00:30:00Z" data-atlas-show="k76c6f174ec">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Room 861 at Goodnights: Jessica Michelle Singleton</div>
+        <div class="event-time"><time datetime="2027-02-13T19:30:00-05:00">Sat, Feb 13 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/room-861-at-goodnights-jessica-michelle-singleton-25031/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
 </div>
 <div class="event-card" id="event-53610" data-atlas-row data-atlas-ends="2027-02-21T00:00:00Z" data-atlas-show="k5038990937">
   <div class="event-card-inner">
@@ -480,24 +571,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-29335" data-atlas-row data-atlas-ends="2027-04-15T23:30:00Z" data-atlas-show="kf7cb16f312">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Special Event: Chris D&#x27;Elia</div>
+      <div class="event-top">
+        <div class="event-title">Special Event: Chris D&#x27;Elia</div>
+        <div class="event-time"><time datetime="2027-04-15T19:30:00-04:00">Thu, Apr 15 · 19:30</time></div>
+      </div>
       <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sat, Apr 17</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-29335" data-atlas-row data-atlas-ends="2027-04-15T23:30:00Z" data-atlas-show="kf7cb16f312"><time datetime="2027-04-15T19:30:00-04:00">Thu, Apr 15 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/special-event-chris-d-elia-29335/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-chris-d-elia-29335/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Fri, Apr 16</span><span class="event-day-times"><div class="event-card" id="event-29336" data-atlas-row data-atlas-ends="2027-04-16T23:00:00Z" data-atlas-show="kf7cb16f312"><a class="time-chip" href="/comedy-atlas/event/special-event-chris-d-elia-29336/" aria-label="Fri, Apr 16 · 19:00 – view &amp; tickets"><time datetime="2027-04-16T19:00:00-04:00">19:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Apr 17</span><span class="event-day-times"><div class="event-card" id="event-29338" data-atlas-row data-atlas-ends="2027-04-17T23:00:00Z" data-atlas-show="kf7cb16f312"><a class="time-chip" href="/comedy-atlas/event/special-event-chris-d-elia-29338/" aria-label="Sat, Apr 17 · 19:00 – view &amp; tickets"><time datetime="2027-04-17T19:00:00-04:00">19:00</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-29336" data-atlas-row data-atlas-ends="2027-04-16T23:00:00Z" data-atlas-show="kf7cb16f312">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Chris D&#x27;Elia</div>
+        <div class="event-time"><time datetime="2027-04-16T19:00:00-04:00">Fri, Apr 16 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-chris-d-elia-29336/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
 </div>
 <div class="event-card" id="event-81832" data-atlas-row data-atlas-ends="2027-04-16T23:30:00Z" data-atlas-show="k656084b02a">
   <div class="event-card-inner">
@@ -509,6 +607,19 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Martin Marietta Center for the Performing Arts</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/bored-teachers-is-it-friday-yet-comedy-tour-81832/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-29338" data-atlas-row data-atlas-ends="2027-04-17T23:00:00Z" data-atlas-show="kf7cb16f312">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Chris D&#x27;Elia</div>
+        <div class="event-time"><time datetime="2027-04-17T19:00:00-04:00">Sat, Apr 17 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Goodnights Comedy Club</span><span class="sep">·</span><span>Goodnights Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-chris-d-elia-29338/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -586,13 +697,6 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
-</script>
-<script>
-(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
-var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
-o();window.addEventListener('hashchange',o);
-var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
-for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

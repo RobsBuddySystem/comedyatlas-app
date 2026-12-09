@@ -158,31 +158,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
-
-.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
-.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
-.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
-.event-group .event-card time{font-size:13px;font-weight:600}
-.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
-.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
-.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
-.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-.event-next .event-card{padding:6px 0}
-.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
-.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
-.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
-.event-more summary::-webkit-details-marker{display:none}
-.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
-.event-more[open] summary::before{content:"\2212"}
-.event-more-list{display:flex;flex-direction:column;gap:0}
-.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
-.event-day:first-child{border-top:0}
-.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
-.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
-.event-day-times .event-card{display:inline-block;padding:0}
-.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
-.time-chip:hover{background:var(--purple);color:#fff}
-.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -219,24 +194,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 
 <section id="atlas-city-venues"><h2 class="section-heading">Comedy venues in Indianapolis</h2><ul><li><a href="/comedy-atlas/venue/helium-comedy-club-indianapolis/">Helium Comedy Club</a> <span class="place-meta">58 upcoming shows</span></li><li>Old National Centre <span class="place-meta">12 upcoming shows</span></li><li>Clowes Memorial Hall <span class="place-meta">6 upcoming shows</span></li><li>Gainbridge Fieldhouse <span class="place-meta">3 upcoming shows</span></li><li>Howard L. Schrott Center for the Arts <span class="place-meta">3 upcoming shows</span></li><li>Shelton Auditorium at Butler Arts Center <span class="place-meta">2 upcoming shows</span></li></ul></section>
 <h2 class="section-heading">Upcoming shows</h2>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-30641" data-atlas-row data-atlas-ends="2026-12-12T00:00:00Z" data-atlas-show="k08e1f848aa">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Special Event: Ari Matti</div>
+      <div class="event-top">
+        <div class="event-title">Special Event: Ari Matti</div>
+        <div class="event-time"><time datetime="2026-12-11T19:00:00-05:00">Fri, Dec 11 · 19:00</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sun, Dec 13</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-30641" data-atlas-row data-atlas-ends="2026-12-12T00:00:00Z" data-atlas-show="k08e1f848aa"><time datetime="2026-12-11T19:00:00-05:00">Fri, Dec 11 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/special-event-ari-matti/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-ari-matti/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Dec 12</span><span class="event-day-times"><div class="event-card" id="event-30643" data-atlas-row data-atlas-ends="2026-12-13T00:00:00Z" data-atlas-show="k08e1f848aa"><a class="time-chip" href="/comedy-atlas/event/special-event-ari-matti-30643/" aria-label="Sat, Dec 12 · 19:00 – view &amp; tickets"><time datetime="2026-12-12T19:00:00-05:00">19:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Dec 13</span><span class="event-day-times"><div class="event-card" id="event-30645" data-atlas-row data-atlas-ends="2026-12-14T00:00:00Z" data-atlas-show="k08e1f848aa"><a class="time-chip" href="/comedy-atlas/event/special-event-ari-matti-30645/" aria-label="Sun, Dec 13 · 19:00 – view &amp; tickets"><time datetime="2026-12-13T19:00:00-05:00">19:00</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-30643" data-atlas-row data-atlas-ends="2026-12-13T00:00:00Z" data-atlas-show="k08e1f848aa">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Ari Matti</div>
+        <div class="event-time"><time datetime="2026-12-12T19:00:00-05:00">Sat, Dec 12 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-ari-matti-30643/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
 </div>
 <div class="event-card" id="event-52309" data-atlas-row data-atlas-ends="2026-12-13T01:00:00Z" data-atlas-show="k16e4e4ec01">
   <div class="event-card-inner">
@@ -248,6 +230,19 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Howard L. Schrott Center for the Arts</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/michael-kosta-big-dad-energy-52309/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-30645" data-atlas-row data-atlas-ends="2026-12-14T00:00:00Z" data-atlas-show="k08e1f848aa">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Ari Matti</div>
+        <div class="event-time"><time datetime="2026-12-13T19:00:00-05:00">Sun, Dec 13 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-ari-matti-30645/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -277,24 +272,18 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-24965" data-atlas-row data-atlas-ends="2026-12-18T00:30:00Z" data-atlas-show="k6a9fbd65c1">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Special Event: Chris D&#x27;Elia</div>
+      <div class="event-top">
+        <div class="event-title">Special Event: Chris D&#x27;Elia</div>
+        <div class="event-time"><time datetime="2026-12-17T19:30:00-05:00">Thu, Dec 17 · 19:30</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sat, Dec 19</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-24965" data-atlas-row data-atlas-ends="2026-12-18T00:30:00Z" data-atlas-show="k6a9fbd65c1"><time datetime="2026-12-17T19:30:00-05:00">Thu, Dec 17 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/special-event-chris-d-elia-24965/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-chris-d-elia-24965/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Fri, Dec 18</span><span class="event-day-times"><div class="event-card" id="event-24966" data-atlas-row data-atlas-ends="2026-12-19T00:00:00Z" data-atlas-show="k6a9fbd65c1"><a class="time-chip" href="/comedy-atlas/event/special-event-chris-d-elia-24966/" aria-label="Fri, Dec 18 · 19:00 – view &amp; tickets"><time datetime="2026-12-18T19:00:00-05:00">19:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Dec 19</span><span class="event-day-times"><div class="event-card" id="event-24968" data-atlas-row data-atlas-ends="2026-12-20T00:00:00Z" data-atlas-show="k6a9fbd65c1"><a class="time-chip" href="/comedy-atlas/event/special-event-chris-d-elia-24968/" aria-label="Sat, Dec 19 · 19:00 – view &amp; tickets"><time datetime="2026-12-19T19:00:00-05:00">19:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
 <div class="event-card" id="event-114750" data-atlas-row data-atlas-ends="2026-12-18T01:00:00Z" data-atlas-show="kf6612fb0e9">
   <div class="event-card-inner">
@@ -306,6 +295,32 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-roast-battle-league-114750/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-24966" data-atlas-row data-atlas-ends="2026-12-19T00:00:00Z" data-atlas-show="k6a9fbd65c1">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Chris D&#x27;Elia</div>
+        <div class="event-time"><time datetime="2026-12-18T19:00:00-05:00">Fri, Dec 18 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-chris-d-elia-24966/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-24968" data-atlas-row data-atlas-ends="2026-12-20T00:00:00Z" data-atlas-show="k6a9fbd65c1">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Chris D&#x27;Elia</div>
+        <div class="event-time"><time datetime="2026-12-19T19:00:00-05:00">Sat, Dec 19 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-chris-d-elia-24968/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -322,24 +337,44 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-32104" data-atlas-row data-atlas-ends="2026-12-27T00:00:00Z" data-atlas-show="kb37dd120a5">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Special Event: Sheryl Underwood</div>
+      <div class="event-top">
+        <div class="event-title">Special Event: Sheryl Underwood</div>
+        <div class="event-time"><time datetime="2026-12-26T19:00:00-05:00">Sat, Dec 26 · 19:00</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Mon, Dec 28</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-32104" data-atlas-row data-atlas-ends="2026-12-27T00:00:00Z" data-atlas-show="kb37dd120a5"><time datetime="2026-12-26T19:00:00-05:00">Sat, Dec 26 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/special-event-sheryl-underwood/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-sheryl-underwood/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sun, Dec 27</span><span class="event-day-times"><div class="event-card" id="event-32106" data-atlas-row data-atlas-ends="2026-12-27T23:00:00Z" data-atlas-show="kb37dd120a5"><a class="time-chip" href="/comedy-atlas/event/special-event-sheryl-underwood-32106/" aria-label="Sun, Dec 27 · 18:00 – view &amp; tickets"><time datetime="2026-12-27T18:00:00-05:00">18:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Mon, Dec 28</span><span class="event-day-times"><div class="event-card" id="event-32108" data-atlas-row data-atlas-ends="2026-12-29T00:00:00Z" data-atlas-show="kb37dd120a5"><a class="time-chip" href="/comedy-atlas/event/special-event-sheryl-underwood-32108/" aria-label="Mon, Dec 28 · 19:00 – view &amp; tickets"><time datetime="2026-12-28T19:00:00-05:00">19:00</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-32106" data-atlas-row data-atlas-ends="2026-12-27T23:00:00Z" data-atlas-show="kb37dd120a5">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Sheryl Underwood</div>
+        <div class="event-time"><time datetime="2026-12-27T18:00:00-05:00">Sun, Dec 27 · 18:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-sheryl-underwood-32106/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
+</div>
+<div class="event-card" id="event-32108" data-atlas-row data-atlas-ends="2026-12-29T00:00:00Z" data-atlas-show="kb37dd120a5">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Sheryl Underwood</div>
+        <div class="event-time"><time datetime="2026-12-28T19:00:00-05:00">Mon, Dec 28 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-sheryl-underwood-32108/">View &amp; tickets →</a>
+    </div>
+  </div>
 </div>
 <div class="event-card" id="event-79681" data-atlas-row data-atlas-ends="2026-12-30T00:30:00Z" data-atlas-show="kf9f4c88259">
   <div class="event-card-inner">
@@ -393,65 +428,109 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-37604" data-atlas-row data-atlas-ends="2027-01-02T00:00:00Z" data-atlas-show="kaae87a3871">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Helium Presents: DC Curry</div>
+      <div class="event-top">
+        <div class="event-title">Helium Presents: DC Curry</div>
+        <div class="event-time"><time datetime="2027-01-01T19:00:00-05:00">Fri, Jan 1 · 19:00</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sun, Jan 3</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-37604" data-atlas-row data-atlas-ends="2027-01-02T00:00:00Z" data-atlas-show="kaae87a3871"><time datetime="2027-01-01T19:00:00-05:00">Fri, Jan 1 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/helium-presents-dc-curry/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/helium-presents-dc-curry/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Jan 2</span><span class="event-day-times"><div class="event-card" id="event-37605" data-atlas-row data-atlas-ends="2027-01-03T00:00:00Z" data-atlas-show="kaae87a3871"><a class="time-chip" href="/comedy-atlas/event/helium-presents-dc-curry-37605/" aria-label="Sat, Jan 2 · 19:00 – view &amp; tickets"><time datetime="2027-01-02T19:00:00-05:00">19:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Jan 3</span><span class="event-day-times"><div class="event-card" id="event-37606" data-atlas-row data-atlas-ends="2027-01-04T00:00:00Z" data-atlas-show="kaae87a3871"><a class="time-chip" href="/comedy-atlas/event/helium-presents-dc-curry-37606/" aria-label="Sun, Jan 3 · 19:00 – view &amp; tickets"><time datetime="2027-01-03T19:00:00-05:00">19:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-80035" data-atlas-row data-atlas-ends="2027-01-02T00:30:00Z" data-atlas-show="k978f201515">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Upstairs at Helium: Alec Flynn</div>
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Alec Flynn</div>
+        <div class="event-time"><time datetime="2027-01-01T19:30:00-05:00">Fri, Jan 1 · 19:30</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sun, Jan 3</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-80035" data-atlas-row data-atlas-ends="2027-01-02T00:30:00Z" data-atlas-show="k978f201515"><time datetime="2027-01-01T19:30:00-05:00">Fri, Jan 1 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-alec-flynn/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-alec-flynn/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Jan 2</span><span class="event-day-times"><div class="event-card" id="event-80036" data-atlas-row data-atlas-ends="2027-01-03T00:30:00Z" data-atlas-show="k978f201515"><a class="time-chip" href="/comedy-atlas/event/upstairs-at-helium-alec-flynn-80036/" aria-label="Sat, Jan 2 · 19:30 – view &amp; tickets"><time datetime="2027-01-02T19:30:00-05:00">19:30</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Jan 3</span><span class="event-day-times"><div class="event-card" id="event-80037" data-atlas-row data-atlas-ends="2027-01-04T00:30:00Z" data-atlas-show="k978f201515"><a class="time-chip" href="/comedy-atlas/event/upstairs-at-helium-alec-flynn-80037/" aria-label="Sun, Jan 3 · 19:30 – view &amp; tickets"><time datetime="2027-01-03T19:30:00-05:00">19:30</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-37605" data-atlas-row data-atlas-ends="2027-01-03T00:00:00Z" data-atlas-show="kaae87a3871">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Special Event: Rene Vaca</div>
+      <div class="event-top">
+        <div class="event-title">Helium Presents: DC Curry</div>
+        <div class="event-time"><time datetime="2027-01-02T19:00:00-05:00">Sat, Jan 2 · 19:00</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">6 dates, through Sun, Jan 17</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-117229" data-atlas-row data-atlas-ends="2027-01-09T00:00:00Z" data-atlas-show="kdcf533be63"><time datetime="2027-01-08T19:00:00-05:00">Fri, Jan 8 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/special-event-rene-vaca-117229/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/helium-presents-dc-curry-37605/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>5 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Jan 9</span><span class="event-day-times"><div class="event-card" id="event-117230" data-atlas-row data-atlas-ends="2027-01-10T00:00:00Z" data-atlas-show="kdcf533be63"><a class="time-chip" href="/comedy-atlas/event/special-event-rene-vaca-117230/" aria-label="Sat, Jan 9 · 19:00 – view &amp; tickets"><time datetime="2027-01-09T19:00:00-05:00">19:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Jan 10</span><span class="event-day-times"><div class="event-card" id="event-117231" data-atlas-row data-atlas-ends="2027-01-11T00:00:00Z" data-atlas-show="kdcf533be63"><a class="time-chip" href="/comedy-atlas/event/special-event-rene-vaca-117231/" aria-label="Sun, Jan 10 · 19:00 – view &amp; tickets"><time datetime="2027-01-10T19:00:00-05:00">19:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Fri, Jan 15</span><span class="event-day-times"><div class="event-card" id="event-114391" data-atlas-row data-atlas-ends="2027-01-16T00:00:00Z" data-atlas-show="k8b73f751ed"><a class="time-chip" href="/comedy-atlas/event/special-event-rene-vaca/" aria-label="Fri, Jan 15 · 19:00 – view &amp; tickets"><time datetime="2027-01-15T19:00:00-05:00">19:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Jan 16</span><span class="event-day-times"><div class="event-card" id="event-114392" data-atlas-row data-atlas-ends="2027-01-17T00:00:00Z" data-atlas-show="k8b73f751ed"><a class="time-chip" href="/comedy-atlas/event/special-event-rene-vaca-114392/" aria-label="Sat, Jan 16 · 19:00 – view &amp; tickets"><time datetime="2027-01-16T19:00:00-05:00">19:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Jan 17</span><span class="event-day-times"><div class="event-card" id="event-114393" data-atlas-row data-atlas-ends="2027-01-18T00:00:00Z" data-atlas-show="k8b73f751ed"><a class="time-chip" href="/comedy-atlas/event/special-event-rene-vaca-114393/" aria-label="Sun, Jan 17 · 19:00 – view &amp; tickets"><time datetime="2027-01-17T19:00:00-05:00">19:00</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-80036" data-atlas-row data-atlas-ends="2027-01-03T00:30:00Z" data-atlas-show="k978f201515">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Alec Flynn</div>
+        <div class="event-time"><time datetime="2027-01-02T19:30:00-05:00">Sat, Jan 2 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-alec-flynn-80036/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
+</div>
+<div class="event-card" id="event-37606" data-atlas-row data-atlas-ends="2027-01-04T00:00:00Z" data-atlas-show="kaae87a3871">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Helium Presents: DC Curry</div>
+        <div class="event-time"><time datetime="2027-01-03T19:00:00-05:00">Sun, Jan 3 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/helium-presents-dc-curry-37606/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-80037" data-atlas-row data-atlas-ends="2027-01-04T00:30:00Z" data-atlas-show="k978f201515">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Alec Flynn</div>
+        <div class="event-time"><time datetime="2027-01-03T19:30:00-05:00">Sun, Jan 3 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-alec-flynn-80037/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-117229" data-atlas-row data-atlas-ends="2027-01-09T00:00:00Z" data-atlas-show="kdcf533be63">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Rene Vaca</div>
+        <div class="event-time"><time datetime="2027-01-08T19:00:00-05:00">Fri, Jan 8 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-rene-vaca-117229/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-117230" data-atlas-row data-atlas-ends="2027-01-10T00:00:00Z" data-atlas-show="kdcf533be63">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Rene Vaca</div>
+        <div class="event-time"><time datetime="2027-01-09T19:00:00-05:00">Sat, Jan 9 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-rene-vaca-117230/">View &amp; tickets →</a>
+    </div>
+  </div>
 </div>
 <div class="event-card" id="event-117806" data-atlas-row data-atlas-ends="2027-01-10T00:00:00Z" data-atlas-show="k2259cdedb6">
   <div class="event-card-inner">
@@ -463,6 +542,19 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/helium-presents-christopher-titus-raised-by-wolves/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-117231" data-atlas-row data-atlas-ends="2027-01-11T00:00:00Z" data-atlas-show="kdcf533be63">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Rene Vaca</div>
+        <div class="event-time"><time datetime="2027-01-10T19:00:00-05:00">Sun, Jan 10 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-rene-vaca-117231/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -492,24 +584,83 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-114391" data-atlas-row data-atlas-ends="2027-01-16T00:00:00Z" data-atlas-show="k8b73f751ed">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Upstairs at Helium: Mary Radzinski</div>
+      <div class="event-top">
+        <div class="event-title">Special Event: René Vaca</div>
+        <div class="event-time"><time datetime="2027-01-15T19:00:00-05:00">Fri, Jan 15 · 19:00</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sun, Jan 17</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-37881" data-atlas-row data-atlas-ends="2027-01-16T00:30:00Z" data-atlas-show="k8689c16e80"><time datetime="2027-01-15T19:30:00-05:00">Fri, Jan 15 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-mary-radzinski/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-rene-vaca/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Jan 16</span><span class="event-day-times"><div class="event-card" id="event-37882" data-atlas-row data-atlas-ends="2027-01-17T00:30:00Z" data-atlas-show="k8689c16e80"><a class="time-chip" href="/comedy-atlas/event/upstairs-at-helium-mary-radzinski-37882/" aria-label="Sat, Jan 16 · 19:30 – view &amp; tickets"><time datetime="2027-01-16T19:30:00-05:00">19:30</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Jan 17</span><span class="event-day-times"><div class="event-card" id="event-37883" data-atlas-row data-atlas-ends="2027-01-18T00:30:00Z" data-atlas-show="k8689c16e80"><a class="time-chip" href="/comedy-atlas/event/upstairs-at-helium-mary-radzinski-37883/" aria-label="Sun, Jan 17 · 19:30 – view &amp; tickets"><time datetime="2027-01-17T19:30:00-05:00">19:30</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-37881" data-atlas-row data-atlas-ends="2027-01-16T00:30:00Z" data-atlas-show="k8689c16e80">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Mary Radzinski</div>
+        <div class="event-time"><time datetime="2027-01-15T19:30:00-05:00">Fri, Jan 15 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-mary-radzinski/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
+</div>
+<div class="event-card" id="event-114392" data-atlas-row data-atlas-ends="2027-01-17T00:00:00Z" data-atlas-show="k8b73f751ed">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: René Vaca</div>
+        <div class="event-time"><time datetime="2027-01-16T19:00:00-05:00">Sat, Jan 16 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-rene-vaca-114392/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-37882" data-atlas-row data-atlas-ends="2027-01-17T00:30:00Z" data-atlas-show="k8689c16e80">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Mary Radzinski</div>
+        <div class="event-time"><time datetime="2027-01-16T19:30:00-05:00">Sat, Jan 16 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-mary-radzinski-37882/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-114393" data-atlas-row data-atlas-ends="2027-01-18T00:00:00Z" data-atlas-show="k8b73f751ed">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: René Vaca</div>
+        <div class="event-time"><time datetime="2027-01-17T19:00:00-05:00">Sun, Jan 17 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-rene-vaca-114393/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-37883" data-atlas-row data-atlas-ends="2027-01-18T00:30:00Z" data-atlas-show="k8689c16e80">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Mary Radzinski</div>
+        <div class="event-time"><time datetime="2027-01-17T19:30:00-05:00">Sun, Jan 17 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-mary-radzinski-37883/">View &amp; tickets →</a>
+    </div>
+  </div>
 </div>
 <div class="event-card" id="event-59533" data-atlas-row data-atlas-ends="2027-01-21T00:30:00Z" data-atlas-show="kb82e27145a">
   <div class="event-card-inner">
@@ -537,24 +688,44 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-59534" data-atlas-row data-atlas-ends="2027-01-22T01:00:00Z" data-atlas-show="k9bd79d39ce">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Upstairs at Helium: Dan Docimo</div>
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Dan Docimo</div>
+        <div class="event-time"><time datetime="2027-01-21T20:00:00-05:00">Thu, Jan 21 · 20:00</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sat, Jan 23</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-59534" data-atlas-row data-atlas-ends="2027-01-22T01:00:00Z" data-atlas-show="k9bd79d39ce"><time datetime="2027-01-21T20:00:00-05:00">Thu, Jan 21 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-dan-docimo/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-dan-docimo/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Fri, Jan 22</span><span class="event-day-times"><div class="event-card" id="event-59535" data-atlas-row data-atlas-ends="2027-01-23T00:30:00Z" data-atlas-show="k9bd79d39ce"><a class="time-chip" href="/comedy-atlas/event/upstairs-at-helium-dan-docimo-59535/" aria-label="Fri, Jan 22 · 19:30 – view &amp; tickets"><time datetime="2027-01-22T19:30:00-05:00">19:30</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Jan 23</span><span class="event-day-times"><div class="event-card" id="event-59536" data-atlas-row data-atlas-ends="2027-01-24T00:30:00Z" data-atlas-show="k9bd79d39ce"><a class="time-chip" href="/comedy-atlas/event/upstairs-at-helium-dan-docimo-59536/" aria-label="Sat, Jan 23 · 19:30 – view &amp; tickets"><time datetime="2027-01-23T19:30:00-05:00">19:30</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-59535" data-atlas-row data-atlas-ends="2027-01-23T00:30:00Z" data-atlas-show="k9bd79d39ce">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Dan Docimo</div>
+        <div class="event-time"><time datetime="2027-01-22T19:30:00-05:00">Fri, Jan 22 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-dan-docimo-59535/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
+</div>
+<div class="event-card" id="event-59536" data-atlas-row data-atlas-ends="2027-01-24T00:30:00Z" data-atlas-show="k9bd79d39ce">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Dan Docimo</div>
+        <div class="event-time"><time datetime="2027-01-23T19:30:00-05:00">Sat, Jan 23 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-dan-docimo-59536/">View &amp; tickets →</a>
+    </div>
+  </div>
 </div>
 <div class="event-card" id="event-81693" data-atlas-row data-atlas-ends="2027-01-24T00:30:00Z" data-atlas-show="k726dc32012">
   <div class="event-card-inner">
@@ -582,62 +753,70 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-66369" data-atlas-row data-atlas-ends="2027-01-29T00:30:00Z" data-atlas-show="k3553471231">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Special Event: Akaash Singh</div>
+      <div class="event-top">
+        <div class="event-title">Special Event: Akaash Singh</div>
+        <div class="event-time"><time datetime="2027-01-28T19:30:00-05:00">Thu, Jan 28 · 19:30</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sat, Jan 30</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-66369" data-atlas-row data-atlas-ends="2027-01-29T00:30:00Z" data-atlas-show="k3553471231"><time datetime="2027-01-28T19:30:00-05:00">Thu, Jan 28 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/special-event-akaash-singh/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-akaash-singh/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Fri, Jan 29</span><span class="event-day-times"><div class="event-card" id="event-66371" data-atlas-row data-atlas-ends="2027-01-30T00:00:00Z" data-atlas-show="k3553471231"><a class="time-chip" href="/comedy-atlas/event/special-event-akaash-singh-66371/" aria-label="Fri, Jan 29 · 19:00 – view &amp; tickets"><time datetime="2027-01-29T19:00:00-05:00">19:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Jan 30</span><span class="event-day-times"><div class="event-card" id="event-66373" data-atlas-row data-atlas-ends="2027-01-31T00:00:00Z" data-atlas-show="k3553471231"><a class="time-chip" href="/comedy-atlas/event/special-event-akaash-singh-66373/" aria-label="Sat, Jan 30 · 19:00 – view &amp; tickets"><time datetime="2027-01-30T19:00:00-05:00">19:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-66370" data-atlas-row data-atlas-ends="2027-01-29T01:00:00Z" data-atlas-show="k817cbfe7d4">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Upstairs at Helium: Jack Shaw</div>
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Jack Shaw</div>
+        <div class="event-time"><time datetime="2027-01-28T20:00:00-05:00">Thu, Jan 28 · 20:00</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sat, Jan 30</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-66370" data-atlas-row data-atlas-ends="2027-01-29T01:00:00Z" data-atlas-show="k817cbfe7d4"><time datetime="2027-01-28T20:00:00-05:00">Thu, Jan 28 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-jack-shaw/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-jack-shaw/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Fri, Jan 29</span><span class="event-day-times"><div class="event-card" id="event-66372" data-atlas-row data-atlas-ends="2027-01-30T00:30:00Z" data-atlas-show="k817cbfe7d4"><a class="time-chip" href="/comedy-atlas/event/upstairs-at-helium-jack-shaw-66372/" aria-label="Fri, Jan 29 · 19:30 – view &amp; tickets"><time datetime="2027-01-29T19:30:00-05:00">19:30</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Jan 30</span><span class="event-day-times"><div class="event-card" id="event-66374" data-atlas-row data-atlas-ends="2027-01-31T00:30:00Z" data-atlas-show="k817cbfe7d4"><a class="time-chip" href="/comedy-atlas/event/upstairs-at-helium-jack-shaw-66374/" aria-label="Sat, Jan 30 · 19:30 – view &amp; tickets"><time datetime="2027-01-30T19:30:00-05:00">19:30</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-66371" data-atlas-row data-atlas-ends="2027-01-30T00:00:00Z" data-atlas-show="k3553471231">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Special Event: Damon Wayans Jr.</div>
+      <div class="event-top">
+        <div class="event-title">Special Event: Akaash Singh</div>
+        <div class="event-time"><time datetime="2027-01-29T19:00:00-05:00">Fri, Jan 29 · 19:00</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sun, Jan 31</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-86745" data-atlas-row data-atlas-ends="2027-01-30T00:00:00Z" data-atlas-show="k8ea9ed1d27"><time datetime="2027-01-29T19:00:00-05:00">Fri, Jan 29 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/special-event-damon-wayans-jr/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-akaash-singh-66371/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Jan 30</span><span class="event-day-times"><div class="event-card" id="event-86746" data-atlas-row data-atlas-ends="2027-01-31T00:00:00Z" data-atlas-show="k8ea9ed1d27"><a class="time-chip" href="/comedy-atlas/event/special-event-damon-wayans-jr-86746/" aria-label="Sat, Jan 30 · 19:00 – view &amp; tickets"><time datetime="2027-01-30T19:00:00-05:00">19:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Jan 31</span><span class="event-day-times"><div class="event-card" id="event-86747" data-atlas-row data-atlas-ends="2027-02-01T00:00:00Z" data-atlas-show="k8ea9ed1d27"><a class="time-chip" href="/comedy-atlas/event/special-event-damon-wayans-jr-86747/" aria-label="Sun, Jan 31 · 19:00 – view &amp; tickets"><time datetime="2027-01-31T19:00:00-05:00">19:00</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-86745" data-atlas-row data-atlas-ends="2027-01-30T00:00:00Z" data-atlas-show="k8ea9ed1d27">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Damon Wayans Jr.</div>
+        <div class="event-time"><time datetime="2027-01-29T19:00:00-05:00">Fri, Jan 29 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-damon-wayans-jr/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
+</div>
+<div class="event-card" id="event-66372" data-atlas-row data-atlas-ends="2027-01-30T00:30:00Z" data-atlas-show="k817cbfe7d4">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Jack Shaw</div>
+        <div class="event-time"><time datetime="2027-01-29T19:30:00-05:00">Fri, Jan 29 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-jack-shaw-66372/">View &amp; tickets →</a>
+    </div>
+  </div>
 </div>
 <div class="event-card" id="event-76144" data-atlas-row data-atlas-ends="2027-01-30T21:00:00Z" data-atlas-show="k4265173ed3">
   <div class="event-card-inner">
@@ -652,6 +831,32 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
+<div class="event-card" id="event-66373" data-atlas-row data-atlas-ends="2027-01-31T00:00:00Z" data-atlas-show="k3553471231">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Akaash Singh</div>
+        <div class="event-time"><time datetime="2027-01-30T19:00:00-05:00">Sat, Jan 30 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-akaash-singh-66373/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-86746" data-atlas-row data-atlas-ends="2027-01-31T00:00:00Z" data-atlas-show="k8ea9ed1d27">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Damon Wayans Jr.</div>
+        <div class="event-time"><time datetime="2027-01-30T19:00:00-05:00">Sat, Jan 30 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-damon-wayans-jr-86746/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
 <div class="event-card" id="event-53342" data-atlas-row data-atlas-ends="2027-01-31T00:30:00Z" data-atlas-show="kcb8fd260e7">
   <div class="event-card-inner">
     
@@ -662,6 +867,32 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Shelton Auditorium at Butler Arts Center</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/david-nihill-taking-tangents-tour-53342/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-66374" data-atlas-row data-atlas-ends="2027-01-31T00:30:00Z" data-atlas-show="k817cbfe7d4">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Jack Shaw</div>
+        <div class="event-time"><time datetime="2027-01-30T19:30:00-05:00">Sat, Jan 30 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-jack-shaw-66374/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-86747" data-atlas-row data-atlas-ends="2027-02-01T00:00:00Z" data-atlas-show="k8ea9ed1d27">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Damon Wayans Jr.</div>
+        <div class="event-time"><time datetime="2027-01-31T19:00:00-05:00">Sun, Jan 31 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-damon-wayans-jr-86747/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -704,24 +935,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-23659" data-atlas-row data-atlas-ends="2027-02-05T00:30:00Z" data-atlas-show="special-event-lucas-zelnick">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Special Event: Lucas Zelnick</div>
+      <div class="event-top">
+        <div class="event-title">Special Event: Lucas Zelnick</div>
+        <div class="event-time"><time datetime="2027-02-04T19:30:00-05:00">Thu, Feb 4 · 19:30</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sat, Feb 6</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-23659" data-atlas-row data-atlas-ends="2027-02-05T00:30:00Z" data-atlas-show="special-event-lucas-zelnick"><time datetime="2027-02-04T19:30:00-05:00">Thu, Feb 4 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/special-event-lucas-zelnick-23659/">View &amp; tickets →</a></div></div>
-      <a class="series-link" href="/comedy-atlas/show/special-event-lucas-zelnick/">About this show →</a>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-lucas-zelnick-23659/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Fri, Feb 5</span><span class="event-day-times"><div class="event-card" id="event-23658" data-atlas-row data-atlas-ends="2027-02-06T00:00:00Z" data-atlas-show="special-event-lucas-zelnick"><a class="time-chip" href="/comedy-atlas/event/special-event-lucas-zelnick-23658/" aria-label="Fri, Feb 5 · 19:00 – view &amp; tickets"><time datetime="2027-02-05T19:00:00-05:00">19:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Feb 6</span><span class="event-day-times"><div class="event-card" id="event-23657" data-atlas-row data-atlas-ends="2027-02-07T00:00:00Z" data-atlas-show="special-event-lucas-zelnick"><a class="time-chip" href="/comedy-atlas/event/special-event-lucas-zelnick/" aria-label="Sat, Feb 6 · 19:00 – view &amp; tickets"><time datetime="2027-02-06T19:00:00-05:00">19:00</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-23658" data-atlas-row data-atlas-ends="2027-02-06T00:00:00Z" data-atlas-show="special-event-lucas-zelnick">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Lucas Zelnick</div>
+        <div class="event-time"><time datetime="2027-02-05T19:00:00-05:00">Fri, Feb 5 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-lucas-zelnick-23658/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
 </div>
 <div class="event-card" id="event-53400" data-atlas-row data-atlas-ends="2027-02-06T00:00:00Z" data-atlas-show="k577a5d8849">
   <div class="event-card-inner">
@@ -733,6 +971,19 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Old National Centre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/jeff-dunham-inappropriate-contact-53400/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-23657" data-atlas-row data-atlas-ends="2027-02-07T00:00:00Z" data-atlas-show="special-event-lucas-zelnick">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Lucas Zelnick</div>
+        <div class="event-time"><time datetime="2027-02-06T19:00:00-05:00">Sat, Feb 6 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-lucas-zelnick/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -827,61 +1078,109 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-80038" data-atlas-row data-atlas-ends="2027-02-18T00:30:00Z" data-atlas-show="k4d697ee1bc">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Special Event: AJ Wilkerson</div>
+      <div class="event-top">
+        <div class="event-title">Special Event: AJ Wilkerson</div>
+        <div class="event-time"><time datetime="2027-02-17T19:30:00-05:00">Wed, Feb 17 · 19:30</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">2 dates, through Thu, Feb 18</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-80038" data-atlas-row data-atlas-ends="2027-02-18T00:30:00Z" data-atlas-show="k4d697ee1bc"><time datetime="2027-02-17T19:30:00-05:00">Wed, Feb 17 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/special-event-aj-wilkerson/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-aj-wilkerson/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>1 more date</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Thu, Feb 18</span><span class="event-day-times"><div class="event-card" id="event-80039" data-atlas-row data-atlas-ends="2027-02-19T00:30:00Z" data-atlas-show="k4d697ee1bc"><a class="time-chip" href="/comedy-atlas/event/special-event-aj-wilkerson-80039/" aria-label="Thu, Feb 18 · 19:30 – view &amp; tickets"><time datetime="2027-02-18T19:30:00-05:00">19:30</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-80039" data-atlas-row data-atlas-ends="2027-02-19T00:30:00Z" data-atlas-show="k4d697ee1bc">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Upstairs at Helium: Brendan Sagalow</div>
+      <div class="event-top">
+        <div class="event-title">Special Event: AJ Wilkerson</div>
+        <div class="event-time"><time datetime="2027-02-18T19:30:00-05:00">Thu, Feb 18 · 19:30</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sat, Feb 20</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-74540" data-atlas-row data-atlas-ends="2027-02-19T01:00:00Z" data-atlas-show="k6a9c9b6ffc"><time datetime="2027-02-18T20:00:00-05:00">Thu, Feb 18 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-brendan-sagalow/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-aj-wilkerson-80039/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Fri, Feb 19</span><span class="event-day-times"><div class="event-card" id="event-74541" data-atlas-row data-atlas-ends="2027-02-20T00:30:00Z" data-atlas-show="k6a9c9b6ffc"><a class="time-chip" href="/comedy-atlas/event/upstairs-at-helium-brendan-sagalow-74541/" aria-label="Fri, Feb 19 · 19:30 – view &amp; tickets"><time datetime="2027-02-19T19:30:00-05:00">19:30</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Feb 20</span><span class="event-day-times"><div class="event-card" id="event-74542" data-atlas-row data-atlas-ends="2027-02-21T00:30:00Z" data-atlas-show="k6a9c9b6ffc"><a class="time-chip" href="/comedy-atlas/event/upstairs-at-helium-brendan-sagalow-74542/" aria-label="Sat, Feb 20 · 19:30 – view &amp; tickets"><time datetime="2027-02-20T19:30:00-05:00">19:30</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-74540" data-atlas-row data-atlas-ends="2027-02-19T01:00:00Z" data-atlas-show="k6a9c9b6ffc">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Special Event: Tisha Campbell</div>
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Brendan Sagalow</div>
+        <div class="event-time"><time datetime="2027-02-18T20:00:00-05:00">Thu, Feb 18 · 20:00</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sun, Feb 21</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-80040" data-atlas-row data-atlas-ends="2027-02-20T00:00:00Z" data-atlas-show="ka5df3552a3"><time datetime="2027-02-19T19:00:00-05:00">Fri, Feb 19 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/special-event-tisha-campbell-80040/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-brendan-sagalow/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Feb 20</span><span class="event-day-times"><div class="event-card" id="event-80041" data-atlas-row data-atlas-ends="2027-02-21T00:00:00Z" data-atlas-show="ka5df3552a3"><a class="time-chip" href="/comedy-atlas/event/special-event-tisha-campbell-80041/" aria-label="Sat, Feb 20 · 19:00 – view &amp; tickets"><time datetime="2027-02-20T19:00:00-05:00">19:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Feb 21</span><span class="event-day-times"><div class="event-card" id="event-80042" data-atlas-row data-atlas-ends="2027-02-22T00:00:00Z" data-atlas-show="ka5df3552a3"><a class="time-chip" href="/comedy-atlas/event/special-event-tisha-campbell-80042/" aria-label="Sun, Feb 21 · 19:00 – view &amp; tickets"><time datetime="2027-02-21T19:00:00-05:00">19:00</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-80040" data-atlas-row data-atlas-ends="2027-02-20T00:00:00Z" data-atlas-show="ka5df3552a3">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Tisha Campbell</div>
+        <div class="event-time"><time datetime="2027-02-19T19:00:00-05:00">Fri, Feb 19 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-tisha-campbell-80040/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
+</div>
+<div class="event-card" id="event-74541" data-atlas-row data-atlas-ends="2027-02-20T00:30:00Z" data-atlas-show="k6a9c9b6ffc">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Brendan Sagalow</div>
+        <div class="event-time"><time datetime="2027-02-19T19:30:00-05:00">Fri, Feb 19 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-brendan-sagalow-74541/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-80041" data-atlas-row data-atlas-ends="2027-02-21T00:00:00Z" data-atlas-show="ka5df3552a3">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Tisha Campbell</div>
+        <div class="event-time"><time datetime="2027-02-20T19:00:00-05:00">Sat, Feb 20 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-tisha-campbell-80041/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-74542" data-atlas-row data-atlas-ends="2027-02-21T00:30:00Z" data-atlas-show="k6a9c9b6ffc">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Brendan Sagalow</div>
+        <div class="event-time"><time datetime="2027-02-20T19:30:00-05:00">Sat, Feb 20 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-brendan-sagalow-74542/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-80042" data-atlas-row data-atlas-ends="2027-02-22T00:00:00Z" data-atlas-show="ka5df3552a3">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Tisha Campbell</div>
+        <div class="event-time"><time datetime="2027-02-21T19:00:00-05:00">Sun, Feb 21 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-tisha-campbell-80042/">View &amp; tickets →</a>
+    </div>
+  </div>
 </div>
 <div class="event-card" id="event-31679" data-atlas-row data-atlas-ends="2027-02-22T00:30:00Z" data-atlas-show="k2f35c926c1">
   <div class="event-card-inner">
@@ -909,42 +1208,44 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-37927" data-atlas-row data-atlas-ends="2027-02-27T00:00:00Z" data-atlas-show="k78190768e1">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Special Event: Kelsey Cook</div>
+      <div class="event-top">
+        <div class="event-title">Special Event: Kelsey Cook</div>
+        <div class="event-time"><time datetime="2027-02-26T19:00:00-05:00">Fri, Feb 26 · 19:00</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">2 dates, through Sat, Feb 27</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-37927" data-atlas-row data-atlas-ends="2027-02-27T00:00:00Z" data-atlas-show="k78190768e1"><time datetime="2027-02-26T19:00:00-05:00">Fri, Feb 26 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/special-event-kelsey-cook-37927/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-kelsey-cook-37927/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>1 more date</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Feb 27</span><span class="event-day-times"><div class="event-card" id="event-37928" data-atlas-row data-atlas-ends="2027-02-27T23:00:00Z" data-atlas-show="k78190768e1"><a class="time-chip" href="/comedy-atlas/event/special-event-kelsey-cook-37928/" aria-label="Sat, Feb 27 · 18:00 – view &amp; tickets"><time datetime="2027-02-27T18:00:00-05:00">18:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-81189" data-atlas-row data-atlas-ends="2027-02-27T00:30:00Z" data-atlas-show="ka82448f6dd">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Upstairs at Helium: Sureni Weerasekera</div>
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Sureni Weerasekera</div>
+        <div class="event-time"><time datetime="2027-02-26T19:30:00-05:00">Fri, Feb 26 · 19:30</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sun, Feb 28</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-81189" data-atlas-row data-atlas-ends="2027-02-27T00:30:00Z" data-atlas-show="ka82448f6dd"><time datetime="2027-02-26T19:30:00-05:00">Fri, Feb 26 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-sureni-weerasekera/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-sureni-weerasekera/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Feb 27</span><span class="event-day-times"><div class="event-card" id="event-81190" data-atlas-row data-atlas-ends="2027-02-28T00:30:00Z" data-atlas-show="ka82448f6dd"><a class="time-chip" href="/comedy-atlas/event/upstairs-at-helium-sureni-weerasekera-81190/" aria-label="Sat, Feb 27 · 19:30 – view &amp; tickets"><time datetime="2027-02-27T19:30:00-05:00">19:30</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Feb 28</span><span class="event-day-times"><div class="event-card" id="event-81191" data-atlas-row data-atlas-ends="2027-03-01T00:30:00Z" data-atlas-show="ka82448f6dd"><a class="time-chip" href="/comedy-atlas/event/upstairs-at-helium-sureni-weerasekera-81191/" aria-label="Sun, Feb 28 · 19:30 – view &amp; tickets"><time datetime="2027-02-28T19:30:00-05:00">19:30</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-37928" data-atlas-row data-atlas-ends="2027-02-27T23:00:00Z" data-atlas-show="k78190768e1">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Kelsey Cook</div>
+        <div class="event-time"><time datetime="2027-02-27T18:00:00-05:00">Sat, Feb 27 · 18:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-kelsey-cook-37928/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
 </div>
 <div class="event-card" id="event-71606" data-atlas-row data-atlas-ends="2027-02-28T00:00:00Z" data-atlas-show="ka68de3ca87">
   <div class="event-card-inner">
@@ -956,6 +1257,19 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Howard L. Schrott Center for the Arts</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/laura-clery-s-happy-ending-tour-71606/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-81190" data-atlas-row data-atlas-ends="2027-02-28T00:30:00Z" data-atlas-show="ka82448f6dd">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Sureni Weerasekera</div>
+        <div class="event-time"><time datetime="2027-02-27T19:30:00-05:00">Sat, Feb 27 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-sureni-weerasekera-81190/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -985,6 +1299,19 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
+<div class="event-card" id="event-81191" data-atlas-row data-atlas-ends="2027-03-01T00:30:00Z" data-atlas-show="ka82448f6dd">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Sureni Weerasekera</div>
+        <div class="event-time"><time datetime="2027-02-28T19:30:00-05:00">Sun, Feb 28 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-sureni-weerasekera-81191/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
 <div class="event-card" id="event-86749" data-atlas-row data-atlas-ends="2027-03-03T00:30:00Z" data-atlas-show="kd251398ef0">
   <div class="event-card-inner">
     
@@ -998,24 +1325,18 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-114399" data-atlas-row data-atlas-ends="2027-03-05T00:30:00Z" data-atlas-show="k157cf61df5">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Special Event: Ron Funches</div>
+      <div class="event-top">
+        <div class="event-title">Special Event: Ron Funches</div>
+        <div class="event-time"><time datetime="2027-03-04T19:30:00-05:00">Thu, Mar 4 · 19:30</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sat, Mar 6</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-114399" data-atlas-row data-atlas-ends="2027-03-05T00:30:00Z" data-atlas-show="k157cf61df5"><time datetime="2027-03-04T19:30:00-05:00">Thu, Mar 4 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/special-event-ron-funches-114399/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-ron-funches-114399/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Fri, Mar 5</span><span class="event-day-times"><div class="event-card" id="event-114400" data-atlas-row data-atlas-ends="2027-03-06T00:00:00Z" data-atlas-show="k157cf61df5"><a class="time-chip" href="/comedy-atlas/event/special-event-ron-funches-114400/" aria-label="Fri, Mar 5 · 19:00 – view &amp; tickets"><time datetime="2027-03-05T19:00:00-05:00">19:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Mar 6</span><span class="event-day-times"><div class="event-card" id="event-114401" data-atlas-row data-atlas-ends="2027-03-07T00:00:00Z" data-atlas-show="k157cf61df5"><a class="time-chip" href="/comedy-atlas/event/special-event-ron-funches-114401/" aria-label="Sat, Mar 6 · 19:00 – view &amp; tickets"><time datetime="2027-03-06T19:00:00-05:00">19:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
 <div class="event-card" id="event-66866" data-atlas-row data-atlas-ends="2027-03-05T01:00:00Z" data-atlas-show="kab99c65a32">
   <div class="event-card-inner">
@@ -1030,24 +1351,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-114400" data-atlas-row data-atlas-ends="2027-03-06T00:00:00Z" data-atlas-show="k157cf61df5">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Upstairs at Helium: Josh Gondelman</div>
+      <div class="event-top">
+        <div class="event-title">Special Event: Ron Funches</div>
+        <div class="event-time"><time datetime="2027-03-05T19:00:00-05:00">Fri, Mar 5 · 19:00</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sun, Mar 7</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-86750" data-atlas-row data-atlas-ends="2027-03-06T00:30:00Z" data-atlas-show="kdfa89842ee"><time datetime="2027-03-05T19:30:00-05:00">Fri, Mar 5 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-josh-gondelman/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-ron-funches-114400/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Mar 6</span><span class="event-day-times"><div class="event-card" id="event-86751" data-atlas-row data-atlas-ends="2027-03-07T00:30:00Z" data-atlas-show="kdfa89842ee"><a class="time-chip" href="/comedy-atlas/event/upstairs-at-helium-josh-gondelman-86751/" aria-label="Sat, Mar 6 · 19:30 – view &amp; tickets"><time datetime="2027-03-06T19:30:00-05:00">19:30</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sun, Mar 7</span><span class="event-day-times"><div class="event-card" id="event-86752" data-atlas-row data-atlas-ends="2027-03-08T00:30:00Z" data-atlas-show="kdfa89842ee"><a class="time-chip" href="/comedy-atlas/event/upstairs-at-helium-josh-gondelman-86752/" aria-label="Sun, Mar 7 · 19:30 – view &amp; tickets"><time datetime="2027-03-07T19:30:00-05:00">19:30</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-86750" data-atlas-row data-atlas-ends="2027-03-06T00:30:00Z" data-atlas-show="kdfa89842ee">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Josh Gondelman</div>
+        <div class="event-time"><time datetime="2027-03-05T19:30:00-05:00">Fri, Mar 5 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-josh-gondelman/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
 </div>
 <div class="event-card" id="event-53776" data-atlas-row data-atlas-ends="2027-03-06T23:00:00Z" data-atlas-show="k2781e019d9">
   <div class="event-card-inner">
@@ -1059,6 +1387,45 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Howard L. Schrott Center for the Arts</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/geoffrey-asmus-53776/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-114401" data-atlas-row data-atlas-ends="2027-03-07T00:00:00Z" data-atlas-show="k157cf61df5">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Ron Funches</div>
+        <div class="event-time"><time datetime="2027-03-06T19:00:00-05:00">Sat, Mar 6 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-ron-funches-114401/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-86751" data-atlas-row data-atlas-ends="2027-03-07T00:30:00Z" data-atlas-show="kdfa89842ee">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Josh Gondelman</div>
+        <div class="event-time"><time datetime="2027-03-06T19:30:00-05:00">Sat, Mar 6 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-josh-gondelman-86751/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-86752" data-atlas-row data-atlas-ends="2027-03-08T00:30:00Z" data-atlas-show="kdfa89842ee">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Josh Gondelman</div>
+        <div class="event-time"><time datetime="2027-03-07T19:30:00-05:00">Sun, Mar 7 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-josh-gondelman-86752/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1114,61 +1481,83 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-64340" data-atlas-row data-atlas-ends="2027-03-19T23:00:00Z" data-atlas-show="k7c270538aa">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Special Event: Nurse Blake</div>
+      <div class="event-top">
+        <div class="event-title">Special Event: Nurse Blake</div>
+        <div class="event-time"><time datetime="2027-03-19T19:00:00-04:00">Fri, Mar 19 · 19:00</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">2 dates, through Sat, Mar 20</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-64340" data-atlas-row data-atlas-ends="2027-03-19T23:00:00Z" data-atlas-show="k7c270538aa"><time datetime="2027-03-19T19:00:00-04:00">Fri, Mar 19 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/special-event-nurse-blake/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-nurse-blake/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>1 more date</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Mar 20</span><span class="event-day-times"><div class="event-card" id="event-64341" data-atlas-row data-atlas-ends="2027-03-21T01:30:00Z" data-atlas-show="k7c270538aa"><a class="time-chip" href="/comedy-atlas/event/special-event-nurse-blake-64341/" aria-label="Sat, Mar 20 · 21:30 – view &amp; tickets"><time datetime="2027-03-20T21:30:00-04:00">21:30</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-64341" data-atlas-row data-atlas-ends="2027-03-21T01:30:00Z" data-atlas-show="k7c270538aa">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Special Event: Vinny G</div>
+      <div class="event-top">
+        <div class="event-title">Special Event: Nurse Blake</div>
+        <div class="event-time"><time datetime="2027-03-20T21:30:00-04:00">Sat, Mar 20 · 21:30</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sat, Mar 27</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-37929" data-atlas-row data-atlas-ends="2027-03-25T23:30:00Z" data-atlas-show="k5b8cf8b545"><time datetime="2027-03-25T19:30:00-04:00">Thu, Mar 25 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/special-event-vinny-g/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-nurse-blake-64341/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Fri, Mar 26</span><span class="event-day-times"><div class="event-card" id="event-37930" data-atlas-row data-atlas-ends="2027-03-27T01:15:00Z" data-atlas-show="k5b8cf8b545"><a class="time-chip" href="/comedy-atlas/event/special-event-vinny-g-37930/" aria-label="Fri, Mar 26 · 21:15 – view &amp; tickets"><time datetime="2027-03-26T21:15:00-04:00">21:15</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Mar 27</span><span class="event-day-times"><div class="event-card" id="event-37931" data-atlas-row data-atlas-ends="2027-03-28T01:30:00Z" data-atlas-show="k5b8cf8b545"><a class="time-chip" href="/comedy-atlas/event/special-event-vinny-g-37931/" aria-label="Sat, Mar 27 · 21:30 – view &amp; tickets"><time datetime="2027-03-27T21:30:00-04:00">21:30</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-37929" data-atlas-row data-atlas-ends="2027-03-25T23:30:00Z" data-atlas-show="k5b8cf8b545">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Upstairs at Helium: Ian Fidance</div>
+      <div class="event-top">
+        <div class="event-title">Special Event: Vinny G</div>
+        <div class="event-time"><time datetime="2027-03-25T19:30:00-04:00">Thu, Mar 25 · 19:30</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sat, Apr 10</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-120716" data-atlas-row data-atlas-ends="2027-04-09T00:00:00Z" data-atlas-show="k42ed4f713b"><time datetime="2027-04-08T20:00:00-04:00">Thu, Apr 8 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-ian-fidance/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-vinny-g/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Fri, Apr 9</span><span class="event-day-times"><div class="event-card" id="event-120717" data-atlas-row data-atlas-ends="2027-04-10T01:45:00Z" data-atlas-show="k42ed4f713b"><a class="time-chip" href="/comedy-atlas/event/upstairs-at-helium-ian-fidance-120717/" aria-label="Fri, Apr 9 · 21:45 – view &amp; tickets"><time datetime="2027-04-09T21:45:00-04:00">21:45</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Apr 10</span><span class="event-day-times"><div class="event-card" id="event-120718" data-atlas-row data-atlas-ends="2027-04-11T02:00:00Z" data-atlas-show="k42ed4f713b"><a class="time-chip" href="/comedy-atlas/event/upstairs-at-helium-ian-fidance-120718/" aria-label="Sat, Apr 10 · 22:00 – view &amp; tickets"><time datetime="2027-04-10T22:00:00-04:00">22:00</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-37930" data-atlas-row data-atlas-ends="2027-03-27T01:15:00Z" data-atlas-show="k5b8cf8b545">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Vinny G</div>
+        <div class="event-time"><time datetime="2027-03-26T21:15:00-04:00">Fri, Mar 26 · 21:15</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-vinny-g-37930/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
+</div>
+<div class="event-card" id="event-37931" data-atlas-row data-atlas-ends="2027-03-28T01:30:00Z" data-atlas-show="k5b8cf8b545">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Vinny G</div>
+        <div class="event-time"><time datetime="2027-03-27T21:30:00-04:00">Sat, Mar 27 · 21:30</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-vinny-g-37931/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-120716" data-atlas-row data-atlas-ends="2027-04-09T00:00:00Z" data-atlas-show="k42ed4f713b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Ian Fidance</div>
+        <div class="event-time"><time datetime="2027-04-08T20:00:00-04:00">Thu, Apr 8 · 20:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-ian-fidance/">View &amp; tickets →</a>
+    </div>
+  </div>
 </div>
 <div class="event-card" id="event-54016" data-atlas-row data-atlas-ends="2027-04-10T00:00:00Z" data-atlas-show="k2bbe02379d">
   <div class="event-card-inner">
@@ -1183,23 +1572,31 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-120717" data-atlas-row data-atlas-ends="2027-04-10T01:45:00Z" data-atlas-show="k42ed4f713b">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Special Event: Anjelah Johnson-Reyes:Thee Greatest Hits (and New Bits)</div>
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Ian Fidance</div>
+        <div class="event-time"><time datetime="2027-04-09T21:45:00-04:00">Fri, Apr 9 · 21:45</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">2 dates, through Sun, Apr 11</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-37421" data-atlas-row data-atlas-ends="2027-04-10T20:00:00Z" data-atlas-show="k6d4eb410ef"><time datetime="2027-04-10T16:00:00-04:00">Sat, Apr 10 · 16:00</time><a class="ticket-link" href="/comedy-atlas/event/special-event-anjelah-johnson-reyes-thee-greatest-hits-and-new-bits/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-ian-fidance-120717/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>1 more date</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sun, Apr 11</span><span class="event-day-times"><div class="event-card" id="event-37422" data-atlas-row data-atlas-ends="2027-04-11T20:00:00Z" data-atlas-show="k6d4eb410ef"><a class="time-chip" href="/comedy-atlas/event/special-event-anjelah-johnson-reyes-thee-greatest-hits-and-new-bits-37422/" aria-label="Sun, Apr 11 · 16:00 – view &amp; tickets"><time datetime="2027-04-11T16:00:00-04:00">16:00</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-37421" data-atlas-row data-atlas-ends="2027-04-10T20:00:00Z" data-atlas-show="k6d4eb410ef">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Anjelah Johnson-Reyes:Thee Greatest Hits (and New Bits)</div>
+        <div class="event-time"><time datetime="2027-04-10T16:00:00-04:00">Sat, Apr 10 · 16:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-anjelah-johnson-reyes-thee-greatest-hits-and-new-bits/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
 </div>
 <div class="event-card" id="event-37448" data-atlas-row data-atlas-ends="2027-04-10T23:00:00Z" data-atlas-show="k489abc4885">
   <div class="event-card-inner">
@@ -1211,6 +1608,32 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/special-event-anjelah-johnson-reyes-the-greatest-hits-and-new-bits/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-120718" data-atlas-row data-atlas-ends="2027-04-11T02:00:00Z" data-atlas-show="k42ed4f713b">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Ian Fidance</div>
+        <div class="event-time"><time datetime="2027-04-10T22:00:00-04:00">Sat, Apr 10 · 22:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-ian-fidance-120718/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-37422" data-atlas-row data-atlas-ends="2027-04-11T20:00:00Z" data-atlas-show="k6d4eb410ef">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Anjelah Johnson-Reyes:Thee Greatest Hits (and New Bits)</div>
+        <div class="event-time"><time datetime="2027-04-11T16:00:00-04:00">Sun, Apr 11 · 16:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-anjelah-johnson-reyes-thee-greatest-hits-and-new-bits-37422/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1227,23 +1650,18 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-67012" data-atlas-row data-atlas-ends="2027-04-29T23:00:00Z" data-atlas-show="kc404088f60">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">TAYLOR TOMLINSON: NOBODY ASKED YOU TO DO THAT</div>
+      <div class="event-top">
+        <div class="event-title">TAYLOR TOMLINSON: NOBODY ASKED YOU TO DO THAT</div>
+        <div class="event-time"><time datetime="2027-04-29T19:00:00-04:00">Thu, Apr 29 · 19:00</time></div>
+      </div>
       <div class="event-meta"><span>Clowes Memorial Hall</span></div>
-      <div class="event-cadence">2 dates, through Fri, Apr 30</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-67012" data-atlas-row data-atlas-ends="2027-04-29T23:00:00Z" data-atlas-show="kc404088f60"><time datetime="2027-04-29T19:00:00-04:00">Thu, Apr 29 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/taylor-tomlinson-nobody-asked-you-to-do-that-67012/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/taylor-tomlinson-nobody-asked-you-to-do-that-67012/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>1 more date</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Fri, Apr 30</span><span class="event-day-times"><div class="event-card" id="event-54159" data-atlas-row data-atlas-ends="2027-04-30T23:00:00Z" data-atlas-show="kc404088f60"><a class="time-chip" href="/comedy-atlas/event/taylor-tomlinson-nobody-asked-you-to-do-that-54159/" aria-label="Fri, Apr 30 · 19:00 – view &amp; tickets"><time datetime="2027-04-30T19:00:00-04:00">19:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
 <div class="event-card" id="event-75306" data-atlas-row data-atlas-ends="2027-04-29T23:00:00Z" data-atlas-show="k3910aaf7f6">
   <div class="event-card-inner">
@@ -1258,61 +1676,96 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-114403" data-atlas-row data-atlas-ends="2027-04-30T00:00:00Z" data-atlas-show="kf5fcd19f49">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Upstairs at Helium: Uncle Lazer</div>
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Uncle Lazer</div>
+        <div class="event-time"><time datetime="2027-04-29T20:00:00-04:00">Thu, Apr 29 · 20:00</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sat, May 1</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-114403" data-atlas-row data-atlas-ends="2027-04-30T00:00:00Z" data-atlas-show="kf5fcd19f49"><time datetime="2027-04-29T20:00:00-04:00">Thu, Apr 29 · 20:00</time><a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-uncle-lazer/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-uncle-lazer/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Fri, Apr 30</span><span class="event-day-times"><div class="event-card" id="event-114404" data-atlas-row data-atlas-ends="2027-05-01T01:45:00Z" data-atlas-show="kf5fcd19f49"><a class="time-chip" href="/comedy-atlas/event/upstairs-at-helium-uncle-lazer-114404/" aria-label="Fri, Apr 30 · 21:45 – view &amp; tickets"><time datetime="2027-04-30T21:45:00-04:00">21:45</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, May 1</span><span class="event-day-times"><div class="event-card" id="event-114405" data-atlas-row data-atlas-ends="2027-05-02T02:00:00Z" data-atlas-show="kf5fcd19f49"><a class="time-chip" href="/comedy-atlas/event/upstairs-at-helium-uncle-lazer-114405/" aria-label="Sat, May 1 · 22:00 – view &amp; tickets"><time datetime="2027-05-01T22:00:00-04:00">22:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-54159" data-atlas-row data-atlas-ends="2027-04-30T23:00:00Z" data-atlas-show="kc404088f60">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Special Event: Dan Soder</div>
-      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">3 dates, through Sat, May 8</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-117232" data-atlas-row data-atlas-ends="2027-05-06T23:30:00Z" data-atlas-show="k1408673078"><time datetime="2027-05-06T19:30:00-04:00">Thu, May 6 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/special-event-dan-soder/">View &amp; tickets →</a></div></div>
-      
+      <div class="event-top">
+        <div class="event-title">TAYLOR TOMLINSON: NOBODY ASKED YOU TO DO THAT</div>
+        <div class="event-time"><time datetime="2027-04-30T19:00:00-04:00">Fri, Apr 30 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>Clowes Memorial Hall</span><span class="sep">·</span><span>That Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/taylor-tomlinson-nobody-asked-you-to-do-that-54159/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>2 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Fri, May 7</span><span class="event-day-times"><div class="event-card" id="event-117233" data-atlas-row data-atlas-ends="2027-05-08T01:15:00Z" data-atlas-show="k1408673078"><a class="time-chip" href="/comedy-atlas/event/special-event-dan-soder-117233/" aria-label="Fri, May 7 · 21:15 – view &amp; tickets"><time datetime="2027-05-07T21:15:00-04:00">21:15</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, May 8</span><span class="event-day-times"><div class="event-card" id="event-117234" data-atlas-row data-atlas-ends="2027-05-09T01:30:00Z" data-atlas-show="k1408673078"><a class="time-chip" href="/comedy-atlas/event/special-event-dan-soder-117234/" aria-label="Sat, May 8 · 21:30 – view &amp; tickets"><time datetime="2027-05-08T21:30:00-04:00">21:30</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-114404" data-atlas-row data-atlas-ends="2027-05-01T01:45:00Z" data-atlas-show="kf5fcd19f49">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">JOSH JOHNSON&#x27;S COMEDY BAND CAMP</div>
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Uncle Lazer</div>
+        <div class="event-time"><time datetime="2027-04-30T21:45:00-04:00">Fri, Apr 30 · 21:45</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-uncle-lazer-114404/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-114405" data-atlas-row data-atlas-ends="2027-05-02T02:00:00Z" data-atlas-show="kf5fcd19f49">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Uncle Lazer</div>
+        <div class="event-time"><time datetime="2027-05-01T22:00:00-04:00">Sat, May 1 · 22:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-uncle-lazer-114405/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-117232" data-atlas-row data-atlas-ends="2027-05-06T23:30:00Z" data-atlas-show="k1408673078">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Dan Soder</div>
+        <div class="event-time"><time datetime="2027-05-06T19:30:00-04:00">Thu, May 6 · 19:30</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-dan-soder/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-75447" data-atlas-row data-atlas-ends="2027-05-07T23:00:00Z" data-atlas-show="k0569d098de">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">JOSH JOHNSON&#x27;S COMEDY BAND CAMP</div>
+        <div class="event-time"><time datetime="2027-05-07T19:00:00-04:00">Fri, May 7 · 19:00</time></div>
+      </div>
       <div class="event-meta"><span>Old National Centre</span></div>
-      <div class="event-cadence">2 dates, through Sat, May 8</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-75447" data-atlas-row data-atlas-ends="2027-05-07T23:00:00Z" data-atlas-show="k0569d098de"><time datetime="2027-05-07T19:00:00-04:00">Fri, May 7 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/josh-johnson-s-comedy-band-camp-75447/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/josh-johnson-s-comedy-band-camp-75447/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>1 more date</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, May 8</span><span class="event-day-times"><div class="event-card" id="event-64853" data-atlas-row data-atlas-ends="2027-05-09T00:30:00Z" data-atlas-show="k0569d098de"><a class="time-chip" href="/comedy-atlas/event/josh-johnson-s-comedy-band-camp-64853/" aria-label="Sat, May 8 · 20:30 – view &amp; tickets"><time datetime="2027-05-08T20:30:00-04:00">20:30</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-117233" data-atlas-row data-atlas-ends="2027-05-08T01:15:00Z" data-atlas-show="k1408673078">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Dan Soder</div>
+        <div class="event-time"><time datetime="2027-05-07T21:15:00-04:00">Fri, May 7 · 21:15</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-dan-soder-117233/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
 </div>
 <div class="event-card" id="event-91161" data-atlas-row data-atlas-ends="2027-05-08T20:00:00Z" data-atlas-show="kb9ed5de2a5">
   <div class="event-card-inner">
@@ -1324,6 +1777,32 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
       </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
       <a class="ticket-link" href="/comedy-atlas/event/special-event-jason-ladanye/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-64853" data-atlas-row data-atlas-ends="2027-05-09T00:30:00Z" data-atlas-show="k0569d098de">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">JOSH JOHNSON&#x27;S COMEDY BAND CAMP</div>
+        <div class="event-time"><time datetime="2027-05-08T20:30:00-04:00">Sat, May 8 · 20:30</time></div>
+      </div>
+      <div class="event-meta"><span>Old National Centre</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/josh-johnson-s-comedy-band-camp-64853/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-117234" data-atlas-row data-atlas-ends="2027-05-09T01:30:00Z" data-atlas-show="k1408673078">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Dan Soder</div>
+        <div class="event-time"><time datetime="2027-05-08T21:30:00-04:00">Sat, May 8 · 21:30</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-dan-soder-117234/">View &amp; tickets →</a>
     </div>
   </div>
 </div>
@@ -1353,41 +1832,57 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-66416" data-atlas-row data-atlas-ends="2027-05-21T23:00:00Z" data-atlas-show="k57c1cba97f">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Special Event: Damon Darling</div>
+      <div class="event-top">
+        <div class="event-title">Special Event: Damon Darling</div>
+        <div class="event-time"><time datetime="2027-05-21T19:00:00-04:00">Fri, May 21 · 19:00</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">2 dates, through Sat, May 22</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-66416" data-atlas-row data-atlas-ends="2027-05-21T23:00:00Z" data-atlas-show="k57c1cba97f"><time datetime="2027-05-21T19:00:00-04:00">Fri, May 21 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/special-event-damon-darling-66416/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-damon-darling-66416/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>1 more date</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, May 22</span><span class="event-day-times"><div class="event-card" id="event-66417" data-atlas-row data-atlas-ends="2027-05-23T01:30:00Z" data-atlas-show="k57c1cba97f"><a class="time-chip" href="/comedy-atlas/event/special-event-damon-darling-66417/" aria-label="Sat, May 22 · 21:30 – view &amp; tickets"><time datetime="2027-05-22T21:30:00-04:00">21:30</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-36653" data-atlas-row data-atlas-ends="2027-05-21T23:30:00Z" data-atlas-show="k578df8998c">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Upstairs at Helium: Joe Fenti</div>
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Joe Fenti</div>
+        <div class="event-time"><time datetime="2027-05-21T19:30:00-04:00">Fri, May 21 · 19:30</time></div>
+      </div>
       <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
-      <div class="event-cadence">2 dates, through Sat, May 22</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-36653" data-atlas-row data-atlas-ends="2027-05-21T23:30:00Z" data-atlas-show="k578df8998c"><time datetime="2027-05-21T19:30:00-04:00">Fri, May 21 · 19:30</time><a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-joe-fenti/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-joe-fenti/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>1 more date</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, May 22</span><span class="event-day-times"><div class="event-card" id="event-36654" data-atlas-row data-atlas-ends="2027-05-23T02:00:00Z" data-atlas-show="k578df8998c"><a class="time-chip" href="/comedy-atlas/event/upstairs-at-helium-joe-fenti-36654/" aria-label="Sat, May 22 · 22:00 – view &amp; tickets"><time datetime="2027-05-22T22:00:00-04:00">22:00</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-66417" data-atlas-row data-atlas-ends="2027-05-23T01:30:00Z" data-atlas-show="k57c1cba97f">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Special Event: Damon Darling</div>
+        <div class="event-time"><time datetime="2027-05-22T21:30:00-04:00">Sat, May 22 · 21:30</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/special-event-damon-darling-66417/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
+</div>
+<div class="event-card" id="event-36654" data-atlas-row data-atlas-ends="2027-05-23T02:00:00Z" data-atlas-show="k578df8998c">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Upstairs at Helium: Joe Fenti</div>
+        <div class="event-time"><time datetime="2027-05-22T22:00:00-04:00">Sat, May 22 · 22:00</time></div>
+      </div>
+      <div class="event-meta"><span>Helium Comedy Club</span><span class="sep">·</span><span>Helium Comedy Club</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/upstairs-at-helium-joe-fenti-36654/">View &amp; tickets →</a>
+    </div>
+  </div>
 </div>
 <div class="event-card" id="event-116400" data-atlas-row data-atlas-ends="2027-06-06T23:00:00Z" data-atlas-show="k2e336db41d">
   <div class="event-card-inner">
@@ -1502,13 +1997,6 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
-</script>
-<script>
-(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
-var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
-o();window.addEventListener('hashchange',o);
-var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
-for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>

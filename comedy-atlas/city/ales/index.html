@@ -158,31 +158,6 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 @media(max-width:600px){
   .event-top{flex-direction:column;gap:2px}
 }
-
-.event-group{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin-bottom:12px;min-width:0;max-width:100%}
-.event-group .event-card-body{min-width:0;overflow-wrap:anywhere}
-.event-group .event-card{background:none;border:0;border-radius:0;padding:0;margin:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
-.event-group .event-card time{font-size:13px;font-weight:600}
-.event-group .ticket-link{margin:0;padding:6px 12px;white-space:nowrap}
-.event-cadence{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--purple-light)}
-.event-next{display:flex;flex-direction:column;gap:4px;margin-top:2px}
-.event-next-label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-.event-next .event-card{padding:6px 0}
-.series-link{font-size:13px;color:var(--purple-light);text-decoration:underline}
-.event-more{margin-top:12px;border-top:1px solid var(--border);padding-top:8px}
-.event-more summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--purple-light);padding:8px 0;list-style:none;min-height:44px;display:flex;align-items:center}
-.event-more summary::-webkit-details-marker{display:none}
-.event-more summary::before{content:"+";display:inline-block;width:1.2em;font-weight:700}
-.event-more[open] summary::before{content:"\2212"}
-.event-more-list{display:flex;flex-direction:column;gap:0}
-.event-day{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--border);min-width:0}
-.event-day:first-child{border-top:0}
-.event-day-label{flex:0 0 92px;font-size:13px;font-weight:700;padding-top:7px}
-.event-day-times{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
-.event-day-times .event-card{display:inline-block;padding:0}
-.time-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:700;border:1px solid var(--purple);color:var(--purple-light);text-decoration:none}
-.time-chip:hover{background:var(--purple);color:#fff}
-.time-chip.plain{border-color:var(--border);color:var(--muted)}
 </style>
 </head>
 <body>
@@ -219,43 +194,83 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
 
 <section id="atlas-city-venues"><h2 class="section-heading">Comedy venues in Ales</h2><ul><li>PELOUSSE PARADISE <span class="place-meta">12 upcoming shows</span></li></ul></section>
 <h2 class="section-heading">Upcoming shows</h2>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-111211" data-atlas-row data-atlas-ends="2026-12-11T18:00:00Z" data-atlas-show="k0d541a5d15">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">BIENVENUE A LA CAF</div>
+      <div class="event-top">
+        <div class="event-title">BIENVENUE A LA CAF</div>
+        <div class="event-time"><time datetime="2026-12-11T19:00:00+01:00">Fri, Dec 11 · 19:00</time></div>
+      </div>
       <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <div class="event-cadence">4 dates, through Sat, Dec 19</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-111211" data-atlas-row data-atlas-ends="2026-12-11T18:00:00Z" data-atlas-show="k0d541a5d15"><time datetime="2026-12-11T19:00:00+01:00">Fri, Dec 11 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/bienvenue-a-la-caf/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/bienvenue-a-la-caf/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>3 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Dec 12</span><span class="event-day-times"><div class="event-card" id="event-111273" data-atlas-row data-atlas-ends="2026-12-12T20:00:00Z" data-atlas-show="k0d541a5d15"><a class="time-chip" href="/comedy-atlas/event/bienvenue-a-la-caf-111273/" aria-label="Sat, Dec 12 · 21:00 – view &amp; tickets"><time datetime="2026-12-12T21:00:00+01:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Fri, Dec 18</span><span class="event-day-times"><div class="event-card" id="event-111329" data-atlas-row data-atlas-ends="2026-12-18T20:00:00Z" data-atlas-show="k0d541a5d15"><a class="time-chip" href="/comedy-atlas/event/bienvenue-a-la-caf-111329/" aria-label="Fri, Dec 18 · 21:00 – view &amp; tickets"><time datetime="2026-12-18T21:00:00+01:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Dec 19</span><span class="event-day-times"><div class="event-card" id="event-111334" data-atlas-row data-atlas-ends="2026-12-19T18:00:00Z" data-atlas-show="k0d541a5d15"><a class="time-chip" href="/comedy-atlas/event/bienvenue-a-la-caf-111334/" aria-label="Sat, Dec 19 · 19:00 – view &amp; tickets"><time datetime="2026-12-19T19:00:00+01:00">19:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-111273" data-atlas-row data-atlas-ends="2026-12-12T20:00:00Z" data-atlas-show="k0d541a5d15">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">MAMAN J&#x27;AI RATE LA BANQUE</div>
+      <div class="event-top">
+        <div class="event-title">BIENVENUE A LA CAF</div>
+        <div class="event-time"><time datetime="2026-12-12T21:00:00+01:00">Sat, Dec 12 · 21:00</time></div>
+      </div>
       <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <div class="event-cadence">2 dates, through Sat, Dec 19</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-111307" data-atlas-row data-atlas-ends="2026-12-18T18:00:00Z" data-atlas-show="kb0d520de63"><time datetime="2026-12-18T19:00:00+01:00">Fri, Dec 18 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/maman-j-ai-rate-la-banque/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/bienvenue-a-la-caf-111273/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>1 more date</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Dec 19</span><span class="event-day-times"><div class="event-card" id="event-111345" data-atlas-row data-atlas-ends="2026-12-19T20:00:00Z" data-atlas-show="kb0d520de63"><a class="time-chip" href="/comedy-atlas/event/maman-j-ai-rate-la-banque-111345/" aria-label="Sat, Dec 19 · 21:00 – view &amp; tickets"><time datetime="2026-12-19T21:00:00+01:00">21:00</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-111307" data-atlas-row data-atlas-ends="2026-12-18T18:00:00Z" data-atlas-show="kb0d520de63">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">MAMAN J&#x27;AI RATE LA BANQUE</div>
+        <div class="event-time"><time datetime="2026-12-18T19:00:00+01:00">Fri, Dec 18 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/maman-j-ai-rate-la-banque/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
+</div>
+<div class="event-card" id="event-111329" data-atlas-row data-atlas-ends="2026-12-18T20:00:00Z" data-atlas-show="k0d541a5d15">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">BIENVENUE A LA CAF</div>
+        <div class="event-time"><time datetime="2026-12-18T21:00:00+01:00">Fri, Dec 18 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/bienvenue-a-la-caf-111329/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-111334" data-atlas-row data-atlas-ends="2026-12-19T18:00:00Z" data-atlas-show="k0d541a5d15">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">BIENVENUE A LA CAF</div>
+        <div class="event-time"><time datetime="2026-12-19T19:00:00+01:00">Sat, Dec 19 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/bienvenue-a-la-caf-111334/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-111345" data-atlas-row data-atlas-ends="2026-12-19T20:00:00Z" data-atlas-show="kb0d520de63">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">MAMAN J&#x27;AI RATE LA BANQUE</div>
+        <div class="event-time"><time datetime="2026-12-19T21:00:00+01:00">Sat, Dec 19 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/maman-j-ai-rate-la-banque-111345/">View &amp; tickets →</a>
+    </div>
+  </div>
 </div>
 <div class="event-card" id="event-111391" data-atlas-row data-atlas-ends="2026-12-31T17:00:00Z" data-atlas-show="kc5c1b153ef">
   <div class="event-card-inner">
@@ -283,97 +298,135 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-111500" data-atlas-row data-atlas-ends="2027-01-15T18:00:00Z" data-atlas-show="k92e5742bf2">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">L&#x27;AMOUR EXPLOSIF</div>
+      <div class="event-top">
+        <div class="event-title">L&#x27;AMOUR EXPLOSIF</div>
+        <div class="event-time"><time datetime="2027-01-15T19:00:00+01:00">Fri, Jan 15 · 19:00</time></div>
+      </div>
       <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <div class="event-cadence">2 dates, through Sat, Jan 16</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-111500" data-atlas-row data-atlas-ends="2027-01-15T18:00:00Z" data-atlas-show="k92e5742bf2"><time datetime="2027-01-15T19:00:00+01:00">Fri, Jan 15 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/l-amour-explosif-111500/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/l-amour-explosif-111500/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>1 more date</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Jan 16</span><span class="event-day-times"><div class="event-card" id="event-111573" data-atlas-row data-atlas-ends="2027-01-16T20:00:00Z" data-atlas-show="k92e5742bf2"><a class="time-chip" href="/comedy-atlas/event/l-amour-explosif-111573/" aria-label="Sat, Jan 16 · 21:00 – view &amp; tickets"><time datetime="2027-01-16T21:00:00+01:00">21:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-111525" data-atlas-row data-atlas-ends="2027-01-15T20:00:00Z" data-atlas-show="k8293d2ff03">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">PLAN A 3</div>
+      <div class="event-top">
+        <div class="event-title">PLAN A 3</div>
+        <div class="event-time"><time datetime="2027-01-15T21:00:00+01:00">Fri, Jan 15 · 21:00</time></div>
+      </div>
       <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <div class="event-cadence">2 dates, through Sat, Jan 16</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-111525" data-atlas-row data-atlas-ends="2027-01-15T20:00:00Z" data-atlas-show="k8293d2ff03"><time datetime="2027-01-15T21:00:00+01:00">Fri, Jan 15 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/plan-a-3-111525/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/plan-a-3-111525/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>1 more date</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Jan 16</span><span class="event-day-times"><div class="event-card" id="event-111536" data-atlas-row data-atlas-ends="2027-01-16T18:00:00Z" data-atlas-show="k8293d2ff03"><a class="time-chip" href="/comedy-atlas/event/plan-a-3-111536/" aria-label="Sat, Jan 16 · 19:00 – view &amp; tickets"><time datetime="2027-01-16T19:00:00+01:00">19:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-111536" data-atlas-row data-atlas-ends="2027-01-16T18:00:00Z" data-atlas-show="k8293d2ff03">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">Y A PAS QUE LE SAPIN QUI A LES BOULES</div>
+      <div class="event-top">
+        <div class="event-title">PLAN A 3</div>
+        <div class="event-time"><time datetime="2027-01-16T19:00:00+01:00">Sat, Jan 16 · 19:00</time></div>
+      </div>
       <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <div class="event-cadence">4 dates, through Sat, Mar 6</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-111636" data-atlas-row data-atlas-ends="2027-01-22T18:00:00Z" data-atlas-show="k373d74c52c"><time datetime="2027-01-22T19:00:00+01:00">Fri, Jan 22 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/y-a-pas-que-le-sapin-qui-a-les-boules/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/plan-a-3-111536/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>3 more dates</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Jan 23</span><span class="event-day-times"><div class="event-card" id="event-111724" data-atlas-row data-atlas-ends="2027-01-23T20:00:00Z" data-atlas-show="k373d74c52c"><a class="time-chip" href="/comedy-atlas/event/y-a-pas-que-le-sapin-qui-a-les-boules-111724/" aria-label="Sat, Jan 23 · 21:00 – view &amp; tickets"><time datetime="2027-01-23T21:00:00+01:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Fri, Mar 5</span><span class="event-day-times"><div class="event-card" id="event-112362" data-atlas-row data-atlas-ends="2027-03-05T20:00:00Z" data-atlas-show="k373d74c52c"><a class="time-chip" href="/comedy-atlas/event/y-a-pas-que-le-sapin-qui-a-les-boules-112362/" aria-label="Fri, Mar 5 · 21:00 – view &amp; tickets"><time datetime="2027-03-05T21:00:00+01:00">21:00</time></a></div></span></div>
-<div class="event-day"><span class="event-day-label">Sat, Mar 6</span><span class="event-day-times"><div class="event-card" id="event-112371" data-atlas-row data-atlas-ends="2027-03-06T18:00:00Z" data-atlas-show="k373d74c52c"><a class="time-chip" href="/comedy-atlas/event/y-a-pas-que-le-sapin-qui-a-les-boules-112371/" aria-label="Sat, Mar 6 · 19:00 – view &amp; tickets"><time datetime="2027-03-06T19:00:00+01:00">19:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-111573" data-atlas-row data-atlas-ends="2027-01-16T20:00:00Z" data-atlas-show="k92e5742bf2">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">NOCES DE ROUILLES</div>
+      <div class="event-top">
+        <div class="event-title">L&#x27;AMOUR EXPLOSIF</div>
+        <div class="event-time"><time datetime="2027-01-16T21:00:00+01:00">Sat, Jan 16 · 21:00</time></div>
+      </div>
       <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <div class="event-cadence">2 dates, through Sat, Jan 23</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-111670" data-atlas-row data-atlas-ends="2027-01-22T20:00:00Z" data-atlas-show="kc94812b884"><time datetime="2027-01-22T21:00:00+01:00">Fri, Jan 22 · 21:00</time><a class="ticket-link" href="/comedy-atlas/event/noces-de-rouilles/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/l-amour-explosif-111573/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>1 more date</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Jan 23</span><span class="event-day-times"><div class="event-card" id="event-111681" data-atlas-row data-atlas-ends="2027-01-23T18:00:00Z" data-atlas-show="kc94812b884"><a class="time-chip" href="/comedy-atlas/event/noces-de-rouilles-111681/" aria-label="Sat, Jan 23 · 19:00 – view &amp; tickets"><time datetime="2027-01-23T19:00:00+01:00">19:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-111636" data-atlas-row data-atlas-ends="2027-01-22T18:00:00Z" data-atlas-show="k373d74c52c">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">L&#x27;AVENTURE CONTINUE</div>
+      <div class="event-top">
+        <div class="event-title">Y A PAS QUE LE SAPIN QUI A LES BOULES</div>
+        <div class="event-time"><time datetime="2027-01-22T19:00:00+01:00">Fri, Jan 22 · 19:00</time></div>
+      </div>
       <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <div class="event-cadence">2 dates, through Sat, Jan 30</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-111783" data-atlas-row data-atlas-ends="2027-01-29T18:00:00Z" data-atlas-show="k6aced971b6"><time datetime="2027-01-29T19:00:00+01:00">Fri, Jan 29 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/l-aventure-continue/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/y-a-pas-que-le-sapin-qui-a-les-boules/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>1 more date</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Jan 30</span><span class="event-day-times"><div class="event-card" id="event-111860" data-atlas-row data-atlas-ends="2027-01-30T20:00:00Z" data-atlas-show="k6aced971b6"><a class="time-chip" href="/comedy-atlas/event/l-aventure-continue-111860/" aria-label="Sat, Jan 30 · 21:00 – view &amp; tickets"><time datetime="2027-01-30T21:00:00+01:00">21:00</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-111670" data-atlas-row data-atlas-ends="2027-01-22T20:00:00Z" data-atlas-show="kc94812b884">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">NOCES DE ROUILLES</div>
+        <div class="event-time"><time datetime="2027-01-22T21:00:00+01:00">Fri, Jan 22 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/noces-de-rouilles/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
+</div>
+<div class="event-card" id="event-111681" data-atlas-row data-atlas-ends="2027-01-23T18:00:00Z" data-atlas-show="kc94812b884">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">NOCES DE ROUILLES</div>
+        <div class="event-time"><time datetime="2027-01-23T19:00:00+01:00">Sat, Jan 23 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/noces-de-rouilles-111681/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-111724" data-atlas-row data-atlas-ends="2027-01-23T20:00:00Z" data-atlas-show="k373d74c52c">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Y A PAS QUE LE SAPIN QUI A LES BOULES</div>
+        <div class="event-time"><time datetime="2027-01-23T21:00:00+01:00">Sat, Jan 23 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/y-a-pas-que-le-sapin-qui-a-les-boules-111724/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-111783" data-atlas-row data-atlas-ends="2027-01-29T18:00:00Z" data-atlas-show="k6aced971b6">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">L&#x27;AVENTURE CONTINUE</div>
+        <div class="event-time"><time datetime="2027-01-29T19:00:00+01:00">Fri, Jan 29 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/l-aventure-continue/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-111860" data-atlas-row data-atlas-ends="2027-01-30T20:00:00Z" data-atlas-show="k6aced971b6">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">L&#x27;AVENTURE CONTINUE</div>
+        <div class="event-time"><time datetime="2027-01-30T21:00:00+01:00">Sat, Jan 30 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/l-aventure-continue-111860/">View &amp; tickets →</a>
+    </div>
+  </div>
 </div>
 <div class="event-card" id="event-112016" data-atlas-row data-atlas-ends="2027-02-11T19:30:00Z" data-atlas-show="k285dd8ae9d">
   <div class="event-card-inner">
@@ -388,41 +441,83 @@ main{max-width:900px;margin:0 auto;padding:8px 20px 80px}
     </div>
   </div>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-112246" data-atlas-row data-atlas-ends="2027-02-26T18:00:00Z" data-atlas-show="kc34b6820b1">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">LES PIEDS NUS DANS LA NEIGE</div>
+      <div class="event-top">
+        <div class="event-title">LES PIEDS NUS DANS LA NEIGE</div>
+        <div class="event-time"><time datetime="2027-02-26T19:00:00+01:00">Fri, Feb 26 · 19:00</time></div>
+      </div>
       <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <div class="event-cadence">2 dates, through Sat, Feb 27</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-112246" data-atlas-row data-atlas-ends="2027-02-26T18:00:00Z" data-atlas-show="kc34b6820b1"><time datetime="2027-02-26T19:00:00+01:00">Fri, Feb 26 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/les-pieds-nus-dans-la-neige-112246/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/les-pieds-nus-dans-la-neige-112246/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>1 more date</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Feb 27</span><span class="event-day-times"><div class="event-card" id="event-112291" data-atlas-row data-atlas-ends="2027-02-27T20:00:00Z" data-atlas-show="kc34b6820b1"><a class="time-chip" href="/comedy-atlas/event/les-pieds-nus-dans-la-neige-112291/" aria-label="Sat, Feb 27 · 21:00 – view &amp; tickets"><time datetime="2027-02-27T21:00:00+01:00">21:00</time></a></div></span></div>
-    </div>
-  </details>
 </div>
-<div class="event-group" data-atlas-group>
+<div class="event-card" id="event-112291" data-atlas-row data-atlas-ends="2027-02-27T20:00:00Z" data-atlas-show="kc34b6820b1">
   <div class="event-card-inner">
     
     <div class="event-card-body">
-      <div class="event-title">FROMAGE DE CHEVRE</div>
+      <div class="event-top">
+        <div class="event-title">LES PIEDS NUS DANS LA NEIGE</div>
+        <div class="event-time"><time datetime="2027-02-27T21:00:00+01:00">Sat, Feb 27 · 21:00</time></div>
+      </div>
       <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
-      <div class="event-cadence">2 dates, through Sat, Mar 6</div>
-      <div class="event-next"><span class="event-next-label">Next</span><div class="event-card" id="event-112331" data-atlas-row data-atlas-ends="2027-03-05T18:00:00Z" data-atlas-show="k27c570373c"><time datetime="2027-03-05T19:00:00+01:00">Fri, Mar 5 · 19:00</time><a class="ticket-link" href="/comedy-atlas/event/fromage-de-chevre/">View &amp; tickets →</a></div></div>
-      
+      <a class="ticket-link" href="/comedy-atlas/event/les-pieds-nus-dans-la-neige-112291/">View &amp; tickets →</a>
     </div>
   </div>
-  <details class="event-more">
-    <summary>1 more date</summary>
-    <div class="event-more-list">
-<div class="event-day"><span class="event-day-label">Sat, Mar 6</span><span class="event-day-times"><div class="event-card" id="event-112394" data-atlas-row data-atlas-ends="2027-03-06T20:00:00Z" data-atlas-show="k27c570373c"><a class="time-chip" href="/comedy-atlas/event/fromage-de-chevre-112394/" aria-label="Sat, Mar 6 · 21:00 – view &amp; tickets"><time datetime="2027-03-06T21:00:00+01:00">21:00</time></a></div></span></div>
+</div>
+<div class="event-card" id="event-112331" data-atlas-row data-atlas-ends="2027-03-05T18:00:00Z" data-atlas-show="k27c570373c">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">FROMAGE DE CHEVRE</div>
+        <div class="event-time"><time datetime="2027-03-05T19:00:00+01:00">Fri, Mar 5 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/fromage-de-chevre/">View &amp; tickets →</a>
     </div>
-  </details>
+  </div>
+</div>
+<div class="event-card" id="event-112362" data-atlas-row data-atlas-ends="2027-03-05T20:00:00Z" data-atlas-show="k373d74c52c">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Y A PAS QUE LE SAPIN QUI A LES BOULES</div>
+        <div class="event-time"><time datetime="2027-03-05T21:00:00+01:00">Fri, Mar 5 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/y-a-pas-que-le-sapin-qui-a-les-boules-112362/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-112371" data-atlas-row data-atlas-ends="2027-03-06T18:00:00Z" data-atlas-show="k373d74c52c">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">Y A PAS QUE LE SAPIN QUI A LES BOULES</div>
+        <div class="event-time"><time datetime="2027-03-06T19:00:00+01:00">Sat, Mar 6 · 19:00</time></div>
+      </div>
+      <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/y-a-pas-que-le-sapin-qui-a-les-boules-112371/">View &amp; tickets →</a>
+    </div>
+  </div>
+</div>
+<div class="event-card" id="event-112394" data-atlas-row data-atlas-ends="2027-03-06T20:00:00Z" data-atlas-show="k27c570373c">
+  <div class="event-card-inner">
+    
+    <div class="event-card-body">
+      <div class="event-top">
+        <div class="event-title">FROMAGE DE CHEVRE</div>
+        <div class="event-time"><time datetime="2027-03-06T21:00:00+01:00">Sat, Mar 6 · 21:00</time></div>
+      </div>
+      <div class="event-meta"><span>PELOUSSE PARADISE</span><span class="sep">·</span><span>Ticketmaster Discovery - comedy</span></div>
+      <a class="ticket-link" href="/comedy-atlas/event/fromage-de-chevre-112394/">View &amp; tickets →</a>
+    </div>
+  </div>
 </div>
 <section id="atlas-city-nearby"><h2 class="section-heading">Nearby comedy cities</h2><ul><li><a href="/comedy-atlas/city/laudun-l-ardoise/">Comedy in Laudun L Ardoise</a> <span class="place-meta">2 upcoming shows · about 48 km away</span></li><li><a href="/comedy-atlas/city/st-paul-trois-chateaux/">Comedy in St Paul Trois Chateaux</a> <span class="place-meta">1 upcoming show · about 59 km away</span></li><li><a href="/comedy-atlas/city/perols/">Comedy in Perols</a> <span class="place-meta">4 upcoming shows · about 60 km away</span></li><li><a href="/comedy-atlas/city/la-grande-motte/">Comedy in La Grande Motte</a> <span class="place-meta">8 upcoming shows · about 62 km away</span></li><li><a href="/comedy-atlas/city/graveson/">Comedy in Graveson</a> <span class="place-meta">4 upcoming shows · about 63 km away</span></li></ul></section>
 <p style="margin-top:20px"><a href="/comedy-atlas/search/?q=Ales&amp;type=event" class="back-link">Search Ales shows →</a></p>
@@ -459,13 +554,6 @@ for(j=0;j<lds.length;j++){try{var d=JSON.parse(lds[j].textContent),g=d['@graph']
 for(var m=0;m<g.length;m++){if(g[m]&&g[m].offers){delete g[m].offers;c=1;}}
 if(c)lds[j].textContent=JSON.stringify(d);}catch(e){}}}
 }catch(e){}})();
-</script>
-<script>
-(function(){try{function o(){var h=location.hash;if(h.length<2)return;var t=document.getElementById(h.slice(1));
-var d=t&&t.closest&&t.closest('details.event-more');if(d){d.open=true;t.scrollIntoView();}}
-o();window.addEventListener('hashchange',o);
-var ds=document.querySelectorAll('.event-day');for(var i=0;i<ds.length;i++){var r=ds[i].querySelectorAll('[data-atlas-row]'),a=0;
-for(var j=0;j<r.length;j++){if(!r[j].hidden)a++;}if(r.length&&!a)ds[i].style.display='none';}}catch(e){}})();
 </script>
 <script src="/comedy-atlas/atlas-city-subscribe.js"></script>
 </body>
