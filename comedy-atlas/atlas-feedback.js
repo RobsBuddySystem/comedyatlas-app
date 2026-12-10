@@ -583,7 +583,68 @@
     } catch (e) { /* cosmetic only -- never break a page over a footer link */ }
   }
 
-  function boot() { init(); initStartLink(); }
+  // 4. first-visit coach-mark tour (2026-12-10). The tour itself lives in
+  //    atlas-tour.js (3 steps max, shown once per page type, skippable); this
+  //    file only (a) lazy-loads it on the four page types that have a tour and
+  //    (b) adds the quiet footer "Show me around" replay link beside "Start
+  //    here". Keep tourPageType() in step with pageType() in atlas-tour.js.
+  function tourPageType() {
+    var p = location.pathname;
+    if (/^\/comedy-atlas\/(index\.html)?$/.test(p)) return "home";
+    if (/^\/comedy-atlas\/city\//.test(p) || p === "/comedy-atlas/city.html") return "city";
+    if (p === "/comedy-atlas/comic.html") return "comic";
+    if (p === "/comedy-atlas/booker.html") return "booker";
+    return null;
+  }
+  var tourLoading = null;
+  var OWN_SRC = (document.currentScript && document.currentScript.src) || "";
+  function loadTour() {
+    if (window.AtlasTour) return Promise.resolve(window.AtlasTour);
+    if (tourLoading) return tourLoading;
+    tourLoading = new Promise(function (resolve, reject) {
+      var s = document.createElement("script");
+      // same cache-bust as this script's own tag, if it carries a ?v=
+      var m = /[?&]v=([^&#]+)/.exec(OWN_SRC);
+      s.src = "/comedy-atlas/atlas-tour.js" + (m ? "?v=" + m[1] : "");
+      s.async = true;
+      s.onload = function () { resolve(window.AtlasTour); };
+      s.onerror = function () { tourLoading = null; reject(new Error("tour")); };
+      document.head.appendChild(s);
+    });
+    return tourLoading;
+  }
+  function ls(k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } }
+  function initTour() {
+    try {
+      var type = tourPageType();
+      if (!type) return;
+      var q = location.search || "";
+      // Load now only when the tour could auto-run; otherwise wait for the link.
+      var force = /[?&]forcetour=1(&|$)/.test(q);
+      if (force || (!/[?&]notour(=|&|$)/.test(q) && ls("atlas_tour_skipped") === null &&
+                    ls("atlas_tour_done_" + type) === null)) {
+        loadTour().catch(function () { /* cosmetic only */ });
+      }
+      var footer = document.querySelector("footer");
+      if (!footer || footer.querySelector("[data-atlas-tour-link]")) return;
+      var anchor = footer.querySelector("[data-atlas-start-link]");
+      var row = anchor ? anchor.parentNode : footer.querySelector(".footer-links");
+      if (!row) return;
+      var a = document.createElement("a");
+      a.href = "#";
+      a.setAttribute("data-atlas-tour-link", "");
+      a.textContent = String(document.documentElement.getAttribute("lang") || "en").slice(0, 2).toLowerCase() === "fr" ? "Visite guid\u00e9e" : "Show me around";
+      a.addEventListener("click", function (ev) {
+        ev.preventDefault();
+        loadTour().then(function (T) { T.start(type, { force: true }); }).catch(function () { /* ignore */ });
+      });
+      var sep = document.createTextNode(" \u00b7 ");
+      if (anchor && anchor.nextSibling) { row.insertBefore(sep, anchor.nextSibling); row.insertBefore(a, sep.nextSibling); }
+      else { row.appendChild(sep); row.appendChild(a); }
+    } catch (e) { /* cosmetic only -- never break a page over a footer link */ }
+  }
+
+  function boot() { init(); initStartLink(); initTour(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
   else boot();
 })();

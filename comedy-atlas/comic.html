@@ -95,6 +95,11 @@ button:hover{opacity:.9}
 .field-label-row label{margin:0}
 .pub-check{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--muted);white-space:nowrap;cursor:pointer}
 .pub-check input{width:auto;padding:0}
+.influence-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) auto;gap:8px;align-items:start;margin-bottom:8px}
+.influence-row textarea{min-height:44px}
+.influence-row button,#add-influence{margin-top:0;background:transparent;color:var(--muted);border:1px solid var(--border)}
+.influence-nudge{font-size:12px;color:var(--muted);margin:4px 0 0}
+@media (max-width:600px){.influence-row{grid-template-columns:1fr auto}.influence-row textarea{grid-column:1/-1;order:3}}
 .photo-row{display:flex;align-items:center;gap:12px;margin-top:6px}
 .photo-preview{width:64px;height:64px;border-radius:8px;object-fit:cover;background:var(--border);flex:0 0 auto}
 .url-preview{font-size:14px;margin-top:8px;word-break:break-all}
@@ -264,6 +269,17 @@ footer{margin-left:240px}
       <div class="photo-row">
         <img id="photo-preview" class="photo-preview" alt="" style="display:none">
         <input id="photo-file" type="file" accept="image/png,image/jpeg,image/webp">
+      </div>
+
+      <div id="influences-section" class="influences-section">
+        <div class="field-label-row">
+          <label id="influences-heading" style="margin:0;font-weight:700">Your influences</label>
+          <label class="pub-check"><input type="checkbox" data-pubfield="self_influences"> Show on my public page</label>
+        </div>
+        <p class="privacy" id="influences-help">Who are your influences in stand-up, and what about their style is close to yours? Add at least two — bookers read this.</p>
+        <div id="influences-rows"></div>
+        <div class="influence-nudge" id="influences-nudge" role="status" hidden>Add 2 influences — it helps bookers picture your style. (You can still save without.)</div>
+        <button type="button" id="add-influence">+ Add another</button>
       </div>
 
       <button id="save-profile">Save profile</button>
@@ -1011,8 +1027,13 @@ footer{margin-left:240px}
     if (checked.availability) {
       bits.push('<div class="p-field">📅 Shows availability status</div>');
     }
+    if (checked.self_influences) {
+      var infl = collectInfluences().map(function (i) { return A.escapeHtml(i.name); });
+      if (infl.length) bits.push('<div class="p-field">Influences: ' + infl.join(", ") + '</div>');
+    }
     var shownAny = checked.bio || checked.photo || checked.home_market ||
-      checked.home_city || checked.demo_reel_url || checked.availability;
+      checked.home_city || checked.demo_reel_url || checked.availability ||
+      checked.self_influences;
     if (!shownAny) {
       bits.push('<div class="p-empty">Nothing is checked yet — your public page will show only your name.</div>');
     }
@@ -1020,7 +1041,8 @@ footer{margin-left:240px}
   }
 
   document.addEventListener("input", function (e) {
-    if (["bio", "home_market", "home_city", "demo_reel_url"].indexOf(e.target.id) !== -1) renderPreview();
+    if (["bio", "home_market", "home_city", "demo_reel_url"].indexOf(e.target.id) !== -1 ||
+        (e.target.classList && e.target.classList.contains("influence-name"))) renderPreview();
   });
   document.addEventListener("change", function (e) {
     if (e.target.hasAttribute("data-pubfield")) renderPreview();
@@ -1108,6 +1130,7 @@ footer{margin-left:240px}
       document.getElementById("touring_status").value = p.touring_status || "unknown";
       document.getElementById("home_city").value = p.home_city_name || "";
       document.getElementById("demo_reel_url").value = p.demo_reel_url || "";
+      setInfluences(p.self_influences);
       if (p.photo_url) {
         var img = document.getElementById("photo-preview");
         img.src = /^https?:\/\//.test(p.photo_url) ? p.photo_url : (A.apiBase + p.photo_url);
@@ -1235,6 +1258,73 @@ footer{margin-left:240px}
     document.getElementById("signed-out").style.display = "block";
   });
 
+  // ---- Self-declared influences (migration 0173) ----------------------
+  // Advisory only: fewer than 2 filled rows shows a nudge, never blocks Save.
+  var MAX_INFLUENCES = 8;
+
+  function influenceRows() {
+    return document.querySelectorAll("#influences-rows .influence-row");
+  }
+
+  function updateInfluenceUi() {
+    var filled = 0;
+    influenceRows().forEach(function (row) {
+      if (row.querySelector(".influence-name").value.trim()) filled++;
+    });
+    document.getElementById("influences-nudge").hidden = filled >= 2;
+    document.getElementById("add-influence").style.display =
+      influenceRows().length >= MAX_INFLUENCES ? "none" : "";
+  }
+
+  function addInfluenceRow(name, why) {
+    if (influenceRows().length >= MAX_INFLUENCES) return;
+    var row = document.createElement("div");
+    row.className = "influence-row";
+    var n = document.createElement("input");
+    n.type = "text"; n.className = "influence-name"; n.maxLength = 80;
+    n.placeholder = "Comedian's name"; n.setAttribute("aria-label", "Influence name");
+    n.value = name || "";
+    var w = document.createElement("textarea");
+    w.className = "influence-why"; w.maxLength = 280;
+    w.placeholder = "What in their style is close to yours?";
+    w.setAttribute("aria-label", "What in their style is close to yours?");
+    w.value = why || "";
+    var rm = document.createElement("button");
+    rm.type = "button"; rm.className = "influence-remove";
+    rm.textContent = "Remove"; rm.setAttribute("aria-label", "Remove this influence");
+    rm.addEventListener("click", function () { row.remove(); updateInfluenceUi(); });
+    row.appendChild(n); row.appendChild(w); row.appendChild(rm);
+    document.getElementById("influences-rows").appendChild(row);
+    updateInfluenceUi();
+  }
+
+  function setInfluences(list) {
+    document.getElementById("influences-rows").innerHTML = "";
+    (list || []).slice(0, MAX_INFLUENCES).forEach(function (it) {
+      addInfluenceRow(it && it.name, it && it.why);
+    });
+    while (influenceRows().length < 2) addInfluenceRow("", "");
+    updateInfluenceUi();
+  }
+
+  function collectInfluences() {
+    var out = [];
+    influenceRows().forEach(function (row) {
+      var name = row.querySelector(".influence-name").value.trim();
+      var why = row.querySelector(".influence-why").value.trim();
+      if (name) out.push({name: name, why: why});
+    });
+    return out;
+  }
+
+  document.getElementById("add-influence").addEventListener("click", function () {
+    addInfluenceRow("", "");
+    var rows = influenceRows();
+    rows[rows.length - 1].querySelector(".influence-name").focus();
+  });
+  document.getElementById("influences-rows").addEventListener("input", updateInfluenceUi);
+  setInfluences([]);
+
   document.getElementById("save-profile").addEventListener("click", function () {
     var msg = document.getElementById("profile-msg");
     A.put("/comic/" + meId + "/profile", {
@@ -1244,6 +1334,7 @@ footer{margin-left:240px}
         touring_status: document.getElementById("touring_status").value,
         home_city_id: resolveCity(document.getElementById("home_city").value),
         demo_reel_url: document.getElementById("demo_reel_url").value,
+        self_influences: collectInfluences(),
       },
     }).then(function () {
       msg.textContent = "Saved."; msg.className = "msg ok";
