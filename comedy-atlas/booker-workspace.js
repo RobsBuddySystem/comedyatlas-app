@@ -10,7 +10,8 @@
    POST /booker/confirmed/acts {name[,person_id]}  (name only, never contact)
    GET/PUT /booker/confirmed/shows/{id}/link   (link night to an Atlas show)
    POST/DELETE /booker/confirmed/shows/{id}/spots/{sid}/offer   (booking loop)
-   GET  /booker/comics/search?available_date=YYYY-MM-DD
+   GET  /booker/whocan?date_from=&date_to=  -> {dates:{"YYYY-MM-DD":[{name,person_id|null,sources[],answered_at}]},count}
+   GET  /booker/comics/search?available_date=YYYY-MM-DD   (fallback + photo/note enrichment)
    GET  /booker/comics/search?q=       (Comedy Atlas directory)
    Every API string is escaped with E(). No contact data is ever handled. */
 (function () {
@@ -18,7 +19,7 @@
   var A = window.AtlasAuth, E = A.escapeHtml, list = document.getElementById("cfw-list");
   if (!A || !list) return;
   var S = { opts: null, shows: [], past: false, loaded: false, openId: null, tab: "spots", target: null,
-            sort: "az", q: "", dirQ: "", dir: [], collapsed: {}, futureOpen: true, lastFocus: null, panel: null, note: null, avail: null };
+            sort: "az", q: "", dirQ: "", dir: [], collapsed: {}, futureOpen: true, lastFocus: null, panel: null, note: null, avail: null, who: null };
   var CREDIT = '<a class="confirmed-credit" href="https://confirmed.show" rel="noopener" target="_blank"><span class="confirmed-credit-logo" aria-hidden="true"></span>Powered by confirmed.show</a>';
   var CAT = { host: ["Hosts", "Host"], act: ["Acts", "Act"], production: ["Production", "Production"] };
   var timer = null, modal = null;
@@ -61,13 +62,48 @@
   }
 
   /* ---------- loading ---------- */
+  /* Photos are stored on the API host ("/uploads/..."): on comedyatlas.app a bare path 404s, so prefix the API base. */
+  function photoSrc(u) { u = String(u || ""); return u.charAt(0) === "/" && u.charAt(1) !== "/" ? (A.apiBase || "") + u : u; }
   function fetchShows() {
     return A.get("/booker/confirmed/shows?include_past=" + (S.past ? "true" : "false")).then(function (r) { S.shows = r.shows || []; });
+  }
+  /* "who ticked this date" (calendar + the booker's dates pages), one call for the whole list. Fails silently. */
+  function normName(n) {
+    return String(n || "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^\p{L}\p{N}]/gu, "");
+  }
+  function addDays(iso, n) {
+    var p = iso.split("-"), d = new Date(+p[0], +p[1] - 1, +p[2] + n);
+    return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+  }
+  function loadWho() {
+    var t = today(), last = "";
+    S.shows.forEach(function (s) { if (s.date >= t && s.date > last) last = s.date; });
+    if (!last) return Promise.resolve();
+    var cap = addDays(t, 91); if (last > cap) last = cap;
+    return A.get("/booker/whocan?date_from=" + encodeURIComponent(t) + "&date_to=" + encodeURIComponent(last)).then(function (r) {
+      S.who = r && r.dates && typeof r.dates === "object" ? r.dates : null; renderList();
+    }).catch(function (e) { S.who = null; if (window.console) console.warn("whocan unavailable", e && (e.status || e.message)); });
+  }
+  function onLineup(s) {
+    var ids = {}, names = {};
+    s.spots.forEach(function (p) {
+      if (!p.act_id) return;
+      if (p.person_id) ids[String(p.person_id)] = true;
+      if (p.act_name) names[normName(p.act_name)] = true;
+    });
+    return function (c) { return (c.person_id != null && ids[String(c.person_id)]) || names[normName(c.name)] === true; };
+  }
+  function tickedLine(s) {
+    if (!S.who || s.date < today()) return "";
+    var here = onLineup(s), rows = (S.who[s.date] || []).filter(function (c) { return !here(c); });
+    if (!rows.length) return "";
+    var shown = rows.slice(0, 8).map(function (c) { return E(c.name); }).join(" · ");
+    return '<div class="cfw-ticked">Ticked this date: ' + shown + (rows.length > 8 ? " · +" + (rows.length - 8) + " more" : "") + "</div>";
   }
   function load() {
     list.innerHTML = '<div class="privacy">Loading your shows…</div>';
     return Promise.all([A.get("/booker/confirmed/options"), fetchShows()]).then(function (r) {
-      S.opts = r[0]; fillForm(); renderList();
+      S.opts = r[0]; fillForm(); renderList(); loadWho();
     }).catch(function (e) {
       list.innerHTML = '<div class="msg error">' + E(err(e)) + ' <button type="button" class="secondary" id="cfw-retry">Retry</button></div>';
       $("cfw-retry").onclick = function () { S.loaded = false; ensure(); };
@@ -116,7 +152,7 @@
     var open = S.collapsed[key] !== true, last = "", html = "";
     shows.forEach(function (s) {
       if (s.date !== last) { last = s.date; html += '<div class="cfw-dayhead">' + E(fmtDay(s.date)) + "</div>"; }
-      html += rowHtml(s);
+      html += rowHtml(s) + tickedLine(s);
     });
     return '<div class="cfw-group"><button type="button" class="cfw-grouphead" data-group="' + key + '" aria-expanded="' + open + '">' +
       '<span class="cfw-caret">' + (open ? "▾" : "▸") + "</span> " + E(title) + " (" + shows.length + ")</button>" + (open ? html : "") + "</div>";
@@ -336,7 +372,7 @@
     var n = kind === "mine" ? bookedCount(a) : 0;
     var sub = kind === "mine" ? (n ? "Booked on " + n + " of your shows" : "No prior bookings") : "Comedy Atlas directory";
     var good = kind === "mine" && n > 0;
-    var av = extra && extra.photo_url ? '<img class="cfw-photo" alt="" loading="lazy" src="' + E(extra.photo_url) + '">' : '<span class="cfw-av filled act" style="--h:' + hue(a.name) + '">' + E(initials(a.name)) + "</span>";
+    var av = extra && extra.photo_url ? '<img class="cfw-photo" alt="" loading="lazy" src="' + E(photoSrc(extra.photo_url)) + '">' : '<span class="cfw-av filled act" style="--h:' + hue(a.name) + '">' + E(initials(a.name)) + "</span>";
     return '<button type="button" class="cfw-act" data-do="pick" data-kind="' + kind + '" data-id="' + E(a.id) + '" data-name="' + E(a.name) + '">' + av +
       '<span class="cfw-actinfo"><b>' + E(a.name) + "</b><small" + (good ? ' class="ok"' : "") + ">" + E(sub) + "</small></span>" + (kind === "dir" ? '<span class="cfw-atlas">Atlas</span>' : "") + "</button>";
   }
@@ -351,7 +387,12 @@
     if (S.avail === null) return '<div class="privacy">Loading…</div>';
     if (!S.avail.length) return "";
     return '<div class="cfw-acts cfw-avail">' + S.avail.map(function (c) {
-      var av = c.photo_url ? '<img class="cfw-photo" alt="" loading="lazy" src="' + E(c.photo_url) + '">' : '<span class="cfw-av filled act" style="--h:' + hue(c.stage_name) + '">' + E(initials(c.stage_name)) + "</span>";
+      if (c.person_id == null) {   /* dates-page guest: no Atlas profile, picked by NAME only (nobody is contacted) */
+        return '<button type="button" class="cfw-act" data-do="pick" data-kind="guest" data-id="" data-name="' + E(c.stage_name) + '">' +
+          '<span class="cfw-av filled act" style="--h:' + hue(c.stage_name) + '">' + E(initials(c.stage_name)) + "</span>" +
+          '<span class="cfw-actinfo"><b>' + E(c.stage_name) + "</b><small>" + E(c.availability_note || "Ticked on your dates page") + "</small></span></button>";
+      }
+      var av = c.photo_url ? '<img class="cfw-photo" alt="" loading="lazy" src="' + E(photoSrc(c.photo_url)) + '">' : '<span class="cfw-av filled act" style="--h:' + hue(c.stage_name) + '">' + E(initials(c.stage_name)) + "</span>";
       return '<button type="button" class="cfw-act" data-do="pick" data-kind="dir" data-id="' + E(c.person_id) + '" data-name="' + E(c.stage_name) + '">' + av +
         '<span class="cfw-actinfo"><b>' + E(c.stage_name) + "</b>" + (c.availability_note ? "<small>" + E(c.availability_note) + "</small>" : "") + "</span>" +
         (c.can_travel ? '<span class="cfw-tag">can travel</span>' : "") + '<span class="cfw-atlas">Atlas</span></button>';
@@ -359,10 +400,27 @@
   }
   function loadAvail() {
     var s = byId(S.openId), id = S.openId; if (!s) return;
-    A.get("/booker/comics/search?available_date=" + encodeURIComponent(s.date)).then(function (r) {
+    var date = s.date, here = onLineup(s);
+    /* the old calendar-only search still supplies photo / note / "can travel" and is the fallback */
+    var cal = A.get("/booker/comics/search?available_date=" + encodeURIComponent(date)).then(function (r) { return Array.isArray(r) ? r : []; }, function () { return null; });
+    var who = A.get("/booker/whocan?date_from=" + encodeURIComponent(date) + "&date_to=" + encodeURIComponent(date)).then(function (r) {
+      return (r && r.dates && r.dates[date]) || [];
+    }, function (e) { if (window.console) console.warn("whocan unavailable", e && (e.status || e.message)); return null; });
+    Promise.all([cal, who]).then(function (r) {
       if (S.openId !== id) return;
-      S.avail = Array.isArray(r) ? r.slice(0, 20) : []; renderActs();
-    }).catch(function () { if (S.openId === id) { S.avail = []; renderActs(); } });
+      var calRows = r[0], whoRows = r[1], out;
+      if (whoRows === null) {   /* endpoint failed: previous behaviour */
+        out = (calRows || []).slice(0, 20);
+      } else {
+        var byPid = {}; (calRows || []).forEach(function (c) { byPid[String(c.person_id)] = c; });
+        out = whoRows.filter(function (c) { return !here(c); }).map(function (c) {
+          var x = c.person_id != null ? byPid[String(c.person_id)] : null;
+          return { person_id: c.person_id, stage_name: c.name, photo_url: x && x.photo_url,
+                   availability_note: x && x.availability_note, can_travel: x && x.can_travel };
+        });
+      }
+      S.avail = out; renderActs();
+    });
   }
   function renderActs() {
     var s = byId(S.openId), box = $("cfw-right"); if (!s || !box) return;
@@ -374,7 +432,7 @@
       '<button type="button" class="secondary cfw-sort" data-do="sort" title="Sort" aria-label="Sort acts">' + (S.sort === "az" ? "A-Z" : "Most booked") + "</button></div>" +
       (tl ? '<div class="cfw-pickfor">Pick an act for: ' + E(tl) + "</div>" : "") +
       '<h4 class="cfw-rh">Available on ' + E(ds) + (S.avail === null ? "" : " (" + na + ")") + (S.avail !== null && !na ? ' <span class="cfw-rhnote">— No one has marked this date yet</span>' : "") + "</h4>" +
-      (S.avail !== null && !na ? "" : availHtml()) + (na ? availHtml() : "") +
+      availHtml() +
       '<h4 class="cfw-rh">All acts (' + mine.length + ")</h4>" +
       '<div class="cfw-acts">' + (mine.map(function (a) { return actRow(a, "mine"); }).join("") || '<div class="privacy">No acts match.</div>') + "</div>" +
       (S.q.trim().length >= 2 ? '<h4 class="cfw-rh">Comedy Atlas directory</h4><div class="cfw-acts" id="cfw-dir">' +
@@ -416,6 +474,15 @@
     if (!S.target) S.target = autoTarget(s);
     if (!S.target) { msg($("cfw-smsg"), "All spots are filled — unfill one first."); return; }
     if (kind === "mine") { fillWith(id); return; }
+    if (kind === "guest") {   /* dates-page guest: reuse an act of the same name, else a NAME-ONLY act (no person_id, no invite, no contact) */
+      var have = (S.opts.acts || []).filter(function (a) { return normName(a.name) === normName(name); })[0];
+      if (have) { fillWith(have.id); return; }
+      A.post("/booker/confirmed/acts", { name: name }).then(function (a) {
+        S.opts.acts = (S.opts.acts || []).concat([{ id: a.id, name: a.name || name, instagram: a.instagram }]);
+        fillWith(a.id, "Added " + name + " to your acts — nobody was contacted.");
+      }).catch(function (e) { msg($("cfw-smsg"), err(e)); });
+      return;
+    }
     var known = (S.opts.acts || []).filter(function (a) { return String(a.name).toLowerCase() === String(name).toLowerCase(); })[0];
     if (known && kind === "dir") { fillWith(known.id); return; }
     A.post("/booker/confirmed/acts", { name: name, person_id: /^\d+$/.test(id) ? parseInt(id, 10) : id }).then(function (a) {

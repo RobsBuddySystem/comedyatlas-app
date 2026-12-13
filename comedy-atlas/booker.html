@@ -151,7 +151,7 @@ footer{border-top:1px solid var(--border);padding:24px 20px;text-align:center;co
 .confirmed-credit:hover{color:var(--gold-light)!important;text-decoration:underline}
 .confirmed-credit-logo{display:inline-block;width:14px;height:14px;background:url(https://confirmed.show/favicon.svg) center/contain no-repeat;border-radius:3px;opacity:.9}
 </style>
-<link rel="stylesheet" href="booker-workspace.css?v=20261110e">
+<link rel="stylesheet" href="booker-workspace.css?v=20261212a">
 </head>
 <body>
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -210,8 +210,8 @@ footer{border-top:1px solid var(--border);padding:24px 20px;text-align:center;co
   <div id="app" style="display:none">
     <style>section[data-tab]{display:none}section[data-tab].active{display:block}</style>
     <div class="tabs2" id="booker-tabs">
-      <div class="tab2 active" data-t="home">Home</div>
-      <div class="tab2" data-t="shows">My shows</div>
+      <div class="tab2" data-t="home">Home</div>
+      <div class="tab2 active" data-t="shows">My shows</div>
       <div class="tab2" data-t="lineups">Lineups</div>
       <div class="tab2" data-t="venues">Find venues</div>
       <div class="tab2" data-t="marketing">Marketing</div>
@@ -556,7 +556,7 @@ footer{border-top:1px solid var(--border);padding:24px 20px;text-align:center;co
 
     <section data-tab="lineups">
     <div class="card"><h2>🎤 Shows programmed with confirmed.show</h2>
-      <p class="privacy">Fill the spots of a night in <a href="#" id="cf-goto">My shows</a>. Show programming powered by <a href="https://confirmed.show" rel="noopener" target="_blank">confirmed.show</a>.</p></div>
+      <p class="privacy">Fill the spots of a night in <a href="#shows" id="cf-goto">My shows</a>. Show programming powered by <a href="https://confirmed.show" rel="noopener" target="_blank">confirmed.show</a>.</p></div>
     <div class="card" id="ics-card">
       <h2>📅 Calendar feed</h2>
       <p class="privacy" style="margin-bottom:10px">Subscribe in Google, Apple or Outlook calendar and your
@@ -570,21 +570,6 @@ footer{border-top:1px solid var(--border);padding:24px 20px;text-align:center;co
         <a id="ics-webcal" class="secondary" href="#" style="margin-left:8px">Open in calendar app</a>
       </div>
       <div class="msg" id="ics-msg"></div>
-    </div>
-    <div class="card">
-      <h2>📊 Status board</h2>
-      <p class="privacy" style="margin-bottom:10px">Every upcoming night of your shows at a glance:
-      slots filled, replies waiting, declines to replace. Offer counts are per show.</p>
-      <label for="bd-status">Show me</label>
-      <select id="bd-status">
-        <option value="">All nights</option>
-        <option value="open_spots">Open spots</option>
-        <option value="awaiting_replies">Awaiting replies</option>
-        <option value="needs_replacement">Needs a replacement</option>
-        <option value="full">Full</option>
-      </select>
-      <div class="msg" id="bd-msg"></div>
-      <div id="bd-list" style="overflow-x:auto"></div>
     </div>
     <div class="card">
       <h2>🎬 Lineup builder</h2>
@@ -1025,7 +1010,8 @@ footer{border-top:1px solid var(--border);padding:24px 20px;text-align:center;co
     var TABS = ["home", "shows", "lineups", "venues", "marketing"];
     var bar = document.querySelectorAll("#booker-tabs .tab2");
     function activeTab() {
-      var h = (location.hash || "#home").slice(1);
+      /* no #hash: open on My shows (Robert 12/12/2026); a booker with zero shows is sent to #home by loadMyShows() */
+      var h = (location.hash || "#shows").slice(1);
       return TABS.indexOf(h) === -1 ? "home" : h;
     }
     function render() {
@@ -1159,7 +1145,7 @@ footer{border-top:1px solid var(--border);padding:24px 20px;text-align:center;co
 <script src="atlas-auth.js"></script>
 <script src="atlas-nav.js"></script>
 <script src="atlas-2fa.js"></script>
-<script src="booker-workspace.js?v=20261110e" defer></script>
+<script src="booker-workspace.js?v=20261212a" defer></script>
 <script>
 (function () {
   "use strict";
@@ -2271,6 +2257,11 @@ footer{border-top:1px solid var(--border);padding:24px 20px;text-align:center;co
         ? showOptionsHtml(rows)
         : '<option value="">No claimed shows yet</option>';
       document.getElementById("no-shows-banner").style.display = rows.length ? "none" : "block";
+      if (!rows.length && !location.hash) {
+        // zero shows and no #hash in the URL: land on Home (where the "create your first show" banner is)
+        history.replaceState(null, "", "#home");
+        window.dispatchEvent(new HashChangeEvent("hashchange"));
+      }
     }).catch(function () {});
   }
 
@@ -2730,45 +2721,6 @@ footer{border-top:1px solid var(--border);padding:24px 20px;text-align:center;co
       msg.className = "msg error";
     });
   });
-
-  // Status board (GET /booker/board): read-only list; "Open" jumps to that night in the builder.
-  function bdLoad() {
-    var st = document.getElementById("bd-status").value;
-    var msg = document.getElementById("bd-msg"), list = document.getElementById("bd-list");
-    A.get("/booker/board" + (st ? "?status=" + encodeURIComponent(st) : "")).then(function (r) {
-      msg.textContent = ""; msg.className = "msg";
-      if (!r.nights.length) { list.innerHTML = '<p class="privacy">No nights match.</p>'; return; }
-      list.innerHTML = '<table style="width:100%"><tr><th>Night</th><th>Filled</th><th>Replies</th><th>Status</th><th></th></tr>' +
-        r.nights.map(function (n) {
-          return "<tr><td>" + A.escapeHtml((n.starts_at || "").slice(0, 10)) + " " + A.escapeHtml(n.show_name || "") +
-            (n.venue_name ? " @ " + A.escapeHtml(n.venue_name) : "") + "</td><td>" + n.slots_filled + "/" + n.slots_total +
-            "</td><td>" + n.offers_pending + " waiting · " + n.offers_declined + " declined</td><td>" +
-            A.escapeHtml(n.status.replace(/_/g, " ")) + '</td><td><button type="button" class="secondary bd-open" data-show="' +
-            n.show_series_id + '" data-ev="' + n.event_id + '" style="margin:0;padding:4px 10px">Open</button></td></tr>';
-        }).join("") + "</table>";
-      document.querySelectorAll("#bd-list .bd-open").forEach(function (b) {
-        b.addEventListener("click", function () {
-          var showSel = document.getElementById("lu-show"), evSel = document.getElementById("lu-event");
-          showSel.value = b.dataset.show;
-          A.get("/booker/shows/" + b.dataset.show + "/events").then(function (rows) {
-            evSel.innerHTML = rows.map(function (x) {
-              return '<option value="' + x.event_id + '">' + A.escapeHtml((x.starts_at || "").slice(0, 10)) + " — " + A.escapeHtml(x.title || "") + "</option>";
-            }).join("");
-            evSel.value = b.dataset.ev;
-            document.getElementById("lu-load").click();
-            // 06/12 Robert: "I click Open and nothing happens" -- the builder sits below the board; take him there.
-            var lb = showSel.closest(".card") || showSel;
-            lb.scrollIntoView({ behavior: "smooth", block: "start" });
-          });
-        });
-      });
-    }).catch(function (e) {
-      var d = e.body && e.body.detail;
-      msg.textContent = (typeof d === "string" && d) || "Couldn't load the board."; msg.className = "msg error";
-    });
-  }
-  document.getElementById("bd-status").addEventListener("change", bdLoad);
-  bdLoad();
 
   // Calendar feed (GET /booker/calendar/token -> private .ics URL). Works without migration 0174.
   document.getElementById("ics-get").addEventListener("click", function () {
