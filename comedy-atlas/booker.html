@@ -133,6 +133,13 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:16px 2
 .nav-links{display:flex;gap:20px;font-size:14px;color:var(--muted);flex-wrap:wrap}
 .nav-links a:hover{color:var(--text)}
 @media(max-width:600px){.nav-links{font-size:13px;gap:14px}}
+.occ-results{margin:6px 0 10px;padding:10px 12px;border:1px solid var(--border);border-radius:8px;font-size:13px}
+.occ-results .occ-res{padding:6px 0;border-bottom:1px solid var(--border)}
+.occ-results .occ-res:last-child{border-bottom:none}
+.occ-results .occ-res-detail{color:var(--muted)}
+.occ-results .occ-res-link{display:inline-block;margin-top:6px;padding:10px 16px;border-radius:8px;background:var(--gold-btn);color:#100c00;font-weight:700;font-size:13px;text-decoration:none;text-align:center}
+.occ-results .occ-guests{margin:6px 0 0 18px;color:var(--muted)}
+@media(max-width:600px){.occ-cancel-btn,.occ-results .occ-res-link{min-height:44px}.occ-cancel-btn{min-width:44px}.occ-results .occ-res-link{display:flex;align-items:center;justify-content:center}}
 footer{border-top:1px solid var(--border);padding:24px 20px;text-align:center;color:var(--muted);font-size:12px;margin-top:30px}
 .footer-links{margin-top:8px}
 .footer-links a{color:var(--muted)}
@@ -151,7 +158,7 @@ footer{border-top:1px solid var(--border);padding:24px 20px;text-align:center;co
 .confirmed-credit:hover{color:var(--gold-light)!important;text-decoration:underline}
 .confirmed-credit-logo{display:inline-block;width:14px;height:14px;background:url(https://confirmed.show/favicon.svg) center/contain no-repeat;border-radius:3px;opacity:.9}
 </style>
-<link rel="stylesheet" href="booker-workspace.css?v=20261212a">
+<link rel="stylesheet" href="booker-workspace.css?v=20261215b">
 </head>
 <body>
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -1145,7 +1152,7 @@ footer{border-top:1px solid var(--border);padding:24px 20px;text-align:center;co
 <script src="atlas-auth.js"></script>
 <script src="atlas-nav.js"></script>
 <script src="atlas-2fa.js"></script>
-<script src="booker-workspace.js?v=20261212a" defer></script>
+<script src="booker-workspace.js?v=20261215b" defer></script>
 <script>
 (function () {
   "use strict";
@@ -2355,7 +2362,40 @@ footer{border-top:1px solid var(--border);padding:24px 20px;text-align:center;co
     document.getElementById("occ-single-fields").style.display = "none";
   });
 
-  function occLoadList() {
+  function occRenderCancelResults(eventId, out) {
+    var row = document.querySelector('#occ-list [data-row-event="' + eventId + '"]');
+    var channels = (out && out.channels) || [];
+    if (!row || !channels.length) return;
+    var esc = A.escapeHtml;
+    var icon = {done: "✅", action_needed: "⚠️", failed: "❌", skipped: "➖"};
+    var html = (window.AtlasCancelResults && window.AtlasCancelResults.html(channels)) || channels.map(function (c) {
+      var h = '<div class="occ-res"><strong>' + (icon[c.status] || "") + " " + esc(c.channel) +
+        '</strong> <span class="occ-res-detail">' + esc(c.detail) + "</span>";
+      if (c.action_url) {
+        var url = String(c.action_url);
+        if (/^https?:\/\//i.test(url)) {
+          h += '<br><a class="occ-res-link" href="' + esc(url) + '" target="_blank" rel="noopener">' +
+            (c.status === "action_needed" ? "Open " + esc(c.channel) : "Open " + esc(c.channel) + " to check") + "</a>";
+        }
+      }
+      var guests = (c.attendees || []).filter(function (g) { return g && g.email; });
+      if (guests.length) {
+        var mailto = "mailto:?bcc=" + encodeURIComponent(guests.map(function (g) { return g.email; }).join(",")) +
+          "&subject=" + encodeURIComponent("Show cancelled");
+        h += '<br><a class="occ-res-link" href="' + esc(mailto) + '">Email these guests (' + guests.length + ")</a>" +
+          '<ul class="occ-guests">' + guests.map(function (g) {
+            return "<li>" + esc(g.name) + " &lt;" + esc(g.email) + "&gt;</li>";
+          }).join("") + "</ul>";
+      }
+      return h + "</div>";
+    }).join("");
+    var box = document.createElement("div");
+    box.className = "occ-results";
+    box.innerHTML = html;
+    row.insertAdjacentElement("afterend", box);
+  }
+
+  function occLoadList(done) {
     var msg = document.getElementById("occ-msg");
     var showId = document.getElementById("occ-show").value;
     var list = document.getElementById("occ-list");
@@ -2373,7 +2413,7 @@ footer{border-top:1px solid var(--border);padding:24px 20px;text-align:center;co
         var btn = cancelled ? "" :
           '<button class="secondary occ-cancel-btn" data-event-id="' + r.event_id +
           '" type="button" style="margin:0;padding:4px 9px;font-size:11px">Cancel</button>';
-        return '<div class="cal-row">' +
+        return '<div class="cal-row" data-row-event="' + r.event_id + '">' +
           '<div class="cal-meta"><div class="cal-title">' + dateLabel + ' · ' + timeLabel +
           (cancelled ? " (cancelled)" : "") + '</div>' +
           '<div class="cal-sub">' + A.escapeHtml(r.venue_name || "no venue set") +
@@ -2383,14 +2423,20 @@ footer{border-top:1px solid var(--border);padding:24px 20px;text-align:center;co
       list.querySelectorAll(".occ-cancel-btn").forEach(function (btn) {
         btn.addEventListener("click", function () {
           var eventId = btn.getAttribute("data-event-id");
-          A.del("/booker/shows/" + showId + "/occurrences/" + eventId).then(function () {
-            occLoadList();
+          var row = btn.closest(".cal-row");
+          var label = row ? row.querySelector(".cal-title").textContent : "this date";
+          if (!confirm("Cancel " + label + "? This also cancels it on the connected ticket sites.")) return;
+          btn.disabled = true;
+          A.del("/booker/shows/" + showId + "/occurrences/" + eventId).then(function (out) {
+            occLoadList(function () { occRenderCancelResults(eventId, out); });
           }).catch(function (e) {
+            btn.disabled = false;
             msg.textContent = e.body && e.body.detail ? e.body.detail : "Failed to cancel.";
             msg.className = "msg error";
           });
         });
       });
+      if (typeof done === "function") done();
     }).catch(function (e) {
       msg.textContent = e.body && e.body.detail ? e.body.detail : "Failed to load dates.";
       msg.className = "msg error";

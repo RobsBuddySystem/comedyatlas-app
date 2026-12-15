@@ -373,6 +373,82 @@
     });
   }
 
+  /* Live cancellations -- the part of the listing that cannot wait for a release.
+   *
+   * WHY THIS EXISTS (2026-12-15). upcoming_events.json is rebuilt by the publish
+   * pipeline (daily 07:30, plus a queue whose release gate takes ~30-60 minutes).
+   * When a booker cancels a date the API knows at once (event_instances.status =
+   * 'cancelled', via DELETE /booker/shows/{series}/occurrences/{event}) but this
+   * static site went on listing -- and selling -- the show until the next
+   * release. GET /public/cancelled-events is a tiny, public, read-only list of
+   * ids (Cache-Control 60 s), so a cancellation reaches the page within about a
+   * minute without a publish.
+   *
+   * FAIL OPEN, ALWAYS. The snapshot is the baseline truth for the page; the live
+   * list only ever REMOVES rows. A slow, down, blocked or malformed endpoint
+   * returns null and the snapshot is shown unchanged -- the opposite choice
+   * (hiding everything until the API answers) would let an API outage blank the
+   * whole public site. The wait is capped at LIVE_TIMEOUT_MS so a hung request
+   * cannot delay first paint either.
+   *
+   * Same host mapping as atlas-auth.js: comedyatlas.app -> api.comedyatlas.app,
+   * the API's own hosts -> same-origin, anything else (pariscomedy.com, previews)
+   * -> atlas-api.pariscomedy.com. The API's CORS allow-list already names
+   * comedyatlas.app, www.comedyatlas.app and pariscomedy.com.
+   */
+  var LIVE_TIMEOUT_MS = 2500;
+  var LIVE_DAYS = 14;
+
+  function liveApiBase() {
+    var h = "";
+    try { h = (typeof location !== "undefined" && location.hostname) || ""; } catch (e) { h = ""; }
+    if (h === "atlas-api.pariscomedy.com" || h === "api.comedyatlas.app") return "";
+    if (h === "comedyatlas.app" || h === "www.comedyatlas.app") return "https://api.comedyatlas.app";
+    return "https://atlas-api.pariscomedy.com";
+  }
+
+  // -> Promise<{ [id: string]: "cancelled" | "postponed" } | null>; never rejects.
+  function fetchLiveCancelled() {
+    var timer = null;
+    var ctl = (typeof AbortController !== "undefined") ? new AbortController() : null;
+    var timeout = new Promise(function (resolve) {
+      timer = setTimeout(function () {
+        if (ctl) { try { ctl.abort(); } catch (e) { /* ignore */ } }
+        resolve(null);
+      }, LIVE_TIMEOUT_MS);
+    });
+    var request;
+    try {
+      request = fetch(liveApiBase() + "/public/cancelled-events?days=" + LIVE_DAYS,
+        ctl ? { signal: ctl.signal } : {}).then(function (r) {
+        if (!r.ok) return null;
+        return r.json();
+      }).then(function (doc) {
+        if (!doc || !Array.isArray(doc.ids)) return null;
+        var out = {};
+        doc.ids.forEach(function (id) {
+          var st = doc.statuses && doc.statuses[String(id)];
+          out[String(id)] = st || "cancelled";
+        });
+        return out;
+      }).catch(function () { return null; });
+    } catch (e) {
+      request = Promise.resolve(null);
+    }
+    return Promise.race([request, timeout]).then(function (v) {
+      if (timer) clearTimeout(timer);
+      return v;
+    });
+  }
+
+  // Remove rows whose id the live list marks cancelled/postponed. null/empty = no-op.
+  function dropCancelled(rows, live) {
+    if (!live) return rows;
+    return rows.filter(function (ev) {
+      return !(ev && ev.id != null && Object.prototype.hasOwnProperty.call(live, String(ev.id)));
+    });
+  }
+
   function fetchEvents() {
     return fetch(DATA_URL, { cache: "no-store" }).then(function (r) {
       if (!r.ok) throw new Error("HTTP " + r.status);
@@ -390,7 +466,14 @@
       // human is actually looking, however far behind the publish job has
       // fallen. It also corrects the derived counts ("N shows"), which were
       // being computed over expired rows.
-      return dropExpired(data);
+      //
+      // 2026-12-15: then the LIVE cancelled list is applied (see the block above
+      // fetchEvents) so a date a booker just cancelled disappears from every
+      // listing within ~a minute instead of at the next release.
+      var rows = dropExpired(data);
+      return fetchLiveCancelled().then(function (live) {
+        return dropCancelled(rows, live);
+      });
     });
   }
 
@@ -974,6 +1057,8 @@
     // Exported so any page that loads events by another route can apply the
     // same freshness rule, and so it is directly testable.
     dropExpired: dropExpired,
+    dropCancelled: dropCancelled,
+    fetchLiveCancelled: fetchLiveCancelled,
     escapeHtml: escapeHtml,
     fmtDayHeading: fmtDayHeading,
     fmtTime: fmtTime,

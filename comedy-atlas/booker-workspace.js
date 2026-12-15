@@ -13,13 +13,15 @@
    GET  /booker/whocan?date_from=&date_to=  -> {dates:{"YYYY-MM-DD":[{name,person_id|null,sources[],answered_at}]},count}
    GET  /booker/comics/search?available_date=YYYY-MM-DD   (fallback + photo/note enrichment)
    GET  /booker/comics/search?q=       (Comedy Atlas directory)
+   DELETE /booker/shows/{series}/occurrences/{event}  -> {event_id,status,channels[]}   (Cancel this date; link.event_id from the night's Atlas link)
+   GET/POST /booker/shows/{series}/ticket-channels, DELETE .../{id}   (Ticket sites tab)   GET /booker/ticketing/status (Eventbrite)
    Every API string is escaped with E(). No contact data is ever handled. */
 (function () {
   "use strict";
   var A = window.AtlasAuth, E = A.escapeHtml, list = document.getElementById("cfw-list");
   if (!A || !list) return;
   var S = { opts: null, shows: [], past: false, loaded: false, openId: null, tab: "spots", target: null,
-            sort: "az", q: "", dirQ: "", dir: [], collapsed: {}, futureOpen: true, lastFocus: null, panel: null, note: null, avail: null, who: null };
+            sort: "az", q: "", dirQ: "", dir: [], collapsed: {}, futureOpen: true, lastFocus: null, panel: null, note: null, avail: null, who: null, cres: {}, tc: {}, eb: null };
   var CREDIT = '<a class="confirmed-credit" href="https://confirmed.show" rel="noopener" target="_blank"><span class="confirmed-credit-logo" aria-hidden="true"></span>Powered by confirmed.show</a>';
   var CAT = { host: ["Hosts", "Host"], act: ["Acts", "Act"], production: ["Production", "Production"] };
   var timer = null, modal = null;
@@ -59,6 +61,123 @@
   function byId(id) { for (var i = 0; i < S.shows.length; i++) if (S.shows[i].id === id) return S.shows[i]; return null; }
   function sortedSpots(s, cat) {
     return s.spots.filter(function (p) { return p.category === cat; }).sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
+  }
+
+/* ---------- cancel a date: per-channel results (shared with booker.html's old "Add show dates" panel) ---------- */
+  function safeUrl(u) { u = String(u || ""); return /^https?:\/\//i.test(u) ? u : ""; }
+  function cancelResultsHtml(channels) {
+    var icon = { done: "✅", action_needed: "⚠️", failed: "❌", skipped: "➖" };
+    return (channels || []).map(function (c) {
+      var h = '<div class="occ-res cfw-res cfw-res-' + E(c.status) + '"><strong>' + (icon[c.status] || "") + " " + E(c.channel) +
+        '</strong> <span class="occ-res-detail">' + E(c.detail) + "</span>";
+      var url = safeUrl(c.action_url);
+      if (url) {
+        h += '<br><a class="occ-res-link cfw-res-link" href="' + E(url) + '" target="_blank" rel="noopener">' +
+          (c.status === "action_needed" ? "Open " + E(c.channel) : "Open " + E(c.channel) + " to check") + "</a>";
+      }
+      var guests = (c.attendees || []).filter(function (g) { return g && g.email; });
+      if (guests.length) {
+        var mailto = "mailto:?bcc=" + encodeURIComponent(guests.map(function (g) { return g.email; }).join(",")) +
+          "&subject=" + encodeURIComponent("Show cancelled");
+        h += '<br><a class="occ-res-link cfw-res-link" href="' + E(mailto) + '">Email these guests (' + guests.length + ")</a>" +
+          '<ul class="occ-guests">' + guests.map(function (g) {
+            return "<li>" + E(g.name) + " &lt;" + E(g.email) + "&gt;</li>";
+          }).join("") + "</ul>";
+      }
+      return h + "</div>";
+    }).join("");
+  }
+  window.AtlasCancelResults = { html: cancelResultsHtml };
+  function isCancelled(s) { return !!(s && s.link && s.link.event_status === "cancelled"); }
+  function cancelLabel(s) {
+    var p = String(s.date).split("-"), dt = new Date(+p[0], +p[1] - 1, +p[2]);
+    if (isNaN(dt)) return s.date + " " + s.time;
+    var mo = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][dt.getMonth()];
+    return ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][dt.getDay()] + " " + dt.getDate() + " " + mo + " " + s.time;
+  }
+  function cresHtml(id) {
+    var r = S.cres[id]; if (!r) return "";
+    var body = r.error ? '<div class="msg error">' + E(r.error) + "</div>"
+      : '<div class="msg ok"><b>Cancelled on Atlas.</b> The comics on the lineup have been told.</div>' +
+        (r.channels.length ? cancelResultsHtml(r.channels)
+          : '<div class="privacy">No ticket sites are connected to this show, so there is nothing else to cancel. Add them under Show › Tickets › Ticket sites.</div>');
+    return '<div class="occ-results cfw-cres" id="cfw-cres-' + E(id) + '" role="status">' + body +
+      '<button type="button" class="secondary cfw-cres-x" data-m="cres-x" data-do="cres-x" data-id="' + E(id) + '">Dismiss</button></div>';
+  }
+  function cancelDate(id) {
+    var s = byId(id); if (!s || S.cancelling) return;
+    if (isCancelled(s)) return;
+    if (!s.link || !s.link.event_id) {
+      S.cres[id] = { error: "Link this night to your Atlas show first (open it, then Show › link), so Atlas knows which date to cancel.", channels: [] };
+      renderList(); if (S.openId === id) renderModal(); return;
+    }
+    if (!window.confirm("Cancel " + cancelLabel(s) + "? This cancels it on Atlas and on every ticket site connected to this show, and tells the comics on the lineup.")) return;
+    S.cancelling = true; delete S.cres[id];
+    A.del("/booker/shows/" + encodeURIComponent(s.link.show_series_id) + "/occurrences/" + encodeURIComponent(s.link.event_id)).then(function (out) {
+      s.link.event_status = "cancelled";
+      S.cres[id] = { channels: (out && out.channels) || [] };
+    }).catch(function (e) {
+      S.cres[id] = { error: err(e), channels: [] };
+    }).then(function () { S.cancelling = false; renderList(); if (S.openId === id) renderModal(); });
+  }
+
+  /* ---------- ticket sites (per Atlas show) ---------- */
+  var TC_NAMES = { billetreduc: "BilletReduc", ticketac: "Ticketac", pariscomedy: "pariscomedy.com", other: "Other site" };
+  function tcSeries(s) { return s && s.link && s.link.show_series_id; }
+  function loadTicketSites(s) {
+    var sid = tcSeries(s); if (!sid) return;
+    if (S.tc[sid] === undefined) {
+      S.tc[sid] = null;   /* null = loading */
+      A.get("/booker/shows/" + encodeURIComponent(sid) + "/ticket-channels").then(function (r) { S.tc[sid] = (r && r.channels) || []; })
+        .catch(function (e) { S.tc[sid] = []; S.tcErr = err(e); }).then(function () { if (S.openId && S.tab === "tickets") renderModal(); });
+    }
+    if (S.eb === null) {
+      S.eb = { status: "loading" };
+      A.get("/booker/ticketing/status").then(function (r) { S.eb = { status: (r && r.status) || "disconnected" }; })
+        .catch(function () { S.eb = { status: "unknown" }; }).then(function () { if (S.openId && S.tab === "tickets") renderModal(); });
+    }
+  }
+  function ticketSitesHtml(s) {
+    var sid = tcSeries(s), h = '<div class="cfw-ts" id="cfw-ts"><h4 class="cfw-rh">Ticket sites</h4>';
+    h += '<p class="privacy">When you cancel a date, Atlas cancels it on Eventbrite and pariscomedy.com automatically and gives you a one-tap link for the others.</p>';
+    if (!sid) return h + '<div class="privacy">Link this night to your Atlas show first (Show tab) to connect ticket sites.</div></div>';
+    var eb = S.eb || { status: "loading" }, ebh;
+    if (eb.status === "active") ebh = '<span class="cfw-chip ok">Eventbrite connected</span>';
+    else if (eb.status === "loading") ebh = '<span class="cfw-muted">Checking Eventbrite…</span>';
+    else ebh = '<span class="cfw-chip">' + (eb.status === "needs_reauth" ? "Eventbrite needs reconnecting" : "Eventbrite not connected") + '</span> ' +
+      '<a class="cfw-link" href="booker.html#marketing" data-do="goto-eb">Connect Eventbrite</a>';
+    h += '<div class="cfw-ts-eb">' + ebh + "</div>";
+    var rows = S.tc[sid];
+    if (rows === null || rows === undefined) h += '<div class="privacy">Loading ticket sites…</div>';
+    else if (!rows.length) h += '<div class="privacy">No other ticket sites added yet.</div>';
+    else h += '<ul class="cfw-ts-list">' + rows.map(function (r) {
+      var u = safeUrl(r.manage_url), nm = E(TC_NAMES[r.platform] || r.platform);
+      return "<li><span>" + (u ? '<a href="' + E(u) + '" target="_blank" rel="noopener">' + nm + "</a>" : nm) +
+        (r.external_id ? ' <small class="cfw-muted">' + E(r.external_id) + "</small>" : "") + "</span>" +
+        '<button type="button" class="secondary cfw-ts-x" data-do="tc-del" data-cid="' + E(r.id) + '" aria-label="Remove ' + nm + '">×</button></li>';
+    }).join("") + "</ul>";
+    h += '<div class="cfw-ts-form"><label for="cfw-tc-platform">Add a ticket site</label>' +
+      '<select id="cfw-tc-platform"><option value="billetreduc">BilletReduc</option><option value="ticketac">Ticketac</option>' +
+      '<option value="pariscomedy">pariscomedy.com</option><option value="other">Other</option></select>' +
+      '<input id="cfw-tc-url" type="url" placeholder="Paste the link to your show on that site" autocomplete="off">' +
+      '<button type="button" data-do="tc-add">Add</button></div><div class="msg" id="cfw-tcmsg"></div></div>';
+    return h;
+  }
+  function addTicketSite() {
+    var s = byId(S.openId), sid = tcSeries(s), m = $("cfw-tcmsg"), url = $("cfw-tc-url"), pf = $("cfw-tc-platform");
+    if (!sid || !url) return;
+    if (!url.value.trim()) { msg(m, "Paste the link first."); return; }
+    msg(m, "Adding…", true);
+    A.post("/booker/shows/" + encodeURIComponent(sid) + "/ticket-channels", { platform: pf.value, url: url.value.trim() }).then(function (r) {
+      S.tc[sid] = (S.tc[sid] || []).concat([r]); renderModal(); msg($("cfw-tcmsg"), "Added.", true);
+    }).catch(function (e) { msg(m, err(e)); });
+  }
+  function delTicketSite(cid) {
+    var s = byId(S.openId), sid = tcSeries(s); if (!sid) return;
+    if (!window.confirm("Remove this ticket site from the show?")) return;
+    A.del("/booker/shows/" + encodeURIComponent(sid) + "/ticket-channels/" + encodeURIComponent(cid)).then(function () {
+      S.tc[sid] = (S.tc[sid] || []).filter(function (r) { return String(r.id) !== String(cid); }); renderModal();
+    }).catch(function (e) { msg($("cfw-tcmsg"), err(e)); });
   }
 
   /* ---------- loading ---------- */
@@ -140,19 +259,20 @@
   }
   function today() { var d = new Date(); return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
   function rowHtml(s) {
-    return '<div class="cfw-row" role="button" tabindex="0" data-id="' + E(s.id) + '">' +
+    var cx = isCancelled(s);
+    return '<div class="cfw-row' + (cx ? " is-cancelled" : "") + '" role="button" tabindex="0" data-id="' + E(s.id) + '">' +
       '<span class="cfw-count"><span class="cfw-sdot ' + (lineupDone(s) ? "ok" : (pendingOffers(s) ? "gold" : "")) + '" aria-hidden="true"></span>' + s.filled + "/" + s.total + "</span>" + avatarStrip(s) +
       '<span class="cfw-time">' + E(s.time) + "</span>" +
       '<span class="cfw-what">' + E((s.emoji ? s.emoji + " " : "") + s.type_name) + "</span>" +
       '<span class="cfw-where">' + E(s.venue_name || "") + "" + "</span>" +
-      '<span class="cfw-right">' + '<span class="cfw-pill' + (s.public ? " live" : "") + '">' + (s.public ? "Published" : "Private") + "</span>" +
+      '<span class="cfw-right">' + (cx ? '<span class="cfw-pill cfw-cancelled-pill">Cancelled</span>' : '<span class="cfw-pill' + (s.public ? " live" : "") + '">' + (s.public ? "Published" : "Private") + "</span>") +
       '<span class="cfw-menu-wrap"><button type="button" class="cfw-dots" data-menu="' + E(s.id) + '" aria-label="Show actions" aria-haspopup="true">⋮</button></span></span></div>';
   }
   function group(title, shows, key) {
     var open = S.collapsed[key] !== true, last = "", html = "";
     shows.forEach(function (s) {
       if (s.date !== last) { last = s.date; html += '<div class="cfw-dayhead">' + E(fmtDay(s.date)) + "</div>"; }
-      html += rowHtml(s) + tickedLine(s);
+      html += rowHtml(s) + cresHtml(s.id) + tickedLine(s);
     });
     return '<div class="cfw-group"><button type="button" class="cfw-grouphead" data-group="' + key + '" aria-expanded="' + open + '">' +
       '<span class="cfw-caret">' + (open ? "▾" : "▸") + "</span> " + E(title) + " (" + shows.length + ")</button>" + (open ? html : "") + "</div>";
@@ -173,7 +293,9 @@
     var id = btn.getAttribute("data-menu"), s = byId(id); closeMenus(); if (!s) return;
     var m = document.createElement("div"); m.className = "cfw-menu"; m.setAttribute("role", "menu");
     m.innerHTML = '<button type="button" role="menuitem" data-m="open" data-id="' + E(id) + '">Open</button>' +
-      '<button type="button" role="menuitem" data-m="pub" data-id="' + E(id) + '">' + (s.public ? "Unpublish" : "Publish") + "</button>";
+      '<button type="button" role="menuitem" data-m="pub" data-id="' + E(id) + '">' + (s.public ? "Unpublish" : "Publish") + "</button>" +
+      '<button type="button" role="menuitem" data-m="tix" data-id="' + E(id) + '">Ticket sites</button>' +
+      (isCancelled(s) || s.date < today() ? "" : '<button type="button" role="menuitem" class="cfw-danger" data-m="cancel" data-id="' + E(id) + '">Cancel this date</button>');
     btn.parentNode.appendChild(m);
   }
   list.addEventListener("click", function (ev) {
@@ -181,7 +303,12 @@
     if ((b = t.closest("[data-menu]"))) { ev.stopPropagation(); openMenu(b); return; }
     if ((b = t.closest("[data-m]"))) {
       var id = b.getAttribute("data-id"); closeMenus();
-      if (b.getAttribute("data-m") === "open") openShow(id); else togglePublish(id);
+      var mm = b.getAttribute("data-m");
+      if (mm === "open") openShow(id);
+      else if (mm === "cancel") cancelDate(id);
+      else if (mm === "cres-x") { delete S.cres[id]; renderList(); }
+      else if (mm === "tix") { openShow(id); S.tab = "tickets"; renderModal(); }
+      else togglePublish(id);
       return;
     }
     if ((b = t.closest("[data-group]"))) { var k = b.getAttribute("data-group"); S.collapsed[k] = S.collapsed[k] !== true; renderList(); return; }
@@ -265,7 +392,7 @@
       return '<button type="button" class="cfw-tab' + (S.tab === t ? " active" : "") + '" data-tab="' + t + '">' + (t.charAt(0).toUpperCase() + t.slice(1)) + "</button>";
     }).join("");
     panel.innerHTML = '<div class="cfw-mhead"><h3>' + E((s.emoji ? s.emoji + " " : "") + s.type_name + " · " + fmtShort(s)) + (s.venue_name ? ' <small class="cfw-muted">' + E(s.venue_name) + "</small>" : "") + "</h3>" +
-      '<span class="cfw-pill' + (s.public ? " live" : "") + '">' + (s.public ? "Published" : "Private") + "</span>" +
+      (isCancelled(s) ? '<span class="cfw-pill cfw-cancelled-pill">Cancelled</span>' : '<span class="cfw-pill' + (s.public ? " live" : "") + '">' + (s.public ? "Published" : "Private") + "</span>") +
       '<button type="button" class="secondary cfw-x" data-do="close" aria-label="Close">✕</button></div>' +
       '<div class="cfw-tabrow"><div class="cfw-tabs" role="tablist">' + tabs + "</div>" +
       '<a class="cfw-morelink" href="https://confirmed.show" rel="noopener" target="_blank">More in confirmed ↗</a></div>' +
@@ -358,7 +485,7 @@
         (open ? ps.map(function (p, i) { return spotRow(s, p, i, ps.length); }).join("") : "") + "</div>";
     }).join("");
     return '<div class="cfw-cols"><div class="cfw-left">' + noteHtml() + secs +
-      '<div class="cfw-foot"><a class="cfw-addspot" href="https://confirmed.show" rel="noopener" target="_blank" title="Spot count is set when you create a show">Add Spot…</a><button type="button" class="secondary" data-do="close">Close</button></div><div class="msg" id="cfw-smsg"></div></div>' +
+      '<div class="cfw-foot"><button type="button" class="cfw-addspot cfw-link" data-do="add-spot" title="Add one more empty act spot to this show">+ Add spot</button><button type="button" class="secondary" data-do="close">Close</button></div><div class="msg" id="cfw-smsg"></div></div>' +
       '<div class="cfw-rcol" id="cfw-right"></div></div>';
   }
   function targetLabel(s) {
@@ -595,12 +722,13 @@
       '<label for="cfw-f-venue">Venue</label><select id="cfw-f-venue"><option value="">— venue —</option>' + opt(S.opts.venues, s.venue_id) + "</select>" +
       '<label for="cfw-f-desc">Description</label><textarea id="cfw-f-desc" rows="3">' + E(s.description || "") + "</textarea>" +
       '<button type="button" data-do="save-show">Save</button> <button type="button" class="secondary" data-do="publish">' + (s.public ? "Unpublish" : "Publish") + "</button>" +
-      '<div class="msg" id="cfw-smsg"></div><p class="privacy">Comics are never contacted from here — selecting a name only places it in your lineup.</p>';
+      (isCancelled(s) ? ' <span class="cfw-chip bad">Cancelled</span>' : s.date < today() ? "" : ' <button type="button" class="secondary cfw-danger" id="cfw-cancel-date" data-do="cancel-date">Cancel this date</button>') +
+      cresHtml(s.id) + '<div class="msg" id="cfw-smsg"></div><p class="privacy">Comics are never contacted from here — selecting a name only places it in your lineup.</p>';
   }
   function ticketsTab(s) {
     var m = s.meta || {};
     return field("cfw-f-tix", "Tickets URL", m.tickets_url, "url") + field("cfw-f-evt", "Event page URL", m.event_url, "url") +
-      '<button type="button" data-do="save-meta">Save</button><div class="msg" id="cfw-smsg"></div>';
+      '<button type="button" data-do="save-meta">Save</button><div class="msg" id="cfw-smsg"></div>' + (loadTicketSites(s), ticketSitesHtml(s));
   }
   function metaTab(s) {
     var m = s.meta || {};
@@ -622,6 +750,19 @@
     act(A.put("/booker/confirmed/shows/" + encodeURIComponent(S.openId), b), "Saved.");
   }
 
+  /* Add spot: confirmed.show cannot add spots, so the server rebuilds the show under a NEW id
+     (old copy cancelled). Reload, then keep the new show open on the spots tab. */
+  function addSpot() {
+    var id = S.openId; if (!id || S.adding) return;
+    S.adding = true; msg($("cfw-smsg"), "Adding a spot…", true);
+    A.post("/booker/confirmed/shows/" + encodeURIComponent(id) + "/spots", { count: 1 }).then(function (r) {
+      if (r && r.show_id) { S.openId = r.show_id; S.target = null; S.panel = null; }
+      return reload();
+    }).then(function () { msg($("cfw-smsg"), "Spot added.", true); loadAvail(); })
+      .catch(function (e) { msg($("cfw-smsg"), err(e)); })
+      .then(function () { S.adding = false; });
+  }
+
   /* ---------- modal click router ---------- */
   function onModalClick(ev) {
     var om = modal.querySelector(".cfw-smenu"); if (om) om.remove();
@@ -629,7 +770,7 @@
     var d = t.getAttribute("data-do"), sid = t.getAttribute("data-spot");
     if (t.hasAttribute("data-tab") && !d) { S.tab = t.getAttribute("data-tab"); renderModal(); return; }
     var h = {
-      close: closeModal,
+      close: closeModal, "add-spot": addSpot,
       smenu: function () {
         var s = byId(S.openId), p = findSpot(s, sid), m = document.createElement("div");
         if (!p || (om && om.getAttribute("data-spot") === sid)) return;
@@ -647,6 +788,10 @@
       len: function () { promptSet(sid, "len"); }, role: function () { promptSet(sid, "role"); },
       sort: function () { S.sort = S.sort === "az" ? "booked" : "az"; renderActs(); },
       pick: function () { pick(t); },
+      "cancel-date": function () { cancelDate(S.openId); },
+      "cres-x": function () { delete S.cres[S.openId]; renderList(); renderModal(); },
+      "tc-add": addTicketSite, "tc-del": function () { delTicketSite(t.getAttribute("data-cid")); },
+      "goto-eb": function () { ev.preventDefault(); closeModal(); location.hash = "#marketing"; setTimeout(function () { var k = document.getElementById("tk-token"); if (k && k.scrollIntoView) k.scrollIntoView({ block: "center" }); }, 50); },
       "save-show": saveShow, "save-meta": saveMeta, publish: function () { togglePublish(S.openId); }
     }[d];
     if (h) h();

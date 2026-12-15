@@ -162,3 +162,29 @@ body{font-size:14px}
   #cfw-new{margin-left:auto}
 }
 .cfw-ticked{font-size:12.5px;color:var(--muted);margin:-4px 0 6px;padding:0 12px 0 12px;line-height:1.4}
+
+/* ---- cancel a date + ticket sites (2026-12-15) ---- */
+.cfw-row.is-cancelled{opacity:.55}
+.cfw-row.is-cancelled .cfw-time,.cfw-row.is-cancelled .cfw-what{text-decoration:line-through}
+.cfw-cancelled-pill{color:var(--red);font-weight:700}
+.cfw-danger{color:var(--red)}
+button.cfw-danger{border-color:var(--red)}
+.cfw-cres{margin:6px 0 10px;padding:10px 12px;border:1px solid var(--border);border-radius:8px;font-size:13px}
+.cfw-cres .occ-res{padding:8px 0;border-bottom:1px solid var(--border)}
+.cfw-cres .occ-res:last-of-type{border-bottom:none}
+.cfw-cres .occ-res-detail{color:var(--muted)}
+.cfw-cres .occ-guests{margin:6px 0 0 18px;color:var(--muted);word-break:break-all}
+.cfw-cres .cfw-res-link{display:inline-block;margin-top:6px;padding:10px 16px;border-radius:8px;background:var(--gold-btn);color:#100c00;font-weight:700;font-size:13px;text-decoration:none;text-align:center}
+.cfw-cres-x{margin:8px 0 0;padding:6px 12px;font-size:12px}
+.cfw-ts-eb{margin:6px 0 8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.cfw-ts-list{list-style:none;margin:6px 0;padding:0}
+.cfw-ts-list li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid var(--border);font-size:13.5px}
+.cfw-ts-x{margin:0;padding:2px 10px;font-size:18px;line-height:1;min-height:32px}
+.cfw-ts-form{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+@media (max-width:600px){
+  .cfw-menu button,.cfw-smenu button,.cfw-cres .cfw-res-link,.cfw-cres-x,.cfw-ts-x,.cfw-ts-form button,.cfw-ts-form select,.cfw-ts-form input,#cfw-cancel-date,.cfw-ts-eb a{min-height:44px}
+  .cfw-ts-x{min-width:44px}
+  .cfw-cres .cfw-res-link{display:flex;align-items:center;justify-content:center;width:100%}
+  .cfw-cres{margin-left:0;margin-right:0;width:100%;box-sizing:border-box}
+  .cfw-ts-eb a{display:inline-flex;align-items:center}
+}
