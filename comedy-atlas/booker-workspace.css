@@ -74,6 +74,7 @@ body.cfw-lock{overflow:hidden}
 .cfw-atlas{font-size:10px;font-weight:700;padding:1px 7px;border-radius:999px;border:1px solid var(--purple);color:var(--purple-light)}
 /* booking loop */
 .cfw-chip.offered{border-color:var(--gold);color:var(--gold)}.cfw-chip.confirmed{border-color:var(--green);color:var(--green)}.cfw-chip.declined{border-color:var(--red);color:var(--red)}
+.cfw-chip.available{border-color:var(--green);color:var(--green)}.cfw-chip.unconfirmed{border-color:var(--border);color:var(--muted)}
 .cfw-offerbtn{margin:0;padding:3px 9px;font-size:12px;background:transparent;border:1px solid var(--gold);color:var(--gold);font-weight:600}
 .cfw-offers{font-size:11px;color:var(--gold);display:inline-flex;align-items:center;gap:4px}
 .cfw-dot{width:7px;height:7px;border-radius:50%;background:var(--gold);display:inline-block}
@@ -187,4 +188,35 @@ button.cfw-danger{border-color:var(--red)}
   .cfw-cres .cfw-res-link{display:flex;align-items:center;justify-content:center;width:100%}
   .cfw-cres{margin-left:0;margin-right:0;width:100%;box-sizing:border-box}
   .cfw-ts-eb a{display:inline-flex;align-items:center}
+}
+
+/* ---- comic card: icon -> pop-up -> details window (2026-12-22) ---- */
+.cfw-actwrap{display:flex;align-items:center;gap:4px}
+.cfw-actwrap .cfw-act{flex:1;min-width:0}
+.cfw-cardbtn{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:36px;height:36px;margin:0;padding:0;background:transparent;border:none;border-radius:8px;color:var(--muted);cursor:pointer}
+.cfw-cardbtn:hover,.cfw-cardbtn:focus-visible{color:var(--gold);background:var(--border)}
+.cfw-act .cfw-photo,.cfw-spot .cfw-photo{width:40px;height:40px;flex:0 0 auto}
+#cfw-card-ov{position:fixed;inset:0;z-index:1010;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;padding:16px}
+.cfw-pop,.cfw-actwin{position:relative;background:var(--card);border:1px solid var(--border);border-radius:14px;box-shadow:0 16px 48px rgba(0,0,0,.45);outline:none;max-height:92vh;overflow:auto;box-sizing:border-box}
+.cfw-pop{width:100%;max-width:340px;padding:24px 20px 18px;text-align:center;font-size:14px}
+.cfw-pop h3{font-size:20px;margin:12px 0 6px}
+.cfw-pop .cfw-x{position:absolute;top:10px;right:10px}
+.cfw-bigface,.cfw-bigface.cfw-av{width:160px;height:160px;border-radius:50%;object-fit:cover;font-size:48px}
+.cfw-popacts{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.cfw-popacts button{margin:0}
+.cfw-actwin{width:100%;max-width:760px;padding:18px 20px}
+.cfw-actgrid{display:grid;grid-template-columns:180px 1fr;gap:22px}
+.cfw-thumb{width:80px;height:80px;object-fit:cover;border-radius:10px;margin:8px 8px 0 0}
+.cfw-crow{margin-bottom:14px;font-size:14px}.cfw-crow h4{margin-top:0}
+.cfw-crow ul{margin:0;padding-left:18px}
+.cfw-bio{margin:0;white-space:pre-line;line-height:1.5;overflow-wrap:anywhere}
+.cfw-video{display:inline-block;position:relative;max-width:320px;color:var(--text);text-decoration:none}
+.cfw-video img{display:block;width:320px;max-width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--border);border-radius:10px}
+.cfw-play{display:inline-block;padding:8px 14px;border-radius:999px;background:rgba(0,0,0,.78);color:#fff;font-weight:700}
+.cfw-video img+.cfw-play{position:absolute;left:10px;bottom:10px}
+@media (max-width:760px){
+  .cfw-cardbtn{width:44px;height:44px}
+  .cfw-spot .cfw-slot{flex-wrap:wrap;gap:2px 8px}.cfw-slot .cfw-actname{flex:1 1 0;min-width:84px}.cfw-slot .cfw-chip{margin-left:48px}
+  .cfw-actgrid{grid-template-columns:1fr}.cfw-actgrid>div:first-child{text-align:center}
+  #cfw-card-ov.full{padding:0}.full .cfw-actwin{height:100%;max-height:none;border-radius:0;border:none}
 }

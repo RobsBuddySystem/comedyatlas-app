@@ -7,6 +7,7 @@
    POST /booker/confirmed/shows/{id}/publish {public}
    PUT  /booker/confirmed/shows/{id}/spots/{sid} {act_id}|{unfill}|{role,spot_length,...}
    PUT  /booker/confirmed/shows/{id}/spots {updates:{sid:{order}}}   (batch reorder)
+   GET  /booker/confirmed/card?act_id=|person_id=  -> {name,photos[],bio,video_url,instagram,home,influences[]}  (comic card)
    POST /booker/confirmed/acts {name[,person_id]}  (name only, never contact)
    GET/PUT /booker/confirmed/shows/{id}/link   (link night to an Atlas show)
    POST/DELETE /booker/confirmed/shows/{id}/spots/{sid}/offer   (booking loop)
@@ -21,7 +22,7 @@
   var A = window.AtlasAuth, E = A.escapeHtml, list = document.getElementById("cfw-list");
   if (!A || !list) return;
   var S = { opts: null, shows: [], past: false, loaded: false, openId: null, tab: "spots", target: null,
-            sort: "az", q: "", dirQ: "", dir: [], collapsed: {}, futureOpen: true, lastFocus: null, panel: null, note: null, avail: null, who: null, cres: {}, tc: {}, eb: null };
+            sort: "az", q: "", dirQ: "", dir: [], collapsed: {}, futureOpen: true, lastFocus: null, panel: null, note: null, avail: null, who: null, whoFrom: null, whoTo: null, whoChecked: {}, cres: {}, tc: {}, eb: null };
   var CREDIT = '<a class="confirmed-credit" href="https://confirmed.show" rel="noopener" target="_blank"><span class="confirmed-credit-logo" aria-hidden="true"></span>Powered by confirmed.show</a>';
   var CAT = { host: ["Hosts", "Host"], act: ["Acts", "Act"], production: ["Production", "Production"] };
   var timer = null, modal = null;
@@ -200,7 +201,10 @@
     if (!last) return Promise.resolve();
     var cap = addDays(t, 91); if (last > cap) last = cap;
     return A.get("/booker/whocan?date_from=" + encodeURIComponent(t) + "&date_to=" + encodeURIComponent(last)).then(function (r) {
-      S.who = r && r.dates && typeof r.dates === "object" ? r.dates : null; renderList();
+      S.who = r && r.dates && typeof r.dates === "object" ? r.dates : null;
+      S.whoFrom = S.who ? t : null; S.whoTo = S.who ? last : null;
+      renderList();
+      if (S.openId && S.tab === "spots") renderModal();
     }).catch(function (e) { S.who = null; if (window.console) console.warn("whocan unavailable", e && (e.status || e.message)); });
   }
   function onLineup(s) {
@@ -363,12 +367,12 @@
     modal.addEventListener("drop", onDrop);
     document.addEventListener("keydown", function (ev) {
       if (modal.hidden) return;
-      if (ev.key === "Escape") { if (S.panel) { S.panel = null; renderModal(); } else closeModal(); }
+      if (ev.key === "Escape") { if (S.card) closeCard(); else if (S.panel) { S.panel = null; renderModal(); } else closeModal(); }
       if (ev.key === "Tab") trapFocus(ev);
     });
   }
   function trapFocus(ev) {
-    var f = modal.querySelectorAll("button,input,select,textarea,a[href],[tabindex='0']");
+    var f = ($("cfw-card-ov") || modal).querySelectorAll("button,input,select,textarea,a[href],[tabindex='0']");
     if (!f.length) return;
     var first = f[0], last = f[f.length - 1];
     if (ev.shiftKey && document.activeElement === first) { ev.preventDefault(); last.focus(); }
@@ -382,6 +386,7 @@
     modal.querySelector(".cfw-panel").focus(); loadAvail();
   }
   function closeModal() {
+    if (S.card) closeCard();
     modal.hidden = true; S.openId = null; document.body.classList.remove("cfw-lock");
     if (S.lastFocus && S.lastFocus.focus) S.lastFocus.focus();
   }
@@ -405,6 +410,86 @@
     return { spots: spotsTab, show: showTab, tickets: ticketsTab, meta: metaTab }[S.tab](s);
   }
 
+  /* ---------- comic card (same two steps as confirmed: icon -> pop-up -> "Act details" window) ---------- */
+  var CARD_ICON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10.5" r="2.2"/><path d="M5.5 16.5c.6-2 1.9-3 3.5-3s2.9 1 3.5 3M15 9.5h3.5M15 13.5h3.5"/></svg>';
+  function avatar(name, photo, cat) {
+    return photo ? '<img class="cfw-photo" alt="" loading="lazy" src="' + E(photoSrc(photo)) + '">'
+      : '<span class="cfw-av filled ' + E(cat || "act") + '" style="--h:' + hue(name) + '">' + E(initials(name)) + "</span>";
+  }
+  function actPhoto(id) {
+    var a = ((S.opts && S.opts.acts) || []).filter(function (x) { return x.id === id; })[0]; return a && a.photo_url;
+  }
+  function cardBtn(actId, personId, name) {
+    if (!(S.opts && S.opts.cards) || (!actId && personId == null)) return "";   /* cards: the server has the card route */
+    return '<button type="button" class="cfw-cardbtn" data-do="card" data-act="' + E(actId || "") + '" data-person="' + E(actId || personId == null ? "" : personId) +
+      '" data-name="' + E(name) + '" aria-label="See the card of ' + E(name) + '" title="Comic card">' + CARD_ICON + "</button>";
+  }
+  function videoHtml(u) {
+    var url = safeUrl(u); if (!url) return "";
+    var m = /(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/|live\/))([\w-]{11})/.exec(url);
+    return '<a class="cfw-video" href="' + E(url) + '" target="_blank" rel="noopener">' +
+      (m ? '<img alt="" src="https://i.ytimg.com/vi/' + E(m[1]) + '/hqdefault.jpg">' : "") + '<span class="cfw-play">▶ Watch the video</span></a>';
+  }
+  function igHtml(h) {
+    return h ? '<a href="https://www.instagram.com/' + E(encodeURIComponent(h)) + '/" target="_blank" rel="noopener">@' + E(h) + "</a>" : "";
+  }
+  function bigFace(c) {
+    var p = c.data && c.data.photos && c.data.photos[0];
+    return p ? '<img class="cfw-bigface" alt="Photo of ' + E(c.name) + '" src="' + E(photoSrc(p)) + '">'
+      : '<span class="cfw-bigface cfw-av filled" style="--h:' + hue(c.name) + '">' + E(initials(c.name)) + "</span>";
+  }
+  function closeCard() {
+    var el = $("cfw-card-ov"), c = S.card; S.card = null; if (el) el.remove();
+    if (c && !modal.hidden) {   /* the list may have been redrawn: find the same icon again */
+      var again = Array.prototype.filter.call(modal.querySelectorAll(".cfw-cardbtn"), function (b) {
+        return b.getAttribute("data-act") === c.act && b.getAttribute("data-person") === c.person; })[0];
+      (document.contains(c.from) ? c.from : again || modal.querySelector(".cfw-panel")).focus();
+    }
+  }
+  function openCard(btn) {
+    var c = S.card = { act: btn.getAttribute("data-act"), person: btn.getAttribute("data-person"), name: btn.getAttribute("data-name"), full: false, from: btn };
+    renderCard();
+    A.get("/booker/confirmed/card?" + (c.act ? "act_id=" + encodeURIComponent(c.act) : "person_id=" + encodeURIComponent(c.person)))
+      .then(function (r) { c.data = r || {}; }, function (e) { c.err = err(e); })
+      .then(function () { if (S.card === c) renderCard(); });
+  }
+  function cardShows(c) {
+    var id = c.act || (c.data && c.data.act_id), t = today();
+    return id ? S.shows.filter(function (s) { return s.date >= t && s.spots.some(function (p) { return p.act_id === id; }); }) : [];
+  }
+  function cardRow(label, html) {
+    return '<section class="cfw-crow"><h4 class="cfw-rh">' + label + "</h4>" + (html || '<span class="cfw-muted">Not added yet</span>') + "</section>";
+  }
+  function renderCard() {
+    var c = S.card, el = $("cfw-card-ov"); if (!c) return;
+    if (!el) { el = document.createElement("div"); el.id = "cfw-card-ov"; modal.appendChild(el); }
+    el.className = c.full ? "full" : "";
+    var d = c.data, x = '<button type="button" class="secondary cfw-x" data-do="card-x" aria-label="Close the card">✕</button>', h;
+    var wait = c.err ? '<div class="msg error">' + E(c.err) + "</div>" : d ? "" : '<div class="privacy">Loading…</div>';
+    if (!c.full) {
+      h = '<div class="cfw-pop" role="dialog" aria-modal="true" aria-label="' + E(c.name) + '" tabindex="-1">' + x + bigFace(c) + "<h3>" + E(c.name) + "</h3>" + wait +
+        (d && d.instagram ? "<div>Instagram: " + igHtml(d.instagram) + "</div>" : "") +
+        '<div class="cfw-popacts"><button type="button" data-do="card-full">Act details</button><button type="button" class="secondary" data-do="card-filter">Filter in listings</button></div></div>';
+    } else {
+      h = '<div class="cfw-actwin" role="dialog" aria-modal="true" aria-label="Details of ' + E(c.name) + '" tabindex="-1"><div class="cfw-mhead"><h3>' + E(c.name) + "</h3>" + x + "</div>" + wait;
+      if (d) {
+        var shows = cardShows(c);
+        h += '<div class="cfw-actgrid"><div>' + bigFace(c) + (d.photos || []).slice(1).map(function (p) { return '<img class="cfw-thumb" alt="" src="' + E(photoSrc(p)) + '">'; }).join("") + "</div><div>" +
+          cardRow("Bio", d.bio ? '<p class="cfw-bio">' + E(d.bio) + "</p>" : "") + cardRow("Video", videoHtml(d.video_url)) + cardRow("Instagram", igHtml(d.instagram)) +
+          (d.home ? cardRow("Based in", E(d.home)) : "") + ((d.influences || []).length ? cardRow("Influences", E(d.influences.join(", "))) : "") +
+          '<section class="cfw-crow"><h4 class="cfw-rh">On your coming shows</h4>' + (shows.length ? "<ul>" + shows.map(function (s) { return "<li>" + E(s.type_name + " · " + fmtShort(s)) + "</li>"; }).join("") + "</ul>" : '<span class="cfw-muted">None</span>') + "</section>" +
+          "</div></div>";
+      }
+      h += '<div class="cfw-popacts"><button type="button" class="secondary" data-do="card-x">Close</button></div></div>';
+    }
+    el.innerHTML = h; el.firstChild.focus();
+    var face = el.querySelector("img.cfw-bigface");
+    if (face) face.onerror = function () { face.outerHTML = bigFace({ name: c.name }); };
+  }
+  function cardFilter() {
+    var n = S.card.name; closeCard(); closeModal(); $("cfw-filter").value = n; $("cfw-type").value = ""; renderList(); $("cfw-filter").focus();
+  }
+
   /* ---------- spots tab ---------- */
   function statusChip(st) {
     var c = { confirmed: "ok", offered: "gold", planning: "", rejected: "bad", cancelled: "bad", "no-show": "bad", no_show: "bad" }[st];
@@ -419,6 +504,16 @@
     if (st === "confirmed") return '<span class="cfw-chip confirmed">Confirmed</span>';
     if (st === "declined") return '<span class="cfw-chip declined">Declined</span>';
     return "";
+  }
+  function availabilityBits(s, personId, name) {
+    // A missing answer is not a decline. Only render after this date was queried.
+    if (!S.who || !s || !((S.whoFrom && s.date >= S.whoFrom && s.date <= S.whoTo) || S.whoChecked[s.date])) return "";
+    var match = (S.who[s.date] || []).some(function (c) {
+      return personId != null && c.person_id != null
+        ? String(c.person_id) === String(personId) : normName(c.name) === normName(name);
+    });
+    return match ? '<span class="cfw-chip available">Available</span>' :
+      '<span class="cfw-chip unconfirmed" title="No availability answer for this date">Unconfirmed</span>';
   }
   function menuItems(p) {
     var st = offerSt(p), sid = E(p.id), nm = E(p.act_name), h = "";
@@ -466,7 +561,7 @@
     var label = p.role || CAT[p.category][1], tgt = S.target === p.id;
     var len = (p.spot_length || p.category === "act") ? E(p.spot_length || 10) : "—";
     var slot = p.act_id
-      ? '<span class="cfw-av filled ' + E(p.category) + '" style="--h:' + hue(p.act_name) + '">' + E(initials(p.act_name)) + '</span><span class="cfw-actname">' + E(p.act_name) + "</span>" + bookingBits(p)
+      ? avatar(p.act_name, actPhoto(p.act_id), p.category) + '<span class="cfw-actname">' + E(p.act_name) + "</span>" + cardBtn(p.act_id, null, p.act_name) + (bookingBits(p) || availabilityBits(s, p.person_id, p.act_name))
       : '<span class="cfw-av empty ' + E(p.category) + '"></span><button type="button" class="cfw-link" data-do="target" data-spot="' + E(p.id) + '">Fill Spot</button>';
     return '<div class="cfw-spot' + (tgt ? " is-target" : "") + '" draggable="' + (S.panel && S.panel.spot === p.id ? "false" : "true") + '" data-spot="' + E(p.id) + '" data-cat="' + E(p.category) + '">' +
       '<span class="cfw-handle" aria-hidden="true">⠿</span>' +
@@ -496,12 +591,14 @@
     return S.shows.filter(function (s) { return s.spots.some(function (p) { return p.act_id === a.id; }); }).length;
   }
   function actRow(a, kind, extra) {
+    var s = byId(S.openId);
     var n = kind === "mine" ? bookedCount(a) : 0;
     var sub = kind === "mine" ? (n ? "Booked on " + n + " of your shows" : "No prior bookings") : "Comedy Atlas directory";
     var good = kind === "mine" && n > 0;
-    var av = extra && extra.photo_url ? '<img class="cfw-photo" alt="" loading="lazy" src="' + E(photoSrc(extra.photo_url)) + '">' : '<span class="cfw-av filled act" style="--h:' + hue(a.name) + '">' + E(initials(a.name)) + "</span>";
-    return '<button type="button" class="cfw-act" data-do="pick" data-kind="' + kind + '" data-id="' + E(a.id) + '" data-name="' + E(a.name) + '">' + av +
-      '<span class="cfw-actinfo"><b>' + E(a.name) + "</b><small" + (good ? ' class="ok"' : "") + ">" + E(sub) + "</small></span>" + (kind === "dir" ? '<span class="cfw-atlas">Atlas</span>' : "") + "</button>";
+    var av = avatar(a.name, (extra && extra.photo_url) || a.photo_url);
+    return '<div class="cfw-actwrap"><button type="button" class="cfw-act" data-do="pick" data-kind="' + kind + '" data-id="' + E(a.id) + '" data-name="' + E(a.name) + '">' + av +
+      '<span class="cfw-actinfo"><b>' + E(a.name) + "</b><small" + (good ? ' class="ok"' : "") + ">" + E(sub) + "</small></span>" + availabilityBits(s, a.person_id, a.name) + (kind === "dir" ? '<span class="cfw-atlas">Atlas</span>' : "") + "</button>" +
+      cardBtn(kind === "mine" ? a.id : "", kind === "mine" ? null : a.id, a.name) + "</div>";
   }
   function mineActs() {
     var q = S.q.toLowerCase(), rows = (S.opts.acts || []).filter(function (a) { return !q || String(a.name).toLowerCase().indexOf(q) >= 0; });
@@ -519,10 +616,10 @@
           '<span class="cfw-av filled act" style="--h:' + hue(c.stage_name) + '">' + E(initials(c.stage_name)) + "</span>" +
           '<span class="cfw-actinfo"><b>' + E(c.stage_name) + "</b><small>" + E(c.availability_note || "Ticked on your dates page") + "</small></span></button>";
       }
-      var av = c.photo_url ? '<img class="cfw-photo" alt="" loading="lazy" src="' + E(photoSrc(c.photo_url)) + '">' : '<span class="cfw-av filled act" style="--h:' + hue(c.stage_name) + '">' + E(initials(c.stage_name)) + "</span>";
-      return '<button type="button" class="cfw-act" data-do="pick" data-kind="dir" data-id="' + E(c.person_id) + '" data-name="' + E(c.stage_name) + '">' + av +
+      var av = avatar(c.stage_name, c.photo_url);
+      return '<div class="cfw-actwrap"><button type="button" class="cfw-act" data-do="pick" data-kind="dir" data-id="' + E(c.person_id) + '" data-name="' + E(c.stage_name) + '">' + av +
         '<span class="cfw-actinfo"><b>' + E(c.stage_name) + "</b>" + (c.availability_note ? "<small>" + E(c.availability_note) + "</small>" : "") + "</span>" +
-        (c.can_travel ? '<span class="cfw-tag">can travel</span>' : "") + '<span class="cfw-atlas">Atlas</span></button>';
+        (c.can_travel ? '<span class="cfw-tag">can travel</span>' : "") + '<span class="cfw-atlas">Atlas</span></button>' + cardBtn("", c.person_id, c.stage_name) + "</div>";
     }).join("") + "</div>";
   }
   function loadAvail() {
@@ -536,6 +633,11 @@
     Promise.all([cal, who]).then(function (r) {
       if (S.openId !== id) return;
       var calRows = r[0], whoRows = r[1], out;
+      if (whoRows !== null) {
+        if (!S.who) S.who = {};
+        S.who[date] = whoRows;
+        S.whoChecked[date] = true;
+      }
       if (whoRows === null) {   /* endpoint failed: previous behaviour */
         out = (calRows || []).slice(0, 20);
       } else {
@@ -546,7 +648,7 @@
                    availability_note: x && x.availability_note, can_travel: x && x.can_travel };
         });
       }
-      S.avail = out; renderActs();
+      S.avail = out; renderModal();
     });
   }
   function renderActs() {
@@ -766,6 +868,7 @@
   /* ---------- modal click router ---------- */
   function onModalClick(ev) {
     var om = modal.querySelector(".cfw-smenu"); if (om) om.remove();
+    if (ev.target.id === "cfw-card-ov") { closeCard(); return; }
     var t = ev.target.closest("[data-tab],[data-do]"); if (!t) return;
     var d = t.getAttribute("data-do"), sid = t.getAttribute("data-spot");
     if (t.hasAttribute("data-tab") && !d) { S.tab = t.getAttribute("data-tab"); renderModal(); return; }
@@ -787,7 +890,8 @@
       up: function () { move(sid, -1); }, down: function () { move(sid, 1); },
       len: function () { promptSet(sid, "len"); }, role: function () { promptSet(sid, "role"); },
       sort: function () { S.sort = S.sort === "az" ? "booked" : "az"; renderActs(); },
-      pick: function () { pick(t); },
+      pick: function () { pick(t); }, card: function () { openCard(t); }, "card-x": closeCard, "card-filter": cardFilter,
+      "card-full": function () { S.card.full = true; renderCard(); },
       "cancel-date": function () { cancelDate(S.openId); },
       "cres-x": function () { delete S.cres[S.openId]; renderList(); renderModal(); },
       "tc-add": addTicketSite, "tc-del": function () { delTicketSite(t.getAttribute("data-cid")); },
