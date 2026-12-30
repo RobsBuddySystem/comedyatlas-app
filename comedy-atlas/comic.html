@@ -209,6 +209,7 @@ footer{margin-left:240px}
     <a href="booker.html" id="switch-portal-link">Switch to booker portal</a>
     <span style="margin:0 8px;color:var(--muted)">·</span>
     <a href="notification-settings.html">Notification settings</a>
+    <span id="fighter-slot" hidden><span style="margin:0 8px;color:var(--muted)">·</span><a id="fighter-link">Mon personnage / My fighter</a></span>
     <span style="margin:0 8px;color:var(--muted)">·</span>
     <a href="#" id="atlas-signout">Sign out</a>
     <span id="godmode-slot" style="display:none"><span style="margin:0 8px;color:var(--muted)">·</span><a id="godmode-link">Admin</a></span>
@@ -1242,6 +1243,11 @@ footer{margin-left:240px}
 
   (A.meIfSession ? A.meIfSession() : A.me()).then(function (r) {
     meId = r.person_id;
+    // PANAME FIGHTER: the link appears only for an account linked to a game character.
+    A.get("/comic/" + meId + "/fighter").then(function () {
+      document.getElementById("fighter-link").href = A.apiBase + "/mon-personnage";
+      document.getElementById("fighter-slot").hidden = false;
+    }).catch(function () {});
     document.getElementById("app").style.display = "block";
     document.getElementById("atlas-portal-bar").style.display = "block";
     // 2026-10-20: admin link, only once signed in (a logged-out visit makes no API calls)
