@@ -359,6 +359,12 @@ footer{margin-left:240px}
       <div class="dispo-grid" id="dispo-grid"></div>
       <p class="dispo-legend">Green = free (saved instantly). Tap a green day again to remove it. ✈ = can travel.<br>Vert = dispo (enregistré tout de suite). Retouchez pour retirer.</p>
       <div class="msg" id="dispo-msg"></div>
+      <div id="atlas-coffee" hidden style="margin-top:14px;padding:14px;border:1px solid var(--border);border-radius:10px;font-size:14px">
+        <p lang="fr">COMEDY ATLAS est gratuit pour les comiques. Si tu veux donner un coup de main, tu peux offrir un café à Atlas. Rien d’obligatoire, et ça ne change rien à tes passages.</p>
+        <p lang="en" style="color:var(--muted);margin-top:8px">COMEDY ATLAS is free for comics. If you want to help out, you can buy Atlas a coffee. No obligation, and it makes no difference to your spots.</p>
+        <p style="margin-top:10px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center"><a href="https://comedyatlas.app/comedy-atlas/about.html?utm_source=comic-dispo&amp;utm_medium=portal#support" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:44px;font-weight:700">Offrir un café · Buy a coffee</a>
+        <button type="button" id="atlas-coffee-close" style="margin:0;min-height:44px;background:transparent;border:1px solid var(--border);color:var(--muted)">Fermer · Close</button></p>
+      </div>
       <div id="avail-list"></div>
       <details style="margin-top:14px"><summary style="cursor:pointer;font-size:13px;color:var(--muted);min-height:36px">More options (city, date range, email alerts) · Plus d'options</summary>
       <div class="row" style="margin-top:12px">
@@ -597,7 +603,21 @@ footer{margin-left:240px}
   document.getElementById("dispo-prev").addEventListener("click", function () { dispoMonth.setMonth(dispoMonth.getMonth() - 1); renderDispoGrid(); });
   document.getElementById("dispo-next").addEventListener("click", function () { dispoMonth.setMonth(dispoMonth.getMonth() + 1); renderDispoGrid(); });
 
+  // Donations, told to a comic ONCE and never as a condition (Robert, 30/12/2026).
+  // The cookie is shared by comedyatlas.app and api.comedyatlas.app, so whoever
+  // read it after saving dates does not get it again after approving a fighter.
+  function coffeeOnce() {
+    if (/(^|; )atlas_coffee=1/.test(document.cookie)) return;
+    var h = location.hostname;
+    document.cookie = "atlas_coffee=1; path=/; max-age=31536000; SameSite=Lax" +
+      (/(^|\.)comedyatlas\.app$/.test(h) ? "; domain=comedyatlas.app; Secure" : "");
+    document.getElementById("atlas-coffee").hidden = false;
+  }
+  document.getElementById("atlas-coffee-close").addEventListener("click", function () { document.getElementById("atlas-coffee").hidden = true; });
+  var availKnown = false;
   function renderAvailability(rows) {
+    if (availKnown && !availRows.length && rows.length) coffeeOnce();  // the very first date
+    availKnown = true;
     availRows = rows; renderDispoGrid(); renderShowChips();
     var list = document.getElementById("avail-list");
     if (!rows.length) { list.innerHTML = '<p style="color:var(--muted);font-size:13px">No dates published yet. · Aucune date.</p>'; return; }

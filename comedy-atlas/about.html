@@ -162,7 +162,10 @@ footer{border-top:1px solid var(--border);padding:24px 20px;text-align:center;co
 
 <section id="support">
   <h2>Support the Atlas</h2>
+  <div class="atlas-coffee">
+  <div>
   <p>COMEDY ATLAS is independent and built for comics who are starting out. Listings and discovery remain free for comics and bookers. We do not add a ticket markup or process ticket payments, and no ticket-referral affiliate programme exists yet — no commission is being earned today. It's run on nights, weekends, and one person's stubbornness. If it's helped you find a show, book a room, or get seen, a small donation helps keep it free for the next comic too. Any amount, no account needed, no strings attached.</p>
+  <p lang="fr"><strong>Offre un café à Atlas.</strong> COMEDY ATLAS est indépendant et gratuit pour les comiques. Si le site t’a aidé, tu peux donner un coup de main : le montant que tu veux, sans compte, sans engagement. Pour les comiques, ça ne change rien à tes passages.</p>
   <div id="donate-form" style="display:none;margin-top:1rem">
     <div class="donate-amounts" role="group" aria-label="Choose an amount">
       <button type="button" class="cta donate-amount" data-cents="300">€3</button>
@@ -171,11 +174,11 @@ footer{border-top:1px solid var(--border);padding:24px 20px;text-align:center;co
       <button type="button" class="cta donate-amount" data-cents="2500">€25</button>
     </div>
     <div class="donate-custom">
-      <label for="donate-other">Or any amount you like (€)</label>
+      <label for="donate-other">Or any amount you like · Ou le montant de ton choix (€)</label>
       <input id="donate-other" type="number" inputmode="decimal" min="1" max="500" step="0.5" placeholder="e.g. 7.50" autocomplete="off">
     </div>
     <div class="cta-row" style="margin-top:.75rem">
-      <button type="button" id="donate-go" class="cta primary">Donate €5 →</button>
+      <button type="button" id="donate-go" class="cta primary">Buy Atlas a coffee · Offrir un café (€5) →</button>
     </div>
     <p id="donate-msg" class="donate-msg" role="status" aria-live="polite"></p>
     <p class="donate-fineprint">Card payment is handled by SumUp on their own secure page — COMEDY ATLAS never sees or stores your card details. No account needed. One-off, nothing recurring.</p>
@@ -183,8 +186,15 @@ footer{border-top:1px solid var(--border);padding:24px 20px;text-align:center;co
   <div class="cta-row" id="donate-email-fallback">
     <a class="cta primary" href="mailto:hello@comedyatlas.app?subject=Donation" rel="noopener">Email us and we'll send you a secure payment link →</a>
   </div>
+  </div>
+  <figure class="atlas-coffee-qr"><img src="/comedy-atlas/assets/brand/donate-qr-both.webp" width="520" height="791" loading="lazy" alt="QR code to this donate page: Offre un café à Atlas, Buy Atlas a coffee"><figcaption>On your phone · Sur ton téléphone</figcaption></figure>
+  </div>
 </section>
 <style>
+/* A phone cannot scan its own screen: the code shows only with a mouse and room for it. */
+.atlas-coffee-qr{display:none;margin:0;text-align:center;font-size:.85rem}
+.atlas-coffee-qr img{width:100%;height:auto}
+@media (min-width:760px) and (hover:hover) and (pointer:fine){.atlas-coffee{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:28px;align-items:start}.atlas-coffee-qr{display:block}}
 .donate-amounts{display:flex;flex-wrap:wrap;gap:.5rem}
 .donate-amount[aria-pressed="true"]{border-color:currentColor;font-weight:700;text-decoration:underline}
 .donate-custom{margin-top:.75rem;display:flex;flex-direction:column;gap:.25rem;max-width:16rem}
@@ -227,7 +237,7 @@ footer{border-top:1px solid var(--border);padding:24px 20px;text-align:center;co
     buttons.forEach(function(b){
       b.setAttribute("aria-pressed", String(Number(b.dataset.cents) === cents));
     });
-    go.textContent = "Donate " + euro(cents) + " →";
+    go.textContent = "Buy Atlas a coffee · Offrir un café (" + euro(cents) + ") →";
   }
 
   function say(text, isError){
