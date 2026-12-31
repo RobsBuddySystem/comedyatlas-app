@@ -222,6 +222,11 @@ footer{margin-left:240px}
   </div>
 
   <div id="app" style="display:none">
+    <div class="card" id="fighter-card" hidden>
+      <h2>Your character in the game</h2>
+      <p>Comedy Fighter is the Paris comics' fighting game. Take five photos of your face with your phone and we build your 3D character. Private: nothing goes into the game without your yes.</p>
+      <p style="margin-top:12px"><a id="fighter-go" style="display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:8px;background:#7c3aed;color:#fff;font-weight:700;text-decoration:none">Build my character: scan my face</a></p>
+    </div>
     <div class="card" id="profile">
       <h2>My profile</h2>
       <p class="privacy" style="margin-bottom:6px">Everything below is
@@ -1263,11 +1268,16 @@ footer{margin-left:240px}
 
   (A.meIfSession ? A.meIfSession() : A.me()).then(function (r) {
     meId = r.person_id;
-    // PANAME FIGHTER: the link appears only for an account linked to a game character.
-    A.get("/comic/" + meId + "/fighter").then(function () {
-      document.getElementById("fighter-link").href = A.apiBase + "/mon-personnage";
-      document.getElementById("fighter-slot").hidden = false;
-    }).catch(function () {});
+    // COMEDY FIGHTER: every comic of the site can build a character (Robert 31/12/2026).
+    // An account that already has one gets "Open"; an account without a verified claim gets nothing.
+    function fighterDoor(word) {
+      document.getElementById("fighter-link").href = document.getElementById("fighter-go").href = A.apiBase + "/mon-personnage";
+      if (word) document.getElementById("fighter-go").textContent = word;
+      document.getElementById("fighter-slot").hidden = document.getElementById("fighter-card").hidden = false;
+    }
+    A.get("/comic/" + meId + "/fighter").then(function () { fighterDoor("Open my character"); }).catch(function (e) {
+      if (e && e.status === 403 && /no character linked/.test((e.body && e.body.detail) || "")) fighterDoor();
+    });
     document.getElementById("app").style.display = "block";
     document.getElementById("atlas-portal-bar").style.display = "block";
     // 2026-10-20: admin link, only once signed in (a logged-out visit makes no API calls)
