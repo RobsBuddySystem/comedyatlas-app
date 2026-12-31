@@ -431,7 +431,7 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
   <p style="color: var(--muted); margin-top: 12px;">Every comedian with a page on
   COMEDY ATLAS — real shows only, sourced from public listings. Follow your
   favorites to hear about new dates.</p>
-  <div class="stats"><div><strong>2893</strong> comedians</div></div>
+  <div class="stats"><div><strong>2906</strong> comedians</div></div>
 </header>
 <div id="comics-toolbar" hidden>
   <div class="search-row">
@@ -440,26 +440,26 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
   </div>
   <!-- VIEW TOGGLE (§8 secondary discovery view, 2026-07-27): A-Z is the
        default identity-first view; Next on stage is a date-first view of
-       only the 458 comics with a real upcoming date. Hidden with
+       only the 463 comics with a real upcoming date. Hidden with
        the rest of the toolbar until JS can act on it -- with JS off the
        A-Z view (which needs no script at all) is the whole page. -->
   <div class="view-row" role="group" aria-label="Choose a view">
     <button type="button" class="view-btn is-active" id="view-btn-az" aria-pressed="true">A–Z</button>
-    <button type="button" class="view-btn" id="view-btn-next" aria-pressed="false">Next on stage <span class="facet-n">(458)</span></button>
+    <button type="button" class="view-btn" id="view-btn-next" aria-pressed="false">Next on stage <span class="facet-n">(463)</span></button>
   </div>
   <details id="comics-facets">
     <summary>Filters</summary>
     <div class="facet-row" role="group" aria-label="Filter by city">
       <span class="facet-label">City</span>
-      <button type="button" class="facet-chip is-active" data-city="" aria-pressed="true">All cities <span class="facet-n">(2893)</span></button>
+      <button type="button" class="facet-chip is-active" data-city="" aria-pressed="true">All cities <span class="facet-n">(2906)</span></button>
     <button type="button" class="facet-chip" id="city-edinburgh" data-city="Edinburgh" aria-pressed="false">Edinburgh <span class="facet-n">(270)</span></button>
-    <button type="button" class="facet-chip" id="city-paris" data-city="Paris" aria-pressed="false">Paris <span class="facet-n">(228)</span></button>
+    <button type="button" class="facet-chip" id="city-paris" data-city="Paris" aria-pressed="false">Paris <span class="facet-n">(232)</span></button>
     <button type="button" class="facet-chip" id="city-new-york" data-city="New York" aria-pressed="false">New York <span class="facet-n">(56)</span></button>
     <button type="button" class="facet-chip" id="city-cologne" data-city="Cologne" aria-pressed="false">Cologne <span class="facet-n">(45)</span></button>
     <button type="button" class="facet-chip" id="city-los-angeles" data-city="Los Angeles" aria-pressed="false">Los Angeles <span class="facet-n">(37)</span></button>
     <button type="button" class="facet-chip" id="city-london" data-city="London" aria-pressed="false">London <span class="facet-n">(28)</span></button>
     <button type="button" class="facet-chip" id="city-las-vegas" data-city="Las Vegas" aria-pressed="false">Las Vegas <span class="facet-n">(18)</span></button>
-    <button type="button" class="facet-chip" id="city-san-francisco" data-city="San Francisco" aria-pressed="false">San Francisco <span class="facet-n">(17)</span></button>
+    <button type="button" class="facet-chip" id="city-san-francisco" data-city="San Francisco" aria-pressed="false">San Francisco <span class="facet-n">(18)</span></button>
     <button type="button" class="facet-chip" id="city-portland" data-city="Portland" aria-pressed="false">Portland <span class="facet-n">(16)</span></button>
     <button type="button" class="facet-chip" id="city-brooklyn" data-city="Brooklyn" aria-pressed="false">Brooklyn <span class="facet-n">(15)</span></button>
     <button type="button" class="facet-chip" id="city-amsterdam" data-city="Amsterdam" aria-pressed="false">Amsterdam <span class="facet-n">(13)</span></button>
@@ -489,14 +489,15 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <button type="button" class="facet-chip" id="city-washington" data-city="Washington" aria-pressed="false">Washington <span class="facet-n">(5)</span></button>
     <button type="button" class="facet-chip" id="city-aberdeen" data-city="Aberdeen" aria-pressed="false">Aberdeen <span class="facet-n">(4)</span></button>
     <button type="button" class="facet-chip" id="city-atlanta" data-city="Atlanta" aria-pressed="false">Atlanta <span class="facet-n">(4)</span></button>
-    <button type="button" class="facet-chip" id="city-austin" data-city="Austin" aria-pressed="false">Austin <span class="facet-n">(4)</span></button>
     <button type="button" class="facet-chip" id="city-bergen" data-city="Bergen" aria-pressed="false">Bergen <span class="facet-n">(4)</span></button>
     <button type="button" class="facet-chip" id="city-fort-collins" data-city="Fort Collins" aria-pressed="false">Fort Collins <span class="facet-n">(4)</span></button>
     <button type="button" class="facet-chip" id="city-pasadena" data-city="Pasadena" aria-pressed="false">Pasadena <span class="facet-n">(4)</span></button>
     <button type="button" class="facet-chip" id="city-sheffield" data-city="Sheffield" aria-pressed="false">Sheffield <span class="facet-n">(4)</span></button>
     <button type="button" class="facet-chip" id="city-aalborg" data-city="Aalborg" aria-pressed="false">Aalborg <span class="facet-n">(3)</span></button>
+    <button type="button" class="facet-chip" id="city-aix-en-provence" data-city="Aix en Provence" aria-pressed="false">Aix en Provence <span class="facet-n">(3)</span></button>
     <button type="button" class="facet-chip" id="city-alpharetta" data-city="Alpharetta" aria-pressed="false">Alpharetta <span class="facet-n">(3)</span></button>
     <button type="button" class="facet-chip" id="city-annecy" data-city="Annecy" aria-pressed="false">Annecy <span class="facet-n">(3)</span></button>
+    <button type="button" class="facet-chip" id="city-austin" data-city="Austin" aria-pressed="false">Austin <span class="facet-n">(3)</span></button>
     <button type="button" class="facet-chip" id="city-bremen" data-city="Bremen" aria-pressed="false">Bremen <span class="facet-n">(3)</span></button>
     <button type="button" class="facet-chip" id="city-brighton" data-city="Brighton" aria-pressed="false">Brighton <span class="facet-n">(3)</span></button>
     <button type="button" class="facet-chip" id="city-carlisle" data-city="Carlisle" aria-pressed="false">Carlisle <span class="facet-n">(3)</span></button>
@@ -515,7 +516,6 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <button type="button" class="facet-chip" id="city-salt-lake-city" data-city="Salt Lake City" aria-pressed="false">Salt Lake City <span class="facet-n">(3)</span></button>
     <button type="button" class="facet-chip" id="city-spokane" data-city="Spokane" aria-pressed="false">Spokane <span class="facet-n">(3)</span></button>
     <button type="button" class="facet-chip" id="city-sydney" data-city="Sydney" aria-pressed="false">Sydney <span class="facet-n">(3)</span></button>
-    <button type="button" class="facet-chip" id="city-aix-en-provence" data-city="Aix en Provence" aria-pressed="false">Aix en Provence <span class="facet-n">(2)</span></button>
     <button type="button" class="facet-chip" id="city-atlantic-city" data-city="Atlantic City" aria-pressed="false">Atlantic City <span class="facet-n">(2)</span></button>
     <button type="button" class="facet-chip" id="city-brisbane" data-city="Brisbane" aria-pressed="false">Brisbane <span class="facet-n">(2)</span></button>
     <button type="button" class="facet-chip" id="city-bristol" data-city="Bristol" aria-pressed="false">Bristol <span class="facet-n">(2)</span></button>
@@ -640,17 +640,17 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <button type="button" class="facet-chip" id="city-varmdo" data-city="Värmdö" aria-pressed="false">Värmdö <span class="facet-n">(1)</span></button>
     <button type="button" class="facet-chip" id="city-whitby" data-city="Whitby" aria-pressed="false">Whitby <span class="facet-n">(1)</span></button>
     <button type="button" class="facet-chip" id="city-wilhelmshaven" data-city="Wilhelmshaven" aria-pressed="false">Wilhelmshaven <span class="facet-n">(1)</span></button>
-    <button type="button" class="facet-chip" data-city="__none__" aria-pressed="false">No city on record <span class="facet-n">(1750)</span></button>
+    <button type="button" class="facet-chip" data-city="__none__" aria-pressed="false">No city on record <span class="facet-n">(1758)</span></button>
     </div>
     <div class="facet-row" role="group" aria-label="Filter by activity">
       <span class="facet-label">Activity</span>
-      <button type="button" class="facet-chip" id="facet-upcoming" aria-pressed="false">Has upcoming dates <span class="facet-n">(458)</span></button>
+      <button type="button" class="facet-chip" id="facet-upcoming" aria-pressed="false">Has upcoming dates <span class="facet-n">(463)</span></button>
       <button type="button" class="facet-chip" id="facet-festival" aria-pressed="false">Playing a festival <span class="facet-n">(2)</span></button>
       <button type="button" class="facet-chip" id="facet-claimed" aria-pressed="false">Claimed profile <span class="facet-n">(16)</span></button>
     </div>
   </details>
 </div>
-<p id="comics-visible-count" role="status" aria-live="polite">Showing 2893 of 2893 comedians</p>
+<p id="comics-visible-count" role="status" aria-live="polite">Showing 2906 of 2906 comedians</p>
 <div id="az-view">
 <nav class="az-jump" aria-label="Jump to a letter">
   <a href="#letter-a">A</a>
@@ -683,7 +683,7 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
 </nav>
 <main id="main-content" tabindex="-1">
 <section class="letter-group" id="letter-a" data-letter="A">
-  <h2 class="letter-heading">A <span class="letter-count">(302)</span></h2>
+  <h2 class="letter-heading">A <span class="letter-count">(304)</span></h2>
   <div class="comics-grid"><a href="/comedy-atlas/comic/aamer-rahman/" class="comic-card" data-city="" data-name="aamer rahman" data-upcoming="0">
   <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Aamer%20Rahman%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%23c9a84c%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EAR%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
   <div class="comic-card-body">
@@ -1612,12 +1612,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count">19 upcoming shows</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/ali-wong/" class="comic-card" data-city="San Francisco" data-name="ali wong" data-upcoming="18">
+<a href="/comedy-atlas/comic/ali-wong/" class="comic-card" data-city="San Francisco" data-name="ali wong" data-upcoming="19">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/6/68/Ali_Wong%2C_2013_%28cropped%29.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
     <div class="comic-name">Ali Wong</div>
-    <div class="comic-city">Next in San Diego</div>
-    <div class="comic-count">18 upcoming shows</div>
+    <div class="comic-city">Next in Los Angeles</div>
+    <div class="comic-count">19 upcoming shows</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/alia-janine/" class="comic-card" data-city="" data-name="alia janine" data-upcoming="0">
@@ -1828,12 +1828,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/amandine-lourdel/" class="comic-card" data-city="La Rochelle" data-name="amandine lourdel" data-upcoming="6">
+<a href="/comedy-atlas/comic/amandine-lourdel/" class="comic-card" data-city="La Rochelle" data-name="amandine lourdel" data-upcoming="7">
   <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Amandine%20Lourdel%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%23a67c00%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EAL%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
   <div class="comic-card-body">
     <div class="comic-name">Amandine Lourdel</div>
     <div class="comic-city">Next in Tours</div>
-    <div class="comic-count">6 upcoming shows</div>
+    <div class="comic-count">7 upcoming shows</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/amaury-delgrange/" class="comic-card" data-city="Paris" data-name="amaury delgrange" data-upcoming="0">
@@ -2612,6 +2612,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
 </a>
+<a href="/comedy-atlas/comic/antony-giuliani/" class="comic-card" data-city="Paris" data-name="antony giuliani" data-upcoming="3">
+  <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Antony%20Giuliani%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%235b21b6%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EAG%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
+  <div class="comic-card-body">
+    <div class="comic-name">Antony Giuliani</div>
+    <div class="comic-city">Next in Paris</div>
+    <div class="comic-count">3 upcoming shows</div>
+  </div>
+</a>
 <a href="/comedy-atlas/comic/antti-haapala/" class="comic-card" data-city="" data-name="antti haapala" data-upcoming="0">
   <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Antti%20Haapala%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%235b21b6%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EAH%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
   <div class="comic-card-body">
@@ -3010,6 +3018,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-name">Atze Schröder</div>
     <div class="comic-city">Next in Berlin</div>
     <div class="comic-count">3 upcoming shows</div>
+  </div>
+</a>
+<a href="/comedy-atlas/comic/audrey-baldassare/" class="comic-card" data-city="Aix en Provence" data-name="audrey baldassare" data-upcoming="1">
+  <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Audrey%20Baldassare%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%239d5ff5%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EAB%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
+  <div class="comic-card-body">
+    <div class="comic-name">Audrey Baldassare</div>
+    <div class="comic-city">Next in Aix en Provence</div>
+    <div class="comic-count">1 upcoming show</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/auggie-smith/" class="comic-card" data-city="" data-name="auggie smith" data-upcoming="0">
@@ -3503,12 +3519,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/bill-bailey/" class="comic-card" data-city="London" data-name="bill bailey" data-upcoming="42">
+<a href="/comedy-atlas/comic/bill-bailey/" class="comic-card" data-city="London" data-name="bill bailey" data-upcoming="40">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/5/57/Bill_Bailey_%E2%80%93_Tons_of_Rock_2026-6.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
     <div class="comic-name">Bill Bailey</div>
     <div class="comic-city">Next in London</div>
-    <div class="comic-count">42 upcoming shows</div>
+    <div class="comic-count">40 upcoming shows</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/bill-burr/" class="comic-card" data-city="Chicago" data-name="bill burr" data-upcoming="0">
@@ -3927,12 +3943,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/brett-goldstein/" class="comic-card" data-city="Boston" data-name="brett goldstein" data-upcoming="0">
+<a href="/comedy-atlas/comic/brett-goldstein/" class="comic-card" data-city="Boston" data-name="brett goldstein" data-upcoming="2">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/4/47/Brett_Goldstein_at_PaleyLive_Shrinking_2024.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
     <div class="comic-name">Brett Goldstein</div>
-    
-    <div class="comic-count comic-count-empty">No upcoming dates listed</div>
+    <div class="comic-city">Next in Kahului</div>
+    <div class="comic-count">2 upcoming shows</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/briac/" class="comic-card" data-city="Paris" data-name="briac" data-upcoming="0">
@@ -4250,12 +4266,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/carlos-mencia/" class="comic-card" data-city="Las Vegas" data-name="carlos mencia" data-upcoming="70">
+<a href="/comedy-atlas/comic/carlos-mencia/" class="comic-card" data-city="Las Vegas" data-name="carlos mencia" data-upcoming="69">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Carlos_Mencia_performing_in_Anchorage%2C_Alaska_2010.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
     <div class="comic-name">Carlos Mencia</div>
     <div class="comic-city">Next in Las Vegas</div>
-    <div class="comic-count">70 upcoming shows</div>
+    <div class="comic-count">69 upcoming shows</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/carlos-palma/" class="comic-card" data-city="" data-name="carlos palma" data-upcoming="0">
@@ -4314,12 +4330,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count">7 upcoming shows</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/carrot-top/" class="comic-card" data-city="Las Vegas" data-name="carrot top" data-upcoming="119">
+<a href="/comedy-atlas/comic/carrot-top/" class="comic-card" data-city="Las Vegas" data-name="carrot top" data-upcoming="118">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/8/8a/CarrotTop.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
     <div class="comic-name">Carrot Top</div>
     <div class="comic-city">Next in Las Vegas</div>
-    <div class="comic-count">119 upcoming shows</div>
+    <div class="comic-count">118 upcoming shows</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/carsten-eskelund/" class="comic-card" data-city="København K" data-name="carsten eskelund" data-upcoming="4">
@@ -4578,12 +4594,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/chaunte-wayans/" class="comic-card" data-city="Chandler" data-name="chaunté wayans" data-upcoming="4">
+<a href="/comedy-atlas/comic/chaunte-wayans/" class="comic-card" data-city="Chandler" data-name="chaunté wayans" data-upcoming="3">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/6/66/Chaunt%C3%A9_Wayans_USO_Thanksgiving_Tour_2021_211124-Z-DZ751-1439_%2851705538150%29_%28cropped%29.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
     <div class="comic-name">Chaunté Wayans</div>
-    <div class="comic-city">Next in Bellflower</div>
-    <div class="comic-count">4 upcoming shows</div>
+    <div class="comic-city">Next in Chandler</div>
+    <div class="comic-count">3 upcoming shows</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/cheech-marin/" class="comic-card" data-city="" data-name="cheech marin" data-upcoming="0">
@@ -5909,12 +5925,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/dave-chappelle/" class="comic-card" data-city="Austin" data-name="dave chappelle" data-upcoming="1">
+<a href="/comedy-atlas/comic/dave-chappelle/" class="comic-card" data-city="San Francisco" data-name="dave chappelle" data-upcoming="4">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/2/23/Dave_Chappelle_%2842791297960%29_%28cropped%29.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
     <div class="comic-name">Dave Chappelle</div>
-    <div class="comic-city">Next in Milwaukee</div>
-    <div class="comic-count">1 upcoming show</div>
+    <div class="comic-city">Next in San Francisco</div>
+    <div class="comic-count">4 upcoming shows</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/dave-chawner/" class="comic-card" data-city="Edinburgh" data-name="dave chawner" data-upcoming="0">
@@ -6797,12 +6813,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/drew-lynch/" class="comic-card" data-city="New York" data-name="drew lynch" data-upcoming="8">
+<a href="/comedy-atlas/comic/drew-lynch/" class="comic-card" data-city="New York" data-name="drew lynch" data-upcoming="7">
   <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Drew%20Lynch%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%237c3aed%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EDL%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
   <div class="comic-card-body">
     <div class="comic-name">Drew Lynch</div>
-    <div class="comic-city">Next in Wilkes Barre</div>
-    <div class="comic-count">8 upcoming shows</div>
+    <div class="comic-city">Next in Brea</div>
+    <div class="comic-count">7 upcoming shows</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/dude/" class="comic-card" data-city="Paris" data-name="dude" data-upcoming="0">
@@ -6911,7 +6927,7 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
 </a></div>
 </section>
 <section class="letter-group" id="letter-e" data-letter="E">
-  <h2 class="letter-heading">E <span class="letter-count">(86)</span></h2>
+  <h2 class="letter-heading">E <span class="letter-count">(88)</span></h2>
   <div class="comics-grid"><a href="/comedy-atlas/comic/ebel-cobra/" class="comic-card" data-city="" data-name="ebel cobra" data-upcoming="0">
   <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Ebel%20Cobra%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%23a67c00%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EEC%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
   <div class="comic-card-body">
@@ -7272,6 +7288,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count">1 upcoming show</div>
   </div>
 </a>
+<a href="/comedy-atlas/comic/elsa-barrere/" class="comic-card" data-city="" data-name="elsa barrère" data-upcoming="0">
+  <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Elsa%20Barr%C3%A8re%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%238b6f2e%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EEB%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
+  <div class="comic-card-body">
+    <div class="comic-name">Elsa Barrère</div>
+    
+    <div class="comic-count comic-count-empty">No upcoming dates listed</div>
+  </div>
+</a>
 <a href="/comedy-atlas/comic/elsa-ruiz/" class="comic-card" data-city="" data-name="elsa ruiz" data-upcoming="0">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Elsa_Ruiz_%28cropped%29.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
@@ -7420,6 +7444,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Enzo_Iacchetti_2015.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
     <div class="comic-name">Enzo Iacchetti</div>
+    
+    <div class="comic-count comic-count-empty">No upcoming dates listed</div>
+  </div>
+</a>
+<a href="/comedy-atlas/comic/enzo-ricci/" class="comic-card" data-city="" data-name="enzo ricci" data-upcoming="0">
+  <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Enzo%20Ricci%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%238b6f2e%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EER%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
+  <div class="comic-card-body">
+    <div class="comic-name">Enzo Ricci</div>
     
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
@@ -7602,7 +7634,7 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
 </a></div>
 </section>
 <section class="letter-group" id="letter-f" data-letter="F">
-  <h2 class="letter-heading">F <span class="letter-count">(75)</span></h2>
+  <h2 class="letter-heading">F <span class="letter-count">(76)</span></h2>
   <div class="comics-grid"><a href="/comedy-atlas/comic/fabinho-clero/" class="comic-card" data-city="Paris" data-name="fabinho cléro" data-upcoming="0">
   <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Fabinho%20Cl%C3%A9ro%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%239d5ff5%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EFC%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
   <div class="comic-card-body">
@@ -7703,6 +7735,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
   <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Fatih%20%C3%87evikkollu%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%237c3aed%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EF%C3%87%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
   <div class="comic-card-body">
     <div class="comic-name">Fatih Çevikkollu</div>
+    
+    <div class="comic-count comic-count-empty">No upcoming dates listed</div>
+  </div>
+</a>
+<a href="/comedy-atlas/comic/fedor-ikelaar/" class="comic-card" data-city="" data-name="fedor ikelaar" data-upcoming="0">
+  <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Fedor%20Ikelaar%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%237c3aed%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EFI%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
+  <div class="comic-card-body">
+    <div class="comic-name">Fedor Ikelaar</div>
     
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
@@ -8205,7 +8245,7 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
 </a></div>
 </section>
 <section class="letter-group" id="letter-g" data-letter="G">
-  <h2 class="letter-heading">G <span class="letter-count">(85)</span></h2>
+  <h2 class="letter-heading">G <span class="letter-count">(86)</span></h2>
   <div class="comics-grid"><a href="/comedy-atlas/comic/gabe-liedman/" class="comic-card" data-city="" data-name="gabe liedman" data-upcoming="0">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Not_It_%288682517980%29.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
@@ -8742,6 +8782,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count">27 upcoming shows</div>
   </div>
 </a>
+<a href="/comedy-atlas/comic/greg-shapiro/" class="comic-card" data-city="" data-name="greg shapiro" data-upcoming="0">
+  <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Greg%20Shapiro%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%235b21b6%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EGS%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
+  <div class="comic-card-body">
+    <div class="comic-name">Greg Shapiro</div>
+    
+    <div class="comic-count comic-count-empty">No upcoming dates listed</div>
+  </div>
+</a>
 <a href="/comedy-atlas/comic/greg-warren/" class="comic-card" data-city="Naples" data-name="greg warren" data-upcoming="16">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/9/91/Greg_Warren.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
@@ -8814,12 +8862,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/guillermo-guiz/" class="comic-card" data-city="Brussels" data-name="guillermo guiz" data-upcoming="5">
+<a href="/comedy-atlas/comic/guillermo-guiz/" class="comic-card" data-city="Brussels" data-name="guillermo guiz" data-upcoming="6">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/6/65/Guillermo_Guiz_KCC_2020.png" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
     <div class="comic-name">Guillermo Guiz</div>
     <div class="comic-city">Next in Rouen</div>
-    <div class="comic-count">5 upcoming shows</div>
+    <div class="comic-count">6 upcoming shows</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/gunes/" class="comic-card" data-city="Paris" data-name="gunes" data-upcoming="0">
@@ -8888,7 +8936,7 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
 </a></div>
 </section>
 <section class="letter-group" id="letter-h" data-letter="H">
-  <h2 class="letter-heading">H <span class="letter-count">(75)</span></h2>
+  <h2 class="letter-heading">H <span class="letter-count">(76)</span></h2>
   <div class="comics-grid"><a href="/comedy-atlas/comic/hadar-galron/" class="comic-card" data-city="" data-name="hadar galron" data-upcoming="0">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/d/d2/%D7%94%D7%93%D7%A8_%D7%92%D7%9C%D7%A8%D7%95%D7%9F_-_%D7%A9%D7%A8%D7%99%D7%A7%D7%94.png" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
@@ -9313,12 +9361,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count">2 upcoming shows</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/henrik-fladseth/" class="comic-card" data-city="Bergen" data-name="henrik fladseth" data-upcoming="6">
+<a href="/comedy-atlas/comic/henrik-fladseth/" class="comic-card" data-city="Bergen" data-name="henrik fladseth" data-upcoming="5">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/2/28/Henrik_Fladseth_Parkteatret_%28215236%29.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
     <div class="comic-name">Henrik Fladseth</div>
-    <div class="comic-city">Next in Hemsedal</div>
-    <div class="comic-count">6 upcoming shows</div>
+    <div class="comic-city">Next in Bergen</div>
+    <div class="comic-count">5 upcoming shows</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/henry-cho/" class="comic-card" data-city="Jacksonville" data-name="henry cho" data-upcoming="18">
@@ -9455,6 +9503,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-name">Hugo de Lipowski</div>
     
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
+  </div>
+</a>
+<a href="/comedy-atlas/comic/hugo-le-van/" class="comic-card" data-city="Paris" data-name="hugo le van" data-upcoming="21">
+  <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Hugo%20Le%20Van%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%238b6f2e%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EHL%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
+  <div class="comic-card-body">
+    <div class="comic-name">Hugo Le Van</div>
+    <div class="comic-city">Next in Paris</div>
+    <div class="comic-count">21 upcoming shows</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/hugo-m/" class="comic-card" data-city="Paris" data-name="hugo m" data-upcoming="0">
@@ -9676,12 +9732,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count">65 upcoming shows</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/ilyes-mela/" class="comic-card" data-city="Paris" data-name="ilyes mela" data-upcoming="15">
+<a href="/comedy-atlas/comic/ilyes-mela/" class="comic-card" data-city="Paris" data-name="ilyes mela" data-upcoming="17">
   <img class="comic-thumb" src="https://www.panameartcafe.com/storage/files/artists/vignette-ilyesmela_1753891075.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
     <div class="comic-name">Ilyes Mela</div>
     <div class="comic-city">Next in Paris</div>
-    <div class="comic-count">15 upcoming shows</div>
+    <div class="comic-count">17 upcoming shows</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/imen-lahmar/" class="comic-card" data-city="Paris" data-name="imen lahmar" data-upcoming="6">
@@ -10071,12 +10127,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/jake-o-kane/" class="comic-card" data-city="Belfast" data-name="jake o&#x27;kane" data-upcoming="1">
+<a href="/comedy-atlas/comic/jake-o-kane/" class="comic-card" data-city="Belfast" data-name="jake o&#x27;kane" data-upcoming="0">
   <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Jake%20O%27Kane%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%239d5ff5%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EJO%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
   <div class="comic-card-body">
     <div class="comic-name">Jake O&#x27;Kane</div>
-    <div class="comic-city">Next in Belfast</div>
-    <div class="comic-count">1 upcoming show</div>
+    
+    <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/jakem/" class="comic-card" data-city="Paris" data-name="jakem" data-upcoming="0">
@@ -10919,12 +10975,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count">1 upcoming show</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/jim-gaffigan/" class="comic-card" data-city="Huntington" data-name="jim gaffigan" data-upcoming="31">
+<a href="/comedy-atlas/comic/jim-gaffigan/" class="comic-card" data-city="Huntington" data-name="jim gaffigan" data-upcoming="30">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/8/84/Jim_Gaffigan_June_2023_%28cropped%29.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
     <div class="comic-name">Jim Gaffigan</div>
-    <div class="comic-city">Next in Estero</div>
-    <div class="comic-count">31 upcoming shows</div>
+    <div class="comic-city">Next in Orlando</div>
+    <div class="comic-count">30 upcoming shows</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/jim-hooker/" class="comic-card" data-city="Edinburgh" data-name="jim hooker" data-upcoming="0">
@@ -11455,12 +11511,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/john-mulaney/" class="comic-card" data-city="Los Angeles" data-name="john mulaney" data-upcoming="7">
+<a href="/comedy-atlas/comic/john-mulaney/" class="comic-card" data-city="Los Angeles" data-name="john mulaney" data-upcoming="6">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/2/2f/John_Mulaney_PaleyFest_crop.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
     <div class="comic-name">John Mulaney</div>
     <div class="comic-city">Next in Los Angeles</div>
-    <div class="comic-count">7 upcoming shows</div>
+    <div class="comic-count">6 upcoming shows</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/john-o-hurley/" class="comic-card" data-city="" data-name="john o&#x27;hurley" data-upcoming="0">
@@ -12810,12 +12866,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/krystyna-hutchinson/" class="comic-card" data-city="New York" data-name="krystyna hutchinson" data-upcoming="0">
+<a href="/comedy-atlas/comic/krystyna-hutchinson/" class="comic-card" data-city="New York" data-name="krystyna hutchinson" data-upcoming="1">
   <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Krystyna%20Hutchinson%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%239d5ff5%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EKH%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
   <div class="comic-card-body">
     <div class="comic-name">Krystyna Hutchinson</div>
-    
-    <div class="comic-count comic-count-empty">No upcoming dates listed</div>
+    <div class="comic-city">Next in New York</div>
+    <div class="comic-count">1 upcoming show</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/kuah-jenhan/" class="comic-card" data-city="" data-name="kuah jenhan" data-upcoming="0">
@@ -13117,12 +13173,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/laurie-kilmartin/" class="comic-card" data-city="San Francisco" data-name="laurie kilmartin" data-upcoming="2">
+<a href="/comedy-atlas/comic/laurie-kilmartin/" class="comic-card" data-city="San Francisco" data-name="laurie kilmartin" data-upcoming="3">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Laurie_kilmartin.jpeg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
     <div class="comic-name">Laurie Kilmartin</div>
-    <div class="comic-city">Next in Fort Collins</div>
-    <div class="comic-count">2 upcoming shows</div>
+    <div class="comic-city">Next in New York</div>
+    <div class="comic-count">3 upcoming shows</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/lawrence-leung/" class="comic-card" data-city="" data-name="lawrence leung" data-upcoming="0">
@@ -13991,7 +14047,7 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
 </a></div>
 </section>
 <section class="letter-group" id="letter-m" data-letter="M">
-  <h2 class="letter-heading">M <span class="letter-count">(262)</span></h2>
+  <h2 class="letter-heading">M <span class="letter-count">(266)</span></h2>
   <div class="comics-grid"><a href="/comedy-atlas/comic/m-bunga-lenny/" class="comic-card" data-city="Paris" data-name="m&#x27;bunga lenny" data-upcoming="0">
   <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22M%27bunga%20Lenny%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%234c1d95%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EMB%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
   <div class="comic-card-body">
@@ -14192,6 +14248,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
 </a>
+<a href="/comedy-atlas/comic/mamane/" class="comic-card" data-city="" data-name="mamane" data-upcoming="0">
+  <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Mamane%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%23c9a84c%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EMA%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
+  <div class="comic-card-body">
+    <div class="comic-name">Mamane</div>
+    
+    <div class="comic-count comic-count-empty">No upcoming dates listed</div>
+  </div>
+</a>
 <a href="/comedy-atlas/comic/mamat-alkatiri/" class="comic-card" data-city="" data-name="mamat alkatiri" data-upcoming="0">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Mamat_Alkatiri_2023.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
@@ -14244,6 +14308,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
   <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Manue%20avec%20un%20e%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%23a67c00%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EMA%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
   <div class="comic-card-body">
     <div class="comic-name">Manue avec un e</div>
+    
+    <div class="comic-count comic-count-empty">No upcoming dates listed</div>
+  </div>
+</a>
+<a href="/comedy-atlas/comic/manuel-wolff/" class="comic-card" data-city="" data-name="manuel wolff" data-upcoming="0">
+  <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Manuel%20Wolff%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%238b6f2e%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EMW%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
+  <div class="comic-card-body">
+    <div class="comic-name">Manuel Wolff</div>
     
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
@@ -15024,12 +15096,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/matt-rife/" class="comic-card" data-city="Fort Worth" data-name="matt rife" data-upcoming="5">
+<a href="/comedy-atlas/comic/matt-rife/" class="comic-card" data-city="Fort Worth" data-name="matt rife" data-upcoming="4">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/3/33/Matt_Rife%2C_2021.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
     <div class="comic-name">Matt Rife</div>
-    <div class="comic-city">Next in New Orleans</div>
-    <div class="comic-count">5 upcoming shows</div>
+    <div class="comic-city">Next in Knoxville</div>
+    <div class="comic-count">4 upcoming shows</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/matt-walsh/" class="comic-card" data-city="" data-name="matt walsh" data-upcoming="0">
@@ -15236,6 +15308,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
   <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Mehdi%20Guerfali%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%23a67c00%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EMG%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
   <div class="comic-card-body">
     <div class="comic-name">Mehdi Guerfali</div>
+    
+    <div class="comic-count comic-count-empty">No upcoming dates listed</div>
+  </div>
+</a>
+<a href="/comedy-atlas/comic/mehdi-mahtaj/" class="comic-card" data-city="" data-name="mehdi mahtaj" data-upcoming="0">
+  <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Mehdi%20Mahtaj%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%23c9a84c%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EMM%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
+  <div class="comic-card-body">
+    <div class="comic-name">Mehdi Mahtaj</div>
     
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
@@ -16068,6 +16148,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
   <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Mustafa%20Algiyadi%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%237c3aed%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EMA%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
   <div class="comic-card-body">
     <div class="comic-name">Mustafa Algiyadi</div>
+    
+    <div class="comic-count comic-count-empty">No upcoming dates listed</div>
+  </div>
+</a>
+<a href="/comedy-atlas/comic/myriam-baroukh/" class="comic-card" data-city="" data-name="myriam baroukh" data-upcoming="0">
+  <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Myriam%20Baroukh%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%23c9a84c%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EMB%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
+  <div class="comic-card-body">
+    <div class="comic-name">Myriam Baroukh</div>
     
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
@@ -17995,7 +18083,7 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
 </a></div>
 </section>
 <section class="letter-group" id="letter-q" data-letter="Q">
-  <h2 class="letter-heading">Q <span class="letter-count">(56)</span></h2>
+  <h2 class="letter-heading">Q <span class="letter-count">(57)</span></h2>
   <div class="comics-grid"><a href="/comedy-atlas/comic/q108650621/" class="comic-card" data-city="" data-name="q108650621" data-upcoming="0">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/5/54/StevieMartin-byPhilipRomano.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
@@ -18424,6 +18512,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/6/63/Melanie_Bracewell_at_the_2024_Edinburgh_Festival_Fringe_2.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
     <div class="comic-name">Q89708238</div>
+    
+    <div class="comic-count comic-count-empty">No upcoming dates listed</div>
+  </div>
+</a>
+<a href="/comedy-atlas/comic/quentin-friburger/" class="comic-card" data-city="" data-name="quentin friburger" data-upcoming="0">
+  <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Quentin%20Friburger%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%237c3aed%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EQF%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
+  <div class="comic-card-body">
+    <div class="comic-name">Quentin Friburger</div>
     
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
@@ -19671,12 +19767,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/russell-peters/" class="comic-card" data-city="Spokane" data-name="russell peters" data-upcoming="25">
+<a href="/comedy-atlas/comic/russell-peters/" class="comic-card" data-city="Spokane" data-name="russell peters" data-upcoming="27">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/0/09/RussellPeters08TIFF.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
     <div class="comic-name">Russell Peters</div>
     <div class="comic-city">Next in Addison</div>
-    <div class="comic-count">25 upcoming shows</div>
+    <div class="comic-count">27 upcoming shows</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/rustam/" class="comic-card" data-city="" data-name="rustam" data-upcoming="0">
@@ -20050,12 +20146,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/sammy-obeid/" class="comic-card" data-city="Los Angeles" data-name="sammy obeid" data-upcoming="9">
+<a href="/comedy-atlas/comic/sammy-obeid/" class="comic-card" data-city="Los Angeles" data-name="sammy obeid" data-upcoming="10">
   <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Sammy%20Obeid%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%234c1d95%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3ESO%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
   <div class="comic-card-body">
     <div class="comic-name">Sammy Obeid</div>
     <div class="comic-city">Next in Irvine</div>
-    <div class="comic-count">9 upcoming shows</div>
+    <div class="comic-count">10 upcoming shows</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/samuel-sibilski/" class="comic-card" data-city="Berlin" data-name="samuel sibilski" data-upcoming="1">
@@ -21588,7 +21684,7 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
 </a></div>
 </section>
 <section class="letter-group" id="letter-t" data-letter="T">
-  <h2 class="letter-heading">T <span class="letter-count">(139)</span></h2>
+  <h2 class="letter-heading">T <span class="letter-count">(140)</span></h2>
   <div class="comics-grid"><a href="/comedy-atlas/comic/t-j-miller/" class="comic-card" data-city="Brookfield" data-name="t. j. miller" data-upcoming="9">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/5/57/T._J._Miller_by_Gage_Skidmore.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
@@ -21709,12 +21805,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count">17 upcoming shows</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/taylor-williamson/" class="comic-card" data-city="Irving" data-name="taylor williamson" data-upcoming="1">
+<a href="/comedy-atlas/comic/taylor-williamson/" class="comic-card" data-city="Irving" data-name="taylor williamson" data-upcoming="0">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Taylor_Williamson.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
     <div class="comic-name">Taylor Williamson</div>
-    <div class="comic-city">Next in San Francisco</div>
-    <div class="comic-count">1 upcoming show</div>
+    
+    <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/ted-alexandro/" class="comic-card" data-city="" data-name="ted alexandro" data-upcoming="0">
@@ -22237,6 +22333,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count">39 upcoming shows</div>
   </div>
 </a>
+<a href="/comedy-atlas/comic/tom-boudet/" class="comic-card" data-city="Paris" data-name="tom boudet" data-upcoming="17">
+  <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Tom%20Boudet%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%23a67c00%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3ETB%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
+  <div class="comic-card-body">
+    <div class="comic-name">Tom Boudet</div>
+    <div class="comic-city">Next in Paris</div>
+    <div class="comic-count">17 upcoming shows</div>
+  </div>
+</a>
 <a href="/comedy-atlas/comic/tom-cashman/" class="comic-card" data-city="Edinburgh" data-name="tom cashman" data-upcoming="0">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Tom_Cashman_at_the_2024_Edinburgh_Festival_Fringe.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
@@ -22744,12 +22848,12 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count comic-count-empty">No upcoming dates listed</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/urbain/" class="comic-card" data-city="" data-name="urbain" data-upcoming="0">
+<a href="/comedy-atlas/comic/urbain/" class="comic-card" data-city="Paris" data-name="urbain" data-upcoming="17">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/6/64/Urbain-humoriste.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
     <div class="comic-name">Urbain</div>
-    
-    <div class="comic-count comic-count-empty">No upcoming dates listed</div>
+    <div class="comic-city">Next in Paris</div>
+    <div class="comic-count">17 upcoming shows</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/ursula-herlin/" class="comic-card" data-city="" data-name="ursula herlin" data-upcoming="0">
@@ -23912,93 +24016,13 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
 </div>
 <div id="next-view" hidden>
 <section class="next-group" id="next-on-stage">
-  <h2 class="letter-heading">Next on stage <span class="letter-count">(458)</span></h2>
+  <h2 class="letter-heading">Next on stage <span class="letter-count">(463)</span></h2>
   <div class="comics-grid"><a href="/comedy-atlas/comic/bill-bailey/" class="next-card" data-city="London" data-name="bill bailey" data-upcoming="1">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/5/57/Bill_Bailey_%E2%80%93_Tons_of_Rock_2026-6.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
     <div class="comic-name">Bill Bailey</div>
     <div class="comic-city">London</div>
-    <div class="comic-count">Wed, Dec 30 2026</div>
-  </div>
-</a>
-<a href="/comedy-atlas/comic/henrik-fladseth/" class="next-card" data-city="Hemsedal" data-name="henrik fladseth" data-upcoming="1">
-  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/2/28/Henrik_Fladseth_Parkteatret_%28215236%29.jpg" alt="" loading="lazy" onerror="this.remove()">
-  <div class="comic-card-body">
-    <div class="comic-name">Henrik Fladseth</div>
-    <div class="comic-city">Hemsedal</div>
-    <div class="comic-count">Wed, Dec 30 2026</div>
-  </div>
-</a>
-<a href="/comedy-atlas/comic/jake-o-kane/" class="next-card" data-city="Belfast" data-name="jake o&#x27;kane" data-upcoming="1">
-  <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Jake%20O%27Kane%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%239d5ff5%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EJO%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
-  <div class="comic-card-body">
-    <div class="comic-name">Jake O&#x27;Kane</div>
-    <div class="comic-city">Belfast</div>
-    <div class="comic-count">Wed, Dec 30 2026</div>
-  </div>
-</a>
-<a href="/comedy-atlas/comic/drew-lynch/" class="next-card" data-city="Wilkes Barre" data-name="drew lynch" data-upcoming="1">
-  <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Drew%20Lynch%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%237c3aed%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EDL%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
-  <div class="comic-card-body">
-    <div class="comic-name">Drew Lynch</div>
-    <div class="comic-city">Wilkes Barre</div>
-    <div class="comic-count">Wed, Dec 30 2026</div>
-  </div>
-</a>
-<a href="/comedy-atlas/comic/jim-gaffigan/" class="next-card" data-city="Estero" data-name="jim gaffigan" data-upcoming="1">
-  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/8/84/Jim_Gaffigan_June_2023_%28cropped%29.jpg" alt="" loading="lazy" onerror="this.remove()">
-  <div class="comic-card-body">
-    <div class="comic-name">Jim Gaffigan</div>
-    <div class="comic-city">Estero</div>
-    <div class="comic-count">Wed, Dec 30 2026</div>
-  </div>
-</a>
-<a href="/comedy-atlas/comic/matt-rife/" class="next-card" data-city="New Orleans" data-name="matt rife" data-upcoming="1">
-  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/3/33/Matt_Rife%2C_2021.jpg" alt="" loading="lazy" onerror="this.remove()">
-  <div class="comic-card-body">
-    <div class="comic-name">Matt Rife</div>
-    <div class="comic-city">New Orleans</div>
-    <div class="comic-count">Wed, Dec 30 2026</div>
-  </div>
-</a>
-<a href="/comedy-atlas/comic/john-mulaney/" class="next-card" data-city="Los Angeles" data-name="john mulaney" data-upcoming="1">
-  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/2/2f/John_Mulaney_PaleyFest_crop.jpg" alt="" loading="lazy" onerror="this.remove()">
-  <div class="comic-card-body">
-    <div class="comic-name">John Mulaney</div>
-    <div class="comic-city">Los Angeles</div>
-    <div class="comic-count">Wed, Dec 30 2026</div>
-  </div>
-</a>
-<a href="/comedy-atlas/comic/taylor-williamson/" class="next-card" data-city="San Francisco" data-name="taylor williamson" data-upcoming="1">
-  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Taylor_Williamson.jpg" alt="" loading="lazy" onerror="this.remove()">
-  <div class="comic-card-body">
-    <div class="comic-name">Taylor Williamson</div>
-    <div class="comic-city">San Francisco</div>
-    <div class="comic-count">Wed, Dec 30 2026</div>
-  </div>
-</a>
-<a href="/comedy-atlas/comic/carrot-top/" class="next-card" data-city="Las Vegas" data-name="carrot top" data-upcoming="1">
-  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/8/8a/CarrotTop.jpg" alt="" loading="lazy" onerror="this.remove()">
-  <div class="comic-card-body">
-    <div class="comic-name">Carrot Top</div>
-    <div class="comic-city">Las Vegas</div>
-    <div class="comic-count">Wed, Dec 30 2026</div>
-  </div>
-</a>
-<a href="/comedy-atlas/comic/chaunte-wayans/" class="next-card" data-city="Bellflower" data-name="chaunté wayans" data-upcoming="1">
-  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/6/66/Chaunt%C3%A9_Wayans_USO_Thanksgiving_Tour_2021_211124-Z-DZ751-1439_%2851705538150%29_%28cropped%29.jpg" alt="" loading="lazy" onerror="this.remove()">
-  <div class="comic-card-body">
-    <div class="comic-name">Chaunté Wayans</div>
-    <div class="comic-city">Bellflower</div>
-    <div class="comic-count">Wed, Dec 30 2026</div>
-  </div>
-</a>
-<a href="/comedy-atlas/comic/carlos-mencia/" class="next-card" data-city="Las Vegas" data-name="carlos mencia" data-upcoming="1">
-  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Carlos_Mencia_performing_in_Anchorage%2C_Alaska_2010.jpg" alt="" loading="lazy" onerror="this.remove()">
-  <div class="comic-card-body">
-    <div class="comic-name">Carlos Mencia</div>
-    <div class="comic-city">Las Vegas</div>
-    <div class="comic-count">Wed, Dec 30 2026</div>
+    <div class="comic-count">Thu, Dec 31 2026</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/nadege/" class="next-card" data-city="Paris" data-name="nadège" data-upcoming="1">
@@ -24057,6 +24081,22 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count">Thu, Dec 31 2026</div>
   </div>
 </a>
+<a href="/comedy-atlas/comic/laurie-kilmartin/" class="next-card" data-city="New York" data-name="laurie kilmartin" data-upcoming="1">
+  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Laurie_kilmartin.jpeg" alt="" loading="lazy" onerror="this.remove()">
+  <div class="comic-card-body">
+    <div class="comic-name">Laurie Kilmartin</div>
+    <div class="comic-city">New York</div>
+    <div class="comic-count">Thu, Dec 31 2026</div>
+  </div>
+</a>
+<a href="/comedy-atlas/comic/jim-gaffigan/" class="next-card" data-city="Orlando" data-name="jim gaffigan" data-upcoming="1">
+  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/8/84/Jim_Gaffigan_June_2023_%28cropped%29.jpg" alt="" loading="lazy" onerror="this.remove()">
+  <div class="comic-card-body">
+    <div class="comic-name">Jim Gaffigan</div>
+    <div class="comic-city">Orlando</div>
+    <div class="comic-count">Thu, Dec 31 2026</div>
+  </div>
+</a>
 <a href="/comedy-atlas/comic/shane-torres/" class="next-card" data-city="Philadelphia" data-name="shane torres" data-upcoming="1">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/9/91/Outside_Lands_2017_IMG_9994_%2836531627006%29.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
@@ -24078,6 +24118,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
   <div class="comic-card-body">
     <div class="comic-name">Joe DeVito</div>
     <div class="comic-city">Indianapolis</div>
+    <div class="comic-count">Thu, Dec 31 2026</div>
+  </div>
+</a>
+<a href="/comedy-atlas/comic/krystyna-hutchinson/" class="next-card" data-city="New York" data-name="krystyna hutchinson" data-upcoming="1">
+  <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Krystyna%20Hutchinson%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%239d5ff5%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EKH%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
+  <div class="comic-card-body">
+    <div class="comic-name">Krystyna Hutchinson</div>
+    <div class="comic-city">New York</div>
     <div class="comic-count">Thu, Dec 31 2026</div>
   </div>
 </a>
@@ -24145,6 +24193,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count">Thu, Dec 31 2026</div>
   </div>
 </a>
+<a href="/comedy-atlas/comic/john-mulaney/" class="next-card" data-city="Los Angeles" data-name="john mulaney" data-upcoming="1">
+  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/2/2f/John_Mulaney_PaleyFest_crop.jpg" alt="" loading="lazy" onerror="this.remove()">
+  <div class="comic-card-body">
+    <div class="comic-name">John Mulaney</div>
+    <div class="comic-city">Los Angeles</div>
+    <div class="comic-count">Thu, Dec 31 2026</div>
+  </div>
+</a>
 <a href="/comedy-atlas/comic/ron-taylor/" class="next-card" data-city="Arlington" data-name="ron taylor" data-upcoming="1">
   <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Ron%20Taylor%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%23a67c00%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3ERT%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
   <div class="comic-card-body">
@@ -24161,11 +24217,27 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count">Thu, Dec 31 2026</div>
   </div>
 </a>
+<a href="/comedy-atlas/comic/carlos-mencia/" class="next-card" data-city="Las Vegas" data-name="carlos mencia" data-upcoming="1">
+  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Carlos_Mencia_performing_in_Anchorage%2C_Alaska_2010.jpg" alt="" loading="lazy" onerror="this.remove()">
+  <div class="comic-card-body">
+    <div class="comic-name">Carlos Mencia</div>
+    <div class="comic-city">Las Vegas</div>
+    <div class="comic-count">Thu, Dec 31 2026</div>
+  </div>
+</a>
 <a href="/comedy-atlas/comic/sammy-obeid/" class="next-card" data-city="Irvine" data-name="sammy obeid" data-upcoming="1">
   <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Sammy%20Obeid%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%234c1d95%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3ESO%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
   <div class="comic-card-body">
     <div class="comic-name">Sammy Obeid</div>
     <div class="comic-city">Irvine</div>
+    <div class="comic-count">Fri, Jan 1 2027</div>
+  </div>
+</a>
+<a href="/comedy-atlas/comic/carrot-top/" class="next-card" data-city="Las Vegas" data-name="carrot top" data-upcoming="1">
+  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/8/8a/CarrotTop.jpg" alt="" loading="lazy" onerror="this.remove()">
+  <div class="comic-card-body">
+    <div class="comic-name">Carrot Top</div>
+    <div class="comic-city">Las Vegas</div>
     <div class="comic-count">Fri, Jan 1 2027</div>
   </div>
 </a>
@@ -24238,6 +24310,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
   <div class="comic-card-body">
     <div class="comic-name">Akim Omiri</div>
     <div class="comic-city">Paris</div>
+    <div class="comic-count">Mon, Jan 4 2027</div>
+  </div>
+</a>
+<a href="/comedy-atlas/comic/dave-chappelle/" class="next-card" data-city="San Francisco" data-name="dave chappelle" data-upcoming="1">
+  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/2/23/Dave_Chappelle_%2842791297960%29_%28cropped%29.jpg" alt="" loading="lazy" onerror="this.remove()">
+  <div class="comic-card-body">
+    <div class="comic-name">Dave Chappelle</div>
+    <div class="comic-city">San Francisco</div>
     <div class="comic-count">Mon, Jan 4 2027</div>
   </div>
 </a>
@@ -24473,6 +24553,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count">Fri, Jan 8 2027</div>
   </div>
 </a>
+<a href="/comedy-atlas/comic/urbain/" class="next-card" data-city="Paris" data-name="urbain" data-upcoming="1">
+  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/6/64/Urbain-humoriste.jpg" alt="" loading="lazy" onerror="this.remove()">
+  <div class="comic-card-body">
+    <div class="comic-name">Urbain</div>
+    <div class="comic-city">Paris</div>
+    <div class="comic-count">Fri, Jan 8 2027</div>
+  </div>
+</a>
 <a href="/comedy-atlas/comic/adam-ferrara/" class="next-card" data-city="West Nyack" data-name="adam ferrara" data-upcoming="1">
   <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Adam%20Ferrara%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%235b21b6%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EAF%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
   <div class="comic-card-body">
@@ -24521,11 +24609,11 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count">Fri, Jan 8 2027</div>
   </div>
 </a>
-<a href="/comedy-atlas/comic/laurie-kilmartin/" class="next-card" data-city="Fort Collins" data-name="laurie kilmartin" data-upcoming="1">
-  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Laurie_kilmartin.jpeg" alt="" loading="lazy" onerror="this.remove()">
+<a href="/comedy-atlas/comic/matt-rife/" class="next-card" data-city="Knoxville" data-name="matt rife" data-upcoming="1">
+  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/3/33/Matt_Rife%2C_2021.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
-    <div class="comic-name">Laurie Kilmartin</div>
-    <div class="comic-city">Fort Collins</div>
+    <div class="comic-name">Matt Rife</div>
+    <div class="comic-city">Knoxville</div>
     <div class="comic-count">Fri, Jan 8 2027</div>
   </div>
 </a>
@@ -24657,6 +24745,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count">Sat, Jan 9 2027</div>
   </div>
 </a>
+<a href="/comedy-atlas/comic/antony-giuliani/" class="next-card" data-city="Paris" data-name="antony giuliani" data-upcoming="1">
+  <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Antony%20Giuliani%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%235b21b6%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EAG%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
+  <div class="comic-card-body">
+    <div class="comic-name">Antony Giuliani</div>
+    <div class="comic-city">Paris</div>
+    <div class="comic-count">Sat, Jan 9 2027</div>
+  </div>
+</a>
 <a href="/comedy-atlas/comic/josh-johnson/" class="next-card" data-city="Ft Lauderdale" data-name="josh johnson" data-upcoming="1">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/5/56/Trevor_Noah_2019-02-01_-_Josh_Johnson_%2833189794718%29.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
@@ -24686,6 +24782,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
   <div class="comic-card-body">
     <div class="comic-name">Tig Notaro</div>
     <div class="comic-city">Durham</div>
+    <div class="comic-count">Sat, Jan 9 2027</div>
+  </div>
+</a>
+<a href="/comedy-atlas/comic/ali-wong/" class="next-card" data-city="Los Angeles" data-name="ali wong" data-upcoming="1">
+  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/6/68/Ali_Wong%2C_2013_%28cropped%29.jpg" alt="" loading="lazy" onerror="this.remove()">
+  <div class="comic-card-body">
+    <div class="comic-name">Ali Wong</div>
+    <div class="comic-city">Los Angeles</div>
     <div class="comic-count">Sat, Jan 9 2027</div>
   </div>
 </a>
@@ -24735,14 +24839,6 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-name">Paul Farahvar</div>
     <div class="comic-city">Las Vegas</div>
     <div class="comic-count">Mon, Jan 11 2027</div>
-  </div>
-</a>
-<a href="/comedy-atlas/comic/dave-chappelle/" class="next-card" data-city="Milwaukee" data-name="dave chappelle" data-upcoming="1">
-  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/2/23/Dave_Chappelle_%2842791297960%29_%28cropped%29.jpg" alt="" loading="lazy" onerror="this.remove()">
-  <div class="comic-card-body">
-    <div class="comic-name">Dave Chappelle</div>
-    <div class="comic-city">Milwaukee</div>
-    <div class="comic-count">Tue, Jan 12 2027</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/jerrod-carmichael/" class="next-card" data-city="San Francisco" data-name="jerrod carmichael" data-upcoming="1">
@@ -25038,14 +25134,6 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
   <div class="comic-card-body">
     <div class="comic-name">Terry Fator</div>
     <div class="comic-city">Rama</div>
-    <div class="comic-count">Fri, Jan 15 2027</div>
-  </div>
-</a>
-<a href="/comedy-atlas/comic/ali-wong/" class="next-card" data-city="San Diego" data-name="ali wong" data-upcoming="1">
-  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/6/68/Ali_Wong%2C_2013_%28cropped%29.jpg" alt="" loading="lazy" onerror="this.remove()">
-  <div class="comic-card-body">
-    <div class="comic-name">Ali Wong</div>
-    <div class="comic-city">San Diego</div>
     <div class="comic-count">Fri, Jan 15 2027</div>
   </div>
 </a>
@@ -25561,6 +25649,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count">Fri, Jan 22 2027</div>
   </div>
 </a>
+<a href="/comedy-atlas/comic/drew-lynch/" class="next-card" data-city="Brea" data-name="drew lynch" data-upcoming="1">
+  <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Drew%20Lynch%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%237c3aed%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EDL%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
+  <div class="comic-card-body">
+    <div class="comic-name">Drew Lynch</div>
+    <div class="comic-city">Brea</div>
+    <div class="comic-count">Fri, Jan 22 2027</div>
+  </div>
+</a>
 <a href="/comedy-atlas/comic/al-murray/" class="next-card" data-city="Swindon" data-name="al murray" data-upcoming="1">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/5/57/Al_Murray.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
@@ -25697,6 +25793,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count">Tue, Jan 26 2027</div>
   </div>
 </a>
+<a href="/comedy-atlas/comic/tom-boudet/" class="next-card" data-city="Paris" data-name="tom boudet" data-upcoming="1">
+  <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Tom%20Boudet%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%23a67c00%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3ETB%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
+  <div class="comic-card-body">
+    <div class="comic-name">Tom Boudet</div>
+    <div class="comic-city">Paris</div>
+    <div class="comic-count">Tue, Jan 26 2027</div>
+  </div>
+</a>
 <a href="/comedy-atlas/comic/nick-mukoko/" class="next-card" data-city="Lyon" data-name="nick mukoko" data-upcoming="1">
   <img class="comic-thumb" src="https://www.panameartcafe.com/storage/files/artists/vignette-nickmukoko_1753888899.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
@@ -25758,6 +25862,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
   <div class="comic-card-body">
     <div class="comic-name">Larry the Cable Guy</div>
     <div class="comic-city">Hollywood</div>
+    <div class="comic-count">Thu, Jan 28 2027</div>
+  </div>
+</a>
+<a href="/comedy-atlas/comic/brett-goldstein/" class="next-card" data-city="Kahului" data-name="brett goldstein" data-upcoming="1">
+  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/4/47/Brett_Goldstein_at_PaleyLive_Shrinking_2024.jpg" alt="" loading="lazy" onerror="this.remove()">
+  <div class="comic-card-body">
+    <div class="comic-name">Brett Goldstein</div>
+    <div class="comic-city">Kahului</div>
     <div class="comic-count">Thu, Jan 28 2027</div>
   </div>
 </a>
@@ -26014,6 +26126,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
   <div class="comic-card-body">
     <div class="comic-name">Redouane Bougheraba</div>
     <div class="comic-city">Paris</div>
+    <div class="comic-count">Wed, Feb 3 2027</div>
+  </div>
+</a>
+<a href="/comedy-atlas/comic/audrey-baldassare/" class="next-card" data-city="Aix en Provence" data-name="audrey baldassare" data-upcoming="1">
+  <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Audrey%20Baldassare%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%239d5ff5%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EAB%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
+  <div class="comic-card-body">
+    <div class="comic-name">Audrey Baldassare</div>
+    <div class="comic-city">Aix en Provence</div>
     <div class="comic-count">Wed, Feb 3 2027</div>
   </div>
 </a>
@@ -26297,6 +26417,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count">Fri, Feb 12 2027</div>
   </div>
 </a>
+<a href="/comedy-atlas/comic/chaunte-wayans/" class="next-card" data-city="Chandler" data-name="chaunté wayans" data-upcoming="1">
+  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/6/66/Chaunt%C3%A9_Wayans_USO_Thanksgiving_Tour_2021_211124-Z-DZ751-1439_%2851705538150%29_%28cropped%29.jpg" alt="" loading="lazy" onerror="this.remove()">
+  <div class="comic-card-body">
+    <div class="comic-name">Chaunté Wayans</div>
+    <div class="comic-city">Chandler</div>
+    <div class="comic-count">Fri, Feb 12 2027</div>
+  </div>
+</a>
 <a href="/comedy-atlas/comic/daniel-tosh/" class="next-card" data-city="Las Vegas" data-name="daniel tosh" data-upcoming="1">
   <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Daniel_Tosh.jpg" alt="" loading="lazy" onerror="this.remove()">
   <div class="comic-card-body">
@@ -26553,6 +26681,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-count">Fri, Feb 26 2027</div>
   </div>
 </a>
+<a href="/comedy-atlas/comic/henrik-fladseth/" class="next-card" data-city="Bergen" data-name="henrik fladseth" data-upcoming="1">
+  <img class="comic-thumb" src="https://upload.wikimedia.org/wikipedia/commons/2/28/Henrik_Fladseth_Parkteatret_%28215236%29.jpg" alt="" loading="lazy" onerror="this.remove()">
+  <div class="comic-card-body">
+    <div class="comic-name">Henrik Fladseth</div>
+    <div class="comic-city">Bergen</div>
+    <div class="comic-count">Fri, Feb 26 2027</div>
+  </div>
+</a>
 <a href="/comedy-atlas/comic/felipe-esparza/" class="next-card" data-city="Bloomington" data-name="felipe esparza" data-upcoming="1">
   <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Felipe%20Esparza%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%236d28d9%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EFE%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
   <div class="comic-card-body">
@@ -26647,6 +26783,14 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
     <div class="comic-name">Akaash Singh</div>
     <div class="comic-city">Los Angeles</div>
     <div class="comic-count">Thu, Mar 4 2027</div>
+  </div>
+</a>
+<a href="/comedy-atlas/comic/hugo-le-van/" class="next-card" data-city="Paris" data-name="hugo le van" data-upcoming="1">
+  <img class="comic-thumb comic-thumb-placeholder" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%20role%3D%22img%22%20aria-label%3D%22Hugo%20Le%20Van%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2218%22%20fill%3D%22%238b6f2e%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2246%22%20font-weight%3D%22700%22%20fill%3D%22%23f5f0e6%22%3EHL%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" loading="lazy">
+  <div class="comic-card-body">
+    <div class="comic-name">Hugo Le Van</div>
+    <div class="comic-city">Paris</div>
+    <div class="comic-count">Fri, Mar 5 2027</div>
   </div>
 </a>
 <a href="/comedy-atlas/comic/pablo-francisco/" class="next-card" data-city="Spokane" data-name="pablo francisco" data-upcoming="1">
@@ -27602,8 +27746,8 @@ main#main-content { max-width: 1100px; margin: 0 auto; padding: 8px 0 80px; }
 // getAttribute() and no layout thrash on unchanged cards. Input is also
 // coalesced into a single animation frame.
 (function () {
-  var TOTAL = 2893;
-  var NEXT_TOTAL = 458;
+  var TOTAL = 2906;
+  var NEXT_TOTAL = 463;
   var toolbar = document.getElementById('comics-toolbar');
   var input = document.getElementById('comic-search');
   var countEl = document.getElementById('comics-visible-count');
