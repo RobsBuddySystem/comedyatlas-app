@@ -3,13 +3,18 @@
    by atlas-feedback.js (the one script on every Atlas page), which also adds
    the footer "Show me around" replay link.
 
-   Rules (from the onboarding research): 3 steps max, shown ONCE per page
-   type, always skippable, always replayable.
+   2027-01-02 (Robert: remove the noise): the tour NEVER starts by itself
+   (AUTO_START = false). It starts only on purpose: the footer "Show me
+   around" link, ?tour=1, ?forcetour=1 or window.AtlasTour.start().
+
+   Rules (from the onboarding research): 3 steps max, always skippable,
+   always replayable. The auto-run rules below apply only if AUTO_START is
+   switched back on:
      - auto-run once per page type: localStorage atlas_tour_done_<pagetype>
      - never auto-run when atlas_tour_skipped is set (written by /start/),
        on /start/ or /p/ pages, when navigator.webdriver is true, or when the
        URL has ?notour
-     - ?forcetour=1 lifts every auto-run guard (used by browser tests)
+     - ?tour=1 or ?forcetour=1 starts it and lifts every auto-run guard
      - waits ~800 ms after load, and only runs when at least 2 steps have a
        visible target; steps whose target is missing are skipped silently
        (signed-in portals are retried for a few seconds while they load)
@@ -18,6 +23,7 @@
   "use strict";
   if (window.AtlasTour) return;
 
+  var AUTO_START = false;   // the switch: true = show once per page type again
   var DONE_PREFIX = "atlas_tour_done_";
   var SKIPPED_KEY = "atlas_tour_skipped";
   var MAX_STEPS = 3;
@@ -357,8 +363,9 @@
     var type = pageType(), q = location.search || "";
     if (!type) return;
     if (/[?&]notour(=|&|$)/.test(q)) return;
-    var force = /[?&]forcetour=1(&|$)/.test(q);
+    var force = /[?&](forcetour|tour)=1(&|$)/.test(q);
     if (!force) {
+      if (!AUTO_START) return;
       if (navigator.webdriver) return;
       if (lsGet(SKIPPED_KEY) !== null) return;
       if (lsGet(DONE_PREFIX + type) !== null) return;

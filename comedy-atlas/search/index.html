@@ -413,6 +413,7 @@ noscript .result-meta{margin-top:2px}
         if (!Array.isArray(data)) { throw new Error("malformed index"); }
         ALL_RECORDS = data;
         HAYSTACKS = data.map(buildHaystack);
+        counts = null;
         renderTabCounts();
         runSearch();
       })
@@ -455,6 +456,91 @@ noscript .result-meta{margin-top:2px}
       });
       tabsEl.appendChild(btn);
     });
+  }
+
+  // The numbers on the buttons follow the query: how many records of each
+  // kind match it. The index is counted once per query and filter set and
+  // the result kept, so turning a page scans nothing.
+  var counts = null;   // {key, byType, all, fallback}
+
+  function countsFor(qTokens, allMatches) {   // allMatches: if already at hand
+    var key = JSON.stringify([qTokens, state.lang, state.price]);
+    if (counts && counts.key === key) { return counts; }
+    var list = allMatches || collectMatches(qTokens, "");
+    counts = { key: key, byType: countByType(list), all: list.length, fallback: false };
+    return counts;
+  }
+
+  function countByType(list) {
+    var n = {};
+    for (var i = 0; i < list.length; i++) { n[list[i].type] = (n[list[i].type] || 0) + 1; }
+    return n;
+  }
+
+  // Nothing matches exactly: "All" shows closest coverage, so count that.
+  function countFallback(list) {
+    counts.byType = countByType(list);
+    counts.all = list.length;
+    counts.fallback = true;
+  }
+
+  // The selected button always says what the list shows.
+  // Updated in place, so a button keeps the keyboard focus.
+  function updateTabCounts() {
+    if (!counts) { return; }
+    Array.prototype.forEach.call(tabsEl.querySelectorAll(".tab"), function (btn) {
+      var type = btn.getAttribute("data-type");
+      var n = type === state.type ? currentResults.length :
+        !type ? counts.all : counts.byType[type] || 0;
+      var span = btn.querySelector(".tab-n");
+      if (span) { span.textContent = "(" + n + ")"; }
+    });
+  }
+
+  // "All" tab: the people and places whose NAME was typed move to the top.
+  // Nothing else is re-ordered. Every exact name first (of every kind, the
+  // city before a comic called "Reno"), then every "starts with", then names
+  // holding each typed word at a word start, in any order ("Carr Jimmy").
+  // More than MAX_NAMES such partial names = a common word ("comedy", "bar"),
+  // not a name: then only the exact names move and the shows stay in view.
+  var NAME_KINDS = ["city", "comic", "venue", "festival", "organizer", "region"];
+  var MAX_NAMES = 8;
+
+  function words(text) {
+    return foldAccents(String(text || "").toLowerCase()).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  }
+
+  function nameTier(name, qWords) {   // 0 exact, 1 starts with, 2 words, 3 no
+    var n = words(name);
+    var typed = qWords.join(" "), full = n.join(" ");
+    if (full === typed || n.slice().sort().join(" ") === qWords.slice().sort().join(" ")) { return 0; }
+    if (full.indexOf(typed) === 0) { return 1; }
+    var all = qWords.every(function (w) {
+      return n.some(function (x) { return x.indexOf(w) === 0; });
+    });
+    return all ? 2 : 3;
+  }
+
+  function promoteNames(list, q) {
+    var qWords = words(q);
+    if (!qWords.length) { return list; }
+    var tiers = list.map(function (rec) {
+      return NAME_KINDS.indexOf(rec.type) === -1 ? 3 : nameTier(rec.name, qWords);
+    });
+    var partial = tiers.filter(function (t) { return t === 1 || t === 2; }).length;
+    var lastTier = partial > MAX_NAMES ? 0 : 2;
+    var top = [0, 1, 2].map(function () { return NAME_KINDS.map(function () { return []; }); });
+    var others = [];
+    list.forEach(function (rec, i) {
+      if (tiers[i] <= lastTier) {
+        top[tiers[i]][NAME_KINDS.indexOf(rec.type)].push(rec);
+      } else {
+        others.push(rec);
+      }
+    });
+    var out = [];
+    top.forEach(function (kinds) { kinds.forEach(function (l) { out = out.concat(l); }); });
+    return out.concat(others);
   }
 
   function markTabSelected() {
@@ -804,6 +890,35 @@ noscript .result-meta{margin-top:2px}
     return null;
   }
 
+  function nearestList(ranked, cityNames, typeFilter) {
+    var results = [];
+    // The nearest cities' own records first (distance order)...
+    ranked.forEach(function (r) {
+      for (var i = 0; i < ALL_RECORDS.length; i++) {
+        var rec = ALL_RECORDS[i];
+        if (rec.type === "city" &&
+            foldAccents((rec.name || "").toLowerCase()) === foldAccents((r.c.name || "").toLowerCase())) {
+          results.push(rec); break;
+        }
+      }
+    });
+    // ...then everything happening in them (events soonest-first).
+    var rest = [];
+    for (var j = 0; j < ALL_RECORDS.length; j++) {
+      var rr = ALL_RECORDS[j];
+      if (rr.type === "city") { continue; }
+      if (typeFilter && rr.type !== typeFilter) { continue; }
+      if (rr.city && cityNames[foldAccents(String(rr.city).toLowerCase())]) { rest.push(rr); }
+    }
+    rest.sort(function (a, b) {
+      var da = a.date || "9999", db2 = b.date || "9999";
+      if (da !== db2) { return da < db2 ? -1 : 1; }
+      return (a.name || "").localeCompare(b.name || "");
+    });
+    results = results.concat(rest);
+    return results;
+  }
+
   function nearestCoverageRescue(qTokens, rawQ, seq) {
     loadNearData().then(function (ok) {
       if (!ok || seq !== searchSeq) { return false; }
@@ -821,31 +936,11 @@ noscript .result-meta{margin-top:2px}
       if (!ranked.length) { return false; }
       var cityNames = {};
       ranked.forEach(function (r) { cityNames[foldAccents((r.c.name || "").toLowerCase())] = true; });
-      var results = [];
-      // The nearest cities' own records first (distance order)...
-      ranked.forEach(function (r) {
-        for (var i = 0; i < ALL_RECORDS.length; i++) {
-          var rec = ALL_RECORDS[i];
-          if (rec.type === "city" &&
-              foldAccents((rec.name || "").toLowerCase()) === foldAccents((r.c.name || "").toLowerCase())) {
-            results.push(rec); break;
-          }
-        }
-      });
-      // ...then everything happening in them (events soonest-first).
-      var rest = [];
-      for (var j = 0; j < ALL_RECORDS.length; j++) {
-        var rr = ALL_RECORDS[j];
-        if (rr.type === "city") { continue; }
-        if (state.type && rr.type !== state.type) { continue; }
-        if (rr.city && cityNames[foldAccents(String(rr.city).toLowerCase())]) { rest.push(rr); }
+      var results = nearestList(ranked, cityNames, state.type);
+      if (counts.fallback || !counts.all) {
+        countFallback(state.type ? nearestList(ranked, cityNames, "") : results);
+        updateTabCounts();
       }
-      rest.sort(function (a, b) {
-        var da = a.date || "9999", db2 = b.date || "9999";
-        if (da !== db2) { return da < db2 ? -1 : 1; }
-        return (a.name || "").localeCompare(b.name || "");
-      });
-      results = results.concat(rest);
       if (!results.length) { return false; }
       var parts = ranked.map(function (r) {
         return r.c.name + " (" + r.km + " km" +
@@ -866,6 +961,78 @@ noscript .result-meta{margin-top:2px}
     });
   }
 
+  // Nothing holds every word: the closest coverage we have, or null.
+  function tokenRescue(qTokens, typeFilter) {
+    // First try: drop the tokens that match nothing anywhere ("hugo").
+    var kept = qTokens.filter(tokenHasAnyMatch);
+    var rescued = [];
+    var label = "";
+    if (kept.length && kept.length < qTokens.length) {
+      rescued = collectMatches(kept, typeFilter);
+      label = kept.join(" ");
+    }
+    // Second try ("Lyon, France": every token matches SOMEWHERE, just
+    // never together): fall back to the single token whose matches
+    // carry the most place records -- the person told us WHERE, so the
+    // where-token wins over a name-token.
+    if (!rescued.length && kept.length) {
+      var best = null;
+      for (var k = 0; k < kept.length; k++) {
+        var cand = collectMatches([kept[k]], typeFilter);
+        if (!cand.length) { continue; }
+        var places = 0;
+        for (var p = 0; p < cand.length; p++) {
+          if (cand[p].type === "city" || cand[p].type === "region") { places++; }
+        }
+        if (!best || places > best.places ||
+            (places === best.places && cand.length > best.cand.length)) {
+          best = { token: kept[k], cand: cand, places: places };
+        }
+      }
+      if (best) { rescued = best.cand; label = best.token; }
+    }
+    // REGION EXPANSION: matching a region record means "show me that
+    // region's coverage", not one lonely link -- "Hugo, MN" hits only
+    // the Minnesota region record (region codes live nowhere else), so
+    // pull in everything whose own region field says Minnesota.
+    if (rescued.length) {
+      var regionNames = {};
+      var hasRegions = false;
+      for (var rn = 0; rn < rescued.length; rn++) {
+        if (rescued[rn].type === "region") {
+          regionNames[foldAccents((rescued[rn].name || "").toLowerCase())] = true;
+          hasRegions = true;
+        }
+      }
+      if (hasRegions) {
+        var seen = {};
+        for (var s = 0; s < rescued.length; s++) { seen[rescued[s].url || rescued[s].name] = true; }
+        for (var x = 0; x < ALL_RECORDS.length; x++) {
+          var rr = ALL_RECORDS[x];
+          if (typeFilter && rr.type !== typeFilter) { continue; }
+          var rregs = [rr.region].concat(Array.isArray(rr.regions) ? rr.regions : []);
+          var hit = false;
+          for (var g = 0; g < rregs.length; g++) {
+            if (rregs[g] && regionNames[foldAccents(String(rregs[g]).toLowerCase())]) { hit = true; break; }
+          }
+          if (hit && !seen[rr.url || rr.name]) {
+            rescued.push(rr);
+            seen[rr.url || rr.name] = true;
+          }
+        }
+      }
+      rescued.sort(function (a, b) {
+        var ca = a.type === "city" ? 0 : 1, cb = b.type === "city" ? 0 : 1;
+        if (ca !== cb) { return ca - cb; }
+        var ua = upcomingCount(b) - upcomingCount(a);
+        if (ua !== 0) { return ua; }
+        return (a.name || "").localeCompare(b.name || "");
+      });
+      return { list: rescued, label: label };
+    }
+    return null;
+  }
+
   function runSearch() {
     if (!ALL_RECORDS) { return; }
     markTabSelected();
@@ -882,81 +1049,24 @@ noscript .result-meta{margin-top:2px}
       nearestCoverageRescue(qTokens, state.q, seq);
     }
 
+    var closest = null;
     if (matches.length === 0 && qTokens.length > 1) {
-      // First try: drop the tokens that match nothing anywhere ("hugo").
-      var kept = qTokens.filter(tokenHasAnyMatch);
-      var rescued = [];
-      var label = "";
-      if (kept.length && kept.length < qTokens.length) {
-        rescued = collectMatches(kept, state.type);
-        label = kept.join(" ");
-      }
-      // Second try ("Lyon, France": every token matches SOMEWHERE, just
-      // never together): fall back to the single token whose matches
-      // carry the most place records -- the person told us WHERE, so the
-      // where-token wins over a name-token.
-      if (!rescued.length && kept.length) {
-        var best = null;
-        for (var k = 0; k < kept.length; k++) {
-          var cand = collectMatches([kept[k]], state.type);
-          if (!cand.length) { continue; }
-          var places = 0;
-          for (var p = 0; p < cand.length; p++) {
-            if (cand[p].type === "city" || cand[p].type === "region") { places++; }
-          }
-          if (!best || places > best.places ||
-              (places === best.places && cand.length > best.cand.length)) {
-            best = { token: kept[k], cand: cand, places: places };
-          }
-        }
-        if (best) { rescued = best.cand; label = best.token; }
-      }
-      // REGION EXPANSION: matching a region record means "show me that
-      // region's coverage", not one lonely link -- "Hugo, MN" hits only
-      // the Minnesota region record (region codes live nowhere else), so
-      // pull in everything whose own region field says Minnesota.
-      if (rescued.length) {
-        var regionNames = {};
-        var hasRegions = false;
-        for (var rn = 0; rn < rescued.length; rn++) {
-          if (rescued[rn].type === "region") {
-            regionNames[foldAccents((rescued[rn].name || "").toLowerCase())] = true;
-            hasRegions = true;
-          }
-        }
-        if (hasRegions) {
-          var seen = {};
-          for (var s = 0; s < rescued.length; s++) { seen[rescued[s].url || rescued[s].name] = true; }
-          for (var x = 0; x < ALL_RECORDS.length; x++) {
-            var rr = ALL_RECORDS[x];
-            if (state.type && rr.type !== state.type) { continue; }
-            var rregs = [rr.region].concat(Array.isArray(rr.regions) ? rr.regions : []);
-            var hit = false;
-            for (var g = 0; g < rregs.length; g++) {
-              if (rregs[g] && regionNames[foldAccents(String(rregs[g]).toLowerCase())]) { hit = true; break; }
-            }
-            if (hit && !seen[rr.url || rr.name]) {
-              rescued.push(rr);
-              seen[rr.url || rr.name] = true;
-            }
-          }
-        }
-        rescued.sort(function (a, b) {
-          var ca = a.type === "city" ? 0 : 1, cb = b.type === "city" ? 0 : 1;
-          if (ca !== cb) { return ca - cb; }
-          var ua = upcomingCount(b) - upcomingCount(a);
-          if (ua !== 0) { return ua; }
-          return (a.name || "").localeCompare(b.name || "");
-        });
-        nearNoticeEl.textContent = 'No exact match for “' + state.q.trim() +
-          '” — showing the closest coverage we have for “' + label + '”.';
-        nearNoticeEl.hidden = false;
-        currentResults = rescued;
-        var maxP = Math.max(1, Math.ceil(rescued.length / PAGE_SIZE));
-        if (state.page > maxP) { state.page = maxP; }
-        renderResults();
-        return;
-      }
+      closest = tokenRescue(qTokens, state.type);
+    }
+    countsFor(qTokens, state.type ? null : matches);
+    if (!counts.all && !counts.fallback && qTokens.length > 1) {
+      var forAll = state.type ? tokenRescue(qTokens, "") : closest;
+      if (forAll) { countFallback(forAll.list); }
+    }
+    if (closest) {
+      nearNoticeEl.textContent = 'No exact match for “' + state.q.trim() +
+        '” — showing the closest coverage we have for “' + closest.label + '”.';
+      nearNoticeEl.hidden = false;
+      currentResults = closest.list;
+      var maxP = Math.max(1, Math.ceil(closest.list.length / PAGE_SIZE));
+      if (state.page > maxP) { state.page = maxP; }
+      renderResults();
+      return;
     }
     // Rank (site-wide search work order, 2026-09-12): exact-name match,
     // then a match at the start of any word (matchesStartOfAnyWord --
@@ -975,6 +1085,7 @@ noscript .result-meta{margin-top:2px}
         if (ua !== 0) { return ua; }
         return an.localeCompare(bn);
       });
+      if (!state.type) { matches = promoteNames(matches, q); }
     }
     currentResults = matches;
     var maxPage = Math.max(1, Math.ceil(matches.length / PAGE_SIZE));
@@ -985,6 +1096,7 @@ noscript .result-meta{margin-top:2px}
   function renderResults() {
     resultsEl.innerHTML = "";
     selectedIndex = -1;
+    updateTabCounts();
     var total = currentResults.length;
     if (total === 0) {
       emptyEl.hidden = false;

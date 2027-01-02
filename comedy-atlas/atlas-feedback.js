@@ -584,8 +584,9 @@
   }
 
   // 4. first-visit coach-mark tour (2026-12-10). The tour itself lives in
-  //    atlas-tour.js (3 steps max, shown once per page type, skippable); this
-  //    file only (a) lazy-loads it on the four page types that have a tour and
+  //    atlas-tour.js (3 steps max, skippable, never starts by itself since
+  //    2027-01-02); this file only (a) loads it when asked for (?tour=1,
+  //    ?forcetour=1 or the footer link) on the four page types with a tour and
   //    (b) adds the quiet footer "Show me around" replay link beside "Start
   //    here". Keep tourPageType() in step with pageType() in atlas-tour.js.
   function tourPageType() {
@@ -613,18 +614,14 @@
     });
     return tourLoading;
   }
-  function ls(k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } }
   function initTour() {
     try {
       var type = tourPageType();
       if (!type) return;
       var q = location.search || "";
-      // Load now only when the tour could auto-run; otherwise wait for the link.
-      var force = /[?&]forcetour=1(&|$)/.test(q);
-      if (force || (!/[?&]notour(=|&|$)/.test(q) && ls("atlas_tour_skipped") === null &&
-                    ls("atlas_tour_done_" + type) === null)) {
-        loadTour().catch(function () { /* cosmetic only */ });
-      }
+      // Load now only when asked for in the address; otherwise wait for the link.
+      var force = /[?&](forcetour|tour)=1(&|$)/.test(q);   // on purpose
+      if (force) loadTour().catch(function () { /* cosmetic only */ });
       var footer = document.querySelector("footer");
       if (!footer || footer.querySelector("[data-atlas-tour-link]")) return;
       var anchor = footer.querySelector("[data-atlas-start-link]");

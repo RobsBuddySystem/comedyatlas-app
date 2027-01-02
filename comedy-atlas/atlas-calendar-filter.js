@@ -189,7 +189,71 @@
     };
   }
 
+  // ---- "Earlier today" (2027-01-02) --------------------------------------
+  // A day page is "current" for a show when its day is today for the VISITOR
+  // or in the show's city (before 04:00 it is still the previous day). On a
+  // current page, a show that really started more than 30 minutes ago goes
+  // into one closed fold at the end. The start is the card's time read in the
+  // show's city zone (cities.json). Unknown time or zone = the show stays put.
+  var EARLIER_AFTER_MIN = 30;
+  var MONTHS = { Jan: 1, Feb: 2, Mar: 3, Apr: 4, May: 5, Jun: 6,
+                 Jul: 7, Aug: 8, Sep: 9, Oct: 10, Nov: 11, Dec: 12 };
+
+  /* "Sat, Jan 2 2027 · 19:00" -> local wall clock in minutes, else null. */
+  function parseCardTime(text) {
+    var m = /^\s*[A-Za-z]{3}, ([A-Za-z]{3}) (\d{1,2}) (\d{4}) \u00b7 (\d{1,2}):(\d{2})\s*$/.exec(text || "");
+    if (!m || !MONTHS[m[1]]) return null;
+    return Date.UTC(+m[3], MONTHS[m[1]] - 1, +m[2], +m[4], +m[5]) / 60000;
+  }
+
+  /* The same wall-clock minutes for the instant `date` in zone `tz`. */
+  function wallMinutes(date, tz) {
+    if (!tz) return null;
+    try {
+      var p = {};
+      new Intl.DateTimeFormat("en-US", {
+        timeZone: tz, hourCycle: "h23", year: "numeric", month: "2-digit",
+        day: "2-digit", hour: "2-digit", minute: "2-digit"
+      }).formatToParts(date).forEach(function (x) { p[x.type] = x.value; });
+      return Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour % 24, +p.minute) / 60000;
+    } catch (e) { return null; }
+  }
+
+  /* The calendar's day for a wall clock (calendar_day_key in the generator:
+   * before 04:00 it is still the previous day). */
+  function calendarDay(wall) {
+    return new Date((wall - 240) * 60000).toISOString().slice(0, 10);
+  }
+
+  /* pageDay is "YYYY-MM-DD". */
+  function isEarlierToday(pageDay, cardText, tz, now) {
+    var start = parseCardTime(cardText);
+    var city = wallMinutes(now, tz);
+    if (start === null || city === null) return false;
+    var visitor = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate(),
+                           now.getHours(), now.getMinutes()) / 60000;
+    if (pageDay !== calendarDay(visitor) && pageDay !== calendarDay(city)) return false;
+    // the real instant of that local time: take the zone's offset off it
+    var instant = start - (wallMinutes(new Date(start * 60000), tz) - start);
+    instant = start - (wallMinutes(new Date(instant * 60000), tz) - instant);
+    return now.getTime() / 60000 - instant > EARLIER_AFTER_MIN;
+  }
+
+  /* City name -> time zone; a name shared by two zones is left unknown. */
+  function zonesByCity(rows) {
+    var zones = Object.create(null);
+    (rows || []).forEach(function (r) {
+      if (!r || !r.name) return;
+      var tz = r.timezone || null;
+      zones[r.name] = (r.name in zones && zones[r.name] !== tz) ? null : tz;
+    });
+    return zones;
+  }
+
   var AtlasCalendarFilter = {
+    parseCardTime: parseCardTime,
+    isEarlierToday: isEarlierToday,
+    zonesByCity: zonesByCity,
     normalizeForMatch: normalizeForMatch,
     cityMatches: cityMatches,
     timeBucket: timeBucket,
@@ -207,19 +271,110 @@
 
   if (typeof document !== "undefined") {
     var state = { city: "", time: "any", lang: "all", price: "all", activeIndex: -1, suggestions: [] };
-    var allCitiesPromise = null;
+    var citiesPromise = null;
+
+    function fetchCityRows() {
+      if (citiesPromise) return citiesPromise;
+      citiesPromise = fetch(CITIES_URL, { credentials: "omit" })
+        .then(function (r) { return r.ok ? r.json() : []; })
+        .catch(function () { return []; });
+      return citiesPromise;
+    }
 
     function fetchAllCityNames() {
-      if (allCitiesPromise) return allCitiesPromise;
-      allCitiesPromise = fetch(CITIES_URL, { credentials: "omit" })
-        .then(function (r) { return r.ok ? r.json() : []; })
-        .then(function (rows) {
-          return (rows || [])
-            .map(function (r) { return r && r.name; })
-            .filter(Boolean);
-        })
-        .catch(function () { return []; });
-      return allCitiesPromise;
+      return fetchCityRows().then(function (rows) {
+        return (rows || [])
+          .map(function (r) { return r && r.name; })
+          .filter(Boolean);
+      });
+    }
+
+    function countLabel(n) { return n + (n === 1 ? " show" : " shows"); }
+
+    // City zones are kept for a week, so a returning visitor's page folds at
+    // once instead of jumping when cities.json arrives.
+    var ZONES_KEY = "atlas_city_zones";
+    var ZONES_MAX_AGE = 7 * 86400000;
+
+    function readZones(now) {
+      try {
+        var kept = JSON.parse(window.localStorage.getItem(ZONES_KEY));
+        // either way round: a device clock set back a little keeps the copy
+        return Math.abs(now - kept.t) < ZONES_MAX_AGE && kept.zones ? kept : null;
+      } catch (e) { return null; }
+    }
+
+    function saveZones(zones, names, now) {
+      try {
+        var old = readZones(now);
+        var keep = {};
+        Object.keys(old ? old.zones : {}).concat(names).forEach(function (n) {
+          keep[n] = zones[n] || null;
+        });
+        window.localStorage.setItem(ZONES_KEY, JSON.stringify({ t: now, zones: keep }));
+      } catch (e) { /* storage full or blocked: fetch again next time */ }
+    }
+
+    /* The kept zones, only if they answer for every city on this page. */
+    function keptZones(names, now) {
+      var kept = readZones(now);
+      if (!kept) return null;
+      for (var i = 0; i < names.length; i++) {
+        if (!Object.prototype.hasOwnProperty.call(kept.zones, names[i])) return null;
+      }
+      return kept.zones;
+    }
+
+    var CSS =
+      ".cal-earlier{margin:28px 0 0;border-top:1px solid var(--border)}" +
+      ".cal-earlier>summary{cursor:pointer;min-height:44px;padding:14px 0;font-weight:700;color:var(--muted)}" +
+      ".cal-done{margin:24px 0 0;font-weight:700}" +
+      ".cal-done a{display:inline-block;padding:12px 0;color:var(--purple-light);text-decoration:underline}" +
+      "@media(max-width:480px){" +
+        "#cal-filterbar:not([hidden]){display:flex;flex-direction:row;flex-wrap:nowrap;align-items:flex-start;" +
+          "gap:10px;overflow-x:auto;-webkit-overflow-scrolling:touch}" +
+        "#cal-filterbar>div{flex:0 0 150px;min-width:150px}" +
+        "#cal-filterbar>.cal-city-combo{flex-basis:180px}" +
+        // in the sideways row a floating list would be cut off: let it open in place
+        "#cal-filterbar #cal-city-listbox{position:static}" +
+      "}";
+
+    function injectCss() {
+      var st = document.createElement("style");
+      st.textContent = CSS;
+      document.head.appendChild(st);
+    }
+
+    /* Moves the shows already started into <details id="cal-earlier">. */
+    function foldEarlier(pageDay, zones, now) {
+      var sections = Array.prototype.slice.call(document.querySelectorAll("section[data-cal-city]"));
+      var fold = null;
+      var last = sections[sections.length - 1];
+      var parent = last && last.parentNode;
+      var after = last && last.nextSibling;
+      sections.forEach(function (section) {
+        var city = section.getAttribute("data-cal-city") || "";
+        var gone = Array.prototype.filter.call(section.querySelectorAll(".cal-event-row"), function (row) {
+          var t = row.querySelector(".event-time");
+          return !!t && isEarlierToday(pageDay, t.textContent, zones[city], now);
+        });
+        if (!gone.length) return;
+        if (!fold) {
+          fold = document.createElement("details");
+          fold.className = "cal-earlier";
+          fold.id = "cal-earlier";
+          fold.appendChild(document.createElement("summary"));
+        }
+        var copy = document.createElement("section");
+        copy.setAttribute("data-cal-city", city);
+        var h = document.createElement("h2");
+        h.className = "cal-city-heading";
+        copy.appendChild(h);
+        gone.forEach(function (row) { copy.appendChild(row); });
+        fold.appendChild(copy);
+      });
+      if (fold) parent.insertBefore(fold, after);
+      return !!fold;
     }
 
     function onPageCityNames() {
@@ -298,6 +453,8 @@
         var sections = document.querySelectorAll("[data-cal-city]");
         var totalShows = 0;
         var visibleCities = 0;
+        var earlierShows = 0;
+        var fold = document.getElementById("cal-earlier");
         sections.forEach(function (section) {
           var sectionCity = section.getAttribute("data-cal-city") || "";
           var cityOk = !state.city || sectionCity === state.city;
@@ -312,16 +469,55 @@
             if (show) sectionVisible += 1;
           });
           section.hidden = sectionVisible === 0;
+          var head = fold && section.querySelector(".cal-city-heading");
+          if (head) head.textContent = sectionCity + " \u2014 " + countLabel(sectionVisible);
+          if (fold && fold.contains(section)) { earlierShows += sectionVisible; return; }
           if (sectionVisible > 0) visibleCities += 1;
           totalShows += sectionVisible;
         });
+        if (fold) {
+          var fr = document.documentElement.lang.slice(0, 2) === "fr";
+          fold.querySelector("summary").textContent =
+            (fr ? "Plus t\u00f4t aujourd\u2019hui" : "Earlier today") + " (" + earlierShows + ")";
+          fold.hidden = earlierShows === 0;
+        }
+        updateDateNavLinks();
+        showNoMore(fold, totalShows === 0 && earlierShows > 0);
         var heading = document.getElementById("cal-heading-count");
         if (heading) {
           heading.textContent = totalShows + (totalShows === 1 ? " show" : " shows") +
             (visibleCities > 1 ? " across " + visibleCities + " cities" : "");
         }
-        if (nomatch) nomatch.hidden = totalShows !== 0;
-        updateDateNavLinks();
+        if (nomatch) nomatch.hidden = totalShows + earlierShows !== 0;
+      }
+
+      /* Nothing left to come: open the fold and say so above it. */
+      var openedByUs = false;
+      function showNoMore(fold, done) {
+        var line = document.getElementById("cal-done");
+        if (!fold) return;
+        if (!done) {
+          if (line) line.hidden = true;
+          if (openedByUs) { fold.open = false; openedByUs = false; }
+          return;
+        }
+        var fr = document.documentElement.lang.slice(0, 2) === "fr";
+        if (!line) {
+          line = document.createElement("p");
+          line.id = "cal-done";
+          line.className = "cal-done";
+          fold.parentNode.insertBefore(line, fold);
+        }
+        line.hidden = false;
+        line.textContent = fr ? "Plus de spectacles aujourd\u2019hui. " : "No more shows today. ";
+        var next = document.getElementById("cal-next-link");
+        if (next) {
+          var a = document.createElement("a");
+          a.href = next.getAttribute("href");
+          a.textContent = fr ? "Voir le lendemain \u2192" : "See the next day \u2192";
+          line.appendChild(a);
+        }
+        if (!fold.open) { fold.open = true; openedByUs = true; }
       }
 
       function updateDateNavLinks() {
@@ -496,7 +692,29 @@
         });
       }
 
+      var waiting = null;   // set when the city zones still have to be fetched
+      if (!isIndexPage) {
+        injectCss();
+        var pageDay = bar.getAttribute("data-cal-day") || "";
+        var now = new Date();
+        // no zone is further than a day from UTC: older and later pages skip it all
+        if (Math.abs(Date.parse(pageDay + "T12:00:00Z") - now.getTime()) < 48 * 3600000) {
+          var names = onPageCityNames();
+          var known = keptZones(names, now.getTime());
+          if (known) foldEarlier(pageDay, known, now);
+          else waiting = function () {
+            fetchCityRows().then(function (rows) {
+              if (!rows || !rows.length) return;   // nothing known, nothing hidden
+              var zones = zonesByCity(rows);
+              saveZones(zones, names, now.getTime());
+              if (foldEarlier(pageDay, zones, now)) applyDayPageFilters();
+            });
+          };
+        }
+      }
+
       applyFilters();
+      if (waiting) waiting();
     }
 
     if (document.readyState === "loading") {
